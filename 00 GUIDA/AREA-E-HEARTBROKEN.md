@@ -18,6 +18,7 @@ Edoardo ha creato e diretto gli agenti personali all interno di OpenClaw. Non ha
 
 * [Documenti degli agenti](../04%20AGENTI/).
 * [Grafici estratti dai paper](../05%20SCHEMI%20E%20IMMAGINI/).
+* [Genesi e collaborazione di WhyChat](../01%20PAPER/d7b3497c02_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md).
 
 
 ## Revisione critica del 14 ottobre 2026

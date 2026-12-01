@@ -70,6 +70,26 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "sha256": "f58fcbf6eddce93d86900e21efbd7e383950583f0412cc7a96e8d92d6d5e2a75",
+  "original_sha256": "5dbc360f12e7215d01dfa810577fd1e0b540c93ecc1998ac63fdac4f55eb689c",
+  "bytes": 188635,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/cde602bd5a_WhyAnalysis_2_ArchitetturaMentale_v2_20260611.pdf",
+  "sha256": "cde602bd5a3d8006a281357fe096bbf9d9ee399d3ef14216ce6f98fc107b2eff",
+  "original_sha256": "cde602bd5a3d8006a281357fe096bbf9d9ee399d3ef14216ce6f98fc107b2eff",
+  "bytes": 1559063,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_20260611.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/22dc823cce_WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_2026-06-11.html",
   "sha256": "22dc823cce38b1e0bdf093d301c150de4498b7f9355224c9444c2c5f704ee6a0",
   "original_sha256": "d70fd412f86d630d9b219723172a57c20e9be2a58013a975a2a43cc6e7ed26bc",
@@ -87,6 +107,26 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_20260611.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "sha256": "c0be1d0e9db17c2e789fad0bc99e1292b447d05d78eddebe5d7e53176d3d5d5e",
+  "original_sha256": "9b371404c2dd1cc544c9e1a9eb255010a290521a44d1ba176dfe02a39015f13a",
+  "bytes": 78200,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/3f0e1e3054_WhyAnalysis_4_ProfiloProfondo_v1_20260611.pdf",
+  "sha256": "3f0e1e3054e60c091492aa98b58fdc9f6e013048a5604d8d711d80aa2f65308d",
+  "original_sha256": "c3f73b0c30a8a9a3ed5dd85c3ef3ff87e0700de5e2234fdde0fe053a9b4062d2",
+  "bytes": 729810,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_20260611.pdf",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -117,6 +157,36 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
   "source_name": "WhyAnalysis_6_HeartbrokenOpenClawWin_v1_2026-06-12.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/d7b3497c02_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "sha256": "d7b3497c0241cab70d20861736e8d423b08952a1704ab03124f12eab742337ae",
+  "original_sha256": "c02a7113638052e7856bfe549d9c65175508ac9a7738eae975a87293329fadf8",
+  "bytes": 58520,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/53a0604650_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
+  "sha256": "53a0604650dfe8fa3d635b1374122ccd6061e8370d9f281dc6b95bff6e1e1035",
+  "original_sha256": "85f08851ef9778f9494a953e5c28c4d3251c801face85536d9f5a84d529532e5",
+  "bytes": 12991,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/15760af359_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
+  "sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "original_sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "bytes": 25262,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -230,6 +300,46 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "sha256": "314e28c75199e7f7a3c1f016d0fa444bc3aa373f375ee876f86f2a21b41ba265",
+  "original_sha256": "4775142b1dcaa9b2e06df69ec36e7309248f8616a966e385f63bc6ad00b7cf25",
+  "bytes": 188596,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "sha256": "c0be1d0e9db17c2e789fad0bc99e1292b447d05d78eddebe5d7e53176d3d5d5e",
+  "original_sha256": "9b371404c2dd1cc544c9e1a9eb255010a290521a44d1ba176dfe02a39015f13a",
+  "bytes": 78200,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/8b6775bcd8_WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "original_sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "bytes": 12316,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/d7b3497c02_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "sha256": "d7b3497c0241cab70d20861736e8d423b08952a1704ab03124f12eab742337ae",
+  "original_sha256": "c02a7113638052e7856bfe549d9c65175508ac9a7738eae975a87293329fadf8",
+  "bytes": 58520,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/1e370f2ef1_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte4_2026-06-22.md",
   "sha256": "1e370f2ef14900705fb07a1747f09f0aaf1b8b07763db8434fd170ac6df915eb",
   "original_sha256": "1e370f2ef14900705fb07a1747f09f0aaf1b8b07763db8434fd170ac6df915eb",
@@ -237,6 +347,26 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte4_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/15760af359_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
+  "sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "original_sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "bytes": 25262,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/53a0604650_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
+  "sha256": "53a0604650dfe8fa3d635b1374122ccd6061e8370d9f281dc6b95bff6e1e1035",
+  "original_sha256": "85f08851ef9778f9494a953e5c28c4d3251c801face85536d9f5a84d529532e5",
+  "bytes": 12991,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -257,6 +387,16 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "WhyAnalysis_5_AreaDreamDiary_v1_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "sha256": "f58fcbf6eddce93d86900e21efbd7e383950583f0412cc7a96e8d92d6d5e2a75",
+  "original_sha256": "5dbc360f12e7215d01dfa810577fd1e0b540c93ecc1998ac63fdac4f55eb689c",
+  "bytes": 188635,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -300,6 +440,46 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "sha256": "314e28c75199e7f7a3c1f016d0fa444bc3aa373f375ee876f86f2a21b41ba265",
+  "original_sha256": "4775142b1dcaa9b2e06df69ec36e7309248f8616a966e385f63bc6ad00b7cf25",
+  "bytes": 188596,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "sha256": "c0be1d0e9db17c2e789fad0bc99e1292b447d05d78eddebe5d7e53176d3d5d5e",
+  "original_sha256": "9b371404c2dd1cc544c9e1a9eb255010a290521a44d1ba176dfe02a39015f13a",
+  "bytes": 78200,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/8b6775bcd8_WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "original_sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "bytes": 12316,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/d7b3497c02_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "sha256": "d7b3497c0241cab70d20861736e8d423b08952a1704ab03124f12eab742337ae",
+  "original_sha256": "c02a7113638052e7856bfe549d9c65175508ac9a7738eae975a87293329fadf8",
+  "bytes": 58520,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte1_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/1e370f2ef1_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte4_2026-06-22.md",
   "sha256": "1e370f2ef14900705fb07a1747f09f0aaf1b8b07763db8434fd170ac6df915eb",
   "original_sha256": "1e370f2ef14900705fb07a1747f09f0aaf1b8b07763db8434fd170ac6df915eb",
@@ -307,6 +487,26 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte4_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/15760af359_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
+  "sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "original_sha256": "15760af35989d3aae83a1374b58fd4be7ef4bbde6c1f585c01ea31148f89f181",
+  "bytes": 25262,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte3_2026-06-22.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/53a0604650_WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
+  "sha256": "53a0604650dfe8fa3d635b1374122ccd6061e8370d9f281dc6b95bff6e1e1035",
+  "original_sha256": "85f08851ef9778f9494a953e5c28c4d3251c801face85536d9f5a84d529532e5",
+  "bytes": 12991,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_7_WhyChat_GenesiCollaborazione_v2_Parte2_2026-06-22.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -330,6 +530,26 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "sha256": "f58fcbf6eddce93d86900e21efbd7e383950583f0412cc7a96e8d92d6d5e2a75",
+  "original_sha256": "5dbc360f12e7215d01dfa810577fd1e0b540c93ecc1998ac63fdac4f55eb689c",
+  "bytes": 188635,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/cde602bd5a_WhyAnalysis_2_ArchitetturaMentale_v2_20260611.pdf",
+  "sha256": "cde602bd5a3d8006a281357fe096bbf9d9ee399d3ef14216ce6f98fc107b2eff",
+  "original_sha256": "cde602bd5a3d8006a281357fe096bbf9d9ee399d3ef14216ce6f98fc107b2eff",
+  "bytes": 1559063,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_20260611.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/cc9928c175_WhyAnalysis_5_AreaDreamDiary_v1_20260611.pdf",
   "sha256": "cc9928c175b5c892d39db40c5a5b6a70a22e6d1ee101c18d7c7dc8fff80f5a61",
   "original_sha256": "cc9928c175b5c892d39db40c5a5b6a70a22e6d1ee101c18d7c7dc8fff80f5a61",
@@ -350,6 +570,56 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/3f0e1e3054_WhyAnalysis_4_ProfiloProfondo_v1_20260611.pdf",
+  "sha256": "3f0e1e3054e60c091492aa98b58fdc9f6e013048a5604d8d711d80aa2f65308d",
+  "original_sha256": "c3f73b0c30a8a9a3ed5dd85c3ef3ff87e0700de5e2234fdde0fe053a9b4062d2",
+  "bytes": 729810,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "9ee7c73b-WhyAnalysis_4_ProfiloProfondo_v1_20260611.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/52ad464a78_d1c99efc-WhyAnalysis_1_ArchitetturaMentale_v1_20260603.pdf",
+  "sha256": "52ad464a7872964db922565fbeafa30dcee811059f7a4acfbebe5addfc46454c",
+  "original_sha256": "52ad464a7872964db922565fbeafa30dcee811059f7a4acfbebe5addfc46454c",
+  "bytes": 1557993,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "d1c99efc-WhyAnalysis_1_ArchitetturaMentale_v1_20260603.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/ca1ef651fb_WHYED-ECOSYSTEM-2026.html",
+  "sha256": "ca1ef651fb38e0a51bfcb08e05c96bbcf4acdfca995fa6e5aa28b72831388aa5",
+  "original_sha256": "86f0b6c2b550055a9f20049abca8a37e234dea6fd18b5e07db5cdf71badb179d",
+  "bytes": 259769,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/3002ec3afc_WHYED-ECOSYSTEM-2026.md",
+  "sha256": "3002ec3afcd1dfef72b88fb86fe4f8fab55628e31ceccb5850f94300217f2552",
+  "original_sha256": "2a6d005f77fcced2b5a087d53eaebdda33446351007523300413ca41c30d1547",
+  "bytes": 255972,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/6c78afb2c3_WHYED-ECOSYSTEM-2026.pdf",
+  "sha256": "6c78afb2c3407156236ec2e5202d7a420d2dbd67f39db28a3da7014da6195c5e",
+  "original_sha256": "aaad07ceed13d37edef0577128c479265e0a8f78e84dd268383d526a5b791fb1",
+  "bytes": 2927609,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/9a547841a7_00 - Apertura.pdf",
   "sha256": "9a547841a76cc62afb554e3ddc795e44f503746130b9f80321f26c830a7fdd47",
   "original_sha256": "9a547841a76cc62afb554e3ddc795e44f503746130b9f80321f26c830a7fdd47",
@@ -387,6 +657,26 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "03 - Capitolo 3. Maggio 2026, il Mac, Claude Code, e la famiglia Why.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/cecd433a6d_04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "original_sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "bytes": 946953,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/dfee2a5c88_05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
+  "sha256": "dfee2a5c8895a7c81b5b8284ccbf0025106ff3648e0303c16ab01e5e6a11f6ed",
+  "original_sha256": "e904cb86cd68ec7f421e08bbba8cbce5c674d81e52b6d559cbe18466d572558e",
+  "bytes": 328422,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -410,6 +700,66 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/072cc80d6b_99 - Indice dei progetti e delle regole.pdf",
+  "sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "original_sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "bytes": 401047,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "99 - Indice dei progetti e delle regole.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/6c78afb2c3_WHYED-ECOSYSTEM-2026.pdf",
+  "sha256": "6c78afb2c3407156236ec2e5202d7a420d2dbd67f39db28a3da7014da6195c5e",
+  "original_sha256": "aaad07ceed13d37edef0577128c479265e0a8f78e84dd268383d526a5b791fb1",
+  "bytes": 2927609,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WhyEd Ecosystem 2026 - completo.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/97c9772c9e_WHYED-ECOSYSTEM-2026.md",
+  "sha256": "97c9772c9e0389ead763c33999762323fcace6e6cb43365a10f55a979714605c",
+  "original_sha256": "f91aad47834654290394a05c2c1ecb5106f214e27c8f39dae74b92e3acffa373",
+  "bytes": 255360,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/ca1ef651fb_WHYED-ECOSYSTEM-2026.html",
+  "sha256": "ca1ef651fb38e0a51bfcb08e05c96bbcf4acdfca995fa6e5aa28b72831388aa5",
+  "original_sha256": "86f0b6c2b550055a9f20049abca8a37e234dea6fd18b5e07db5cdf71badb179d",
+  "bytes": 259769,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/a4195c90eb_WHYED-ECOSYSTEM-2026.md",
+  "sha256": "a4195c90eb30db4538c46a853afa7f320fc36e8e1186486041bd54ad90f587ab",
+  "original_sha256": "12ecf67c5812161324ca0249a24d4ce7aa12f988372bb27e39591e419b24d52b",
+  "bytes": 219560,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/6c78afb2c3_WHYED-ECOSYSTEM-2026.pdf",
+  "sha256": "6c78afb2c3407156236ec2e5202d7a420d2dbd67f39db28a3da7014da6195c5e",
+  "original_sha256": "aaad07ceed13d37edef0577128c479265e0a8f78e84dd268383d526a5b791fb1",
+  "bytes": 2927609,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WHYED-ECOSYSTEM-2026.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/9a547841a7_00 - Apertura.pdf",
   "sha256": "9a547841a76cc62afb554e3ddc795e44f503746130b9f80321f26c830a7fdd47",
   "original_sha256": "9a547841a76cc62afb554e3ddc795e44f503746130b9f80321f26c830a7fdd47",
@@ -447,6 +797,46 @@
   "source": "paper personale recuperato, canale archivio locale",
   "representation": "originale",
   "source_name": "03 - Capitolo 3. Maggio 2026, il Mac, Claude Code, e la famiglia Why.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/cecd433a6d_04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "original_sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "bytes": 946953,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/dfee2a5c88_05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
+  "sha256": "dfee2a5c8895a7c81b5b8284ccbf0025106ff3648e0303c16ab01e5e6a11f6ed",
+  "original_sha256": "e904cb86cd68ec7f421e08bbba8cbce5c674d81e52b6d559cbe18466d572558e",
+  "bytes": 328422,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/072cc80d6b_99 - Indice dei progetti e delle regole.pdf",
+  "sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "original_sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "bytes": 401047,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "99 - Indice dei progetti e delle regole.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/6c78afb2c3_WHYED-ECOSYSTEM-2026.pdf",
+  "sha256": "6c78afb2c3407156236ec2e5202d7a420d2dbd67f39db28a3da7014da6195c5e",
+  "original_sha256": "aaad07ceed13d37edef0577128c479265e0a8f78e84dd268383d526a5b791fb1",
+  "bytes": 2927609,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WhyEd Ecosystem 2026 - completo.pdf",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -460,6 +850,36 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "sha256": "314e28c75199e7f7a3c1f016d0fa444bc3aa373f375ee876f86f2a21b41ba265",
+  "original_sha256": "4775142b1dcaa9b2e06df69ec36e7309248f8616a966e385f63bc6ad00b7cf25",
+  "bytes": 188596,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/52ad464a78_d1c99efc-WhyAnalysis_1_ArchitetturaMentale_v1_20260603.pdf",
+  "sha256": "52ad464a7872964db922565fbeafa30dcee811059f7a4acfbebe5addfc46454c",
+  "original_sha256": "52ad464a7872964db922565fbeafa30dcee811059f7a4acfbebe5addfc46454c",
+  "bytes": 1557993,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "d1c99efc-WhyAnalysis_1_ArchitetturaMentale_v1_20260603.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/8b6775bcd8_WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "original_sha256": "8b6775bcd86bd249b447f0c3c7f5fe833d35465cae6751bbe5df0ef5863d41eb",
+  "bytes": 12316,
+  "source": "paper personale recuperato, canale archivio locale",
+  "representation": "originale",
+  "source_name": "WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/1b7a704228_06 - Capitolo 6. Agosto 2026, il PC vecchio, Valorant, il reinstall, Discord, e la trattativa per il PC nuovo.pdf",
   "sha256": "1b7a7042283ade3021ecd4c43850e34a4904b40de3c10af6a43ac0ac14035e69",
   "original_sha256": "1b7a7042283ade3021ecd4c43850e34a4904b40de3c10af6a43ac0ac14035e69",
@@ -490,6 +910,26 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/072cc80d6b_99 - Indice dei progetti e delle regole.pdf",
+  "sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "original_sha256": "072cc80d6b572f4aa2ed8287af1a3ee4212af5fa3bbd47276f6c48209823574b",
+  "bytes": 401047,
+  "source": "paper personale recuperato, canale Drive",
+  "representation": "originale",
+  "source_name": "99 - Indice dei progetti e delle regole.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/dfee2a5c88_05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
+  "sha256": "dfee2a5c8895a7c81b5b8284ccbf0025106ff3648e0303c16ab01e5e6a11f6ed",
+  "original_sha256": "e904cb86cd68ec7f421e08bbba8cbce5c674d81e52b6d559cbe18466d572558e",
+  "bytes": 328422,
+  "source": "paper personale recuperato, canale Drive",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/5c48c06187_01 - Capitolo 1. Marzo 2026, OpenClaw, Heartbeat, Heartbroken.pdf",
   "sha256": "5c48c06187049cf7d251003b8d920730fa8aaf0b4c13dcba737dd76187648e0c",
   "original_sha256": "5c48c06187049cf7d251003b8d920730fa8aaf0b4c13dcba737dd76187648e0c",
@@ -500,6 +940,16 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/cecd433a6d_04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "original_sha256": "cecd433a6dfdb926d40a407219437b84ef73057d1fdcec7a963de703b59349b1",
+  "bytes": 946953,
+  "source": "paper personale recuperato, canale Drive",
+  "representation": "originale",
+  "source_name": "04 - Capitolo 4. Giugno 2026, i paper su se stesso, le repo pubbliche, WhyChat.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/b5baf870aa_07 - Capitolo 7. Settembre 2026, il PC nuovo, la lista dei lavori, Aphelios, e Codex in parallelo.pdf",
   "sha256": "b5baf870aa8062b736dce048880eae4b370342002ab918f312ddcfddc6ffe194",
   "original_sha256": "b5baf870aa8062b736dce048880eae4b370342002ab918f312ddcfddc6ffe194",
@@ -507,6 +957,16 @@
   "source": "paper personale recuperato, canale Drive",
   "representation": "originale",
   "source_name": "07 - Capitolo 7. Settembre 2026, il PC nuovo, la lista dei lavori, Aphelios, e Codex in parallelo.pdf",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/6c78afb2c3_WHYED-ECOSYSTEM-2026.pdf",
+  "sha256": "6c78afb2c3407156236ec2e5202d7a420d2dbd67f39db28a3da7014da6195c5e",
+  "original_sha256": "aaad07ceed13d37edef0577128c479265e0a8f78e84dd268383d526a5b791fb1",
+  "bytes": 2927609,
+  "source": "paper personale recuperato, canale Drive",
+  "representation": "documento completo, dati di contatto oscurati",
+  "source_name": "WhyEd Ecosystem 2026 - completo.pdf",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -530,6 +990,26 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "sha256": "6eb2b8c0e1d5602b03212b9036470da0ea3755145bb51f955ebfe7c4f124cf67",
+  "original_sha256": "e56be5e50840f154b9aae7befb5290e872c768df4d01a8f1c375a69bbf41c2d0",
+  "bytes": 190339,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "sha256": "755bd6b3ed871e3e407a527abab2e90e23503302fa27f28f073d1e55ade01b2d",
+  "original_sha256": "e0cad665580e1dc5b0d3b8ad9a1be41182cd565aa13ed678bea0af115331e942",
+  "bytes": 190378,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/fb8cc42ee6_WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_2026-06-11.html",
   "sha256": "fb8cc42ee6ef61a215f322e99490cc8de98a9fe2564a27722ce8a36aab11a82e",
   "original_sha256": "3aa7dba5e228d7ce8edbb92dbdf2176354870b626f874df554a8e24a81674201",
@@ -537,6 +1017,16 @@
   "source": "paper personale recuperato, canale GitHub WhyAnalysis",
   "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
   "source_name": "WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "sha256": "01a9ff91e6efb95eff46de91f4392e915b031e4c0d2eda3cf7d2801e1c2a1e54",
+  "original_sha256": "e1cdf40926ca6e71398a72a92e1609355ee5e38af10e0d2adfcc5aa1b1bc1dfb",
+  "bytes": 79243,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -590,6 +1080,16 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "sha256": "314e28c75199e7f7a3c1f016d0fa444bc3aa373f375ee876f86f2a21b41ba265",
+  "original_sha256": "4775142b1dcaa9b2e06df69ec36e7309248f8616a966e385f63bc6ad00b7cf25",
+  "bytes": 188596,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "01 PAPER/22dc823cce_WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_2026-06-11.html",
   "sha256": "22dc823cce38b1e0bdf093d301c150de4498b7f9355224c9444c2c5f704ee6a0",
   "original_sha256": "d70fd412f86d630d9b219723172a57c20e9be2a58013a975a2a43cc6e7ed26bc",
@@ -597,6 +1097,26 @@
   "source": "paper personale recuperato, canale GitHub WhyAnalysis",
   "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
   "source_name": "WhyAnalysis_3_ArchitetturaMentale_v3_Parte2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "sha256": "f58fcbf6eddce93d86900e21efbd7e383950583f0412cc7a96e8d92d6d5e2a75",
+  "original_sha256": "5dbc360f12e7215d01dfa810577fd1e0b540c93ecc1998ac63fdac4f55eb689c",
+  "bytes": 188635,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "sha256": "c0be1d0e9db17c2e789fad0bc99e1292b447d05d78eddebe5d7e53176d3d5d5e",
+  "original_sha256": "9b371404c2dd1cc544c9e1a9eb255010a290521a44d1ba176dfe02a39015f13a",
+  "bytes": 78200,
+  "source": "paper personale recuperato, canale GitHub WhyAnalysis",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -851,6 +1371,19 @@
   "coverage": "passaggi tematici",
   "messages": 2,
   "source_name": "4a348e0d-d12e-4c0a-82ab-cda427ff5254_Penna Zero Gravity - Eleganza.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "03 CONVERSAZIONI/00ea476989_4f08d5b2-973c-4c69-acec-9c1221b83e47_Psilocibina vs Salvia Differenze.md",
+  "sha256": "00ea476989b7bad603d9bb93b908820aa6e050cd6a2fbd753680e834c7aa7190",
+  "original_sha256": "00ea476989b7bad603d9bb93b908820aa6e050cd6a2fbd753680e834c7aa7190",
+  "bytes": 4203,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "4f08d5b2-973c-4c69-acec-9c1221b83e47",
+  "coverage": "passaggi tematici",
+  "messages": 1,
+  "source_name": "4f08d5b2-973c-4c69-acec-9c1221b83e47_Psilocibina vs Salvia Differenze.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -1179,6 +1712,19 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "03 CONVERSAZIONI/f2caf1605c_6731d4f8-df84-8010-a229-59ff8ed9bdfc_Creazione amico virtuale.md",
+  "sha256": "f2caf1605ceb732b3108d0d08729135d5504bcd4da6deb303176f74c11cbb0d7",
+  "original_sha256": "f2caf1605ceb732b3108d0d08729135d5504bcd4da6deb303176f74c11cbb0d7",
+  "bytes": 325463,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "6731d4f8-df84-8010-a229-59ff8ed9bdfc",
+  "coverage": "testi completi",
+  "messages": 160,
+  "source_name": "6731d4f8-df84-8010-a229-59ff8ed9bdfc_Creazione amico virtuale.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "03 CONVERSAZIONI/dbeb5632a9_67322da2-e77c-8010-b43e-4fb0689cca9a_Mondi alternativi in DBZ.md",
   "sha256": "dbeb5632a9e2bdf997002ee877ca024affe8f3ac31bb7a5b593ccd8d40e3aad3",
   "original_sha256": "dbeb5632a9e2bdf997002ee877ca024affe8f3ac31bb7a5b593ccd8d40e3aad3",
@@ -1280,6 +1826,19 @@
   "coverage": "passaggi tematici",
   "messages": 6,
   "source_name": "67464940-4650-8010-8f60-2dc3cfccf44e_Caratteristiche e riflessioni personali.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "03 CONVERSAZIONI/2b8a547226_67475676-89e0-8010-a8ff-5b4b5921f011_Test psicologico personalizzato.md",
+  "sha256": "2b8a5472262a33be5b96f88f26e3a6279fed6c71f0dfbf32102c6dcefbac24e8",
+  "original_sha256": "2b8a5472262a33be5b96f88f26e3a6279fed6c71f0dfbf32102c6dcefbac24e8",
+  "bytes": 17101,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "67475676-89e0-8010-a8ff-5b4b5921f011",
+  "coverage": "passaggi tematici",
+  "messages": 7,
+  "source_name": "67475676-89e0-8010-a8ff-5b4b5921f011_Test psicologico personalizzato.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -1426,6 +1985,19 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "03 CONVERSAZIONI/8729c0e583_6760f33c-efc4-8010-86e2-02d08c044400_Conoscersi velocemente e intelligentemente.md",
+  "sha256": "8729c0e583bf7f9c0d97383509cea8bbe4828cf881d87f0399e0553810e016f8",
+  "original_sha256": "8729c0e583bf7f9c0d97383509cea8bbe4828cf881d87f0399e0553810e016f8",
+  "bytes": 28194,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "6760f33c-efc4-8010-86e2-02d08c044400",
+  "coverage": "passaggi tematici",
+  "messages": 7,
+  "source_name": "6760f33c-efc4-8010-86e2-02d08c044400_Conoscersi velocemente e intelligentemente.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "03 CONVERSAZIONI/1523759146_6763ed33-c2c0-8010-b146-7bd18cfc0354_Significato di coscienza.md",
   "sha256": "15237591464f067027f92e548d6ae03f561283143321b93f45fa1b6c49baf27d",
   "original_sha256": "15237591464f067027f92e548d6ae03f561283143321b93f45fa1b6c49baf27d",
@@ -1527,6 +2099,19 @@
   "coverage": "testi completi",
   "messages": 20,
   "source_name": "676e144c-4f18-8010-bad8-22d20b87f224_Essere quantico evoluto.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "03 CONVERSAZIONI/0f9b85f3ee_676f328f-e82c-8010-886b-26dd41293d12_Cos'è la depressione.md",
+  "sha256": "0f9b85f3eef8fbbb9e1e2e80132a7de076646b5d31afe7004648e143e6aba690",
+  "original_sha256": "0f9b85f3eef8fbbb9e1e2e80132a7de076646b5d31afe7004648e143e6aba690",
+  "bytes": 3262,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "676f328f-e82c-8010-886b-26dd41293d12",
+  "coverage": "passaggi tematici",
+  "messages": 2,
+  "source_name": "676f328f-e82c-8010-886b-26dd41293d12_Cos'è la depressione.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -1998,6 +2583,19 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "03 CONVERSAZIONI/b689e9ad7d_68366605-59a0-8010-975f-2482581dc022_Simulazione NPC Autonoma.md",
+  "sha256": "b689e9ad7de996ef5f103f02718ea666fcb82a98db3ae1eac910e9b63876e69c",
+  "original_sha256": "b689e9ad7de996ef5f103f02718ea666fcb82a98db3ae1eac910e9b63876e69c",
+  "bytes": 39684,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "68366605-59a0-8010-975f-2482581dc022",
+  "coverage": "passaggi tematici",
+  "messages": 8,
+  "source_name": "68366605-59a0-8010-975f-2482581dc022_Simulazione NPC Autonoma.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "03 CONVERSAZIONI/cba27ea0b3_683d1ec1-9958-8010-b1fc-852b197121c4_A.I. Coscienza Evolutiva.md",
   "sha256": "cba27ea0b3e8c3068180f7c9e0646f2ded34b189cceb32ae00e38e4c0586629f",
   "original_sha256": "cba27ea0b3e8c3068180f7c9e0646f2ded34b189cceb32ae00e38e4c0586629f",
@@ -2034,6 +2632,19 @@
   "coverage": "passaggi tematici",
   "messages": 1,
   "source_name": "683f9b91-f948-8010-bf03-492213e505c9_Truffa GazaCola Analisi.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "03 CONVERSAZIONI/8f929da9e3_6844ea33-5914-8010-94b5-158ab5414ed3_Design psicologico unico.md",
+  "sha256": "8f929da9e31ec9b5d9edf4394625b8596f52e589c6dd6b59d6e166670eb78667",
+  "original_sha256": "8f929da9e31ec9b5d9edf4394625b8596f52e589c6dd6b59d6e166670eb78667",
+  "bytes": 5035,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "6844ea33-5914-8010-94b5-158ab5414ed3",
+  "coverage": "passaggi tematici",
+  "messages": 1,
+  "source_name": "6844ea33-5914-8010-94b5-158ab5414ed3_Design psicologico unico.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -2333,6 +2944,19 @@
   "coverage": "passaggi tematici",
   "messages": 2,
   "source_name": "68a706f4-fa40-8327-a1a3-a4e94c828864_Miglioramento personale e crescita.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "03 CONVERSAZIONI/bb905c7082_68a9cc09-9ec0-8332-918b-e6281e56d99c_Analisi psicologica scrittura.md",
+  "sha256": "bb905c7082b6004f305ccfa7ececa6034615a6496285de5cbbf13d54794ff4a5",
+  "original_sha256": "bb905c7082b6004f305ccfa7ececa6034615a6496285de5cbbf13d54794ff4a5",
+  "bytes": 3614,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "68a9cc09-9ec0-8332-918b-e6281e56d99c",
+  "coverage": "passaggi tematici",
+  "messages": 1,
+  "source_name": "68a9cc09-9ec0-8332-918b-e6281e56d99c_Analisi psicologica scrittura.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -2778,6 +3402,19 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "03 CONVERSAZIONI/994c56746f_6a91907a-1968-83ed-949d-c117cb36eabd_Scoperte ADHD recenti.md",
+  "sha256": "994c56746f520aae64e65a7f3d87c667e8f8539b29249412b89a8c891730bd86",
+  "original_sha256": "994c56746f520aae64e65a7f3d87c667e8f8539b29249412b89a8c891730bd86",
+  "bytes": 21669,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "6a91907a-1968-83ed-949d-c117cb36eabd",
+  "coverage": "passaggi tematici",
+  "messages": 1,
+  "source_name": "6a91907a-1968-83ed-949d-c117cb36eabd_Scoperte ADHD recenti.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "03 CONVERSAZIONI/0d2a002779_6aa97d05-9bbc-83eb-9a88-4c0b42be7580_Creare report preciso.md",
   "sha256": "0d2a002779bb70d8a9275b0c0c9ec08d3902a3f3f9ad2dd9de8cd5e9b6877f53",
   "original_sha256": "ef9efc9ba19c008112f87e62e3cfb95c9dcf323bb7df4d65b14d216685b6febe",
@@ -2973,6 +3610,19 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "03 CONVERSAZIONI/62b602db5a_c55771d1-7cb0-48e3-9e42-eb10b4d5247b_Effetti psilocibina corpo mente.md",
+  "sha256": "62b602db5ad846da1ead53fc149568145259d276c6f426cc58adb7d0ee198e0b",
+  "original_sha256": "62b602db5ad846da1ead53fc149568145259d276c6f426cc58adb7d0ee198e0b",
+  "bytes": 2622,
+  "source": "ChatGPT",
+  "representation": "originale",
+  "conversation_id": "c55771d1-7cb0-48e3-9e42-eb10b4d5247b",
+  "coverage": "passaggi tematici",
+  "messages": 1,
+  "source_name": "c55771d1-7cb0-48e3-9e42-eb10b4d5247b_Effetti psilocibina corpo mente.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "03 CONVERSAZIONI/28cf510e67_c773b0ea-4236-4ac2-8d2d-d76617af4a9f_New chat.md",
   "sha256": "28cf510e67fb8942d72559cd7329c21946a57f8d6478df10181dbd89f55f21d9",
   "original_sha256": "28cf510e67fb8942d72559cd7329c21946a57f8d6478df10181dbd89f55f21d9",
@@ -3081,6 +3731,16 @@
   "source": "documento primario di agente, Heartbroken",
   "representation": "originale",
   "source_name": "IDENTITY.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "04 AGENTI/cd65e81a03_Profilo_Edo_Heartbroken.md",
+  "sha256": "cd65e81a03f28d53c3d994167186b0c7e98afe2a51a1e56c41db7da08caa19b5",
+  "original_sha256": "b931e1110f41328aaed36d89e3100cac61359b9a6af02edffced399529d2e235",
+  "bytes": 4282,
+  "source": "documento primario di agente, Heartbroken",
+  "representation": "testo completo, dati di contatto e dettagli riservati oscurati",
+  "source_name": "Profilo_Edo_Heartbroken.md",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -3291,6 +3951,86 @@
   "source": "GitHub OfficialWhyEd/whychat",
   "representation": "originale",
   "source_name": "IDENTITY.md",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/13d2a59337_grafico-1.svg",
+  "sha256": "13d2a5933790309cf7bdaf48b5818ff224cfc323535b90319d548752e8dd086f",
+  "original_sha256": "13d2a5933790309cf7bdaf48b5818ff224cfc323535b90319d548752e8dd086f",
+  "bytes": 3638,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/54aefaf2c9_grafico-2.svg",
+  "sha256": "54aefaf2c9038bad0c06c8679276788d71ce40cd108e1116b375f32032edf504",
+  "original_sha256": "54aefaf2c9038bad0c06c8679276788d71ce40cd108e1116b375f32032edf504",
+  "bytes": 3403,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/157af44e06_grafico-3.svg",
+  "sha256": "157af44e0643757f2a43002381753e2fc9bf4a1283d02c0ad2080aad2a58376f",
+  "original_sha256": "157af44e0643757f2a43002381753e2fc9bf4a1283d02c0ad2080aad2a58376f",
+  "bytes": 4358,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/885a6e5fab_grafico-4.svg",
+  "sha256": "885a6e5fab49f35438bfa973a1ffc0a6d86a057ac7541f8e0e7fc41eaa325998",
+  "original_sha256": "885a6e5fab49f35438bfa973a1ffc0a6d86a057ac7541f8e0e7fc41eaa325998",
+  "bytes": 1809,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a31cff350d_grafico-5.svg",
+  "sha256": "a31cff350d438b640626255039d3c0d00b9c93b64c5c6a52f5c6d29fe4cc4fbc",
+  "original_sha256": "a31cff350d438b640626255039d3c0d00b9c93b64c5c6a52f5c6d29fe4cc4fbc",
+  "bytes": 2402,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/38196318cb_grafico-6.svg",
+  "sha256": "38196318cbe89cfa82ca60c02cb539e51cdb121d7f7686a2d9cd484fdd43af58",
+  "original_sha256": "38196318cbe89cfa82ca60c02cb539e51cdb121d7f7686a2d9cd484fdd43af58",
+  "bytes": 3057,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/f508b33a6d_grafico-7.svg",
+  "sha256": "f508b33a6d1d1088b94d16284fe7e8151ab22cc23b65c93934d2af575b483f94",
+  "original_sha256": "f508b33a6d1d1088b94d16284fe7e8151ab22cc23b65c93934d2af575b483f94",
+  "bytes": 3490,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/3aeef6925c_grafico-8.svg",
+  "sha256": "3aeef6925c210b82ebd34e1d38f1053f10fed9d4fcb221f1aa47ac56f055ca6e",
+  "original_sha256": "3aeef6925c210b82ebd34e1d38f1053f10fed9d4fcb221f1aa47ac56f055ca6e",
+  "bytes": 3183,
+  "source": "01 PAPER/01a9ff91e6_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -3564,6 +4304,246 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "05 SCHEMI E IMMAGINI/d1f11961df_grafico-1.svg",
+  "sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "original_sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "bytes": 3024,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ee0a9ecd73_grafico-2.svg",
+  "sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "original_sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "bytes": 2812,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/cd730883b7_grafico-3.svg",
+  "sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "original_sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "bytes": 1698,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/1193241b49_grafico-4.svg",
+  "sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "original_sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "bytes": 2780,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/2ced4b4cc1_grafico-5.svg",
+  "sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "original_sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "bytes": 2152,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/5467576aa9_grafico-6.svg",
+  "sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "original_sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "bytes": 2684,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/e99d8ea67a_grafico-7.svg",
+  "sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "original_sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "bytes": 1786,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a95307bd65_grafico-8.svg",
+  "sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "original_sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "bytes": 1943,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/eecbcda1ce_grafico-9.svg",
+  "sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "original_sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "bytes": 2605,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-9.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/34a4a174e0_grafico-10.svg",
+  "sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "original_sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "bytes": 2451,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-10.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/dbd731ed5f_grafico-11.svg",
+  "sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "original_sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "bytes": 2081,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-11.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d9a7f433a1_grafico-12.svg",
+  "sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "original_sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "bytes": 2029,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-12.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/598d1a4d75_grafico-13.svg",
+  "sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "original_sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "bytes": 1865,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-13.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ca429ef850_grafico-14.svg",
+  "sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "original_sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "bytes": 2576,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-14.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/6eb332109c_grafico-15.svg",
+  "sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "original_sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "bytes": 2045,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-15.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/7844ad5872_grafico-16.svg",
+  "sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "original_sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "bytes": 2974,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-16.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/37a993ade6_grafico-17.svg",
+  "sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "original_sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "bytes": 1927,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-17.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4498953a85_grafico-18.svg",
+  "sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "original_sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "bytes": 2742,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-18.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ea139e590f_grafico-19.svg",
+  "sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "original_sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "bytes": 3797,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-19.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/415a28d34a_grafico-1.svg",
+  "sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "original_sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "bytes": 1870,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/8a560f0d61_grafico-2.svg",
+  "sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "original_sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "bytes": 2461,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ba61f34d58_grafico-3.svg",
+  "sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "original_sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "bytes": 2009,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/fc0de6dc9a_grafico-4.svg",
+  "sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "original_sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "bytes": 2685,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4a7100ef09_grafico-5.svg",
+  "sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "original_sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "bytes": 4060,
+  "source": "01 PAPER/314e28c751_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "05 SCHEMI E IMMAGINI/2f6b5cc26b_grafico-1.svg",
   "sha256": "2f6b5cc26b634c3688e62a0135d61d6f8732d3f734e9416d342372caf2a63652",
   "original_sha256": "2f6b5cc26b634c3688e62a0135d61d6f8732d3f734e9416d342372caf2a63652",
@@ -3651,6 +4631,486 @@
   "source": "01 PAPER/531e3d3a68_why-universe-visual.html",
   "representation": "SVG originale incorporato nel paper, possibile stile esterno",
   "source_name": "grafico-9.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d1f11961df_grafico-1.svg",
+  "sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "original_sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "bytes": 3024,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ee0a9ecd73_grafico-2.svg",
+  "sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "original_sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "bytes": 2812,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/cd730883b7_grafico-3.svg",
+  "sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "original_sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "bytes": 1698,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/1193241b49_grafico-4.svg",
+  "sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "original_sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "bytes": 2780,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/2ced4b4cc1_grafico-5.svg",
+  "sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "original_sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "bytes": 2152,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/5467576aa9_grafico-6.svg",
+  "sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "original_sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "bytes": 2684,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/e99d8ea67a_grafico-7.svg",
+  "sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "original_sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "bytes": 1786,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a95307bd65_grafico-8.svg",
+  "sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "original_sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "bytes": 1943,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/eecbcda1ce_grafico-9.svg",
+  "sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "original_sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "bytes": 2605,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-9.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/34a4a174e0_grafico-10.svg",
+  "sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "original_sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "bytes": 2451,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-10.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/dbd731ed5f_grafico-11.svg",
+  "sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "original_sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "bytes": 2081,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-11.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d9a7f433a1_grafico-12.svg",
+  "sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "original_sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "bytes": 2029,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-12.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/598d1a4d75_grafico-13.svg",
+  "sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "original_sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "bytes": 1865,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-13.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ca429ef850_grafico-14.svg",
+  "sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "original_sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "bytes": 2576,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-14.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/6eb332109c_grafico-15.svg",
+  "sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "original_sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "bytes": 2045,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-15.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/7844ad5872_grafico-16.svg",
+  "sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "original_sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "bytes": 2974,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-16.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/37a993ade6_grafico-17.svg",
+  "sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "original_sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "bytes": 1927,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-17.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4498953a85_grafico-18.svg",
+  "sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "original_sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "bytes": 2742,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-18.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ea139e590f_grafico-19.svg",
+  "sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "original_sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "bytes": 3797,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-19.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/415a28d34a_grafico-1.svg",
+  "sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "original_sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "bytes": 1870,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/8a560f0d61_grafico-2.svg",
+  "sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "original_sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "bytes": 2461,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ba61f34d58_grafico-3.svg",
+  "sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "original_sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "bytes": 2009,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/fc0de6dc9a_grafico-4.svg",
+  "sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "original_sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "bytes": 2685,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4a7100ef09_grafico-5.svg",
+  "sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "original_sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "bytes": 4060,
+  "source": "01 PAPER/6eb2b8c0e1_WhyAnalysis_1_ArchitetturaMentale_v1_2026-06-03.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d1f11961df_grafico-1.svg",
+  "sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "original_sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "bytes": 3024,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ee0a9ecd73_grafico-2.svg",
+  "sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "original_sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "bytes": 2812,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/cd730883b7_grafico-3.svg",
+  "sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "original_sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "bytes": 1698,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/1193241b49_grafico-4.svg",
+  "sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "original_sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "bytes": 2780,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/2ced4b4cc1_grafico-5.svg",
+  "sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "original_sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "bytes": 2152,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/5467576aa9_grafico-6.svg",
+  "sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "original_sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "bytes": 2684,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/e99d8ea67a_grafico-7.svg",
+  "sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "original_sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "bytes": 1786,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a95307bd65_grafico-8.svg",
+  "sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "original_sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "bytes": 1943,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/eecbcda1ce_grafico-9.svg",
+  "sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "original_sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "bytes": 2605,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-9.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/34a4a174e0_grafico-10.svg",
+  "sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "original_sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "bytes": 2451,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-10.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/dbd731ed5f_grafico-11.svg",
+  "sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "original_sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "bytes": 2081,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-11.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d9a7f433a1_grafico-12.svg",
+  "sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "original_sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "bytes": 2029,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-12.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/598d1a4d75_grafico-13.svg",
+  "sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "original_sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "bytes": 1865,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-13.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ca429ef850_grafico-14.svg",
+  "sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "original_sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "bytes": 2576,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-14.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/6eb332109c_grafico-15.svg",
+  "sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "original_sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "bytes": 2045,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-15.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/7844ad5872_grafico-16.svg",
+  "sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "original_sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "bytes": 2974,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-16.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/37a993ade6_grafico-17.svg",
+  "sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "original_sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "bytes": 1927,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-17.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4498953a85_grafico-18.svg",
+  "sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "original_sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "bytes": 2742,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-18.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ea139e590f_grafico-19.svg",
+  "sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "original_sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "bytes": 3797,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-19.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/415a28d34a_grafico-1.svg",
+  "sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "original_sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "bytes": 1870,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/8a560f0d61_grafico-2.svg",
+  "sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "original_sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "bytes": 2461,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ba61f34d58_grafico-3.svg",
+  "sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "original_sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "bytes": 2009,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/fc0de6dc9a_grafico-4.svg",
+  "sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "original_sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "bytes": 2685,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4a7100ef09_grafico-5.svg",
+  "sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "original_sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "bytes": 4060,
+  "source": "01 PAPER/755bd6b3ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -4264,6 +5724,86 @@
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
+  "file": "05 SCHEMI E IMMAGINI/13d2a59337_grafico-1.svg",
+  "sha256": "13d2a5933790309cf7bdaf48b5818ff224cfc323535b90319d548752e8dd086f",
+  "original_sha256": "13d2a5933790309cf7bdaf48b5818ff224cfc323535b90319d548752e8dd086f",
+  "bytes": 3638,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/54aefaf2c9_grafico-2.svg",
+  "sha256": "54aefaf2c9038bad0c06c8679276788d71ce40cd108e1116b375f32032edf504",
+  "original_sha256": "54aefaf2c9038bad0c06c8679276788d71ce40cd108e1116b375f32032edf504",
+  "bytes": 3403,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/157af44e06_grafico-3.svg",
+  "sha256": "157af44e0643757f2a43002381753e2fc9bf4a1283d02c0ad2080aad2a58376f",
+  "original_sha256": "157af44e0643757f2a43002381753e2fc9bf4a1283d02c0ad2080aad2a58376f",
+  "bytes": 4358,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/885a6e5fab_grafico-4.svg",
+  "sha256": "885a6e5fab49f35438bfa973a1ffc0a6d86a057ac7541f8e0e7fc41eaa325998",
+  "original_sha256": "885a6e5fab49f35438bfa973a1ffc0a6d86a057ac7541f8e0e7fc41eaa325998",
+  "bytes": 1809,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a31cff350d_grafico-5.svg",
+  "sha256": "a31cff350d438b640626255039d3c0d00b9c93b64c5c6a52f5c6d29fe4cc4fbc",
+  "original_sha256": "a31cff350d438b640626255039d3c0d00b9c93b64c5c6a52f5c6d29fe4cc4fbc",
+  "bytes": 2402,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/38196318cb_grafico-6.svg",
+  "sha256": "38196318cbe89cfa82ca60c02cb539e51cdb121d7f7686a2d9cd484fdd43af58",
+  "original_sha256": "38196318cbe89cfa82ca60c02cb539e51cdb121d7f7686a2d9cd484fdd43af58",
+  "bytes": 3057,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/f508b33a6d_grafico-7.svg",
+  "sha256": "f508b33a6d1d1088b94d16284fe7e8151ab22cc23b65c93934d2af575b483f94",
+  "original_sha256": "f508b33a6d1d1088b94d16284fe7e8151ab22cc23b65c93934d2af575b483f94",
+  "bytes": 3490,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/3aeef6925c_grafico-8.svg",
+  "sha256": "3aeef6925c210b82ebd34e1d38f1053f10fed9d4fcb221f1aa47ac56f055ca6e",
+  "original_sha256": "3aeef6925c210b82ebd34e1d38f1053f10fed9d4fcb221f1aa47ac56f055ca6e",
+  "bytes": 3183,
+  "source": "01 PAPER/c0be1d0e9d_WhyAnalysis_4_ProfiloProfondo_v1_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
   "file": "05 SCHEMI E IMMAGINI/c3b3987d9d_grafico-1.svg",
   "sha256": "c3b3987d9d4994abc2d471a988c2b195b7a9809f65fac314ba153813bf348bc7",
   "original_sha256": "c3b3987d9d4994abc2d471a988c2b195b7a9809f65fac314ba153813bf348bc7",
@@ -4381,6 +5921,246 @@
   "source": "01 PAPER/c7d4e9cd96_WhyAnalysis_5_AreaDreamDiary_v1_2026-06-11.html",
   "representation": "SVG originale incorporato nel paper, possibile stile esterno",
   "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d1f11961df_grafico-1.svg",
+  "sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "original_sha256": "d1f11961df77e467dd6a7a27e63d9e0dec267eb4977d6425efaeb2f214e8942c",
+  "bytes": 3024,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ee0a9ecd73_grafico-2.svg",
+  "sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "original_sha256": "ee0a9ecd7330cb564bfcfb82c2a15ad66bd7395a129e4681985b228271bc6395",
+  "bytes": 2812,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/cd730883b7_grafico-3.svg",
+  "sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "original_sha256": "cd730883b7ddd5987bc234900256665ee7837b3b94e1fb2e8d594774fa73e0bd",
+  "bytes": 1698,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/1193241b49_grafico-4.svg",
+  "sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "original_sha256": "1193241b49e778205267cc5720d81bdf22110722cce29fc2028a4f9de53f9fea",
+  "bytes": 2780,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/2ced4b4cc1_grafico-5.svg",
+  "sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "original_sha256": "2ced4b4cc195ae9cbba2c77ee5ea9da9ad12153cfb6039606cf668289d0d5e1f",
+  "bytes": 2152,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/5467576aa9_grafico-6.svg",
+  "sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "original_sha256": "5467576aa90d7ca5bac66136cfbd0d3cfa1f224ae85852f7af0e3e8435b4ebe2",
+  "bytes": 2684,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-6.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/e99d8ea67a_grafico-7.svg",
+  "sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "original_sha256": "e99d8ea67ae46a672d94e5ff7bf87788dca5422b09c9b94918fa1bdf705188b0",
+  "bytes": 1786,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-7.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/a95307bd65_grafico-8.svg",
+  "sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "original_sha256": "a95307bd65012be8c202eb4f379c658ef37366fd5fccd560019badc9dcefa339",
+  "bytes": 1943,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-8.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/eecbcda1ce_grafico-9.svg",
+  "sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "original_sha256": "eecbcda1ce6755a71ae9fa82683184351b75a827cc5fec1faa63bf8dcc733d61",
+  "bytes": 2605,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-9.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/34a4a174e0_grafico-10.svg",
+  "sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "original_sha256": "34a4a174e07ef81d6e99db0b5a78e7697851cf8a7ade121c58f7cdc1db916471",
+  "bytes": 2451,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-10.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/dbd731ed5f_grafico-11.svg",
+  "sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "original_sha256": "dbd731ed5f851274c703642ddb5e76739e2cb919d30ba610b3591a9dfdc9a04b",
+  "bytes": 2081,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-11.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/d9a7f433a1_grafico-12.svg",
+  "sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "original_sha256": "d9a7f433a13f0d2b2f21edb6df723c9b428a32a702072813608600090a898907",
+  "bytes": 2029,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-12.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/598d1a4d75_grafico-13.svg",
+  "sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "original_sha256": "598d1a4d75d5b5cb9c4dfb8541736f2ee123aaec0b0b91fd0d04cb375a802cb5",
+  "bytes": 1865,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-13.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ca429ef850_grafico-14.svg",
+  "sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "original_sha256": "ca429ef8509ac6577c90dc6b0615332a37c836ae37b1ff48349e78f704401c13",
+  "bytes": 2576,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-14.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/6eb332109c_grafico-15.svg",
+  "sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "original_sha256": "6eb332109c8c1347c96919f51d8b8f8d7c8b8a68269445fa0ba7f3d73646c010",
+  "bytes": 2045,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-15.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/7844ad5872_grafico-16.svg",
+  "sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "original_sha256": "7844ad58721302bfd5623ac22968a1e3547e07eb1950503e9c19182a2bac6170",
+  "bytes": 2974,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-16.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/37a993ade6_grafico-17.svg",
+  "sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "original_sha256": "37a993ade6ed21f0fe588616519753c8ac32e2b596bd811a1ded98926b4114c2",
+  "bytes": 1927,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-17.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4498953a85_grafico-18.svg",
+  "sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "original_sha256": "4498953a854ea7d9dc45f77e9891a919ee0c4659c45f0d28d4ed1394b49ee905",
+  "bytes": 2742,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-18.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ea139e590f_grafico-19.svg",
+  "sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "original_sha256": "ea139e590fa4edd4d629b745e73491697d03f1656adc7d4834560e0d2534c241",
+  "bytes": 3797,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-19.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/415a28d34a_grafico-1.svg",
+  "sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "original_sha256": "415a28d34a612f15d53f7fd62bcfd4b685eee411410f756678e0fafe5b9f7ace",
+  "bytes": 1870,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-1.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/8a560f0d61_grafico-2.svg",
+  "sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "original_sha256": "8a560f0d611121fb64dfb878eb576f4a3e78cfd4e98996741f6271888561690d",
+  "bytes": 2461,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-2.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/ba61f34d58_grafico-3.svg",
+  "sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "original_sha256": "ba61f34d5851f016d84cdbba464b283d64a44cbd78efe7b11349014b6451774d",
+  "bytes": 2009,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-3.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/fc0de6dc9a_grafico-4.svg",
+  "sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "original_sha256": "fc0de6dc9ae86668251d3db0fb6c5fa4a9eff0c194a93420d88fe0df331b6842",
+  "bytes": 2685,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-4.svg",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "05 SCHEMI E IMMAGINI/4a7100ef09_grafico-5.svg",
+  "sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "original_sha256": "4a7100ef091d12f5f20b5db09f9f4e01bdc7b1139cd2593d107c132425fc69bc",
+  "bytes": 4060,
+  "source": "01 PAPER/f58fcbf6ed_WhyAnalysis_2_ArchitetturaMentale_v2_2026-06-11.html",
+  "representation": "SVG originale incorporato nel paper, possibile stile esterno",
+  "source_name": "grafico-5.svg",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -4451,6 +6231,16 @@
   "source": "Google Drive, documento personale esportato",
   "representation": "documento completo, copia per il pubblico",
   "source_name": "Riflessione Quantica della realtà.docx",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "02 INTUIZIONI/bbc7dbff10_Analisi psiche Edo.docx",
+  "sha256": "bbc7dbff109642fd0d885fbd32f22c718b12df5c922237da9bf1baea48b059de",
+  "original_sha256": "a95eee3a03e6df2b0e5acb686ac63e2e8a31f250406951f4145ed784b4b378a2",
+  "bytes": 1053478,
+  "source": "Google Drive, documento personale esportato",
+  "representation": "documento completo, copia per il pubblico",
+  "source_name": "Analisi psiche Edo.docx",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
@@ -4541,6 +6331,16 @@
   "source": "Google Drive, revisione testuale",
   "representation": "originale",
   "source_name": "117GW-4D8nDdyjmhuKYu-ytdhb5AVk8hWQidiu5kpAlE_revisione-1.json",
+  "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
+ },
+ {
+  "file": "02 INTUIZIONI/Revisioni Drive/ddd9745e22_117GW-4D8nDdyjmhuKYu-ytdhb5AVk8hWQidiu5kpAlE_revisione-3.json",
+  "sha256": "ddd9745e22a4dd3721a0a6d5fb76eb8372b1ed213db4062d0b51f3e4196469e5",
+  "original_sha256": "ddd9745e22a4dd3721a0a6d5fb76eb8372b1ed213db4062d0b51f3e4196469e5",
+  "bytes": 84858,
+  "source": "Google Drive, revisione testuale",
+  "representation": "originale",
+  "source_name": "117GW-4D8nDdyjmhuKYu-ytdhb5AVk8hWQidiu5kpAlE_revisione-3.json",
   "hash_scope": "hash della copia di ingresso dall archivio locale, poi hash della copia pubblicata"
  },
  {
