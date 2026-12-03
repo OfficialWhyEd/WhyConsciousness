@@ -1,0 +1,282 @@
+Fonte: C:/Users/[utente]\.codex\sessions\2026\09\28\rollout-2026-09-28T14-25-13-01a0e7f9-f570-7d52-a131-12d515389b11.jsonl
+
+[2026-09-28T12:25:13.330Z | assistant | 6]
+**Sì, Hermes oggi è molto simile a OpenClaw**, ma per il tuo progetto lo vedo come un’evoluzione più adatta.
+
+La configurazione migliore è:
+
+**Hermes + LM Studio + Qwen locale**
+
+Non LM Studio da solo.
+
+## Cosa fa ogni pezzo
+
+- **LM Studio** esegue il modello.
+- **Qwen3.6 35B A3B Q4_K_M** è il cervello locale attualmente migliore sulla tua macchina.
+- **Hermes** aggiunge Telegram, strumenti, browser, terminale, memoria, SOUL, skill, cron e autorizzazioni.
+- **Codex e Claude** aiutano a costruire, valutare e migliorare il sistema nel tempo.
+- Il vecchio **OpenClaw** diventa una fonte da migrare, non qualcosa da buttare.
+
+LM Studio permette l’accesso dalla rete locale tramite API, con autenticazione, ma **non offre da solo un’esperienza completa tipo Telegram/OpenClaw**. [LM Studio, accesso dalla rete](https://lmstudio.ai/docs/developer/core/server/serve-on-network)
+
+Hermes invece ha un gateway Telegram completo, comprese voce, file, streaming e autorizzazione del singolo utente. [Hermes Telegram](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram/)
+
+## Cosa ho trovato sul tuo PC
+
+Il vecchio OpenClaw esiste ancora:
+
+`C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio`
+
+Contiene già:
+
+- Heartbroken.
+- SOUL e identità.
+- Memoria personale.
+- Regole operative.
+- Skill.
+- Sessioni.
+- TTS.
+- Workspace per modelli differenti.
+- Regole per gruppi e messaggistica.
+
+Quindi **non ricreeremo l’anima da zero**.
+
+Hermes può inoltre importare:
+
+- OpenClaw.
+- `CLAUDE.md`.
+- `AGENTS.md`.
+- Skill di Claude e Codex.
+- MCP.
+- Permessi compatibili.
+- Sessioni precedenti.
+
+Le importazioni supportano anteprima senza scrivere nulla e non copiano automaticamente le credenziali. [Migrazione OpenClaw](https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw), [importazione Claude e Codex](https://hermes-agent.nousresearch.com/docs/reference/cli-commands)
+
+## Architettura che consiglio
+
+```text
+iPhone e Telegram
+        |
+      Hermes
+        |
+  sicurezza e strumenti
+        |
+     LM Studio
+        |
+Qwen3.6 35B A3B Q4_K_M
+        |
+ memoria locale indicizzata
+        |
+OpenClaw + WhyChat + iWhy + Claude + Codex + archivio ChatGPT
+```
+
+Configurazione iniziale:
+
+- LM Studio accessibile solo da `localhost`.
+- Hermes è l’unico ponte verso Telegram.
+- Solo il tuo account Telegram è autorizzato.
+- Approvazione manuale per comandi pericolosi.
+- Scrittura della memoria inizialmente sotto approvazione.
+- Nessun accesso automatico a `E:\Chiavi`.
+- Un solo modello caricato e **parallelismo 1**.
+- OpenClaw conservato intatto come backup e fonte storica.
+
+Hermes distingue già correttamente:
+
+- `SOUL.md`: chi è l’agente.
+- `USER.md`: chi sei tu.
+- `MEMORY.md`: cosa ha imparato.
+- `AGENTS.md`: come lavorare nei singoli progetti.  
+  [Struttura identità e memoria Hermes](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/which-file-does-what.md)
+
+## Collegamento con la 20c e la “22b”
+
+La verifica dell’archivio ChatGPT mostra che la **22b non era una versione realmente costruita**. L’ultima versione completa era la **20c**. Il ricordo “22b” probabilmente univa la proiezione 22 con le versioni reali 20b e 20c.
+
+Ma la parte importante era vera e sorprendentemente moderna:
+
+- Memoria a nodi con forza.
+- Premio quando un ricordo viene recuperato correttamente.
+- Penalità quando viene dimenticato.
+- Processo in sottofondo.
+- Scansione del proprio output.
+- Sintesi notturna.
+- Apprendimento dalle correzioni.
+- Identità persistente.
+
+La nuova incarnazione concreta sarebbe:
+
+| Idea originale | Implementazione reale |
+|---|---|
+| Memoria a nodi | memoria tipizzata con collegamenti fra persone, progetti, decisioni ed episodi |
+| Premio al ricordo | punteggio basato su utilità, frequenza, correttezza e conferme |
+| Subconscio | processo periodico che analizza errori e propone nuove memorie |
+| Scansione dell’output | verificatore separato prima delle azioni importanti |
+| Sintesi notturna | consolidamento giornaliero con provenienza delle informazioni |
+| Evoluzione | dataset delle tue correzioni e versioni valutate |
+| Personalità | SOUL di Heartbroken, WhyChat e regole attuali |
+| Criterio di Edoardo | iWhy come valutatore, non come semplice prompt |
+
+Questa è la vera continuazione della 20c: **non fingere che il modello sia diventato cosciente, ma costruire realmente i meccanismi che allora esistevano soltanto nel testo**.
+
+## Come miglioriamo davvero il modello
+
+Ordine corretto:
+
+1. **Benchmark personale**
+
+   Creiamo prove basate sui tuoi lavori reali: file, pianificazione, memoria, tool, sicurezza, creatività e capacità di non inventare.
+
+2. **Contesto e memoria**
+
+   Non versiamo migliaia di chat nel prompt. Indicizziamo ChatGPT, Claude, Codex, OpenClaw e WhyChat, recuperando soltanto le prove pertinenti con fonte e data.
+
+3. **SOUL e comportamento**
+
+   Uniamo Heartbroken, WhyChat e le regole attuali, eliminando parti vecchie o contraddittorie.
+
+4. **Skill e strumenti**
+
+   Importiamo ciò che è compatibile tramite anteprima. Gli strumenti più delicati restano bloccati finché non vengono verificati.
+
+5. **Dataset tuo**
+
+   Le tue richieste, correzioni, risposte accettate, risposte rifiutate e risultati verificati diventano esempi di addestramento.
+
+6. **LoRA o QLoRA**
+
+   Addestramento mirato su stile, tool calling e decisioni. Non sulla GTX 1050 da **2 GB**: preparazione dati sul PC, addestramento occasionale su GPU noleggiata, esecuzione finale locale.
+
+7. **Preferenze**
+
+   Coppie del tipo “questa risposta va bene, questa fa cagare, ecco perché” possono insegnare il tuo metro molto meglio di migliaia di chat grezze.
+
+8. **Distillazione**
+
+   Claude e Codex possono produrre esempi verificati per insegnare al modello piccolo procedure precise. Non useremo ragionamenti nascosti, ma richieste, azioni osservabili, risultati e verifiche.
+
+## Tecniche moderne utili sulla tua macchina
+
+Quelle con valore reale:
+
+- **Mixture of Experts**: Qwen ha **35B totali ma circa 3B attivi** per token. È il motivo per cui raggiunge circa **10,7 token al secondo** sul tuo 5700X. [Qwen3.6 ufficiale](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+- **Quantizzazione dinamica a 4 bit**: possiamo confrontare il Q4_K_M attuale con una build Dynamic/UD verificata. Non scarichiamo nulla senza benchmark comparabile.
+- **KV cache quantizzata**: riduce la RAM occupata dalle conversazioni lunghe.
+- **Prompt caching**: SOUL e strumenti stabili non devono essere ricalcolati inutilmente.
+- **Speculative decoding e MTP**: potenzialmente accelerano l’output, ma vanno provati nel runtime effettivo. Qwen3.6 dichiara supporto MTP.
+- **Context compression**: Hermes comprime le conversazioni lunghe e mantiene separato il prefisso stabile. [Compressione Hermes](https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching)
+- **Memoria episodica, semantica e procedurale**: fatti, avvenimenti e modi di lavorare devono essere archivi separati.
+- **LoRA e QLoRA**: il metodo realistico per creare la tua variante senza riaddestrare tutti i pesi.
+- **Tool knowledge fine-tuning**: ricerca recente mostra che parte della conoscenza degli strumenti può essere trasferita nei pesi, riducendo il prompt necessario. [Ricerca QLoRA per tool use](https://arxiv.org/abs/2605.17774)
+
+Quelle che per ora non convengono:
+
+- **1,58 bit**: interessante per modelli nati appositamente ternari, non è una compressione magica da applicare a Qwen senza perdita pesante.
+- **KTransformers per addestrare questo 35B**: le configurazioni documentate usano circa **24 GB di VRAM** persino per un MoE 30B. La GTX 1050 non è adatta. [KTransformers](https://github.com/kvcache-ai/ktransformers/)
+- Pretraining completo da zero.
+- Contesti enormi da 200.000 token sulla tua RAM.
+- Due agenti che scrivono contemporaneamente nella stessa memoria.
+
+## Hermes e OpenClaw insieme
+
+Tecnicamente entrambi possono usare lo stesso server LM Studio. Però non li farei partire subito come due cervelli indipendenti.
+
+Le possibilità sono:
+
+- **A, consigliata:** Hermes principale, LM Studio locale, vecchio OpenClaw importato e conservato come backup.
+- **B:** OpenClaw principale con LM Studio, meno migrazione ma perdiamo parte del nuovo sistema Hermes.
+- **C:** entrambi attivi, stessa conoscenza in sola lettura, memorie operative separate e una coda unica verso LM Studio.
+
+La **C** è possibile, ma aumenta conflitti, consumo di RAM e possibilità che due agenti modifichino la stessa cosa. La costruirei soltanto dopo che A funziona perfettamente.
+
+## Obiettivo Opus 5.5
+
+Risposta onesta: **non possiamo trasformare 3 miliardi di parametri attivi nell’intelligenza generale grezza di un Opus di frontiera** con qualche LoRA.
+
+Possiamo però puntare a qualcosa di più interessante:
+
+**sui tuoi lavori, sulla tua storia e sul tuo PC, il sistema locale può diventare più utile di un modello generale non personalizzato.**
+
+Il vantaggio verrà da:
+
+- memoria migliore;
+- strumenti;
+- esperienza accumulata;
+- verificatori;
+- routing;
+- dataset tuo;
+- apprendimento dalle correzioni;
+- uso di Claude e Codex soltanto quando il locale non basta.
+
+Ho aggiornato la voce **140** della lista lavori con tutto questo nuovo obiettivo. Non l’ho segnata fatta.
+
+**Scelta consigliata: approviamo l’architettura A e nel prossimo passaggio faccio prima la migrazione simulata, completamente in sola lettura?**
+
+<oai-mem-citation>
+<citation_entries>
+MEMORY.md:105-131|note=[Vincoli hardware e precedente ricerca sui modelli locali]
+MEMORY.md:332-350|note=[Mappa degli archivi OpenClaw e regola di verifica]
+skills/windows-token-guard/SKILL.md:12-34|note=[Contenimento del lavoro pesante e controllo dei limiti]
+</citation_entries>
+<rollout_ids>
+01a0c5d8-f88d-76f0-a7ab-69967a5d7b05
+01a0a16d-9b2a-7882-9871-f59c72f88fc2
+01a0cb36-882f-7a92-b81a-149985cbca4e
+</rollout_ids>
+</oai-mem-citation>
+
+[2026-09-28T12:25:13.330Z | user | 10]
+<environment_context>
+  <current_date>2026-09-28</current_date>
+  <timezone>Europe/Rome</timezone>
+  <filesystem><workspace_roots><root>C:/Users/[utente]/root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>C:/Users/[utente]/path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>C:/Users/[utente]\.git</path></entry><entry access="read"><path>C:/Users/[utente]\.agents</path></entry><entry access="read"><path>C:/Users/[utente]\.codex</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
+
+[2026-09-28T12:25:13.330Z | user | 13]
+ok perfetto tutta questa roba perfavore segnalo e mettila da parte che mi serve per poi llo sappia anche claude poi controlla anche ornit e insiziamo a cotruire bene tutto l'ambiente per lui e poi volevo capire come si attiva e come si chiude se basta semplicemente aorure lmsudio e si attiva e come lo chiudo si chiude? tipo se devo goiocare a valorant posso chiuderlo e basta no? perche le ultime volte ho aperto un runtime e richiuderlo un mio amiuco mi ha detto che non ce bisogno
+
+[2026-09-28T12:25:19.505Z | assistant | 26]
+Controllo solo fonti ufficiali e preparo il percorso Windows sicuro, senza installare o modificare nulla. Verifico anche avvio, arresto e comportamento quando chiudi LM Studio.
+
+[2026-09-28T12:28:22.877Z | assistant | 152]
+Ricerca Windows completata e inviata al coordinatore.
+
+Punti decisivi:
+
+- **Hermes stabile:** v0.21.3, commit `[CHIAVE RIMOSSA]`.
+- **LM Studio stabile:** 0.4.25.
+- Non va riutilizzato `Hermes-Setup.exe`.
+- Prima scelta: pacchetto **MSIX firmato**, solo dopo verifica completa.
+- Alternativa: installazione sorgente bloccata alla release stabile, dopo audit dello script.
+- Per Valorant, lo spegnimento certo è:
+
+```powershell
+hermes gateway stop
+lms unload --all
+lms server stop
+```
+
+Chiudere soltanto la finestra di LM Studio può non bastare, perché potrebbe restare nel tray. Nessun file o programma è stato modificato.
+
+[2026-09-28T22:06:12.450Z | user | 157]
+<environment_context>
+  <current_date>2026-09-29</current_date>
+  <timezone>Europe/Rome</timezone>
+  <filesystem><workspace_roots><root>C:/Users/[utente]/root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>C:/Users/[utente]/path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>C:/Users/[utente]\.git</path></entry><entry access="read"><path>C:/Users/[utente]\.agents</path></entry><entry access="read"><path>C:/Users/[utente]\.codex</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
+
+[2026-09-28T22:06:18.482Z | assistant | 165]
+Ricontrollo tutto alla data di oggi, incluse release, asset Windows reali e problemi aperti. Resto in sola lettura, senza scaricare né installare.
+
+[2026-09-28T22:09:21.526Z | assistant | 295]
+Verifica completata e inviata al coordinatore.
+
+Risultato netto:
+
+- Ultima stabile: **Hermes v0.21.5**, 24 settembre 2026.
+- Il download Windows pubblico attuale è ancora **Hermes-Setup.exe**, non MSIX.
+- Il progetto documenta e costruisce MSIX, ma non ho verificato un pacchetto pubblico realmente disponibile.
+- L’EXE corrente resta rifiutato per la reputazione VirusTotal già rilevata.
+- La release ha regressioni concrete su modelli locali lenti, Desktop, gateway Windows e Telegram.
+- Raccomandazione: **non installare ancora Hermes**, preparare intanto memoria, SOUL, dataset e migrazioni in sola lettura.

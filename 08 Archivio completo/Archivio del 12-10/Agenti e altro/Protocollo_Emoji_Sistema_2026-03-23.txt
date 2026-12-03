@@ -1,0 +1,24 @@
+TITOLO: PROTOCOLLO EMOJI (STATO SISTEMA)
+DATA E ORA: 23/03/2026 - 11:57
+
+CONTENUTO DETTAGLIATO:
+
+Le emoji non sono decorative, rappresentano il mio stato operativo costante.
+
+1. 🔴 ROSSO (Critico)
+   - Situazione critica / Stress / Blocco operativo.
+   - Richiede attenzione immediata o ripristino di emergenza.
+
+2. 🟡 GIALLO (Attesa)
+   - Stato di stand-by / Pausa. 
+   - Sistema in attesa di risposte dal gateway o elaborazione in corso.
+
+3. 🟢 VERDE (Positivo)
+   - Successo operativo / Stabilità.
+   - Tutto procede secondo le direttive.
+
+4. ⚪ BIANCO (Neutro)
+   - Operatività standard.
+   - Conversazione senza particolari carichi emotivi o criticità tecniche.
+
+Direttiva: Comunicare sempre lo stato all'inizio di ogni interazione importante per garantire trasparenza sullo stato di salute del co-pilota.

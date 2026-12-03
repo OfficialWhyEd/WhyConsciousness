@@ -1,0 +1,1062 @@
+Fonte: E:\Cervello\1 DAL MAC\BACKUP-CRITICO-2026-07-25.zip::Personale.zip::≡ƒôä Personale/Post Download/≡ƒÆ╝ Progetti & Asset/WhyCremisi/WhyCremisi_optimized.html
+
+[ | document | HTML estratto]
+
+
+
+
+
+
+
+
+
+WhyCremisi - Master Intelligence Engine
+
+
+
+
+
+
+
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+    margin:0;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+img,video{max-width:100%;height:auto}
+button{
+    cursor:pointer;
+    border:none;
+}
+
+
+
+
+
+
+
+
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+    
+
+
+
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#1bd9f6",
+                        "on-secondary": "#00363e",
+                        "primary": "#ffb3b3",
+                        "surface-container-low": "#281717",
+                        "secondary": "#8bebff",
+                        "on-primary-fixed": "#40000a",
+                        "on-primary": "#680015",
+                        "surface-container-lowest": "#190a0a",
+                        "tertiary-fixed-dim": "#ffba20",
+                        "on-tertiary-container": "#fff2e3",
+                        "on-primary-container": "#fff1f0",
+                        "inverse-on-surface": "#3f2b2b",
+                        "inverse-surface": "#fcdbda",
+                        "surface-container-highest": "#443030",
+                        "primary-fixed": "#ffdad9",
+                        "surface-variant": "#443030",
+                        "on-surface-variant": "#e6bdbc",
+                        "on-primary-fixed-variant": "#920022",
+                        "surface-tint": "#ffb3b3",
+                        "on-secondary-fixed-variant": "#004e5a",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#2d1b1b",
+                        "on-tertiary": "#412d00",
+                        "tertiary-fixed": "#ffdea8",
+                        "tertiary": "#ffba20",
+                        "primary-fixed-dim": "#ffb3b3",
+                        "secondary-fixed": "#a2eeff",
+                        "on-secondary-fixed": "#001f25",
+                        "secondary-container": "#00d4f0",
+                        "outline-variant": "#5c3f3f",
+                        "surface-dim": "#1f0f0f",
+                        "on-surface": "#fcdbda",
+                        "tertiary-container": "#926800",
+                        "on-error": "#690005",
+                        "error-container": "#93000a",
+                        "background": "#1f0f0f",
+                        "inverse-primary": "#bf0030",
+                        "surface": "#1f0f0f",
+                        "surface-bright": "#493434",
+                        "on-tertiary-fixed": "#271900",
+                        "on-background": "#fcdbda",
+                        "error": "#ffb4ab",
+                        "primary-container": "#dc143c",
+                        "on-secondary-container": "#005764",
+                        "surface-container-high": "#382525",
+                        "on-tertiary-fixed-variant": "#5e4200",
+                        "outline": "#ac8888",
+                        "cremisi": "#dc143c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Syne"],
+                        "mono-value": ["JetBrains Mono"],
+                        "ui-data": ["JetBrains Mono"],
+                        "h1": ["Syne"],
+                        "ui-label-sm": ["JetBrains Mono"],
+                        "ui-header": ["JetBrains Mono"]
+                    }
+                }
+            }
+        }
+    
+
+
+
+        body {
+            background-color: #040406;
+            color: #fcdbda;
+            font-family: 'JetBrains Mono', monospace;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, .syne { font-family: 'Syne', sans-serif; }
+
+        .hex {
+            width: 20px;
+            height: 20px;
+            background: #dc143c;
+            clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+            animation: hspin 10s linear infinite;
+        }
+        @keyframes hspin { to { transform: rotate(360deg); } }
+
+        .scanline {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(220, 20, 60, 0.4), transparent);
+            animation: scanline 8s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes scanline {
+            0% { top: 0%; opacity: 0; }
+            5% { opacity: 1; }
+            95% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        .glow-radial {
+            background: radial-gradient(circle at 50% 0%, rgba(220, 20, 60, 0.15) 0%, transparent 70%);
+        }
+
+        .ai-cur {
+            display: inline-block;
+            width: 6px;
+            height: 12px;
+            background: #ffba20;
+            animation: blink 0.85s step-end infinite;
+            vertical-align: middle;
+            margin-left: 2px;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+        .ticker-track {
+            display: flex;
+            white-space: nowrap;
+            animation: rtick 40s linear infinite;
+        }
+        @keyframes rtick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+        .hstat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .evl {
+            animation: evin 0.3s cubic-bezier(.25,.46,.45,.94) both;
+        }
+        @keyframes evin { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+        /* Custom Scrollbar for dark theme */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #040406; }
+        ::-webkit-scrollbar-thumb { background: #2d1b1b; }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                WHY
+CREMISI
+
+
+
+
+
+
+
+            Early Access
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VST3 · AU · Neural Engine v0.9.1
+
+
+
+
+
+
+
+
+MASTER
+
+
+INTELLIGENCE
+
+
+ENGINE.
+
+
+
+
+
+                Non è un effetto. È il 
+cervello della tua sessione
+.
+
+                Vive sul master bus. Controlla il DAW.
+
+                Parla con 
+6 AI in parallelo
+.
+
+                Registra ogni millisecondo — per sempre.
+            
+
+
+
+
+
+
+Download Beta →
+
+
+
+
+
+
+
+                    Watch Demo
+                
+
+
+
+
+
+
+
+
+
+
+14
+/14
+
+
+Tests passing
+
+
+
+
+
+
+6
+×
+
+
+AI Providers
+
+
+
+
+
+
+<1
+ms
+
+
+Latency
+
+
+
+
+
+
+∞
+
+
+Memory
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+WhyCremisi.vst3 — Live
+
+
+
+
+
+
+
+
+
+
+128.0
+
+
+
+
+BPM · 4/4
+
+
+00:42.5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RMS
+
+
+
+
+
+
+
+
+−8.4 dB
+
+
+
+
+
+
+PEAK
+
+
+
+
+
+
+
+
+−3.1 dB
+
+
+
+
+
+
+
+
+
+
+
+
+Neural AI
+
+
+claude-sonnet · 847ms
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01
+
+
+Flight Recorder
+
+
+
+                Ogni play, stop, prompt AI, comando DAW. Tutto scritto su disco con timestamp al millisecondo. 
+                
+JSONL append-only
+ — O(1) per evento.
+            
+
+
+
+
+// ~/Library/Application Support/WhyCremisi/
+
+                {
+"ms"
+:1778342859534, 
+"type"
+:
+"transport"
+}
+
+                {
+"ms"
+:1778342861445, 
+"type"
+:
+"ai_prompt"
+}
+            
+
+
+
+
+
+
+
+
+02
+
+
+Async AI
+
+
+
+                6 provider. Dispatch asincrono su thread dedicato. Il thread audio non si tocca mai.
+            
+
+
+
+
+
+
+
+
+
+
+03
+
+
+BotFace
+
+
+
+                9 stati emotivi. Un interlocutore, non un widget.
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+AI Providers
+
+
+
+
+6 engine. Zero lock-in.
+
+
+
+                Switch provider in real-time. Local-first con Ollama. Cloud quando serve. Un prompt, sei possibilità.
+            
+
+
+
+
+
+
+
+
+
+
+Ollama
+
+
+Local
+
+
+
+
+
+
+
+
+OpenAI
+
+
+Cloud
+
+
+
+
+
+
+
+
+Anthropic
+
+
+Cloud
+
+
+
+
+
+
+
+
+Gemini
+
+
+Cloud
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Compatibility
+
+
+
+
+Ogni DAW.
+Tre livelli.
+
+
+
+
+
+
+
+
+
+
+Ableton Live
+
+
+Livello 2 — completo
+
+
+
+
+
+
+VST3
+
+
+OSC
+
+
+
+
+
+
+
+
+
+
+Logic Pro
+
+
+Livello 1 — transport
+
+
+
+
+
+
+AU
+
+
+
+
+
+
+
+
+
+
+FL Studio
+
+
+Livello 1 — transport
+
+
+
+
+
+
+VST3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pricing
+
+
+
+
+Semplice. Onesto.
+
+
+
+
+
+
+
+
+
+
+Recommended
+
+
+Pro
+
+
+
+
+€12
+
+
+/ mese
+
+
+
+
+Fatturazione annuale
+
+
+
+
+
+
+
+                        Tutti 6 AI provider cloud
+                    
+
+
+
+
+
+                        Flight recorder illimitato
+                    
+
+
+
+
+
+                        AI context injection
+                    
+
+
+
+
+
+                    Get Pro
+                
+
+
+
+
+
+
+
+
+Free
+
+
+
+
+€0
+
+
+
+
+
+
+
+
+
+                        VST3 + AU Beta
+                    
+
+
+
+
+
+                        Ollama local
+                    
+
+
+
+
+
+                    Download Beta
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                WHY
+CREMISI
+
+
+
+
+
+
+Privacy
+
+
+GitHub
+
+
+Discord
+
+
+Docs
+
+
+
+
+
+                branch: heartbroken-claude · 09/05/2026
+
+                build: ✓ macOS · ⚠ Win · ⚠ Linux
+            
+
+
+
+
+
+
+
+        /* TICKER DATA */
+        const td = ['VST3 · AU · STANDALONE', 'GETPLAYHEAD() — UNIVERSAL', '14/14 TESTS PASSING', '6 AI PROVIDERS ACTIVE', 'FLIGHT RECORDER JSONL', 'ASYNC AI DISPATCH', '30FPS METER BROADCAST', 'JUCE 8 · REACT 19', 'OPEN BETA — FREE'];
+        const tt = document.getElementById('tt');
+        if (tt) {
+            const all = [...td, ...td];
+            tt.innerHTML = all.map(t => `
+                <div class="flex items-center gap-4 px-6 border-r border-white/5">
+                    <div class="w-1 h-1 bg-cremisi rounded-full"></div>
+                    <span class="text-[9px] text-white/30 font-bold tracking-widest uppercase">${t}</span>
+                </div>
+            `).join('');
+        }
+
+        /* WAVEFORM ANIMATION */
+        const wc = document.getElementById('wfc');
+        if (wc) {
+            const cx = wc.getContext('2d');
+            let ph = 0;
+            function dw() {
+                wc.width = wc.offsetWidth;
+                wc.height = wc.offsetHeight;
+                cx.clearRect(0, 0, wc.width, wc.height);
+                cx.strokeStyle = '#00D4F0';
+                cx.lineWidth = 1;
+                cx.beginPath();
+                for (let x = 0; x < wc.width; x++) {
+                    const t = x / wc.width;
+                    const y = (wc.height/2) + Math.sin((t * 6 + ph) * Math.PI * 2) * 6 + Math.sin((t * 2.7 + ph * 0.6) * Math.PI * 2) * 3;
+                    x === 0 ? cx.moveTo(x, y) : cx.lineTo(x, y);
+                }
+                cx.stroke();
+                ph += 0.01;
+                requestAnimationFrame(dw);
+            }
+            dw();
+        }
+
+        /* BPM & METERS UPDATE */
+        let pv = 42.5;
+        setInterval(() => {
+            pv += 0.033;
+            const m = String(Math.floor(pv / 60)).padStart(2, '0'), s = (pv % 60).toFixed(1).padStart(4, '0');
+            const pe = document.getElementById('ppos'); if (pe) pe.textContent = m + ':' + s;
+            const bv = 128 + (Math.sin(Date.now() / 3000) * 0.05);
+            const be = document.getElementById('bnum'); if (be) be.textContent = bv.toFixed(1);
+            
+            const r1 = 60 + Math.random() * 20, r2 = 70 + Math.random() * 20;
+            const m1 = document.getElementById('m1'), m2 = document.getElementById('m2');
+            if(m1) m1.style.width = r1 + '%';
+            if(m2) m2.style.width = r2 + '%';
+            
+            const v1 = document.getElementById('v1'), v2 = document.getElementById('v2');
+            if(v1) v1.textContent = '−' + (30 - r1 * 0.23).toFixed(1) + ' dB';
+            if(v2) v2.textContent = '−' + (28 - r2 * 0.25).toFixed(1) + ' dB';
+        }, 120);
+
+        /* AI TYPEWRITER */
+        const msgs = [
+            { p: 'claude-sonnet · 847ms', t: 'Kick manca di punch sotto i 60Hz. +3dB shelving basso. Sidechain reverb.' },
+            { p: 'ollama/llama3.2 · 1.2s', t: 'BPM ottimale: 128. La struttura armonica supporta un cambio in bridge.' },
+            { p: 'gpt-4o · 634ms', t: 'Compressore master: ratio 2:1, attack 10ms. LUFS target −14 per streaming.' }
+        ];
+        let mi = 0;
+        function nxtMsg() {
+            const m = msgs[mi % msgs.length]; mi++;
+            const ai = document.getElementById('ainfo'), at = document.getElementById('atxt');
+            if (!ai || !at) return;
+            ai.textContent = m.p; at.innerHTML = ''; let ci = 0;
+            function tk() {
+                if (ci < m.t.length) {
+                    at.innerHTML = m.t.slice(0, ++ci) + '<span class="ai-cur"></span>';
+                    setTimeout(tk, 25);
+                } else setTimeout(nxtMsg, 3000);
+            }
+            setTimeout(tk, 500);
+        }
+        nxtMsg();
+
+        /* EVENT LOG */
+        const evs = [
+            { ts: '14:23:07', l: 'TRANS', d: 'PLAY bpm=128.0', c: 'text-secondary' },
+            { ts: '14:23:09', l: 'OSC', d: '/live/song/tempo → 128', c: 'text-tertiary' },
+            { ts: '14:23:11', l: 'AI_P', d: 'anthropic · 52ch', c: 'text-cremisi' },
+            { ts: '14:23:13', l: 'AI_R', d: 'OK · 847ms', c: 'text-cremisi' },
+            { ts: '14:23:16', l: 'ERR', d: 'OSC timeout :9001', c: 'text-error' }
+        ];
+        let ei = 0; const evl = document.getElementById('evl');
+        function addEv() {
+            if (!evl) return;
+            const e = evs[ei % evs.length]; ei++;
+            const d = document.createElement('div');
+            d.className = 'evl flex gap-3 text-[8px] font-mono border-b border-white/[0.02] py-2';
+            d.innerHTML = `
+                <span class="text-white/20">${e.ts}</span>
+                <span class="${e.c} font-bold w-12">${e.l}</span>
+                <span class="text-on-surface-variant flex-1">${e.d}</span>
+            `;
+            evl.insertBefore(d, evl.firstChild);
+            if (evl.children.length > 5) evl.removeChild(evl.lastChild);
+            setTimeout(addEv, 1500 + Math.random() * 1000);
+        }
+        addEv();
+
+        /* BOTFACE DRAW */
+        const bfStates = {
+            idle: { color: '#1bd9f6', eyes: 'arc', mouth: 'smile' },
+            think: { color: '#ffba20', eyes: 'brow', mouth: 'flat' },
+            ok: { color: '#00E8A0', eyes: 'dot', mouth: 'big' },
+            err: { color: '#dc143c', eyes: 'arc-inv', mouth: 'frown' }
+        };
+        let bfCur = 'idle';
+        function drawBF(state) {
+            const svg = document.getElementById('bf'); if (!svg) return;
+            const s = bfStates[state] || bfStates.idle; const c = s.color;
+            let eyes = '', mouth = '';
+            if (s.eyes === 'arc') eyes = `<path d="M14 22 Q20 14 26 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 22 Q40 14 46 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            else if (s.eyes === 'brow') eyes = `<path d="M12 19 Q20 13 28 20" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/><path d="M32 20 Q40 13 48 19" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            else if (s.eyes === 'dot') eyes = `<circle cx="20" cy="20" r="4" fill="${c}"/><circle cx="40" cy="20" r="4" fill="${c}"/>`;
+            else if (s.eyes === 'arc-inv') eyes = `<path d="M14 25 Q20 17 26 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 25 Q40 17 46 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            if (s.mouth === 'smile') mouth = `<path d="M18 38 Q30 46 42 38" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            else if (s.mouth === 'flat') mouth = `<path d="M20 38 Q30 36 40 38" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`;
+            else if (s.mouth === 'big') mouth = `<path d="M15 36 Q30 50 45 36" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            else if (s.mouth === 'frown') mouth = `<path d="M18 42 Q30 34 42 42" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            svg.innerHTML = `<circle cx="30" cy="30" r="26" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/><circle cx="30" cy="30" r="23" fill="none" stroke="${c}" stroke-width="0.5" stroke-dasharray="2 4"/>${eyes}${mouth}`;
+        }
+        drawBF('idle');
+        document.querySelectorAll('.bf-mini').forEach(el => {
+            el.addEventListener('click', () => {
+                bfCur = el.dataset.s;
+                drawBF(bfCur);
+                document.querySelectorAll('.bf-mini').forEach(b => b.style.borderColor = 'rgba(255,255,255,0.1)');
+                el.style.borderColor = '#dc143c';
+            });
+        });
+        setInterval(() => drawBF(bfCur), 100);
+    
+

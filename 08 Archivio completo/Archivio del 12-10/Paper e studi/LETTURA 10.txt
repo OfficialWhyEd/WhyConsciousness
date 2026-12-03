@@ -1,0 +1,44 @@
+Fonte: E:\Cervello\1 DAL MAC\BACKUP-CRITICO-2026-07-25.zip::Personale.zip::≡ƒôä Personale/Analisi Edoardo/README.md
+
+[ | document | documento completo]
+# WhyAnalysis
+
+## Naming Convention
+
+```
+WhyAnalysis_[#]_[Argomento]_v[#]_[YYYY-MM-DD]
+```
+
+- **[#]** — numero progressivo: quante volte abbiamo prodotto questo paper (1, 2, 3…)
+- **[Argomento]** — topic, CamelCase
+- **v[#]** — versione interna del documento
+- **[YYYY-MM-DD]** — data di produzione
+
+---
+
+## Se il paper ha più parti
+
+Ogni parte va in una **sottocartella** dentro la cartella principale:
+
+```
+WhyAnalysis_3_Argomento_v3_2026-06-11/
+├── Parte1/
+│   └── WhyAnalysis_3_Argomento_v3_Parte1_2026-06-11.html
+└── Parte2/
+    └── WhyAnalysis_3_Argomento_v3_Parte2_2026-06-11.html
+```
+
+---
+
+## Archivio
+
+| # | Cartella | Data | Contenuto |
+|---|----------|------|-----------|
+| 1 | [CHIAVE RIMOSSA] | 03/06/2026 | §1–§25 · analisi base · 6 pagine |
+| 2 | [CHIAVE RIMOSSA] | 11/06/2026 | §1–§32 · aggiornamento completo · 8 pagine |
+| 3 | [CHIAVE RIMOSSA] | 11/06/2026 | Parte II standalone · sezioni nuove |
+| 4 | [CHIAVE RIMOSSA] | 11/06/2026 | Profilo neurologico e psicologico integrato · 8 pagine · 381 sessioni · tutti i dati disponibili |
+| 5 | [CHIAVE RIMOSSA] | 11/06/2026 | Area e il Dream Diary di OpenClaw · 8 pagine · 65+ voci oniriche · Area vs Grommit · haiku spontanei |
+| 6 | [CHIAVE RIMOSSA] | 12/06/2026 | Heartbroken e l'Era Windows · 8 pagine · 24 giorni · ecosistema multi-agente · MiroFish · Moltbook · genesi WhyCremisi |
+| 7 | WhyAnalysis_7_WhyChat_Genesi_e_Collaborazione_v1_2026-06-21.md | 21/06/2026 | ⚠️ v1 BOCCIATA (175 righe, una sola sessione, niente trascrizione/fonti). Superata da v2. |
+| 7 | [CHIAVE RIMOSSA] | 22/06/2026 | **v2 PROFONDA** · 4 parti · genesi WhyChat 15→22 giu · 213 turni trascritti messaggio-per-messaggio · 3 note a mano + 10 screenshot letti · analisi psico/neuro con 25 fonti · 27 task TODO · 10 regole operative |

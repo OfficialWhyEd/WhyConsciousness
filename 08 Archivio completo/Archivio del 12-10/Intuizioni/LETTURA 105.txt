@@ -1,0 +1,492 @@
+Fonte: E:/Cervello/1 DAL MAC/BACKUP-CRITICO-2026-07-25.zip!Personale.zip!≡ƒôä Personale/Post Download/≡ƒÆ╝ Progetti & Asset/WhyCremisi/WhyCremisi_optimized.html
+
+[ | archive_document | 1]
+
+
+
+
+
+WhyCremisi - Master Intelligence Engine
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                WHYCREMISI
+
+
+
+            Early Access
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VST3 · AU · Neural Engine v0.9.1
+
+
+
+
+MASTER
+INTELLIGENCE
+ENGINE.
+
+
+
+                Non è un effetto. È il cervello della tua sessione.
+
+                Vive sul master bus. Controlla il DAW.
+
+                Parla con 6 AI in parallelo.
+
+                Registra ogni millisecondo — per sempre.
+            
+
+
+
+Download Beta →
+
+
+
+
+                    Watch Demo
+                
+
+
+
+
+
+
+
+14/14
+
+Tests passing
+
+
+
+
+6×
+
+AI Providers
+
+
+
+
+<1ms
+
+Latency
+
+
+
+
+∞
+
+Memory
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+WhyCremisi.vst3 — Live
+
+
+
+
+
+
+
+128.0
+
+
+
+BPM · 4/4
+
+00:42.5
+
+
+
+
+
+
+
+
+RMS
+
+
+
+
+
+−8.4 dB
+
+
+
+PEAK
+
+
+
+
+
+−3.1 dB
+
+
+
+
+
+
+
+Neural AI
+claude-sonnet · 847ms
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01
+
+Flight Recorder
+
+
+                Ogni play, stop, prompt AI, comando DAW. Tutto scritto su disco con timestamp al millisecondo. 
+                JSONL append-only — O(1) per evento.
+            
+
+
+// ~/Library/Application Support/WhyCremisi/
+
+                {"ms":1778342859534, "type":"transport"}
+
+                {"ms":1778342861445, "type":"ai_prompt"}
+            
+
+
+
+
+
+02
+
+Async AI
+
+
+                6 provider. Dispatch asincrono su thread dedicato. Il thread audio non si tocca mai.
+            
+
+
+
+
+
+
+
+03
+
+BotFace
+
+
+                9 stati emotivi. Un interlocutore, non un widget.
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+AI Providers
+
+
+6 engine. Zero lock-in.
+
+
+                Switch provider in real-time. Local-first con Ollama. Cloud quando serve. Un prompt, sei possibilità.
+            
+
+
+
+
+
+
+
+Ollama
+Local
+
+
+
+
+
+OpenAI
+Cloud
+
+
+
+
+
+Anthropic
+Cloud
+
+
+
+
+
+Gemini
+Cloud
+
+
+
+
+
+
+
+
+
+
+
+
+Compatibility
+
+
+Ogni DAW.
+Tre livelli.
+
+
+
+
+
+
+
+
+Ableton Live
+
+Livello 2 — completo
+
+
+
+VST3
+OSC
+
+
+
+
+
+
+
+Logic Pro
+
+Livello 1 — transport
+
+
+
+AU
+
+
+
+
+
+
+
+FL Studio
+
+Livello 1 — transport
+
+
+
+VST3
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pricing
+
+
+Semplice. Onesto.
+
+
+
+
+
+
+
+Recommended
+
+Pro
+
+
+€12
+/ mese
+
+
+Fatturazione annuale
+
+
+
+
+
+                        Tutti 6 AI provider cloud
+                    
+
+
+
+
+                        Flight recorder illimitato
+                    
+
+
+
+
+                        AI context injection
+                    
+
+
+                    Get Pro
+                
+
+
+
+
+
+Free
+
+
+€0
+
+
+
+
+
+
+                        VST3 + AU Beta
+                    
+
+
+
+
+                        Ollama local
+                    
+
+
+                    Download Beta
+                
+
+
+
+
+
+
+
+
+
+                WHYCREMISI
+
+
+
+Privacy
+GitHub
+Discord
+Docs
+
+
+
+                branch: heartbroken-claude · 09/05/2026
+
+                build: ✓ macOS · ⚠ Win · ⚠ Linux
+            
+
+
+

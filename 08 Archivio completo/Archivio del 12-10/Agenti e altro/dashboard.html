@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenCLAW Mission Control | Quantum Edition</title>
+    <!-- Outfit & Roboto Mono for crystalline tech look -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Holographic 3D Grid & Ambient Lighting -->
+    <div class="holo-bg"></div>
+    <div class="ambient-glow"></div>
+
+    <div class="app-layout">
+
+        <!-- Crystalline Sidebar -->
+        <aside class="sidebar-glass">
+            <div class="brand">
+                <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <div class="brand-text">
+                    <h1>OPENCLAW</h1>
+                    <span>Workspace: WhyEd</span>
+                </div>
+            </div>
+
+            <nav class="side-nav">
+                <p class="nav-section-title">Command Center</p>
+                <button class="nav-pill active" data-tab="overview">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    <span>System Overview</span>
+                </button>
+                <button class="nav-pill" data-tab="radar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span>Swarm Radar</span>
+                </button>
+                <button class="nav-pill" data-tab="pipeline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                    </svg>
+                    <span>Execution Pipeline</span>
+                </button>
+
+                <p class="nav-section-title">Archive & Core</p>
+                <button class="nav-pill" data-tab="memory">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Memory Journal</span>
+                </button>
+                <button class="nav-pill" data-tab="terminal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="4 17 10 11 4 5"></polyline>
+                        <line x1="12" y1="19" x2="20" y2="19"></line>
+                    </svg>
+                    <span>Action Terminal</span>
+                </button>
+            </nav>
+
+            <div class="user-profile">
+                <div class="avatar">W</div>
+                <div class="user-col">
+                    <span class="u-name">WhyEd</span>
+                    <span class="u-role">System Admin</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Dynamic Main Workspace -->
+        <main class="workspace-area">
+
+            <!-- Sleek Top Bar -->
+            <header class="top-bar">
+                <div class="search-magic">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" placeholder="/ Ask OpenCLAW to orchestrate tasks...">
+                </div>
+                <div class="top-actions">
+                    <button class="btn-cyber">Halt Engine</button>
+                    <button class="btn-cyber-primary">Ping Heartbroken</button>
+                </div>
+            </header>
+
+            <div class="views-wrapper">
+
+                <!-- 1. OVERVIEW WIDGETS -->
+                <div class="tab-view active" id="tab-overview">
+                    <div class="view-header">
+                        <h2>System Diagnostics</h2>
+                        <p>Real-time telemetry of your neural network.</p>
+                    </div>
+
+                    <div class="grid-stats">
+                        <div class="glass-panel stat-card">
+                            <div class="s-head">
+                                <span class="s-title">Uptime</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)"
+                                    stroke-width="2">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                </svg>
+                            </div>
+                            <div class="s-val text-primary" style="color:var(--text-primary);">14:22:10</div>
+                            <div class="s-meta">Server synced 12ms ago</div>
+                        </div>
+                        <div class="glass-panel stat-card">
+                            <div class="s-head">
+                                <span class="s-title">Active Traces</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-cyan)"
+                                    stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                </svg>
+                            </div>
+                            <div class="s-val text-cyan">1,284</div>
+                            <div class="s-meta">4 parallel routines running</div>
+                        </div>
+                        <div class="glass-panel stat-card">
+                            <div class="s-head">
+                                <span class="s-title">API Latency</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-purple)"
+                                    stroke-width="2">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <div class="s-val text-purple">12ms</div>
+                            <div class="s-meta">Google Cloud Platform connected</div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel" style="flex-grow: 1; display:flex; flex-direction:column;">
+                        <h3 class="s-title" style="margin-bottom: 16px;">Live Engine Terminal</h3>
+                        <div class="hud-terminal">
+                            <div class="log-row"><span class="l-time">10:45:01</span><span
+                                    class="l-badge info">SYS</span><span class="l-txt">Heartbroken agent spun up
+                                    successfully. Thread ID: #a78f9</span></div>
+                            <div class="log-row"><span class="l-time">10:45:12</span><span
+                                    class="l-badge ok">OK</span><span class="l-txt">Database sync complete. 12 files
+                                    read from local fs.</span></div>
+                            <div class="log-row"><span class="l-time">10:46:00</span><span
+                                    class="l-badge warn">WARN</span><span class="l-txt">Rate limit approaching for
+                                    Discord API integration. Waiting 2000ms.</span></div>
+                            <div class="log-row"><span class="l-time">10:46:03</span><span
+                                    class="l-badge info">SYS</span><span class="l-txt">Sub-Crawler-1 reported parsing
+                                    completion of 4 PDFs.</span></div>
+                            <div class="log-row"><span class="l-time">10:47:11</span><span
+                                    class="l-badge ok">OK</span><span class="l-txt">Applied new hyper-premium CSS matrix
+                                    rendering. Zero faults.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. SWARM RADAR (Military-Tech) -->
+                <div class="tab-view" id="tab-radar">
+                    <div class="view-header">
+                        <h2>Tactical Radar</h2>
+                        <p>Military-grade 2D visualization of agent topologies.</p>
+                    </div>
+
+                    <div class="glass-panel radar-map-glass" style="padding:0;">
+                        <!-- SVG Radar Grid -->
+                        <svg class="radar-grid-svg">
+                            <circle cx="50%" cy="50%" r="50"></circle>
+                            <circle cx="50%" cy="50%" r="150"></circle>
+                            <circle cx="50%" cy="50%" r="250"></circle>
+                            <line x1="50%" y1="0" x2="50%" y2="100%"></line>
+                            <line x1="0" y1="50%" x2="100%" y2="50%"></line>
+                        </svg>
+                        <div class="radar-sweep-cone"></div>
+
+                        <!-- Heartbroken -->
+                        <div class="agent-node node-active" style="top: 45%; left: 55%;">
+                            <div class="node-pulse"></div>
+                            <div class="node-core"></div>
+                            <div class="node-tag">Heartbroken (Main)</div>
+                        </div>
+
+                        <!-- Sub-Crawler-1 -->
+                        <div class="agent-node node-purple" style="top: 30%; left: 35%;">
+                            <div class="node-pulse"></div>
+                            <div class="node-core"></div>
+                            <div class="node-tag">Sub-Crawler-1</div>
+                        </div>
+
+                        <!-- LogAnalyzer-X -->
+                        <div class="agent-node" style="top: 70%; left: 65%;">
+                            <div class="node-core"></div>
+                            <div class="node-tag" style="color:var(--text-dim); border-color:var(--border-soft);">
+                                LogAnalyzer-X (Idle)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. FACTORY PIPELINE -->
+                <div class="tab-view" id="tab-pipeline">
+                    <div class="view-header">
+                        <h2>Factory Pipeline</h2>
+                        <p>High-performance tracking of distributed AI agent tasks.</p>
+                    </div>
+
+                    <div class="pipeline-track">
+                        <!-- IDLE -->
+                        <div class="pipe-col">
+                            <div class="col-hdr">
+                                <span class="col-title">Idle Space</span>
+                                <span class="col-count">1</span>
+                            </div>
+                            <div class="col-body">
+                                <div class="task-card">
+                                    <div class="t-agent">LX-Agent</div>
+                                    <div class="t-text">Awaiting log streams. Parsing engine on standby.</div>
+                                    <div class="t-meta"><span class="t-time">Idle</span><svg width="12" height="12"
+                                            viewBox="0 0 24 24" fill="none" stroke="var(--text-dim)" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <polyline points="12 6 12 12 16 14"></polyline>
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EXECUTING -->
+                        <div class="pipe-col"
+                            style="border-color: rgba(46, 129, 255, 0.4); box-shadow: 0 0 30px rgba(46,129,255,0.05);">
+                            <div class="col-hdr"
+                                style="background: rgba(46,129,255,0.1); border-bottom-color: rgba(46,129,255,0.2);">
+                                <span class="col-title" style="color: var(--neon-cyan);">Executing</span>
+                                <span class="col-count"
+                                    style="background: var(--neon-blue); color:#fff; border:none;">2</span>
+                            </div>
+                            <div class="col-body">
+                                <div class="task-card active-card">
+                                    <div class="t-agent purple">Heartbroken</div>
+                                    <div class="t-text">Redesigning UI arrays with hyper-premium Crystalline edges based
+                                        on WhyEd's feedback.</div>
+                                    <div class="t-meta"><span class="t-time" style="color:var(--neon-cyan)">Running
+                                            (0:45)</span></div>
+                                </div>
+                                <div class="task-card active-card">
+                                    <div class="t-agent">Sub-Crawler-1</div>
+                                    <div class="t-text">Injecting 3D Holographic CSS matrix.</div>
+                                    <div class="t-meta"><span class="t-time" style="color:var(--neon-cyan)">Running
+                                            (0:12)</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SHIPPED -->
+                        <div class="pipe-col">
+                            <div class="col-hdr">
+                                <span class="col-title">Shipped</span>
+                                <span class="col-count">14</span>
+                            </div>
+                            <div class="col-body">
+                                <div class="task-card" style="opacity: 0.7;">
+                                    <div class="t-agent">Autodeployer</div>
+                                    <div class="t-text">Committed App v1.3 updates to main branch.</div>
+                                    <div class="t-meta"><span class="t-time">1m ago</span><svg width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Script to handle instant tabs -->
+    <script>
+        document.querySelectorAll('.nav-pill').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.nav-pill').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+
+                btn.classList.add('active');
+                const target = document.getElementById('tab-' + btn.dataset.tab);
+                if (target) target.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

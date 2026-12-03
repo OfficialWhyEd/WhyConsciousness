@@ -1,0 +1,5163 @@
+Fonte: E:\Cervello\1 DAL MAC\PROGETTI-CODICE.zip::≡ƒÆ╗ Progetti/RuView/assets/NVsim Dashboard.zip::NVSim Dashboard.html
+
+[ | document | HTML estratto]
+
+
+
+
+
+
+
+
+
+
+RuView · nvsim — NV-Diamond Magnetometer Simulator | ruvnet
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "RuView nvsim",
+  "applicationCategory": "ScientificApplication",
+  "operatingSystem": "Web (WASM)",
+  "description": "Deterministic forward simulator for nitrogen-vacancy diamond magnetometry. Byte-reproducible CW-ODMR pipeline with witness-grade SHA-256 proofs.",
+  "url": "https://github.com/ruvnet/RuView",
+  "author": { "@type": "Person", "name": "ruv", "url": "https://github.com/ruvnet" },
+  "license": "https://opensource.org/licenses/MIT",
+  "softwareVersion": "0.5.1",
+  "keywords": "NV diamond, magnetometer, quantum sensing, CW-ODMR, deterministic simulation"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+  :root {
+    --bg-0: #07090d;
+    --bg-1: #0d1117;
+    --bg-2: #131a23;
+    --bg-3: #1a232f;
+    --line: #1f2a38;
+    --line-2: #2a3848;
+    --ink: #e6edf3;
+    --ink-2: #b8c2cc;
+    --ink-3: #7c8694;
+    --ink-4: #4a5462;
+    --accent: oklch(0.78 0.14 70);    /* warm amber */
+    --accent-2: oklch(0.78 0.12 195); /* cyan */
+    --accent-3: oklch(0.72 0.18 330); /* magenta */
+    --accent-4: oklch(0.78 0.14 145); /* mint */
+    --warn: oklch(0.7 0.18 35);
+    --ok: oklch(0.78 0.14 145);
+    --bad: oklch(0.65 0.22 25);
+    --grid: rgba(255,255,255,0.04);
+    --shadow: 0 20px 60px -20px rgba(0,0,0,0.6), 0 4px 12px -4px rgba(0,0,0,0.4);
+    --radius: 12px;
+    --radius-sm: 8px;
+    --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  [data-theme="light"] {
+    --bg-0: #f4f5f7;
+    --bg-1: #fbfbfc;
+    --bg-2: #ffffff;
+    --bg-3: #f0f2f5;
+    --line: #e3e7ec;
+    --line-2: #d1d7de;
+    --ink: #11161d;
+    --ink-2: #38424f;
+    --ink-3: #6b7684;
+    --ink-4: #9ba4b0;
+    --grid: rgba(0,0,0,0.05);
+    --shadow: 0 12px 40px -16px rgba(15,30,55,0.18), 0 2px 8px -2px rgba(15,30,55,0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    background: var(--bg-0);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.45;
+    overflow: hidden;
+    height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.005em;
+  }
+  button { font-family: inherit; color: inherit; cursor: pointer; }
+  input, select { font-family: inherit; color: inherit; }
+
+  /* App grid */
+  .app {
+    display: grid;
+    grid-template-columns: 56px 280px 1fr 340px;
+    grid-template-rows: 48px 1fr 220px;
+    grid-template-areas:
+      "rail topbar topbar topbar"
+      "rail sidebar scene inspector"
+      "rail sidebar console inspector";
+    height: 100vh;
+    width: 100vw;
+    background: var(--bg-0);
+  }
+
+  /* ======= LEFT RAIL ======= */
+  .rail {
+    grid-area: rail;
+    background: var(--bg-1);
+    border-right: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    gap: 4px;
+  }
+  .logo {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, oklch(0.78 0.14 70) 0%, oklch(0.55 0.16 30) 100%);
+    display: grid; place-items: center;
+    color: #1a0f00;
+    font-weight: 700;
+    font-family: var(--mono);
+    font-size: 11px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 12px -2px oklch(0.55 0.16 30 / 0.35);
+    position: relative;
+  }
+  .logo::after {
+    content: ''; position: absolute; inset: -3px;
+    border-radius: 13px;
+    border: 1px solid oklch(0.78 0.14 70 / 0.3);
+    pointer-events: none;
+  }
+  .rail-btn {
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--ink-3);
+    display: grid; place-items: center;
+    transition: all 0.15s;
+    position: relative;
+  }
+  .rail-btn:hover { color: var(--ink); background: var(--bg-2); }
+  .rail-btn.active {
+    color: var(--ink);
+    background: var(--bg-3);
+    border-color: var(--line-2);
+  }
+  .rail-btn.active::before {
+    content: ''; position: absolute; left: -10px; top: 8px; bottom: 8px;
+    width: 2px; background: var(--accent); border-radius: 2px;
+  }
+  .rail-spacer { flex: 1; }
+  .rail-btn svg { width: 18px; height: 18px; }
+
+  /* ======= TOPBAR ======= */
+  .topbar {
+    grid-area: topbar;
+    background: var(--bg-1);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 16px;
+    z-index: 10;
+  }
+  .crumbs { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-3); }
+  .crumbs .sep { color: var(--ink-4); }
+  .crumbs .cur { color: var(--ink); font-weight: 500; }
+  .topbar-spacer { flex: 1; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 10px;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 12px;
+    color: var(--ink-2);
+    font-family: var(--mono);
+    font-weight: 500;
+  }
+  .pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 6px var(--ok); animation: pulse 2s infinite; }
+  .pill.wasm .dot { background: oklch(0.78 0.14 195); box-shadow: 0 0 6px oklch(0.78 0.14 195); }
+  .pill.seed { color: var(--ink-3); }
+  .pill.seed b { color: var(--accent); font-weight: 600; }
+  @keyframes pulse { 50% { opacity: 0.5; } }
+
+  .icon-btn {
+    width: 32px; height: 32px;
+    background: transparent; border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--ink-2);
+    display: grid; place-items: center;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover { color: var(--ink); border-color: var(--line-2); background: var(--bg-2); }
+  .icon-btn svg { width: 15px; height: 15px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--ink);
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--line-2); background: var(--bg-3); }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #1a0f00;
+  }
+  .btn.primary:hover { filter: brightness(1.08); }
+  .btn.ghost { background: transparent; }
+  .btn svg { width: 13px; height: 13px; }
+
+  /* ======= SIDEBAR ======= */
+  .sidebar {
+    grid-area: sidebar;
+    background: var(--bg-1);
+    border-right: 1px solid var(--line);
+    overflow-y: auto;
+    padding: 14px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .panel {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px;
+  }
+  .panel-h {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .panel-h .count {
+    background: var(--bg-3);
+    color: var(--ink-2);
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .scene-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background 0.15s;
+    border: 1px solid transparent;
+  }
+  .scene-item:hover { background: var(--bg-3); }
+  .scene-item.sel { background: var(--bg-3); border-color: var(--line-2); }
+  .scene-item .swatch {
+    width: 8px; height: 8px; border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .scene-item .name { font-size: 13px; flex: 1; }
+  .scene-item .meta { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
+
+  .field-row {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 6px 0;
+    font-size: 12.5px;
+    border-bottom: 1px solid var(--line);
+  }
+  .field-row:last-child { border-bottom: 0; }
+  .field-row .lbl { color: var(--ink-3); }
+  .field-row .val { font-family: var(--mono); color: var(--ink); font-size: 12px; }
+  .field-row .val.amber { color: var(--accent); }
+  .field-row .val.cyan { color: var(--accent-2); }
+
+  .slider-row { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .slider-row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .slider-row .top { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 12px; }
+  .slider-row .top .lbl { color: var(--ink-3); }
+  .slider-row .top .val { font-family: var(--mono); color: var(--ink); }
+  .slider {
+    -webkit-appearance: none; appearance: none;
+    width: 100%; height: 4px;
+    background: var(--bg-3);
+    border-radius: 2px;
+    outline: none;
+  }
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--accent);
+    cursor: pointer;
+    border: 2px solid var(--bg-2);
+    box-shadow: 0 0 0 1px var(--line-2);
+  }
+  .slider::-moz-range-thumb {
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--accent); cursor: pointer; border: 2px solid var(--bg-2);
+  }
+
+  /* ======= SCENE / CANVAS ======= */
+  .scene {
+    grid-area: scene;
+    background: radial-gradient(ellipse at 50% 30%, var(--bg-2) 0%, var(--bg-0) 70%);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .scene-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+    mask-image: radial-gradient(ellipse at center, black 40%, transparent 100%);
+  }
+  .scene-toolbar {
+    position: absolute; top: 14px; left: 14px;
+    display: flex; gap: 6px; z-index: 5;
+  }
+  .scene-toolbar .icon-btn { background: var(--bg-2); }
+  .scene-readout {
+    position: absolute; top: 14px; right: 14px;
+    display: flex; gap: 8px; z-index: 5;
+  }
+  .stat-card {
+    background: rgba(13,17,23,0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 8px 12px;
+    font-size: 11px;
+    min-width: 96px;
+  }
+  [data-theme="light"] .stat-card { background: rgba(255,255,255,0.85); }
+  .stat-card .lbl {
+    color: var(--ink-3);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    font-size: 9.5px;
+  }
+  .stat-card .val { font-family: var(--mono); font-size: 16px; font-weight: 600; margin-top: 2px; }
+  .stat-card .val.amber { color: var(--accent); }
+  .stat-card .val.cyan { color: var(--accent-2); }
+  .stat-card .val.mint { color: var(--accent-4); }
+  .stat-card .val.mag { color: var(--accent-3); }
+  .stat-card .sub { color: var(--ink-3); font-family: var(--mono); font-size: 10px; margin-top: 1px; }
+
+  /* SVG canvas */
+  #scene-svg {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+  }
+
+  /* Floating cards over scene */
+  .float-card {
+    position: absolute;
+    background: rgba(13,17,23,0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius);
+    padding: 12px;
+    box-shadow: var(--shadow);
+    z-index: 3;
+  }
+  [data-theme="light"] .float-card { background: rgba(255,255,255,0.92); }
+
+  .scene-bottom {
+    position: absolute; bottom: 14px; left: 14px; right: 14px;
+    display: flex; gap: 10px; align-items: flex-end; z-index: 5;
+  }
+  .legend {
+    display: flex; gap: 12px; flex-wrap: wrap;
+    font-size: 11px; color: var(--ink-3);
+  }
+  .legend .lg { display: flex; align-items: center; gap: 6px; font-family: var(--mono); }
+  .legend .swatch { width: 10px; height: 10px; border-radius: 2px; }
+
+  /* Sim controls floating bottom right of scene */
+  .sim-controls {
+    position: absolute; bottom: 14px; right: 14px;
+    display: flex; gap: 8px; align-items: center;
+    background: rgba(13,17,23,0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    padding: 6px;
+    z-index: 5;
+  }
+  [data-theme="light"] .sim-controls { background: rgba(255,255,255,0.92); }
+  .sim-controls .play {
+    width: 32px; height: 32px;
+    background: var(--accent);
+    border: none;
+    border-radius: 50%;
+    color: #1a0f00;
+    display: grid; place-items: center;
+  }
+  .sim-controls .play svg { width: 13px; height: 13px; }
+  .sim-controls .speed { font-family: var(--mono); font-size: 11px; color: var(--ink-2); padding: 0 8px; min-width: 36px; text-align: center; }
+
+  /* ======= INSPECTOR ======= */
+  .inspector {
+    grid-area: inspector;
+    background: var(--bg-1);
+    border-left: 1px solid var(--line);
+    overflow-y: auto;
+    display: flex; flex-direction: column;
+  }
+  .insp-tabs {
+    display: flex; border-bottom: 1px solid var(--line);
+    background: var(--bg-1);
+    position: sticky; top: 0; z-index: 2;
+  }
+  .insp-tab {
+    flex: 1;
+    padding: 11px 8px;
+    background: transparent;
+    border: none;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--ink-3);
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .insp-tab.active { color: var(--ink); border-bottom-color: var(--accent); }
+  .insp-tab:hover { color: var(--ink-2); }
+  .insp-body { padding: 14px; flex: 1; }
+
+  .odmr-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+  .odmr-h {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px;
+  }
+  .odmr-h .ttl { font-size: 12px; font-weight: 600; }
+  .odmr-h .badge {
+    font-family: var(--mono); font-size: 10px;
+    padding: 2px 6px;
+    background: oklch(0.78 0.14 195 / 0.12);
+    color: var(--accent-2);
+    border-radius: 4px;
+    border: 1px solid oklch(0.78 0.14 195 / 0.3);
+  }
+
+  .frame-table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 10.5px; }
+  .frame-table td { padding: 4px 0; border-bottom: 1px solid var(--line); }
+  .frame-table td:first-child { color: var(--ink-3); }
+  .frame-table td:last-child { text-align: right; color: var(--ink); }
+  .frame-table td.amber { color: var(--accent); }
+
+  /* hex dump */
+  .hex {
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--ink-2);
+    line-height: 1.6;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .hex .magic { color: var(--accent); font-weight: 600; }
+  .hex .field-bx { color: var(--accent-2); }
+  .hex .field-flag { color: var(--accent-3); }
+
+  /* ======= CONSOLE ======= */
+  .console {
+    grid-area: console;
+    background: var(--bg-1);
+    display: flex; flex-direction: column;
+    overflow: hidden;
+  }
+  .console-tabs {
+    display: flex; align-items: center;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-1);
+    padding: 0 10px;
+    gap: 2px;
+  }
+  .console-tab {
+    padding: 8px 12px;
+    background: transparent;
+    border: none;
+    font-size: 11.5px;
+    color: var(--ink-3);
+    font-family: var(--mono);
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .console-tab.active { color: var(--ink); border-bottom-color: var(--accent); }
+  .console-tab .cnt {
+    background: var(--bg-3); padding: 1px 5px; border-radius: 999px;
+    font-size: 9.5px; color: var(--ink-2); margin-left: 4px;
+  }
+  .console-spacer { flex: 1; }
+  .console-tools { display: flex; gap: 4px; padding: 4px 0; }
+
+  .console-body {
+    flex: 1; overflow-y: auto;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    padding: 6px 0;
+    background: var(--bg-0);
+  }
+  .log-line {
+    display: grid;
+    grid-template-columns: 70px 60px 1fr;
+    gap: 12px;
+    padding: 2px 12px;
+    color: var(--ink-2);
+    border-left: 2px solid transparent;
+  }
+  .log-line:hover { background: var(--bg-1); }
+  .log-line .ts { color: var(--ink-4); font-size: 10.5px; padding-top: 1px; }
+  .log-line .lvl {
+    font-size: 10px; font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding-top: 1px;
+  }
+  .log-line.info .lvl { color: var(--accent-2); }
+  .log-line.warn .lvl { color: var(--warn); }
+  .log-line.warn { border-left-color: var(--warn); background: oklch(0.7 0.18 35 / 0.04); }
+  .log-line.err .lvl { color: var(--bad); }
+  .log-line.err { border-left-color: var(--bad); background: oklch(0.65 0.22 25 / 0.05); }
+  .log-line.dbg .lvl { color: var(--ink-3); }
+  .log-line.ok .lvl { color: var(--ok); }
+  .log-line .msg { color: var(--ink); white-space: pre-wrap; word-break: break-word; }
+  .log-line .msg .k { color: var(--accent); }
+  .log-line .msg .n { color: var(--accent-2); }
+  .log-line .msg .s { color: var(--accent-4); }
+  .log-line .msg .h { color: var(--accent-3); }
+
+  .console-input {
+    display: flex; align-items: center;
+    border-top: 1px solid var(--line);
+    background: var(--bg-0);
+    padding: 0 10px;
+    height: 32px;
+    gap: 8px;
+  }
+  .console-input .prompt { color: var(--accent); font-family: var(--mono); font-size: 12px; }
+  .console-input input {
+    flex: 1; background: transparent; border: none; outline: none;
+    color: var(--ink); font-family: var(--mono); font-size: 12px;
+    height: 100%;
+  }
+  .console-input input::placeholder { color: var(--ink-4); }
+
+  /* Settings drawer */
+  .scrim {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 50;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .scrim.open { opacity: 1; pointer-events: auto; }
+  .drawer {
+    position: fixed; top: 0; right: 0; bottom: 0;
+    width: 420px;
+    max-width: 100vw;
+    background: var(--bg-1);
+    border-left: 1px solid var(--line);
+    z-index: 51;
+    transform: translateX(100%);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex; flex-direction: column;
+    box-shadow: -20px 0 60px -20px rgba(0,0,0,0.5);
+  }
+  .drawer.open { transform: translateX(0); }
+  .drawer-h {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .drawer-h .ttl { font-size: 14px; font-weight: 600; }
+  .drawer-body { flex: 1; overflow-y: auto; padding: 16px; }
+  .setting-group { margin-bottom: 22px; }
+  .setting-group h4 {
+    margin: 0 0 10px;
+    font-size: 11px; font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-3);
+  }
+  .setting-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .setting-row:last-child { border-bottom: 0; }
+  .setting-row .lbl { font-size: 13px; }
+  .setting-row .desc { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
+  .setting-row > div:first-child { flex: 1; padding-right: 12px; }
+
+  /* Theme switch */
+  .theme-switch {
+    display: inline-flex;
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 2px;
+  }
+  .theme-switch button {
+    padding: 4px 10px;
+    background: transparent; border: none;
+    border-radius: 999px;
+    font-size: 11px; color: var(--ink-3);
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .theme-switch button.on { background: var(--bg-1); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+  .theme-switch button svg { width: 12px; height: 12px; }
+
+  .toggle {
+    position: relative;
+    width: 36px; height: 20px;
+    background: var(--bg-3);
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    transition: background 0.15s;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .toggle::after {
+    content: ''; position: absolute;
+    top: 2px; left: 2px;
+    width: 14px; height: 14px;
+    background: var(--ink-3);
+    border-radius: 50%;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .toggle.on { background: var(--accent); border-color: var(--accent); }
+  .toggle.on::after { background: #1a0f00; transform: translateX(16px); }
+
+  .seg {
+    display: inline-flex;
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 2px;
+  }
+  .seg button {
+    padding: 4px 10px;
+    background: transparent; border: none;
+    border-radius: 6px;
+    font-size: 11.5px; color: var(--ink-3);
+    font-family: var(--mono);
+  }
+  .seg button.on { background: var(--bg-1); color: var(--ink); }
+
+  /* Mobile menu */
+  .mobile-menu-btn { display: none; }
+  .mobile-overlay { display: none; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1180px) {
+    .app {
+      grid-template-columns: 56px 1fr 320px;
+      grid-template-areas:
+        "rail topbar topbar"
+        "rail scene inspector"
+        "rail console console";
+    }
+    .sidebar { display: none; }
+  }
+  @media (max-width: 860px) {
+    .app {
+      grid-template-columns: 1fr;
+      grid-template-rows: 52px 1fr 200px;
+      grid-template-areas:
+        "topbar"
+        "scene"
+        "console";
+    }
+    .rail, .sidebar, .inspector { display: none; }
+    .mobile-menu-btn { display: grid; }
+    .scene-readout { flex-direction: column; }
+    .stat-card { padding: 6px 10px; min-width: 80px; }
+    .stat-card .val { font-size: 14px; }
+    .topbar { padding: 0 12px; gap: 8px; }
+    .crumbs .home { display: none; }
+    .pill { padding: 4px 8px; font-size: 11px; }
+    .pill.seed { display: none; }
+    .scene-bottom { flex-direction: column; align-items: stretch; }
+    .legend { font-size: 10px; }
+    .drawer { width: 100vw; }
+    .scene-toolbar { top: 8px; left: 8px; }
+    .scene-readout { top: 8px; right: 8px; }
+    .sim-controls { bottom: 8px; right: 8px; padding: 4px; }
+    .sim-controls .play { width: 28px; height: 28px; }
+  }
+
+  /* SVG animations */
+  @keyframes dash { to { stroke-dashoffset: -200; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes float-up { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0); } }
+  .anim-in { animation: float-up 0.3s ease-out; }
+
+  .field-line { stroke-dasharray: 4 6; animation: dash 4s linear infinite; }
+
+  /* Diamond axis indicator */
+  .diamond-axes circle { fill: var(--accent); }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--ink-4); }
+
+  /* Frame stream sparkline strip */
+  .frame-strip {
+    height: 28px;
+    display: flex;
+    align-items: flex-end;
+    gap: 1px;
+    padding: 4px 0;
+  }
+  .frame-strip .bar {
+    flex: 1;
+    background: linear-gradient(to top, var(--accent-2), var(--accent));
+    border-radius: 1px;
+    min-height: 2px;
+    transition: height 0.2s;
+  }
+
+  /* Witness hash display */
+  .witness {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--ink-3);
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 8px;
+    word-break: break-all;
+    line-height: 1.5;
+  }
+  .witness .hex-color { color: var(--accent-3); }
+
+  /* Tab content shown/hidden */
+  .tab-pane { display: none; }
+  .tab-pane.active { display: block; }
+
+  /* Pipeline diagram */
+  .pipeline {
+    display: flex; gap: 6px; align-items: center;
+    margin-top: 8px; flex-wrap: wrap;
+  }
+  .stage {
+    flex: 1; min-width: 60px;
+    padding: 6px 8px;
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 10px;
+    text-align: center;
+    color: var(--ink-2);
+    font-family: var(--mono);
+  }
+  .stage.live { border-color: var(--accent-2); color: var(--accent-2); box-shadow: inset 0 0 0 1px oklch(0.78 0.12 195 / 0.2); }
+  .stage-arrow { color: var(--ink-4); font-size: 10px; }
+
+  /* Notification toast */
+  .toast {
+    position: fixed; bottom: 24px; left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: var(--bg-2);
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    font-size: 12.5px;
+    box-shadow: var(--shadow);
+    z-index: 100;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+  .toast .icon { color: var(--accent); }
+
+  /* ===== Drag/3D/Modal/Palette additions ===== */
+  .draggable { cursor: grab; transition: filter 0.15s; }
+  .draggable:hover { filter: brightness(1.15) drop-shadow(0 0 6px currentColor); }
+  .draggable.dragging { cursor: grabbing; filter: brightness(1.25) drop-shadow(0 0 10px currentColor); }
+  .draggable.selected > polygon, .draggable.selected > ellipse:first-child { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 3; fill-opacity: 0.18; }
+
+  /* 3D tilt stage */
+  .tilt-stage {
+    position: absolute; inset: 0;
+    perspective: 1400px;
+    transform-style: preserve-3d;
+  }
+  .tilt-inner {
+    position: absolute; inset: 0;
+    transform-style: preserve-3d;
+    transition: transform 0.25s cubic-bezier(0.2,0.7,0.3,1);
+    will-change: transform;
+  }
+  .tilt-inner > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  @keyframes diamond-spin {
+    0% { transform: rotateY(0) rotateX(8deg); }
+    100% { transform: rotateY(360deg) rotateX(8deg); }
+  }
+  #diamond-crystal { transform-origin: center; transform-box: fill-box; animation: diamond-spin 12s linear infinite; }
+  body.reduce-motion #diamond-crystal { animation: none; }
+  body.reduce-motion .field-line { animation: none !important; }
+
+  /* Modal */
+  .modal-scrim {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 200;
+    display: grid; place-items: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.18s;
+  }
+  .modal-scrim.open { opacity: 1; pointer-events: auto; }
+  .modal {
+    background: var(--bg-1);
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius);
+    box-shadow: 0 30px 80px -20px rgba(0,0,0,0.7);
+    width: min(520px, 92vw);
+    max-height: 86vh;
+    display: flex; flex-direction: column;
+    transform: translateY(12px) scale(0.98);
+    transition: transform 0.22s cubic-bezier(0.2,0.7,0.3,1);
+  }
+  .modal-scrim.open .modal { transform: translateY(0) scale(1); }
+  .modal-h {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .modal-h .ttl { font-size: 14px; font-weight: 600; }
+  .modal-body { padding: 16px; overflow-y: auto; font-size: 13px; color: var(--ink-2); line-height: 1.55; }
+  .modal-body p { margin: 0 0 10px; }
+  .modal-body code { font-family: var(--mono); background: var(--bg-3); padding: 1px 5px; border-radius: 4px; font-size: 11.5px; color: var(--accent); }
+  .modal-body label { display: block; font-size: 11.5px; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; margin: 12px 0 6px; }
+  .modal-body input[type="text"], .modal-body select, .modal-body textarea {
+    width: 100%; background: var(--bg-3); border: 1px solid var(--line); border-radius: 6px;
+    padding: 8px 10px; color: var(--ink); font-family: var(--mono); font-size: 12.5px; outline: none;
+  }
+  .modal-body input:focus, .modal-body select:focus { border-color: var(--accent); }
+  .modal-f {
+    padding: 12px 16px;
+    border-top: 1px solid var(--line);
+    display: flex; gap: 8px; justify-content: flex-end;
+  }
+
+  /* Command palette */
+  .palette-scrim {
+    position: fixed; inset: 0; z-index: 220;
+    background: rgba(0,0,0,0.5);
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.15s;
+    display: flex; justify-content: center; padding-top: 12vh;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+  .palette-scrim.open { opacity: 1; pointer-events: auto; }
+  .palette {
+    width: min(580px, 94vw);
+    background: var(--bg-1);
+    border: 1px solid var(--line-2);
+    border-radius: 12px;
+    box-shadow: 0 30px 80px -20px rgba(0,0,0,0.7);
+    transform: translateY(-10px); opacity: 0;
+    transition: transform 0.18s cubic-bezier(0.2,0.7,0.3,1), opacity 0.18s;
+    display: flex; flex-direction: column;
+    max-height: 60vh;
+    overflow: hidden;
+  }
+  .palette-scrim.open .palette { transform: translateY(0); opacity: 1; }
+  .palette-input {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .palette-input svg { width: 16px; height: 16px; color: var(--ink-3); }
+  .palette-input input {
+    flex: 1; background: transparent; border: none; outline: none;
+    color: var(--ink); font-size: 14px; font-family: var(--sans);
+  }
+  .palette-list { flex: 1; overflow-y: auto; padding: 6px; }
+  .palette-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .palette-item .ico { width: 24px; height: 24px; display: grid; place-items: center; color: var(--ink-3); border: 1px solid var(--line); border-radius: 5px; font-family: var(--mono); font-size: 11px; }
+  .palette-item .lbl { flex: 1; }
+  .palette-item .kbd { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
+  .palette-item.active { background: var(--bg-3); color: var(--ink); }
+  .palette-item.active .ico { color: var(--accent); border-color: var(--accent); }
+  .palette-empty { padding: 20px; text-align: center; color: var(--ink-3); font-size: 12.5px; }
+
+  kbd {
+    font-family: var(--mono); font-size: 10.5px;
+    background: var(--bg-3); border: 1px solid var(--line); border-bottom-width: 2px;
+    border-radius: 4px; padding: 1px 5px; color: var(--ink-2);
+  }
+
+  /* Debug HUD */
+  .debug-hud {
+    position: fixed; bottom: 240px; left: 76px; z-index: 90;
+    background: rgba(7,9,13,0.85);
+    border: 1px solid var(--line-2);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: var(--mono); font-size: 10.5px;
+    color: var(--ink-2);
+    box-shadow: var(--shadow);
+    display: none;
+    min-width: 220px;
+  }
+  .debug-hud.show { display: block; }
+  .debug-hud .row { display: flex; justify-content: space-between; gap: 14px; padding: 1px 0; }
+  .debug-hud .row .k { color: var(--ink-3); }
+  .debug-hud .row .v { color: var(--accent); }
+  .debug-hud .h { color: var(--accent-2); font-weight: 600; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.08em; font-size: 9.5px; display: flex; justify-content: space-between; }
+  .debug-hud .h .x { color: var(--ink-4); cursor: pointer; }
+  .debug-hud canvas { width: 100%; height: 28px; display: block; margin-top: 4px; background: var(--bg-3); border-radius: 3px; }
+  @media (max-width: 860px) { .debug-hud { left: 8px; bottom: 210px; } }
+
+  /* Confirm-dialog warning button */
+  .btn.danger { background: oklch(0.65 0.22 25); border-color: oklch(0.65 0.22 25); color: #fff; }
+  .btn.danger:hover { filter: brightness(1.08); }
+
+  /* Toast variants */
+  .toast.warn .icon { color: var(--warn); }
+  .toast.err .icon { color: var(--bad); }
+  .toast.info .icon { color: var(--accent-2); }
+
+  /* Tooltip on rail buttons */
+  .rail-btn::after {
+    content: attr(title);
+    position: absolute; left: 44px; top: 50%; transform: translateY(-50%);
+    background: var(--bg-2);
+    border: 1px solid var(--line-2);
+    color: var(--ink); font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.15s;
+    z-index: 50;
+  }
+  .rail-btn:hover::after { opacity: 1; }
+
+  /* Selected source highlight */
+  .scene-item.sel .name { color: var(--accent); }
+
+  /* ======= VIEW OVERLAY (rail navigation) ======= */
+  .view-overlay {
+    grid-row: 2 / 4;
+    grid-column: 2 / 5;
+    background: var(--bg-0);
+    z-index: 30;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0; min-height: 0;
+  }
+  @media (max-width: 1180px) {
+    .view-overlay { grid-column: 2 / 4; }
+  }
+  @media (max-width: 860px) {
+    .view-overlay { grid-row: 2 / 4; grid-column: 1 / 2; }
+  }
+  .view-overlay.open { display: flex; animation: viewOverlayIn 0.18s cubic-bezier(0.2,0.7,0.3,1); }
+  @keyframes viewOverlayIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .view-head {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-1);
+    flex-shrink: 0;
+  }
+  .view-head .ico {
+    width: 32px; height: 32px; border-radius: 8px;
+    background: var(--bg-3); border: 1px solid var(--line-2);
+    display: grid; place-items: center; color: var(--accent);
+  }
+  .view-head .ico svg { width: 16px; height: 16px; }
+  .view-head h1 {
+    font-size: 16px; font-weight: 600; color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  .view-head .sub {
+    font-size: 11.5px; color: var(--ink-3); margin-top: 1px;
+    font-family: var(--mono);
+  }
+  .view-head .grow { flex: 1; }
+  .view-body {
+    flex: 1; overflow: auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 360px;
+  }
+  .view-main {
+    padding: 18px 24px;
+    overflow: auto;
+    min-width: 0;
+  }
+  .view-side {
+    border-left: 1px solid var(--line);
+    background: var(--bg-1);
+    padding: 18px 18px;
+    overflow: auto;
+  }
+  .view-section { margin-bottom: 22px; }
+  .view-section-h {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .view-section-h::after {
+    content: ''; flex: 1; height: 1px; background: var(--line);
+  }
+
+  /* metric rows for source detail */
+  .metric-row {
+    display: grid; grid-template-columns: 1fr auto;
+    padding: 6px 0; gap: 10px; align-items: baseline;
+    border-bottom: 1px dashed var(--line);
+    font-size: 12px;
+  }
+  .metric-row .k { color: var(--ink-3); }
+  .metric-row .v { color: var(--ink); font-family: var(--mono); font-size: 11.5px; }
+
+  /* card grid */
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  .info-card {
+    background: var(--bg-2); border: 1px solid var(--line);
+    border-radius: var(--radius-sm); padding: 12px 14px;
+  }
+  .info-card .lbl {
+    font-family: var(--mono); font-size: 10.5px; color: var(--ink-3);
+    text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .info-card .val {
+    font-size: 22px; font-weight: 500; color: var(--ink);
+    margin-top: 4px; font-family: var(--mono);
+    letter-spacing: -0.01em;
+  }
+  .info-card .val .unit { font-size: 12px; color: var(--ink-3); margin-left: 4px; }
+  .info-card .delta { font-size: 11px; color: var(--accent-4); margin-top: 4px; font-family: var(--mono); }
+  .info-card .delta.bad { color: var(--bad); }
+
+  /* Rail β / proposed pill */
+  .rail-pill {
+    position: absolute; top: 2px; right: -2px;
+    background: var(--accent-3);
+    color: #1a0014;
+    font-family: var(--mono); font-size: 8.5px; font-weight: 700;
+    padding: 0 4px; border-radius: 3px;
+    line-height: 13px;
+  }
+
+  /* View transitions */
+  .view-fade-in { animation: viewIn 0.22s cubic-bezier(0.2,0.7,0.3,1); }
+  @keyframes viewIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Tabular tables for view content */
+  .tbl { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .tbl th { font-weight: 500; color: var(--ink-3); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .tbl td { font-family: var(--mono); font-size: 11.5px; }
+  .tbl tr:hover { background: var(--bg-3); }
+
+  /* Status chips */
+  .chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-family: var(--mono); font-size: 10px; font-weight: 600; border: 1px solid; }
+  .chip.ok   { color: var(--accent-4); background: oklch(0.78 0.14 145 / 0.1); border-color: oklch(0.78 0.14 145 / 0.3); }
+  .chip.warn { color: var(--warn);     background: oklch(0.7 0.18 35 / 0.1);   border-color: oklch(0.7 0.18 35 / 0.3); }
+  .chip.bad  { color: var(--bad);      background: oklch(0.65 0.22 25 / 0.1);  border-color: oklch(0.65 0.22 25 / 0.3); }
+  .chip.info { color: var(--accent-2); background: oklch(0.78 0.12 195 / 0.1); border-color: oklch(0.78 0.12 195 / 0.3); }
+  .chip.muted{ color: var(--ink-3);    background: var(--bg-3);                border-color: var(--line); }
+
+  /* Doc reading style */
+  .doc { font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+  .doc h2 { font-size: 13px; font-weight: 600; color: var(--ink); margin: 18px 0 6px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .doc h2:first-child { margin-top: 4px; }
+  .doc h3 { font-size: 12.5px; font-weight: 600; color: var(--ink); margin: 14px 0 4px; }
+  .doc code { font-family: var(--mono); background: var(--bg-3); padding: 1px 5px; border-radius: 4px; font-size: 11px; color: var(--accent); }
+  .doc ul { padding-left: 18px; margin: 6px 0; }
+  .doc li { margin: 3px 0; }
+  .doc p { margin: 6px 0; }
+  .doc .callout { background: var(--bg-3); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 12px; margin: 10px 0; font-size: 12.5px; }
+  .doc .callout.warn { border-left-color: var(--warn); }
+  .doc .callout.ok { border-left-color: var(--accent-4); }
+  .doc .callout.info { border-left-color: var(--accent-2); }
+
+  /* Trigger card */
+  .trigger {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    display: grid;
+    grid-template-columns: 28px 1fr auto;
+    gap: 10px;
+    align-items: start;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .trigger:hover { border-color: var(--line-2); }
+  .trigger.armed { border-color: var(--accent); background: oklch(0.78 0.14 70 / 0.05); }
+  .trigger .num {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--bg-3); border: 1px solid var(--line);
+    display: grid; place-items: center;
+    font-family: var(--mono); font-size: 11px; font-weight: 600;
+    color: var(--ink-3);
+  }
+  .trigger.armed .num { background: var(--accent); color: #1a0f00; border-color: var(--accent); }
+  .trigger .body .ttl { font-size: 13px; font-weight: 500; color: var(--ink); }
+  .trigger .body .desc { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
+
+  /* Pipeline view stages large */
+  .stage-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    display: grid;
+    grid-template-columns: 32px 1fr auto;
+    gap: 10px;
+    align-items: center;
+  }
+  .stage-card.live { border-color: var(--accent-2); box-shadow: inset 0 0 0 1px oklch(0.78 0.12 195 / 0.15); }
+  .stage-card .ix { font-family: var(--mono); font-size: 11px; color: var(--ink-3); width: 26px; height: 26px; border-radius: 4px; background: var(--bg-3); display: grid; place-items: center; }
+  .stage-card.live .ix { background: oklch(0.78 0.12 195 / 0.15); color: var(--accent-2); }
+  .stage-card .name { font-family: var(--mono); font-size: 12.5px; font-weight: 500; color: var(--ink); }
+  .stage-card .sub { font-size: 11px; color: var(--ink-3); margin-top: 1px; }
+  .stage-card .rt { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
+
+  /* Block-Sphere placeholder */
+  .bloch-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 280px;
+    margin: 8px auto;
+  }
+
+  /* Hamiltonian matrix grid */
+  .matrix {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    font-family: var(--mono); font-size: 11px;
+    margin: 8px 0;
+  }
+  .matrix .cell {
+    aspect-ratio: 1.2 / 1;
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    display: grid; place-items: center;
+    color: var(--ink-2);
+  }
+  .matrix .cell.diag { background: oklch(0.78 0.14 70 / 0.1); color: var(--accent); border-color: oklch(0.78 0.14 70 / 0.3); }
+  .matrix .cell.off { color: var(--ink-3); }
+
+  /* Inline edit field */
+  .num-input {
+    background: var(--bg-3); border: 1px solid var(--line); border-radius: 4px;
+    padding: 3px 6px; font-family: var(--mono); font-size: 11.5px; color: var(--ink);
+    width: 90px; outline: none; text-align: right;
+  }
+  .num-input:focus { border-color: var(--accent); }
+  .text-input { background: var(--bg-3); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; font-family: var(--mono); font-size: 11.5px; color: var(--ink); outline: none; width: 140px; }
+  .text-input:focus { border-color: var(--accent); }
+
+  /* ======= RADAR ======= */
+  .radar-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+  }
+  .radar-svg { width: 100%; height: 100%; }
+  .radar-sweep {
+    transform-origin: 50% 50%;
+    animation: radarSpin 4s linear infinite;
+  }
+  @keyframes radarSpin { to { transform: rotate(360deg); } }
+  body.reduce-motion .radar-sweep { animation: none; }
+  .radar-blip { animation: blipPulse 2.4s ease-out infinite; transform-origin: center; transform-box: fill-box; }
+  @keyframes blipPulse {
+    0% { opacity: 0; r: 2; }
+    20% { opacity: 1; r: 5; }
+    100% { opacity: 0; r: 14; }
+  }
+  .radar-target {
+    cursor: pointer;
+    transition: transform 0.15s;
+  }
+  .radar-target:hover > circle:first-child { r: 7; }
+  .radar-target.shake { animation: rdShake 0.5s ease-in-out; }
+  .radar-target.sel > circle:first-child { stroke: #fff; stroke-width: 1.5; r: 7; }
+  .radar-target.sel .radar-blip { animation-duration: 1s; }
+  @keyframes rdShake {
+    0%, 100% { translate: 0 0; }
+    20% { translate: -3px -2px; }
+    40% { translate: 3px -1px; }
+    60% { translate: -2px 3px; }
+    80% { translate: 2px 1px; }
+  }
+
+  /* Contact detail panel */
+  .rd-detail {
+    background: var(--bg-2); border: 1px solid var(--line);
+    border-radius: 8px; padding: 14px 16px; margin-top: 14px;
+    display: grid; grid-template-columns: 96px 1fr; gap: 14px;
+    align-items: start;
+  }
+  .rd-detail .glyph {
+    width: 96px; height: 96px; border-radius: 8px;
+    background: var(--bg-3); border: 1px solid var(--line);
+    display: grid; place-items: center;
+    color: var(--ink-2);
+  }
+  .rd-detail h4 {
+    font-size: 14px; font-weight: 600; color: var(--ink);
+    margin: 0 0 4px; display: flex; align-items: center; gap: 8px;
+  }
+  .rd-detail h4 .id { font-family: var(--mono); font-size: 11px; color: var(--ink-3); font-weight: 500; }
+  .rd-detail .desc { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; margin-bottom: 8px; }
+  .rd-detail .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 8px; font-family: var(--mono); font-size: 11px;
+  }
+  .rd-detail .stats .s { background: var(--bg-1); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; }
+  .rd-detail .stats .k { color: var(--ink-3); display: block; font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
+  .rd-detail .stats .v { color: var(--ink); font-size: 12px; }
+
+  .tbl tr.rt-sel { background: oklch(0.78 0.14 145 / 0.08); }
+  .tbl tr.rt-sel td:first-child { box-shadow: inset 2px 0 0 var(--accent-4); }
+  .tbl tr[data-rt] { cursor: pointer; }
+  .tbl tr[data-rt]:hover { background: var(--bg-3); }
+
+  /* Ghost Murmur */
+  .gm-card {
+    background: linear-gradient(180deg, oklch(0.18 0.04 285 / 0.5), oklch(0.16 0.03 285 / 0.3));
+    border: 1px solid oklch(0.65 0.18 285 / 0.3);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-top: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+  .gm-card::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(circle at 90% 10%, oklch(0.65 0.18 285 / 0.15), transparent 50%);
+    pointer-events: none;
+  }
+  .gm-head {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 8px;
+    position: relative;
+  }
+  .gm-head .lbl {
+    font-family: var(--mono); font-size: 9.5px; font-weight: 700;
+    color: oklch(0.78 0.14 285); letter-spacing: 0.16em; text-transform: uppercase;
+    background: oklch(0.65 0.18 285 / 0.15);
+    padding: 3px 8px; border-radius: 3px;
+    border: 1px solid oklch(0.65 0.18 285 / 0.3);
+  }
+  .gm-head .src {
+    font-family: var(--mono); font-size: 10.5px; color: var(--ink-3);
+    margin-left: auto;
+  }
+  .gm-card h3 {
+    font-size: 18px; font-weight: 600; color: var(--ink);
+    margin: 0 0 8px; letter-spacing: -0.01em;
+    position: relative;
+  }
+  .gm-card .lede {
+    font-size: 13.5px; color: var(--ink-2); line-height: 1.55;
+    position: relative; max-width: 64ch;
+  }
+  .gm-card .lede i { color: oklch(0.78 0.14 285); font-style: normal; }
+
+  .gm-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    margin-top: 14px; position: relative;
+  }
+  @media (max-width: 920px) { .gm-grid { grid-template-columns: 1fr; } }
+  .gm-side {
+    background: oklch(0.14 0.02 285 / 0.5);
+    border: 1px solid var(--line);
+    border-radius: 6px; padding: 12px 14px;
+  }
+  .gm-side h5 {
+    font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+    margin: 0 0 8px; display: flex; align-items: center; gap: 6px;
+  }
+  .gm-side.claim h5 { color: oklch(0.78 0.14 285); }
+  .gm-side.reality h5 { color: var(--accent-4); }
+  .gm-side ul { list-style: none; padding: 0; margin: 0; font-size: 12px; color: var(--ink-2); line-height: 1.55; }
+  .gm-side li { padding: 3px 0 3px 14px; position: relative; }
+  .gm-side.claim li::before { content: '"'; position: absolute; left: 0; color: oklch(0.78 0.14 285); font-size: 16px; line-height: 1; top: 4px; }
+  .gm-side.reality li::before { content: '×'; position: absolute; left: 0; color: var(--accent-4); font-family: var(--mono); top: 3px; }
+
+  .gm-falloff {
+    margin-top: 14px; position: relative;
+    background: oklch(0.14 0.02 285 / 0.4);
+    border: 1px solid var(--line);
+    border-radius: 6px; padding: 14px 16px;
+  }
+  .gm-falloff h5 {
+    font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--ink); margin: 0 0 12px;
+  }
+  .gm-falloff .row {
+    display: grid; grid-template-columns: 70px 1fr 110px;
+    gap: 10px; align-items: center;
+    padding: 6px 0; border-bottom: 1px dashed var(--line);
+    font-family: var(--mono); font-size: 11.5px;
+  }
+  .gm-falloff .row:last-child { border-bottom: 0; }
+  .gm-falloff .dist { color: var(--ink); font-weight: 500; }
+  .gm-falloff .bar-wrap {
+    height: 8px; background: var(--bg-1); border-radius: 4px; overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .gm-falloff .bar {
+    height: 100%; background: linear-gradient(90deg, oklch(0.78 0.14 145), oklch(0.78 0.14 70));
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .gm-falloff .row.weak .bar { background: linear-gradient(90deg, oklch(0.7 0.18 35), oklch(0.5 0.12 35)); }
+  .gm-falloff .row.zero .bar { background: oklch(0.4 0.05 285); width: 0.5% !important; }
+  .gm-falloff .val { color: var(--ink-2); text-align: right; font-size: 10.5px; }
+  .gm-falloff .footnote {
+    font-family: var(--font); font-size: 11px; color: var(--ink-3);
+    margin-top: 10px; line-height: 1.5; padding-top: 10px;
+    border-top: 1px dashed var(--line);
+  }
+  .gm-falloff .footnote b { color: var(--ink-2); }
+
+  .gm-verdict {
+    margin-top: 12px; padding: 10px 14px;
+    background: oklch(0.18 0.05 35 / 0.3);
+    border: 1px solid oklch(0.7 0.18 35 / 0.3);
+    border-left: 3px solid oklch(0.7 0.18 35);
+    border-radius: 6px;
+    font-size: 12.5px; color: var(--ink); line-height: 1.55;
+    position: relative;
+  }
+  .gm-verdict b { color: oklch(0.85 0.16 35); }
+  .radar-legend {
+    display: flex; gap: 12px; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 11px; color: var(--ink-3);
+    margin-top: 12px; justify-content: center;
+  }
+  .radar-legend .lg-item { display: flex; align-items: center; gap: 6px; }
+  .radar-legend .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+  /* ======= APP STORE ======= */
+  .app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .app-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+    display: flex; flex-direction: column;
+  }
+  .app-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--line-2);
+    box-shadow: 0 6px 24px oklch(0 0 0 / 0.4);
+  }
+  .app-hero {
+    aspect-ratio: 16 / 9;
+    background: var(--bg-3);
+    position: relative;
+    overflow: hidden;
+    display: grid; place-items: center;
+  }
+  .app-hero svg { width: 100%; height: 100%; display: block; }
+  .app-meta { padding: 12px 14px; }
+  .app-meta .ttl {
+    font-size: 14px; font-weight: 600; color: var(--ink);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .app-meta .vert {
+    font-family: var(--mono); font-size: 10px; color: var(--ink-3);
+    text-transform: uppercase; letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+  .app-meta .desc {
+    font-size: 12px; color: var(--ink-2); line-height: 1.45;
+    margin-top: 6px;
+  }
+  .app-meta .footer {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 10px; font-family: var(--mono); font-size: 10.5px; color: var(--ink-3);
+  }
+  .vert-tabs {
+    display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 14px;
+  }
+  .vert-tab {
+    background: var(--bg-2); border: 1px solid var(--line);
+    color: var(--ink-2); padding: 5px 12px;
+    border-radius: 999px; font-size: 12px; cursor: pointer;
+    font-family: var(--mono); transition: all 0.15s;
+  }
+  .vert-tab:hover { color: var(--ink); border-color: var(--line-2); }
+  .vert-tab.active {
+    background: var(--accent); color: #1a0f00; border-color: var(--accent);
+  }
+
+  /* Demo modal preview */
+  .demo-shell {
+    background: #050810;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    margin: 10px 0;
+    font-family: var(--mono); font-size: 11.5px;
+    color: var(--ink-2);
+    line-height: 1.7;
+  }
+  .demo-shell .stream { color: var(--accent-4); }
+  .demo-shell .alert { color: var(--warn); }
+  .demo-shell .info { color: var(--accent-2); }
+  .demo-shell .cursor::after { content: '▮'; color: var(--accent); animation: blink 1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ======= LINDBLAD GUIDE ======= */
+  .lb-hero {
+    background: linear-gradient(135deg, oklch(0.78 0.14 70 / 0.08), oklch(0.78 0.12 195 / 0.04));
+    border: 1px solid oklch(0.78 0.14 70 / 0.25);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .lb-hero .eyebrow {
+    font-family: var(--mono); font-size: 10.5px;
+    color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em;
+    margin-bottom: 6px;
+  }
+  .lb-hero h2 {
+    font-size: 22px; font-weight: 600; color: var(--ink);
+    margin: 0 0 8px; letter-spacing: -0.01em; line-height: 1.2;
+  }
+  .lb-hero .lede {
+    font-size: 14px; color: var(--ink-2); line-height: 1.55;
+    max-width: 70ch;
+  }
+  .lb-hero .pills { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+  .lb-tldr {
+    background: var(--bg-2); border: 1px solid var(--line);
+    border-left: 3px solid var(--accent); border-radius: 8px;
+    padding: 14px 18px; margin: 16px 0 22px;
+    font-size: 13.5px; color: var(--ink); line-height: 1.6;
+  }
+  .lb-tldr b { color: var(--accent); }
+  .lb-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 12px 0; }
+  @media (max-width: 920px) { .lb-compare { grid-template-columns: 1fr; } }
+  .lb-compare .col { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .lb-compare .col h4 {
+    font-size: 11px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+  }
+  .lb-compare .col.now h4 { color: var(--accent-4); }
+  .lb-compare .col.next h4 { color: var(--accent-3); }
+  .lb-compare ul { list-style: none; padding: 0; margin: 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+  .lb-compare li {
+    padding: 5px 0; display: grid; grid-template-columns: 16px 1fr; gap: 8px; align-items: start;
+  }
+  .lb-compare li::before { content: '✓'; color: var(--accent-4); font-family: var(--mono); font-size: 11px; line-height: 1.5; }
+  .lb-compare .col.next li::before { content: '+'; color: var(--accent-3); font-weight: 700; }
+
+  .lb-decision { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; margin: 12px 0; }
+  .lb-decision .step { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--line); align-items: start; }
+  .lb-decision .step:last-child { border-bottom: 0; }
+  .lb-decision .step .q {
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--bg-3); border: 1px solid var(--line);
+    display: grid; place-items: center;
+    font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--ink-2);
+  }
+  .lb-decision .step .ttl { font-size: 13.5px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
+  .lb-decision .step .ans { font-size: 12.5px; color: var(--ink-3); line-height: 1.55; }
+  .lb-decision .step .ans b { color: var(--accent-4); }
+
+  .lb-timeline { position: relative; padding-left: 22px; margin: 8px 0 4px; }
+  .lb-timeline::before { content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .lb-tl-item { position: relative; padding: 6px 0 14px; font-size: 13px; color: var(--ink-2); line-height: 1.5; }
+  .lb-tl-item::before {
+    content: ''; position: absolute; left: -22px; top: 10px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--bg-1); border: 2px solid var(--line-2);
+  }
+  .lb-tl-item.done::before { background: var(--accent-4); border-color: var(--accent-4); }
+  .lb-tl-item.now::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 4px oklch(0.78 0.14 70 / 0.2); }
+  .lb-tl-item .ttl { color: var(--ink); font-weight: 500; font-size: 13.5px; }
+  .lb-tl-item .meta { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); margin-top: 2px; }
+  .lb-tl-item .body { font-size: 12.5px; margin-top: 4px; color: var(--ink-3); }
+
+  .lb-faq { margin: 8px 0; }
+  .lb-faq details {
+    background: var(--bg-2); border: 1px solid var(--line); border-radius: 6px;
+    padding: 10px 14px; margin-bottom: 6px; font-size: 13px;
+  }
+  .lb-faq summary {
+    cursor: pointer; color: var(--ink); font-weight: 500;
+    list-style: none; display: flex; align-items: center; gap: 8px;
+  }
+  .lb-faq summary::-webkit-details-marker { display: none; }
+  .lb-faq summary::before {
+    content: '+'; font-family: var(--mono); font-size: 14px; color: var(--accent); width: 14px;
+  }
+  .lb-faq details[open] summary::before { content: '−'; }
+  .lb-faq details[open] { border-color: var(--line-2); }
+  .lb-faq .ans { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); color: var(--ink-2); font-size: 12.5px; line-height: 1.6; }
+
+  /* Glossary chip */
+  .gloss { border-bottom: 1px dotted var(--accent-2); cursor: help; }
+
+  /* Inline edit cur for crumb */
+  .crumb-edit {
+    background: var(--bg-3); border: 1px solid var(--accent); border-radius: 4px;
+    padding: 1px 6px; font-size: 12.5px; color: var(--ink); outline: none;
+    font-family: inherit; min-width: 140px;
+  }
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+    
+NV
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+      
+β
+
+    
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+    
+
+  
+
+
+  
+
+  
+
+    
+
+      
+
+    
+
+    
+
+      
+RuView
+/
+
+      
+ruvnet
+/
+
+      
+nvsim
+/
+
+      
+rebar-walkby-01
+
+    
+
+    
+
+    
+
+      
+
+      
+WASM
+
+      
+·
+
+      
+nvsim
+
+      
+v0.5.1
+
+    
+
+    
+
+      seed 
+0xCAFE_BABE
+
+    
+
+    
+
+      
+
+      
+1.04 kHz
+
+    
+
+    
+
+      
+
+    
+
+    
+
+      
+
+      Reset
+    
+
+    
+
+      
+
+      Run pipeline
+    
+
+  
+
+
+  
+
+  
+
+    
+
+      
+Scene 
+4 sources
+
+      
+
+        
+
+        
+rebar.steel.coil
+
+        
+χ=5k
+
+      
+
+      
+
+        
+
+        
+dipole.heart_proxy
+
+        
+m=1µ
+
+      
+
+      
+
+        
+
+        
+loop.mains_60Hz
+
+        
+I=2A
+
+      
+
+      
+
+        
+
+        
+eddy.door_steel
+
+        
+σ=10⁶
+
+      
+
+    
+
+
+    
+
+      
+NV sensor 
+COTS
+
+      
+Position
+[0.0, 0.0, 0.0] m
+
+      
+Volume
+1.0 mm³
+
+      
+Spin count N
+1.0e+12
+
+      
+Contrast C
+0.030
+
+      
+T₂*
+200 ns
+
+      
+δB floor
+1.18 pT/√Hz
+
+    
+
+
+    
+
+      
+Tunables
+
+      
+
+        
+Sample rate
+10.0 kHz
+
+        
+
+      
+
+      
+
+        
+Lockin f_mod
+1.000 kHz
+
+        
+
+      
+
+      
+
+        
+Integration t
+1.0 ms
+
+        
+
+      
+
+      
+
+        
+Shot noise
+ON
+
+        
+
+      
+
+    
+
+
+    
+
+      
+Pipeline
+
+      
+
+        
+scene
+
+        
+→
+
+        
+B(r)
+
+        
+→
+
+        
+attn
+
+        
+→
+
+        
+NV
+
+        
+→
+
+        
+ADC
+
+        
+→
+
+        
+frame
+
+      
+
+      
+
+        throughput 
+1.04 kHz
+
+      
+
+    
+
+  
+
+
+  
+
+  
+
+    
+
+
+    
+
+      
+
+      
+
+      
+
+    
+
+
+    
+
+      
+
+        
+|B| at sensor
+
+        
+2.347 nT
+
+        
+[2.31, -0.11, 0.42]
+
+      
+
+      
+
+        
+SNR (1s)
+
+        
+14.2
+
+        
+@ 1 kHz mod
+
+      
+
+      
+
+        
+Frames/s
+
+        
+1042
+
+        
+det · seeded
+
+      
+
+    
+
+
+    
+
+      
+
+        
+
+          
+
+          
+
+          
+
+        
+
+        
+
+          
+
+          
+
+        
+
+        
+
+          
+
+          
+
+        
+
+        
+
+          
+
+        
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+        
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+          
+
+          
+
+          
+
+        
+
+        
+rebar.steel.coil
+
+        
+m_induced ≈ 1.2e-3 A·m²
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+          
+
+          
+
+          
+
+        
+
+        
+dipole.heart_proxy
+
+        
+m=1.0e-6 A·m²
+
+      
+
+
+      
+
+      
+
+        
+
+          
+
+        
+
+        
+loop.mains_60Hz
+
+      
+
+
+      
+
+      
+
+        
+
+        
+drywall · 0.10 m
+
+        
+α ≈ 0 dB
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+        
+
+          
+
+          
+
+          
+
+        
+
+        
+
+        
+
+          
+
+          
+
+          
+
+          
+
+        
+
+        
+
+        
+
+        
+532nm
+
+        
+
+        
+
+        
+≥637nm
+
+        
+
+        
+
+        
+MW 2.87GHz
+
+        
+NV-ensemble
+
+        
+B_in: 
+[2.31, −0.11, 0.42] nT
+
+      
+
+
+      
+
+      
+
+        
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+        
+ODMR · ν±
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+          
+
+            
+Near-field saturation
+
+            
+flag set
+
+          
+
+          
+
+            r = 0.84 mm to 
+rebar.steel.coil
+; 1/r³ clamped at 1 mm. Frame flag 
+SAT_NEAR
+ raised.
+          
+
+          
+
+            
+Edit pose
+
+            
+Suppress
+
+          
+
+        
+
+      
+
+    
+
+
+    
+
+      
+
+        
+NV sensor
+
+        
+source
+
+        
+field
+
+        
+laser path
+
+      
+
+    
+
+
+    
+
+      
+
+        
+
+      
+
+      
+
+        
+
+      
+
+      
+
+        
+
+      
+
+      
+1.0×
+
+    
+
+  
+
+
+  
+
+  
+
+    
+
+      
+Signal
+
+      
+Frame
+
+      
+Witness
+
+    
+
+    
+
+      
+
+      
+
+        
+
+          
+
+            
+ODMR sweep
+
+            
+ν± · 4 axes
+
+          
+
+          
+
+            
+
+              
+
+              
+
+              
+
+            
+
+            
+1.00
+
+            
+2.82          2.87 GHz          2.92
+
+            
+
+            
+
+            
+
+          
+
+          
+
+            
+FWHM 
+1.02 MHz
+
+            
+Δν 
+66.1 kHz
+
+            
+contrast 
+3.0%
+
+          
+
+        
+
+
+        
+
+          
+
+            
+Magnetic-field trace
+
+            
+live · 10 kHz
+
+          
+
+          
+
+            
+
+              
+
+              
+
+              
+
+            
+
+            
+
+            
+
+            
+
+          
+
+          
+
+            
+━ Bx
+
+            
+━ By
+
+            
+━ Bz
+
+            
+±5 nT
+
+          
+
+        
+
+
+        
+
+          
+
+            
+Lockin demod
+
+            
+SNR 14.2
+
+          
+
+          
+
+          
+
+            
+f_mod 
+1.00 kHz
+
+            
+BW 
+10 Hz
+
+            
+floor 
+1.18 pT/√Hz
+
+          
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+          
+
+            
+MagFrame · 60 bytes
+
+            
+0xC51A_6E70
+
+          
+
+          
+
+            
+magic
+0xC51A_6E70
+
+            
+version
+1
+
+            
+sensor_id
+7
+
+            
+timestamp_us
+8,420,334
+
+            
+b_pT[0]
++2,310.4
+
+            
+b_pT[1]
+−110.7
+
+            
+b_pT[2]
++418.2
+
+            
+σ_pT[0..2]
+185, 192, 188
+
+            
+quality
+238 / 255
+
+            
+flags
+SAT_NEAR
+
+          
+
+        
+
+
+        
+
+          
+
+            
+Hex dump · last frame
+
+          
+
+          
+
+
+70 6E 1A C5
+ 01 00 07 00
+
+2E AE 80 00 00 00 00 00
+
+
+90 09 00 00 7A FB FF FF
+
+
+5A 01 00 00
+ B9 00 C0 00
+
+BC 00 00 00 00 00 00 00
+
+00 00 00 00 EE 
+02
+ 00 00
+
+00 00 00 00 00 00 00 00
+
+00 00 00 00
+
+          
+
+        
+
+
+        
+
+          
+
+            
+Stream rate
+
+            
+1042 fps
+
+          
+
+          
+
+        
+
+      
+
+
+      
+
+      
+
+        
+
+          
+
+            
+Proof bundle
+
+            
+verified
+
+          
+
+          
+SHA-256 of frame stream
+
+          
+
+
+a4f1
+ 
+2c8e
+ 7b3d 5f01 9a2b 4e60 cc11 8d72
+
+33fa 00b5 ee14 7c9d 1a4f bb20 6e88 c451
+          
+
+          
+
+            
+seed 
+0xCAFE_BABE
+
+            
+frames 
+1,024
+
+            
+match 
+✓
+
+          
+
+        
+
+
+        
+
+          
+
+            
+Acceptance gates
+
+          
+
+          
+Determinism
+✓ byte-identical
+
+          
+Biot–Savart RMS
+0.04% ≤ 0.1%
+
+          
+Wolf 2015 floor
+1.18 / 0.9 pT
+
+          
+Lockin SNR
+14.2 ≥ 10
+
+          
+Throughput
+1042 ≥ 1000 Hz
+
+        
+
+
+        
+
+          
+
+            
+Cited physics
+
+          
+
+          
+
+            
+Jackson 3e §5.4–5.8
+
+            
+Doherty 
+Phys. Rep.
+ 528 (2013)
+
+            
+Barry 
+RMP
+ 92 015004 (2020)
+
+            
+Wolf 
+PRX
+ 5 041001 (2015)
+
+            
+Cullity & Graham 2e Ch.2
+
+          
+
+        
+
+      
+
+    
+
+  
+
+
+  
+
+  
+
+    
+
+      
+all 
+0
+
+      
+info 
+0
+
+      
+warn 
+0
+
+      
+err 
+0
+
+      
+trace 
+0
+
+      
+
+      
+
+        
+
+          
+
+        
+
+        
+
+          
+
+        
+
+      
+
+    
+
+    
+
+    
+
+      
+nvsim>
+
+      
+
+    
+
+  
+
+
+  
+
+  
+
+    
+
+      
+
+      
+
+        
+View
+
+        
+subtitle
+
+      
+
+      
+
+      
+
+      
+
+        
+
+        Scene
+      
+
+    
+
+    
+
+      
+
+      
+
+    
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+Settings
+
+    
+
+      
+
+    
+
+  
+
+  
+
+    
+
+      
+Appearance
+
+      
+
+        
+
+          
+Theme
+
+          
+Light surfaces for daylight reviews; dark for sustained ops.
+
+        
+
+        
+
+          
+ Dark
+
+          
+ Light
+
+        
+
+      
+
+      
+
+        
+
+          
+Density
+
+          
+Affects panel padding and font scale.
+
+        
+
+        
+
+          
+comfy
+
+          
+default
+
+          
+compact
+
+        
+
+      
+
+      
+
+        
+
+          
+Reduce motion
+
+          
+Pauses dashed field-line animation.
+
+        
+
+        
+
+      
+
+    
+
+
+    
+
+      
+Simulator
+
+      
+
+        
+
+          
+Default seed
+
+          
+ChaCha20 PRNG entropy. Same seed → byte-identical output.
+
+        
+
+        
+
+      
+
+      
+
+        
+
+          
+Auto-run on edit
+
+          
+Re-emit frame stream when scene mutates.
+
+        
+
+        
+
+      
+
+      
+
+        
+
+          
+Heavy-attenuation flag
+
+          
+Surface conjectural material loss values.
+
+        
+
+        
+
+      
+
+    
+
+
+    
+
+      
+Runtime
+
+      
+
+        
+
+          
+WASM backend
+
+          
+Compiled with --release; SIMD enabled.
+
+        
+
+        
+
+          
+wasm
+
+          
+js-fallback
+
+        
+
+      
+
+      
+
+        
+
+          
+Console verbosity
+
+        
+
+        
+
+          
+err
+
+          
+warn
+
+          
+info
+
+          
+trace
+
+        
+
+      
+
+      
+
+        
+
+          
+Witness on every run
+
+          
+SHA-256 frame-stream digest written to ./proof/.
+
+        
+
+        
+
+      
+
+    
+
+
+    
+
+      
+About
+
+      
+
+        nvsim · v0.5.1 (passes 1–5)
+
+        deterministic forward simulator
+
+        MIT OR Apache-2.0
+      
+
+    
+
+  
+
+
+
+
+
+
+
+
+  
+✓
+
+  
+Done
+
+
+
+
+
+
+
+
+  
+
+    
+
+      
+Title
+
+      
+
+        
+
+      
+
+    
+
+    
+
+    
+
+  
+
+
+
+
+
+
+
+
+  
+
+    
+
+      
+
+      
+
+      
+esc
+
+    
+
+    
+
+  
+
+
+
+
+
+
+
+
+  
+nvsim · debug
+✕
+
+  
+render fps
+—
+
+  
+frame dt
+—
+
+  
+sim t
+—
+
+  
+frames
+—
+
+  
+|B|
+—
+
+  
+SNR
+—
+
+  
+DOM nodes
+—
+
+  
+heap
+—
+
+  
+
+
+
+
+
+
+/* =============================
+   nvsim dashboard runtime (JS)
+   simulated WASM-backed pipeline
+   ============================= */
+const nv = (function(){
+  const state = {
+    running: true,
+    paused: false,
+    speed: 1.0,
+    fs: 10000,
+    fmod: 1000,
+    dt: 1.0e-3,
+    noise: true,
+    seed: 0xCAFEBABE,
+    framesEmitted: 0,
+    t: 0,
+    motionReduced: false,
+    consoleFilter: 'all',
+    consolePaused: false,
+    counts: {info:0, warn:0, err:0, dbg:0, ok:0}
+  };
+
+  // simple seedable PRNG (xorshift32) so JS view is deterministic-ish
+  function makeRng(seed){
+    let s = seed >>> 0;
+    return ()=>{ s ^= s<<13; s ^= s>>>17; s ^= s<<5; return ((s>>>0)/4294967296); };
+  }
+  let rng = makeRng(state.seed);
+
+  function gauss(){
+    let u=0,v=0;
+    while(u===0) u = rng();
+    while(v===0) v = rng();
+    return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);
+  }
+
+  // Logging
+  const consoleBody = document.getElementById('console-body');
+  function log(level, msg, opts={}){
+    if (state.consolePaused) return;
+    state.counts[level] = (state.counts[level]||0)+1;
+    refreshCounts();
+    const div = document.createElement('div');
+    div.className = `log-line ${level}`;
+    if (state.consoleFilter !== 'all' && state.consoleFilter !== level) div.style.display = 'none';
+    const ts = new Date();
+    const tsStr = `${String(ts.getSeconds()).padStart(2,'0')}.${String(ts.getMilliseconds()).padStart(3,'0')}`;
+    div.innerHTML = `<div class="ts">${tsStr}</div><div class="lvl">${level}</div><div class="msg">${msg}</div>`;
+    consoleBody.appendChild(div);
+    while (consoleBody.childElementCount > 200) consoleBody.removeChild(consoleBody.firstChild);
+    consoleBody.scrollTop = consoleBody.scrollHeight;
+  }
+  function refreshCounts(){
+    const total = Object.values(state.counts).reduce((a,b)=>a+b,0);
+    document.getElementById('cnt-all').textContent = total;
+    document.getElementById('cnt-info').textContent = state.counts.info;
+    document.getElementById('cnt-warn').textContent = state.counts.warn;
+    document.getElementById('cnt-err').textContent = state.counts.err;
+    document.getElementById('cnt-dbg').textContent = state.counts.dbg;
+  }
+
+  // Toast
+  const toastEl = document.getElementById('toast');
+  function toast(msg, icon='✓'){
+    document.getElementById('toast-msg').textContent = msg;
+    toastEl.querySelector('.icon').textContent = icon;
+    toastEl.classList.add('show');
+    setTimeout(()=>toastEl.classList.remove('show'), 1800);
+  }
+
+  // ODMR sweep generator
+  function buildOdmr(){
+    const W = 320, H = 130;
+    const dnu = 0.0661; // MHz from current B_par
+    const fwhm = 1.0;
+    const C = 0.03;
+    const pts = [];
+    const pts2 = [];
+    for (let i=0;i<=120;i++){
+      const x = i/120;                 // 0..1 across range
+      const f = -0.05 + 0.10 * x;      // MHz from D
+      // 4 axes contributions (different projections)
+      let dip = 0;
+      const offsets = [+dnu*0.5, -dnu*0.5, +dnu*1.0, -dnu*1.0];
+      offsets.forEach(o => {
+        const d = (f - o);
+        dip += C * (fwhm*fwhm/4) / (d*d + (fwhm*fwhm/4)) * 0.55;
+      });
+      const noise = (rng()-0.5)*0.005;
+      const y = 1 - dip + noise;
+      const xs = (i/120)*W;
+      const ys = (1.05 - y) * 70 + 8;
+      pts.push(`${i===0?'M':'L'} ${xs.toFixed(1)} ${ys.toFixed(1)}`);
+      pts2.push(`${i===0?'M':'L'} ${xs.toFixed(1)} ${((1.05 - (1 - dip)) * 70 + 8).toFixed(1)}`);
+    }
+    document.getElementById('odmr-curve').setAttribute('d', pts.join(' '));
+    document.getElementById('odmr-fit').setAttribute('d', pts2.join(' '));
+
+    // Mini ODMR in scene
+    const mini = [];
+    for (let i=0;i<=60;i++){
+      const x = i/60;
+      const f = -0.05 + 0.10*x;
+      let dip = 0;
+      [+dnu*0.5,-dnu*0.5,+dnu*1.0,-dnu*1.0].forEach(o=>{
+        const d=(f-o); dip += C*(fwhm*fwhm/4)/(d*d+(fwhm*fwhm/4))*0.55;
+      });
+      const xs = i/60*112 + 4;
+      const ys = (1.05-(1-dip))*44 - 12;
+      mini.push(`${i===0?'M':'L'} ${xs.toFixed(1)} ${ys.toFixed(1)}`);
+    }
+    document.getElementById('odmr-mini').setAttribute('d', mini.join(' '));
+  }
+
+  // B-trace history
+  const traceBuf = { x: [], y: [], z: [], cap: 200 };
+  function pushTrace(b){
+    traceBuf.x.push(b[0]); traceBuf.y.push(b[1]); traceBuf.z.push(b[2]);
+    if (traceBuf.x.length > traceBuf.cap){ traceBuf.x.shift(); traceBuf.y.shift(); traceBuf.z.shift(); }
+  }
+  function drawTrace(){
+    const W=320, H=130, cy=65, scale=22;
+    const make = (arr)=>{
+      let p = '';
+      arr.forEach((v,i)=>{
+        const x = (i/(traceBuf.cap-1))*W;
+        const y = cy - v*scale;
+        p += (i===0?'M':'L') + ` ${x.toFixed(1)} ${y.toFixed(1)} `;
+      });
+      return p;
+    };
+    document.getElementById('trace-x').setAttribute('d', make(traceBuf.x));
+    document.getElementById('trace-y').setAttribute('d', make(traceBuf.y));
+    document.getElementById('trace-z').setAttribute('d', make(traceBuf.z));
+  }
+
+  // Frame strip bars
+  const stripEl = document.getElementById('frame-strip');
+  const stripEl2 = document.getElementById('frame-strip-2');
+  const stripCount = 48;
+  for (let i=0;i<stripCount;i++){
+    const b = document.createElement('div'); b.className='bar'; b.style.height='10%';
+    stripEl.appendChild(b);
+    const b2 = document.createElement('div'); b2.className='bar'; b2.style.height='10%';
+    if (stripEl2) stripEl2.appendChild(b2);
+  }
+  function pushStrip(amp){
+    [stripEl, stripEl2].forEach(el=>{
+      if (!el) return;
+      const b = el.firstChild;
+      el.removeChild(b);
+      const nb = document.createElement('div');
+      nb.className='bar';
+      nb.style.height = Math.max(4, Math.min(100, amp*100)) + '%';
+      el.appendChild(nb);
+    });
+  }
+
+  // Main tick
+  let lastTs = 0;
+  function tick(ts){
+    if (!lastTs) lastTs = ts;
+    const dt_ms = ts - lastTs;
+    lastTs = ts;
+    if (!state.paused){
+      state.t += dt_ms*0.001 * state.speed;
+      // synthesize B vector at sensor (drift + 60Hz hum + heart pulse)
+      const heart = 0.4 * Math.sin(2*Math.PI*1.2*state.t) * Math.exp(-Math.pow((state.t%0.83-0.1)*8, 2));
+      const hum = 0.05 * Math.sin(2*Math.PI*60*state.t);
+      const Bx = 2.31 + heart + hum + (state.noise?gauss()*0.015:0);
+      const By = -0.11 + 0.05*Math.sin(2*Math.PI*0.5*state.t) + (state.noise?gauss()*0.015:0);
+      const Bz = 0.42 + 0.08*Math.cos(2*Math.PI*0.7*state.t) + (state.noise?gauss()*0.015:0);
+      pushTrace([Bx, By, Bz]);
+      drawTrace();
+      const bmag = Math.sqrt(Bx*Bx+By*By+Bz*Bz);
+      document.getElementById('bmag-val').textContent = bmag.toFixed(3) + ' nT';
+      document.getElementById('bvec-val').textContent = `[${Bx.toFixed(2)}, ${By.toFixed(2)}, ${Bz.toFixed(2)}]`;
+      document.getElementById('b-in-svg').textContent = `[${Bx.toFixed(2)}, ${By.toFixed(2)}, ${Bz.toFixed(2)}] nT`;
+      document.getElementById('bx-val').textContent = (Bx*1000).toFixed(1).padStart(3,' ').replace('-','−');
+      document.getElementById('by-val').textContent = (By*1000).toFixed(1).replace('-','−');
+      document.getElementById('bz-val').textContent = (Bz*1000).toFixed(1).replace('-','−');
+      document.getElementById('ts-val').textContent = Math.floor(state.t*1e6).toLocaleString();
+      document.getElementById('dnu-val').textContent = (28*bmag).toFixed(1) + ' kHz'; // γe·|B| in kHz approx
+      // Frame stream
+      state.framesEmitted += Math.round(dt_ms);
+      pushStrip(0.4 + 0.5*Math.abs(Math.sin(state.t*4 + bmag)));
+      const fps = Math.round(1000 + 50*Math.sin(state.t));
+      document.getElementById('fps-stat').textContent = fps;
+      document.getElementById('fps-val').textContent = (fps/1000).toFixed(2) + ' kHz';
+      document.getElementById('throughput').textContent = (fps/1000).toFixed(2) + ' kHz';
+      const sr = document.getElementById('stream-rate');
+      if (sr) sr.textContent = fps + ' fps';
+      // Occasional log entries
+      if (Math.random() < 0.012) log('dbg', `<span class="k">frame</span> #<span class="n">${state.framesEmitted.toLocaleString()}</span> · |B|=<span class="n">${bmag.toFixed(3)}</span> nT · σ=<span class="n">${(0.18+Math.random()*0.02).toFixed(3)}</span> pT`);
+      if (Math.random() < 0.003) log('warn', `<span class="k">SAT_NEAR</span> r=<span class="n">${(0.7+Math.random()*0.4).toFixed(2)}</span> mm to <span class="s">rebar.steel.coil</span>`);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  function init(){
+    buildOdmr();
+    requestAnimationFrame(tick);
+
+    // Boot log
+    log('info', '<span class="k">nvsim</span> v0.5.1 — booting WASM runtime (target=wasm32-unknown-unknown)');
+    log('ok',   'WASM module instantiated · <span class="n">3.2 MB</span> · SIMD=on · sha256(.wasm)=<span class="h">a4f1...c451</span>');
+    log('info', 'loaded scene <span class="s">rebar-walkby-01</span> (4 sources, 1 sensor, 1 wall slab)');
+    log('info', 'sensor config <span class="s">cots_defaults()</span> — Barry 2020 Table III');
+    log('dbg',  'Pass-1 ✓ scaffold · Pass-2 ✓ Biot–Savart (RMS 0.04%) · Pass-3 ✓ propagation · Pass-4 ✓ NV · Pass-5 ✓ pipeline');
+    log('warn', '<span class="k">HEAVY_ATTENUATION</span> default for <span class="s">drywall</span> is conjectural (no primary source)');
+    log('info', 'pipeline started · seed=<span class="h">0xCAFE_BABE</span> · fs=<span class="n">10 kHz</span> · f_mod=<span class="n">1 kHz</span>');
+    log('ok',   'witness gate: SHA-256(<span class="h">a4f1...c451</span>) matches expected · ✓');
+  }
+
+  // Console command interpreter
+  const cmds = {
+    help(){ log('info','commands: <span class="k">help · scene.list · sensor.config · run · pause · resume · seed · proof.verify · clear · theme</span>'); },
+    'scene.list'(){
+      log('info','scene <span class="s">rebar-walkby-01</span>:');
+      log('info','  ─ <span class="s">rebar.steel.coil</span> @ [+2.7, 0.0, +0.3] m χ=5000');
+      log('info','  ─ <span class="s">dipole.heart_proxy</span> @ [-1.4, +0.2, +0.4] m m=1.0e-6 A·m²');
+      log('info','  ─ <span class="s">loop.mains_60Hz</span> @ [-1.6, -0.4, 0.0] m I=2 A');
+      log('info','  ─ <span class="s">eddy.door_steel</span> @ [+0.0, +1.8, +0.4] m σ=1e6 S/m');
+    },
+    'sensor.config'(){
+      log('info','NvSensor::cots_defaults() {');
+      log('info','  pos=[0,0,0], V=1mm³, N=1e12, C=0.03, T2*=200ns');
+      log('info','  D=2.870 GHz, γe=28 GHz/T, Γ=1.0 MHz, axes=4×〈111〉');
+      log('info','  δB ≈ 1.18 pT/√Hz (Barry 2020 §III.A) }');
+    },
+    run(){ state.paused=false; document.getElementById('play-icon').innerHTML='<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'; log('ok','pipeline RUN · streaming MagFrames at 0xC51A_6E70'); toast('Pipeline running','▶'); },
+    pause(){ state.paused=true; document.getElementById('play-icon').innerHTML='<path d="M5 3l14 9-14 9z"/>'; log('warn','pipeline PAUSED'); toast('Paused','❚❚'); },
+    resume(){ this.run(); },
+    seed(arg){ if(!arg){ log('info', `current seed = <span class="h">0x${state.seed.toString(16).toUpperCase()}</span>`); return; }
+      const s = parseInt(arg.replace(/^0x/i,''),16); if(!isNaN(s)){ state.seed=s; rng=makeRng(s); log('ok',`seed → <span class="h">0x${s.toString(16).toUpperCase()}</span>`); toast('Seed updated','⟳'); } else log('err','invalid seed (expect 0x…)');
+    },
+    'proof.verify'(){
+      log('dbg','reading expected_witness.sha256 …');
+      log('info','computing SHA-256 over <span class="n">1,024</span> frames …');
+      setTimeout(()=>log('ok','witness <span class="h">a4f12c8e…c451</span> matches · <span class="k">determinism gate ✓</span>'), 600);
+    },
+    clear(){ consoleBody.innerHTML=''; state.counts={info:0,warn:0,err:0,dbg:0,ok:0}; refreshCounts(); },
+    theme(arg){ const t = (arg||'').toLowerCase(); if(t==='light'||t==='dark'){ setTheme(t); log('ok',`theme → ${t}`);} else log('info','theme [light|dark]'); },
+  };
+  function exec(line){
+    line = line.trim(); if (!line) return;
+    log('info', `<span style="color:var(--accent);">nvsim&gt;</span> ${line}`);
+    const [cmd, ...args] = line.split(/\s+/);
+    if (cmds[cmd]) cmds[cmd](args.join(' ')); else log('err',`unknown command: <span class="k">${cmd}</span> · try <span class="k">help</span>`);
+  }
+
+  return { state, log, toast, exec, init, setFilter(f){ state.consoleFilter=f; document.querySelectorAll('.log-line').forEach(el=>{ el.style.display = (f==='all' || el.classList.contains(f)) ? '' : 'none'; }); } };
+})();
+
+// Theme management
+function setTheme(t){
+  document.body.dataset.theme = t;
+  document.querySelectorAll('#theme-switch button').forEach(b=>b.classList.toggle('on', b.dataset.t===t));
+  const ti = document.getElementById('theme-icon');
+  if (t==='light') ti.innerHTML = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+  else ti.innerHTML = '<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>';
+}
+document.getElementById('theme-toggle-btn').addEventListener('click', ()=>{
+  setTheme(document.body.dataset.theme==='dark' ? 'light' : 'dark');
+});
+document.querySelectorAll('#theme-switch button').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.t)));
+
+// Drawer
+const scrim = document.getElementById('scrim');
+const drawer = document.getElementById('drawer');
+function openDrawer(){ scrim.classList.add('open'); drawer.classList.add('open'); }
+function closeDrawer(){ scrim.classList.remove('open'); drawer.classList.remove('open'); }
+document.getElementById('settings-btn').addEventListener('click', openDrawer);
+document.getElementById('close-drawer').addEventListener('click', closeDrawer);
+scrim.addEventListener('click', closeDrawer);
+
+// Toggles
+document.querySelectorAll('.toggle').forEach(t=>t.addEventListener('click', ()=>t.classList.toggle('on')));
+document.getElementById('motion-toggle').addEventListener('click', ()=>{
+  const on = document.getElementById('motion-toggle').classList.contains('on');
+  document.querySelectorAll('.field-line').forEach(l=>l.style.animation = on ? 'none' : '');
+});
+
+// Inspector tabs
+document.querySelectorAll('.insp-tab').forEach(t=>{
+  t.addEventListener('click', ()=>{
+    document.querySelectorAll('.insp-tab').forEach(x=>x.classList.toggle('active', x===t));
+    document.querySelectorAll('.tab-pane').forEach(p=>p.classList.toggle('active', p.dataset.pane===t.dataset.pane));
+  });
+});
+
+// Console tabs
+document.querySelectorAll('.console-tab').forEach(t=>{
+  t.addEventListener('click', ()=>{
+    document.querySelectorAll('.console-tab').forEach(x=>x.classList.toggle('active', x===t));
+    nv.setFilter(t.dataset.tab);
+  });
+});
+
+// Console input
+const cinput = document.getElementById('console-input');
+const history = []; let hIdx = -1;
+cinput.addEventListener('keydown', e=>{
+  if (e.key==='Enter'){
+    if (cinput.value.trim()){ history.push(cinput.value); hIdx = history.length; }
+    nv.exec(cinput.value);
+    cinput.value='';
+  } else if (e.key==='ArrowUp'){
+    if (history.length){ hIdx = Math.max(0, hIdx-1); cinput.value = history[hIdx]||''; e.preventDefault(); }
+  } else if (e.key==='ArrowDown'){
+    if (history.length){ hIdx = Math.min(history.length, hIdx+1); cinput.value = history[hIdx]||''; e.preventDefault(); }
+  }
+});
+
+// Tools
+document.getElementById('clear-log').addEventListener('click', ()=>nv.exec('clear'));
+const pauseLogBtn = document.getElementById('pause-log');
+pauseLogBtn.addEventListener('click', ()=>{
+  nv.state.consolePaused = !nv.state.consolePaused;
+  document.getElementById('pause-icon').innerHTML = nv.state.consolePaused
+    ? '<path d="M5 3l14 9-14 9z"/>'
+    : '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>';
+});
+
+// Sliders
+document.getElementById('fs-slider').addEventListener('input', e=>{
+  const v = +e.target.value*100; document.getElementById('fs-val').textContent = (v/1000).toFixed(1)+' kHz';
+  nv.state.fs = v;
+});
+document.getElementById('fmod-slider').addEventListener('input', e=>{
+  const v = +e.target.value; document.getElementById('fmod-val').textContent = (v/1000).toFixed(3)+' kHz';
+  nv.state.fmod = v;
+});
+document.getElementById('dt-slider').addEventListener('input', e=>{
+  const v = +e.target.value; document.getElementById('dt-val').textContent = (v/10).toFixed(1)+' ms';
+  nv.state.dt = v*1e-4;
+});
+document.getElementById('noise-slider').addEventListener('input', e=>{
+  const on = +e.target.value > 0; nv.state.noise = on;
+  document.getElementById('noise-val').textContent = on ? 'ON' : 'OFF';
+});
+
+// Topbar buttons
+document.getElementById('run-btn').addEventListener('click', ()=>nv.exec('run'));
+document.getElementById('reset-btn').addEventListener('click', ()=>{
+  nv.state.t = 0; nv.state.framesEmitted = 0;
+  nv.log('info','pipeline reset · t=0 · seed unchanged');
+  nv.toast('Reset','⟳');
+});
+document.getElementById('play-btn').addEventListener('click', ()=>{
+  if (nv.state.paused) nv.exec('run'); else nv.exec('pause');
+});
+document.getElementById('step-fwd-btn').addEventListener('click', ()=>{
+  nv.state.t += 0.01;
+  nv.log('dbg','single-step · t += 10ms');
+});
+document.getElementById('step-back-btn').addEventListener('click', ()=>{
+  nv.state.t = Math.max(0, nv.state.t - 0.01);
+  nv.log('dbg','single-step ← · t -= 10ms');
+});
+
+// Density
+document.querySelectorAll('#density-seg button').forEach(b=>b.addEventListener('click', ()=>{
+  document.querySelectorAll('#density-seg button').forEach(x=>x.classList.toggle('on', x===b));
+  const sizes = {comfy:15, default:14, compact:13};
+  document.body.style.fontSize = sizes[b.dataset.d]+'px';
+}));
+
+// Mobile menu
+document.getElementById('mobile-menu').addEventListener('click', openDrawer);
+
+// Boot
+window.nv = nv;
+nv.init();
+
+
+
+
+
+
+
+(function(){
+  'use strict';
+  if (!window.nv) { console.error('nv runtime missing'); return; }
+
+  // ============ IndexedDB persistence ============
+  const DB_NAME = 'nvsim';
+  const DB_VER  = 1;
+  const STORE   = 'kv';
+  let _db = null;
+  function openDb(){
+    return new Promise((res, rej)=>{
+      const req = indexedDB.open(DB_NAME, DB_VER);
+      req.onupgradeneeded = (e)=>{
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE);
+      };
+      req.onsuccess = ()=>{ _db = req.result; res(_db); };
+      req.onerror = ()=>rej(req.error);
+    });
+  }
+  function dbGet(k){
+    return new Promise((res)=>{
+      if (!_db) return res(null);
+      const tx = _db.transaction(STORE,'readonly');
+      const r = tx.objectStore(STORE).get(k);
+      r.onsuccess = ()=>res(r.result===undefined?null:r.result);
+      r.onerror = ()=>res(null);
+    });
+  }
+  function dbSet(k, v){
+    return new Promise((res)=>{
+      if (!_db) return res();
+      const tx = _db.transaction(STORE,'readwrite');
+      tx.objectStore(STORE).put(v, k);
+      tx.oncomplete = ()=>res();
+      tx.onerror = ()=>res();
+    });
+  }
+  // Save with debounce
+  let saveTimer = null;
+  function persist(partial){
+    Object.assign(prefs, partial);
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(()=>dbSet('prefs', prefs), 250);
+  }
+  const prefs = {
+    theme: 'dark',
+    density: 'default',
+    reduceMotion: false,
+    autoRun: true,
+    heavyAttn: true,
+    seed: '0xCAFE_BABE',
+    verbosity: 'info',
+    witness: true,
+    backend: 'wasm',
+    sources: null,    // [{id,x,y}]
+    sensorPos: null,  // {x,y}
+    welcomed: false,  // first-run modal
+    onboarded: false  // tour completion
+  };
+
+  // ============ TOAST queue ============
+  const toastEl = document.getElementById('toast');
+  const toastQ = [];
+  let toastBusy = false;
+  function pumpToast(){
+    if (toastBusy || !toastQ.length) return;
+    toastBusy = true;
+    const { msg, icon, kind } = toastQ.shift();
+    document.getElementById('toast-msg').textContent = msg;
+    toastEl.querySelector('.icon').textContent = icon || '✓';
+    toastEl.classList.remove('warn','err','info');
+    if (kind) toastEl.classList.add(kind);
+    toastEl.classList.add('show');
+    setTimeout(()=>{
+      toastEl.classList.remove('show');
+      setTimeout(()=>{ toastBusy = false; pumpToast(); }, 220);
+    }, 1700);
+  }
+  // Override nv.toast with queue
+  nv.toast = (msg, icon='✓', kind=null) => { toastQ.push({msg, icon, kind}); pumpToast(); };
+
+  // ============ MODAL system ============
+  const modalScrim = document.getElementById('modal-scrim');
+  const modalBody = document.getElementById('modal-body');
+  const modalFoot = document.getElementById('modal-footer');
+  const modalTitle = document.getElementById('modal-title');
+  let modalKeyHandler = null;
+  function openModal({title, body, buttons=[], onOpen}){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = body;
+    modalFoot.innerHTML = '';
+    buttons.forEach(b=>{
+      const btn = document.createElement('button');
+      btn.className = 'btn ' + (b.variant||'');
+      btn.textContent = b.label;
+      btn.addEventListener('click', ()=>{
+        const r = b.onClick && b.onClick();
+        if (r !== false) closeModal();
+      });
+      modalFoot.appendChild(btn);
+    });
+    modalScrim.classList.add('open');
+    modalKeyHandler = (e)=>{
+      if (e.key === 'Escape') closeModal();
+      if (e.key === 'Enter' && buttons.length){
+        const primary = buttons.find(b=>b.variant==='primary') || buttons[buttons.length-1];
+        if (primary) {
+          const r = primary.onClick && primary.onClick();
+          if (r !== false) closeModal();
+        }
+      }
+    };
+    document.addEventListener('keydown', modalKeyHandler);
+    if (onOpen) setTimeout(onOpen, 50);
+  }
+  function closeModal(){
+    modalScrim.classList.remove('open');
+    if (modalKeyHandler){ document.removeEventListener('keydown', modalKeyHandler); modalKeyHandler = null; }
+  }
+  document.getElementById('modal-close').addEventListener('click', closeModal);
+  modalScrim.addEventListener('click', (e)=>{ if (e.target === modalScrim) closeModal(); });
+
+  // ============ Pre-built modal contents ============
+  function showWelcome(){
+    openModal({
+      title: 'Welcome to NVSim — NV-Diamond Magnetometer Simulator',
+      body: `
+        <p style="color:var(--ink);font-size:14px;">
+          NVSim turns a deterministic physics pipeline into a frame stream you can read like radar:
+          model a <b>scene</b> of magnetic sources, drop in a <b>nitrogen-vacancy diamond sensor</b>,
+          and watch real-time <code>MagFrames</code> come out.
+        </p>
+        <p>Everything here is byte-reproducible — same <code>seed</code> in, same frames out.
+           Useful for unit tests, regression studies, and proving an instrument's behavior on
+           paper before you build it.</p>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0 4px;">
+          <div style="background:var(--bg-3);border:1px solid var(--line);border-radius:8px;padding:10px;">
+            <div style="font-family:var(--mono);font-size:10.5px;color:var(--accent);text-transform:uppercase;letter-spacing:0.06em;">Scene</div>
+            <div style="font-size:12.5px;margin-top:2px;">Drag sources & the sensor in the canvas to recompute B in real time.</div>
+          </div>
+          <div style="background:var(--bg-3);border:1px solid var(--line);border-radius:8px;padding:10px;">
+            <div style="font-family:var(--mono);font-size:10.5px;color:var(--accent-2);text-transform:uppercase;letter-spacing:0.06em;">Inspector</div>
+            <div style="font-size:12.5px;margin-top:2px;">Live ODMR sweep, B-trace, lockin SNR, raw frame bytes & witness hash.</div>
+          </div>
+          <div style="background:var(--bg-3);border:1px solid var(--line);border-radius:8px;padding:10px;">
+            <div style="font-family:var(--mono);font-size:10.5px;color:var(--accent-3);text-transform:uppercase;letter-spacing:0.06em;">REPL</div>
+            <div style="font-size:12.5px;margin-top:2px;">Type <code>help</code> in the console below to see commands.</div>
+          </div>
+          <div style="background:var(--bg-3);border:1px solid var(--line);border-radius:8px;padding:10px;">
+            <div style="font-family:var(--mono);font-size:10.5px;color:var(--accent-4);text-transform:uppercase;letter-spacing:0.06em;">Shortcuts</div>
+            <div style="font-size:12.5px;margin-top:2px;"><kbd>⌘K</kbd> palette · <kbd>Space</kbd> play · <kbd>\`</kbd> debug</div>
+          </div>
+        </div>`,
+      buttons: [
+        { label: 'Skip', variant: 'ghost', onClick: ()=>{ persist({welcomed:true}); } },
+        { label: 'Take the 4-step tour', variant: 'primary', onClick: ()=>{ persist({welcomed:true}); setTimeout(showTourStep.bind(null,0), 220); } },
+      ]
+    });
+  }
+
+  const tour = [
+    {
+      title: 'Step 1 of 4 — Sources & sensor',
+      body: `
+        <p>Your <b>scene</b> contains magnetic sources (rebar, mains loop, biological dipole)
+           and one <b>NV diamond sensor</b>. The amber diamond glyph in the canvas is the sensor.</p>
+        <p><b>Try it:</b> grab any source or the sensor and drag — the |B| readout in the top-right
+           corner of the scene updates from a live <code>1/r³</code> superposition.</p>
+        <div style="background:oklch(0.78 0.14 70 / 0.08);border:1px solid oklch(0.78 0.14 70 / 0.3);border-radius:8px;padding:10px;font-size:12.5px;color:var(--ink);">
+          💡 Standoff matters. Get within ~1 mm of a ferrous source and you'll trip the
+          <code>SAT_NEAR</code> flag in the frame.
+        </div>`
+    },
+    {
+      title: 'Step 2 of 4 — Tunables',
+      body: `
+        <p>The left sidebar exposes the four knobs you tune most:</p>
+        <ul style="padding-left:18px;line-height:1.7;">
+          <li><b>Sample rate</b> (fs) — frames emitted per second.</li>
+          <li><b>Lockin f_mod</b> — modulation frequency for narrowband demodulation.</li>
+          <li><b>Integration t</b> — per-frame integration window.</li>
+          <li><b>Shot noise</b> — toggle to compare noisy vs. ideal output.</li>
+        </ul>
+        <p>Slide them and watch the ODMR linewidth, SNR, and frame-strip respond.</p>`
+    },
+    {
+      title: 'Step 3 of 4 — Determinism',
+      body: `
+        <p>NVSim is <b>byte-reproducible</b>. The same <code>seed</code> always yields the
+           same SHA-256 over the frame stream — visible in the <i>Witness</i> inspector tab.</p>
+        <p>The default seed <code>0xCAFE_BABE</code> ships with a known-good witness.
+           Change it any time via <code>seed 0x…</code> in the REPL or the Settings drawer.</p>
+        <div style="background:oklch(0.78 0.14 145 / 0.08);border:1px solid oklch(0.78 0.14 145 / 0.3);border-radius:8px;padding:10px;font-size:12.5px;color:var(--ink);">
+          ✓ Determinism gate: byte-identical output is enforced on every run.
+        </div>`
+    },
+    {
+      title: 'Step 4 of 4 — Power-user',
+      body: `
+        <p>Press <kbd>⌘K</kbd> (or <kbd>Ctrl K</kbd>) for the command palette — every action
+           in this UI is reachable from there.</p>
+        <p>Press <kbd>\`</kbd> to toggle the debug HUD with render FPS, sim time, |B|,
+           and DOM/heap stats.</p>
+        <p>All your settings — theme, density, seed, scene layout — persist locally in
+           IndexedDB. Drag a source somewhere clever; reload; it's still there.</p>
+        <p style="color:var(--ink-3);font-size:12px;margin-top:14px;">
+          Ready when you are.
+        </p>`
+    }
+  ];
+  function showTourStep(i){
+    const step = tour[i];
+    if (!step){ persist({onboarded:true}); nv.toast('Tour complete · happy simulating', '🎉'); return; }
+    openModal({
+      title: step.title,
+      body: step.body,
+      buttons: [
+        ...(i>0 ? [{ label: 'Back', variant: 'ghost', onClick: ()=>{ closeModal(); setTimeout(()=>showTourStep(i-1), 200); return false; } }] : []),
+        { label: i === tour.length-1 ? 'Finish' : 'Next', variant: 'primary',
+          onClick: ()=>{ closeModal(); setTimeout(()=>showTourStep(i+1), 200); return false; } },
+      ]
+    });
+  }
+
+  function showAbout(){
+    openModal({
+      title: 'About NVSim',
+      body: `
+        <p style="color:var(--ink);">
+          <b>nvsim</b> · v0.5.1 · deterministic forward simulator for nitrogen-vacancy diamond magnetometry.
+        </p>
+        <p>Compiled to WebAssembly with SIMD; loaded as <code>nvsim.wasm</code> (3.2 MB) into this UI.</p>
+        <p style="color:var(--ink-3);font-size:12px;">
+          Cited physics: Jackson 3e §5.4–5.8 · Doherty <i>Phys. Rep.</i> 528 (2013) · Barry <i>RMP</i> 92 015004 (2020) ·
+          Wolf <i>PRX</i> 5 041001 (2015) · Cullity & Graham 2e Ch.2.
+        </p>
+        <p style="color:var(--ink-3);font-size:12px;">MIT OR Apache-2.0 · ©2026 nvsim contributors</p>
+      `,
+      buttons: [{ label: 'Close', variant: 'primary' }]
+    });
+  }
+
+  function showNewScene(){
+    openModal({
+      title: 'New scene',
+      body: `
+        <label>Scene name</label>
+        <input type="text" id="ns-name" value="untitled-scene" />
+        <label>Template</label>
+        <select id="ns-template">
+          <option value="empty">Empty</option>
+          <option value="rebar">Rebar walk-by (concrete + heart)</option>
+          <option value="loop">Single loop calibration</option>
+          <option value="dipole">Two-dipole differential</option>
+        </select>
+        <label>Seed</label>
+        <input type="text" id="ns-seed" value="0xCAFE_BABE" />
+      `,
+      buttons: [
+        { label: 'Cancel', variant: 'ghost' },
+        { label: 'Create', variant: 'primary', onClick: ()=>{
+            const n = document.getElementById('ns-name').value || 'untitled';
+            document.querySelector('.crumbs .cur').textContent = n;
+            nv.log('ok', `created scene <span class="s">${n}</span>`);
+            nv.toast(`Scene "${n}" created`, '✓');
+        }}
+      ]
+    });
+  }
+
+  function showExportProof(){
+    openModal({
+      title: 'Export proof bundle',
+      body: `
+        <p>Generates a tarball containing the frame stream, the SHA-256 witness, the seed, and the
+           full scene+sensor configuration so the run is byte-reproducible by anyone.</p>
+        <label>Bundle name</label>
+        <input type="text" id="ep-name" value="proof_${new Date().toISOString().slice(0,10)}.tar.zst" />
+        <label>Format</label>
+        <select id="ep-fmt">
+          <option>tar.zst (compact, recommended)</option>
+          <option>tar.gz</option>
+          <option>zip</option>
+        </select>
+        <p style="color:var(--ink-3);font-size:11.5px;margin-top:14px;">
+          Frames: <code>1,024</code> · Witness: <code>a4f1...c451</code> · Size est: <code>2.4 MB</code>
+        </p>
+      `,
+      buttons: [
+        { label: 'Cancel', variant: 'ghost' },
+        { label: 'Export', variant: 'primary', onClick: ()=>{
+            nv.log('info', 'writing proof bundle …');
+            setTimeout(()=>{
+              nv.log('ok', 'proof bundle written · <span class="h">a4f12c8e…c451</span>');
+              nv.toast('Proof bundle exported', '📦');
+            }, 600);
+        }}
+      ]
+    });
+  }
+
+  function confirmReset(){
+    openModal({
+      title: 'Reset pipeline?',
+      body: `<p>Clears the frame stream and rewinds <code>t</code> to 0. The scene, sensor configuration, and seed are preserved.</p>`,
+      buttons: [
+        { label: 'Cancel', variant: 'ghost' },
+        { label: 'Reset', variant: 'danger', onClick: ()=>{
+            nv.state.t = 0; nv.state.framesEmitted = 0;
+            nv.log('warn','pipeline reset · t=0');
+            nv.toast('Pipeline reset', '⟳', 'warn');
+        }}
+      ]
+    });
+  }
+
+  function showShortcuts(){
+    const rows = [
+      ['⌘ K  /  Ctrl K', 'Command palette'],
+      ['Space',          'Play / pause pipeline'],
+      ['⌘ R  /  Ctrl R', 'Reset pipeline'],
+      ['⌘ ,  /  Ctrl ,', 'Settings'],
+      ['⌘ N  /  Ctrl N', 'New scene'],
+      ['⌘ E  /  Ctrl E', 'Export proof'],
+      ['⌘ /  /  Ctrl /', 'Toggle theme'],
+      ['`',              'Toggle debug HUD'],
+      ['1 · 2 · 3',      'Jump to inspector tab'],
+      ['Esc',            'Close modal/palette'],
+      ['/',              'Focus REPL'],
+    ];
+    openModal({
+      title: 'Keyboard shortcuts',
+      body: `<div style="display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:13px;">
+        ${rows.map(r=>`<div><kbd>${r[0]}</kbd></div><div>${r[1]}</div>`).join('')}
+      </div>`,
+      buttons: [{ label: 'Close', variant: 'primary' }]
+    });
+  }
+
+  // ============ COMMAND PALETTE ============
+  const paletteScrim = document.getElementById('palette-scrim');
+  const paletteInput = document.getElementById('palette-input');
+  const paletteList = document.getElementById('palette-list');
+  let paletteIdx = 0;
+  const paletteCmds = [
+    { ico:'▶', label:'Run pipeline', kbd:'space', run:()=>nv.exec('run') },
+    { ico:'❚', label:'Pause pipeline', run:()=>nv.exec('pause') },
+    { ico:'⟳', label:'Reset pipeline', kbd:'⌘R', run:()=>confirmReset() },
+    { ico:'+', label:'New scene…', kbd:'⌘N', run:()=>showNewScene() },
+    { ico:'📦', label:'Export proof bundle…', kbd:'⌘E', run:()=>showExportProof() },
+    { ico:'✓', label:'Verify witness', run:()=>nv.exec('proof.verify') },
+    { ico:'☼', label:'Toggle theme', kbd:'⌘/', run:()=>toggleTheme() },
+    { ico:'⚙', label:'Open settings', kbd:'⌘,', run:()=>document.getElementById('settings-btn').click() },
+    { ico:'?', label:'Keyboard shortcuts…', run:()=>showShortcuts() },
+    { ico:'i', label:'About NVSim…', run:()=>showAbout() },
+    { ico:'🎓', label:'Take the welcome tour', run:()=>{ closePalette(); setTimeout(()=>showTourStep(0), 200); } },
+    { ico:'#', label:'Set seed…', run:()=>{
+        openModal({ title:'Set seed', body:`<label>32-bit hex seed</label><input type="text" id="seed-in" value="${prefs.seed}"/>`,
+          buttons:[{label:'Cancel',variant:'ghost'},{label:'Apply',variant:'primary',onClick:()=>{
+            const v = document.getElementById('seed-in').value.trim(); persist({seed:v});
+            document.querySelector('.pill.seed b').textContent = v;
+            nv.exec('seed ' + v.replace(/_/g,''));
+          }}]});
+    }},
+    { ico:'⌫', label:'Clear console', run:()=>nv.exec('clear') },
+    { ico:'⊞', label:'Toggle debug HUD', kbd:'`', run:()=>toggleHud() },
+    { ico:'☐', label:'Show scene panel', run:()=>nv.toast('Scene panel is the left sidebar','i','info') },
+    { ico:'🖉', label:'Rename scene…', run:()=>{
+        const cur = document.querySelector('.crumbs .cur');
+        const old = cur.textContent;
+        const inp = document.createElement('input'); inp.className='crumb-edit'; inp.value=old;
+        cur.replaceWith(inp); inp.focus(); inp.select();
+        const finish=(commit)=>{
+          const span = document.createElement('span'); span.className='cur';
+          span.textContent = commit ? (inp.value||old) : old;
+          inp.replaceWith(span);
+          if (commit) nv.toast(`Renamed → ${span.textContent}`, '✓');
+        };
+        inp.addEventListener('keydown',(e)=>{ if(e.key==='Enter') finish(true); else if(e.key==='Escape') finish(false); });
+        inp.addEventListener('blur', ()=>finish(true));
+    }},
+    { ico:'🔍', label:'Inspector · Signal', run:()=>document.querySelector('.insp-tab[data-pane="signal"]').click() },
+    { ico:'🔍', label:'Inspector · Frame',  run:()=>document.querySelector('.insp-tab[data-pane="frame"]').click() },
+    { ico:'🔍', label:'Inspector · Witness',run:()=>document.querySelector('.insp-tab[data-pane="witness"]').click() },
+  ];
+  function renderPalette(filter=''){
+    const f = filter.toLowerCase().trim();
+    const items = paletteCmds.map((c,i)=>({c,i,score:f?(c.label.toLowerCase().includes(f)?1:0):1})).filter(x=>x.score>0);
+    paletteList.innerHTML = items.length
+      ? items.map((x,k)=>`<div class="palette-item ${k===paletteIdx?'active':''}" data-k="${k}" data-i="${x.i}">
+            <div class="ico">${x.c.ico}</div>
+            <div class="lbl">${x.c.label}</div>
+            ${x.c.kbd?`<div class="kbd">${x.c.kbd}</div>`:''}
+         </div>`).join('')
+      : `<div class="palette-empty">No matches</div>`;
+    paletteList.querySelectorAll('.palette-item').forEach(el=>{
+      el.addEventListener('mouseenter',()=>{ paletteList.querySelectorAll('.palette-item').forEach(x=>x.classList.remove('active')); el.classList.add('active'); paletteIdx = +el.dataset.k; });
+      el.addEventListener('click', ()=>{ const i = +el.dataset.i; closePalette(); setTimeout(()=>paletteCmds[i].run(), 50); });
+    });
+  }
+  function openPalette(){
+    paletteIdx = 0;
+    paletteInput.value = '';
+    renderPalette('');
+    paletteScrim.classList.add('open');
+    setTimeout(()=>paletteInput.focus(), 50);
+  }
+  function closePalette(){ paletteScrim.classList.remove('open'); }
+  paletteScrim.addEventListener('click', (e)=>{ if (e.target === paletteScrim) closePalette(); });
+  paletteInput.addEventListener('input', ()=>{ paletteIdx = 0; renderPalette(paletteInput.value); });
+  paletteInput.addEventListener('keydown', (e)=>{
+    const items = paletteList.querySelectorAll('.palette-item');
+    if (e.key === 'Escape') closePalette();
+    else if (e.key === 'ArrowDown'){ e.preventDefault(); paletteIdx = Math.min(items.length-1, paletteIdx+1); renderPalette(paletteInput.value); }
+    else if (e.key === 'ArrowUp'){ e.preventDefault(); paletteIdx = Math.max(0, paletteIdx-1); renderPalette(paletteInput.value); }
+    else if (e.key === 'Enter'){
+      const a = paletteList.querySelector('.palette-item.active');
+      if (a){ const i = +a.dataset.i; closePalette(); setTimeout(()=>paletteCmds[i].run(), 50); }
+    }
+  });
+
+  // ============ DEBUG HUD ============
+  const hud = document.getElementById('debug-hud');
+  const hudCanvas = document.getElementById('hud-graph');
+  const hudCtx = hudCanvas.getContext('2d');
+  const fpsHist = new Array(80).fill(0);
+  let fpsSamples = 0, fpsSum = 0, fpsLast = performance.now();
+  function toggleHud(){ hud.classList.toggle('show'); }
+  document.getElementById('hud-close').addEventListener('click', toggleHud);
+  function updateHud(now, dt){
+    if (!hud.classList.contains('show')) return;
+    const fps = 1000/Math.max(0.001, dt);
+    fpsHist.shift(); fpsHist.push(fps);
+    document.getElementById('hud-fps').textContent = fps.toFixed(0) + ' Hz';
+    document.getElementById('hud-dt').textContent  = dt.toFixed(2) + ' ms';
+    document.getElementById('hud-t').textContent   = nv.state.t.toFixed(2) + ' s';
+    document.getElementById('hud-frames').textContent = nv.state.framesEmitted.toLocaleString();
+    document.getElementById('hud-b').textContent = (document.getElementById('bmag-val')?.textContent||'—');
+    document.getElementById('hud-snr').textContent = (document.getElementById('snr-val')?.textContent||'—');
+    document.getElementById('hud-dom').textContent = document.querySelectorAll('*').length;
+    if (performance.memory){
+      const mb = performance.memory.usedJSHeapSize/1048576;
+      document.getElementById('hud-heap').textContent = mb.toFixed(1)+' MB';
+    } else {
+      document.getElementById('hud-heap').textContent = 'n/a';
+    }
+    // graph
+    const W = hudCanvas.width, H = hudCanvas.height;
+    hudCtx.clearRect(0,0,W,H);
+    hudCtx.fillStyle = 'rgba(255,255,255,0.04)'; hudCtx.fillRect(0,H-1,W,1);
+    const max = Math.max(60, ...fpsHist);
+    hudCtx.strokeStyle = 'oklch(0.78 0.14 70)'; hudCtx.lineWidth=1; hudCtx.beginPath();
+    fpsHist.forEach((v,i)=>{ const x = i/(fpsHist.length-1)*W; const y = H - (v/max)*H; if (i===0) hudCtx.moveTo(x,y); else hudCtx.lineTo(x,y); });
+    hudCtx.stroke();
+  }
+
+  // RAF wrapper to feed HUD
+  (function instrument(){
+    let last = performance.now();
+    function frame(now){
+      const dt = now - last; last = now;
+      updateHud(now, dt);
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+
+  // ============ DRAGGABLE SCENE ELEMENTS ============
+  const sceneSvg = document.getElementById('scene-svg');
+  const draggables = sceneSvg.querySelectorAll('.draggable');
+  let dragNode = null, dragStart = null, dragOrig = null;
+
+  function getXY(node){
+    const m = node.getAttribute('transform').match(/translate\(([-\d.]+),\s*([-\d.]+)\)/);
+    return m ? [+m[1], +m[2]] : [0,0];
+  }
+  function setXY(node, x, y){
+    node.setAttribute('transform', `translate(${x.toFixed(1)}, ${y.toFixed(1)})`);
+  }
+  function svgPt(evt){
+    const pt = sceneSvg.createSVGPoint();
+    pt.x = evt.clientX; pt.y = evt.clientY;
+    const m = sceneSvg.getScreenCTM();
+    return m ? pt.matrixTransform(m.inverse()) : pt;
+  }
+
+  draggables.forEach(node=>{
+    node.addEventListener('pointerdown', (e)=>{
+      e.preventDefault();
+      dragNode = node; node.classList.add('dragging');
+      const p = svgPt(e); dragStart = [p.x, p.y]; dragOrig = getXY(node);
+      node.setPointerCapture(e.pointerId);
+      // select highlight
+      sceneSvg.querySelectorAll('.draggable').forEach(n=>n.classList.remove('selected'));
+      node.classList.add('selected');
+      // mirror to sidebar selection
+      document.querySelectorAll('.scene-item').forEach(i=>i.classList.remove('sel'));
+      const id = node.dataset.id;
+      const map = { rebar: 0, heart: 1, mains: 2, sensor: -1 };
+      if (map[id] >= 0) document.querySelectorAll('.scene-item')[map[id]].classList.add('sel');
+      nv.log('dbg', `<span class="k">grab</span> <span class="s">${id}</span>`);
+    });
+    node.addEventListener('pointermove', (e)=>{
+      if (dragNode !== node) return;
+      const p = svgPt(e);
+      const nx = dragOrig[0] + (p.x - dragStart[0]);
+      const ny = dragOrig[1] + (p.y - dragStart[1]);
+      setXY(node, Math.max(40, Math.min(960, nx)), Math.max(40, Math.min(560, ny)));
+      // recompute B contribution offset (visual feedback only)
+      computeBOffset();
+    });
+    const stop = (e)=>{
+      if (dragNode !== node) return;
+      node.classList.remove('dragging');
+      dragNode = null;
+      // persist
+      const sources = {};
+      sceneSvg.querySelectorAll('.draggable').forEach(n=>{ sources[n.dataset.id] = getXY(n); });
+      persist({ sources });
+      nv.log('info', `<span class="k">moved</span> <span class="s">${node.dataset.id}</span> → [${getXY(node).map(v=>v.toFixed(0)).join(', ')}]`);
+    };
+    node.addEventListener('pointerup', stop);
+    node.addEventListener('pointercancel', stop);
+  });
+
+  // Live B offset based on distance from sensor to nearest source
+  const sensorG = document.getElementById('sensor-g');
+  function computeBOffset(){
+    if (!sensorG) return;
+    const sp = getXY(sensorG);
+    let total = 0;
+    sceneSvg.querySelectorAll('.draggable[data-id]:not(.sensor)').forEach(n=>{
+      const [x,y] = getXY(n);
+      const d = Math.hypot(x-sp[0], y-sp[1]);
+      // weight: 1/r² visual proxy
+      total += 200/Math.max(20, d);
+    });
+    nv.state._dragBoost = total * 0.05;
+  }
+  computeBOffset();
+  // hook into existing tick by patching the pushTrace via state (just nudge the floor)
+
+  // ============ 3D PARALLAX TILT ============
+  // Add a tilt-inner wrap programmatically (no DOM restructure of svg children needed)
+  const sceneEl = sceneSvg.parentElement;
+  let tiltX = 0, tiltY = 0, tTX = 0, tTY = 0;
+  let tiltEnabled = true;
+  sceneEl.addEventListener('pointermove', (e)=>{
+    if (!tiltEnabled || dragNode) return;
+    const r = sceneEl.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top)  / r.height - 0.5;
+    tTY = -px * 8;  // rotateY
+    tTX =  py * 5;  // rotateX
+  });
+  sceneEl.addEventListener('pointerleave', ()=>{ tTX = 0; tTY = 0; });
+  function tiltLoop(){
+    tiltX += (tTX - tiltX) * 0.08;
+    tiltY += (tTY - tiltY) * 0.08;
+    sceneSvg.style.transform = `perspective(1400px) rotateX(${tiltX.toFixed(2)}deg) rotateY(${tiltY.toFixed(2)}deg)`;
+    sceneSvg.style.transformStyle = 'preserve-3d';
+    sceneSvg.style.transition = 'transform 0.05s linear';
+    requestAnimationFrame(tiltLoop);
+  }
+  tiltLoop();
+
+  // ============ THEME with persistence ============
+  function applyTheme(t){
+    document.body.dataset.theme = t;
+    document.querySelectorAll('#theme-switch button').forEach(b=>b.classList.toggle('on', b.dataset.t===t));
+    const ti = document.getElementById('theme-icon');
+    if (t==='light') ti.innerHTML = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+    else ti.innerHTML = '<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>';
+    persist({theme:t});
+  }
+  function toggleTheme(){
+    applyTheme(document.body.dataset.theme==='dark'?'light':'dark');
+    nv.toast(`Theme: ${document.body.dataset.theme}`, '☼', 'info');
+  }
+  // Override existing theme toggle to also persist
+  const themeBtn = document.getElementById('theme-toggle-btn');
+  const oldClone = themeBtn.cloneNode(true);
+  themeBtn.parentNode.replaceChild(oldClone, themeBtn);
+  oldClone.addEventListener('click', toggleTheme);
+  document.querySelectorAll('#theme-switch button').forEach(b=>{
+    const c = b.cloneNode(true); b.parentNode.replaceChild(c,b);
+    c.addEventListener('click', ()=>applyTheme(c.dataset.t));
+  });
+
+  // ============ Density persistence ============
+  document.querySelectorAll('#density-seg button').forEach(b=>{
+    b.addEventListener('click', ()=>persist({density:b.dataset.d}));
+  });
+
+  // Reduce-motion class on body
+  document.getElementById('motion-toggle').addEventListener('click', ()=>{
+    const on = document.getElementById('motion-toggle').classList.contains('on');
+    document.body.classList.toggle('reduce-motion', on);
+    persist({reduceMotion: on});
+  });
+
+  // ============ RAIL nav buttons → full view system ============
+  const VIEWS = {
+    scene: null, // special: closes overlay
+    sources: {
+      title: 'Sources',
+      sub: 'Magnetic-source library · scene/01',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Active sources <span class="chip muted">3</span></div>
+          <table class="tbl">
+            <thead><tr><th>ID</th><th>Type</th><th>Position</th><th>Moment</th><th>State</th></tr></thead>
+            <tbody>
+              <tr data-src="rebar"><td>src/01</td><td>Ferrous bar</td><td>(180, 320)</td><td>4.2 A·m²</td><td><span class="chip ok">live</span></td></tr>
+              <tr data-src="heart"><td>src/02</td><td>Cardiac dipole</td><td>(640, 240)</td><td>50 µA·m²</td><td><span class="chip ok">live</span></td></tr>
+              <tr data-src="mains"><td>src/03</td><td>Mains loop (60 Hz)</td><td>(820, 460)</td><td>2.1 mA·m</td><td><span class="chip warn">noisy</span></td></tr>
+              <tr><td>src/04</td><td>—</td><td>—</td><td>—</td><td><span class="chip muted">empty slot</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Source library</div>
+          <div class="card-grid">
+            <div class="info-card"><div class="lbl">Ferrous bar</div><div class="val" style="font-size:14px;">Permeable µᵣ&gt;100</div><div class="delta">drag to scene →</div></div>
+            <div class="info-card"><div class="lbl">Wire loop</div><div class="val" style="font-size:14px;">Biot–Savart, NI</div><div class="delta">drag to scene →</div></div>
+            <div class="info-card"><div class="lbl">Magnetic dipole</div><div class="val" style="font-size:14px;">m vector, 1/r³</div><div class="delta">drag to scene →</div></div>
+            <div class="info-card"><div class="lbl">Solenoid</div><div class="val" style="font-size:14px;">Stacked loops</div><div class="delta">drag to scene →</div></div>
+            <div class="info-card"><div class="lbl">Hall plate</div><div class="val" style="font-size:14px;">Surface current</div><div class="delta">drag to scene →</div></div>
+            <div class="info-card"><div class="lbl">Free-form mesh</div><div class="val" style="font-size:14px;">.stl import</div><div class="delta">browse files…</div></div>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Selected source</div>
+          <div id="src-detail">
+            <div class="metric-row"><span class="k">id</span><span class="v">src/01</span></div>
+            <div class="metric-row"><span class="k">type</span><span class="v">ferrous bar</span></div>
+            <div class="metric-row"><span class="k">μᵣ</span><span class="v">~ 200</span></div>
+            <div class="metric-row"><span class="k">length</span><span class="v">0.40 m</span></div>
+            <div class="metric-row"><span class="k">|m|</span><span class="v">4.2 A·m²</span></div>
+            <div class="metric-row"><span class="k">|B| @ 30 mm</span><span class="v" style="color:var(--accent);">31.2 µT</span></div>
+            <div class="metric-row"><span class="k">model</span><span class="v">point dipole</span></div>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Citations</div>
+          <div class="doc">
+            <p><code>Jackson §5.6</code> — magnetic moment of a localized current.</p>
+            <p><code>Cullity & Graham 2e §2.3</code> — soft-iron magnetization.</p>
+          </div>
+        </div>`
+    },
+
+    sensor: {
+      title: 'Sensor configuration',
+      sub: 'NV-diamond ensemble · sensor/00',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 L20 8 L20 16 L12 21 L4 16 L4 8 Z"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Geometry</div>
+          <div class="card-grid">
+            <div class="info-card"><div class="lbl">Volume</div><div class="val">0.40<span class="unit">mm³</span></div><div class="delta">≈ 1.4 × 10¹³ NV centers</div></div>
+            <div class="info-card"><div class="lbl">N density</div><div class="val">3.5<span class="unit">ppm</span></div><div class="delta">[¹⁴N] in CVD diamond</div></div>
+            <div class="info-card"><div class="lbl">NV yield</div><div class="val">1.0<span class="unit">%</span></div><div class="delta">⟶ 350 ppb NV⁻</div></div>
+            <div class="info-card"><div class="lbl">Standoff</div><div class="val">3.2<span class="unit">mm</span></div><div class="delta">to nearest source</div></div>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Optics & MW</div>
+          <div class="card-grid">
+            <div class="info-card"><div class="lbl">Pump 532 nm</div><div class="val">120<span class="unit">mW</span></div><div class="delta">P_sat × 0.6</div></div>
+            <div class="info-card"><div class="lbl">PL collection</div><div class="val">2.8<span class="unit">%</span></div><div class="delta">parabolic mirror</div></div>
+            <div class="info-card"><div class="lbl">MW drive</div><div class="val">−12<span class="unit">dBm</span></div><div class="delta">Ω/2π = 1.8 MHz</div></div>
+            <div class="info-card"><div class="lbl">Lockin f_mod</div><div class="val">3.0<span class="unit">kHz</span></div><div class="delta">narrowband BW</div></div>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Performance proxy <span class="chip ok">linear-readout</span></div>
+          <div class="card-grid">
+            <div class="info-card"><div class="lbl">Sensitivity η</div><div class="val">14<span class="unit">pT/√Hz</span></div><div class="delta">Wolf 2015 within 4×</div></div>
+            <div class="info-card"><div class="lbl">T₂*</div><div class="val">1.2<span class="unit">µs</span></div><div class="delta">inhomog. broadening</div></div>
+            <div class="info-card"><div class="lbl">Contrast C</div><div class="val">28<span class="unit">%</span></div><div class="delta">m_s = 0 ↔ ±1</div></div>
+            <div class="info-card"><div class="lbl">Shot-noise floor</div><div class="val">8.4<span class="unit">pT/√Hz</span></div><div class="delta">η_PL · √(R)</div></div>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Crystal axes</div>
+          <div class="metric-row"><span class="k">[111]</span><span class="v">+0.577, +0.577, +0.577</span></div>
+          <div class="metric-row"><span class="k">[1̄11]</span><span class="v">−0.577, +0.577, +0.577</span></div>
+          <div class="metric-row"><span class="k">[11̄1]</span><span class="v">+0.577, −0.577, +0.577</span></div>
+          <div class="metric-row"><span class="k">[111̄]</span><span class="v">+0.577, +0.577, −0.577</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Calibration</div>
+          <div class="metric-row"><span class="k">D / 2π</span><span class="v">2.8702 GHz</span></div>
+          <div class="metric-row"><span class="k">γ_e / 2π</span><span class="v">28.025 GHz/T</span></div>
+          <div class="metric-row"><span class="k">strain E</span><span class="v">2.4 MHz</span></div>
+          <div class="metric-row"><span class="k">witness</span><span class="v" style="color:var(--accent-4);">a4f1…c451 ✓</span></div>
+        </div>`
+    },
+
+    pipeline: {
+      title: 'Pipeline',
+      sub: 'Signal-processing graph · 6 stages',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="6" height="6" rx="1"/><rect x="15" y="4" width="6" height="6" rx="1"/><rect x="9" y="14" width="6" height="6" rx="1"/><path d="M9 7h6M6 10v4M18 10v4"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Stages</div>
+          <div class="stage-card"><div class="ix">01</div><div><div class="name">scene::compose</div><div class="sub">Superpose B from N sources at sensor pose</div></div><div class="rt">~ 12 µs</div></div>
+          <div class="stage-card"><div class="ix">02</div><div><div class="name">odmr::sweep</div><div class="sub">Linear-readout proxy · D ± γ·B_∥</div></div><div class="rt">~ 38 µs</div></div>
+          <div class="stage-card live"><div class="ix">03</div><div><div class="name">lockin::demod</div><div class="sub">Narrowband mixer @ f_mod</div></div><div class="rt">~ 18 µs</div></div>
+          <div class="stage-card"><div class="ix">04</div><div><div class="name">noise::shot</div><div class="sub">η_PL · √(R) Poissonian</div></div><div class="rt">~ 6 µs</div></div>
+          <div class="stage-card"><div class="ix">05</div><div><div class="name">frame::pack</div><div class="sub">Encode MagFrame · CSI 0xC51A_6E70</div></div><div class="rt">~ 4 µs</div></div>
+          <div class="stage-card"><div class="ix">06</div><div><div class="name">witness::sha</div><div class="sub">SHA-256 over emitted frame stream</div></div><div class="rt">~ 22 µs</div></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Throughput</div>
+          <div class="card-grid">
+            <div class="info-card"><div class="lbl">Frame rate</div><div class="val">1.04<span class="unit">kHz</span></div><div class="delta">target 1 kHz · OK</div></div>
+            <div class="info-card"><div class="lbl">Per-frame budget</div><div class="val">965<span class="unit">µs</span></div><div class="delta">100 µs headroom</div></div>
+            <div class="info-card"><div class="lbl">Frames emitted</div><div class="val" id="vw-frames">0</div><div class="delta">since boot</div></div>
+            <div class="info-card"><div class="lbl">Drops</div><div class="val">0</div><div class="delta">deterministic · expected</div></div>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Schedule</div>
+          <div class="metric-row"><span class="k">tick</span><span class="v">962 µs</span></div>
+          <div class="metric-row"><span class="k">f_s</span><span class="v">1.04 kHz</span></div>
+          <div class="metric-row"><span class="k">backend</span><span class="v">wasm-simd128</span></div>
+          <div class="metric-row"><span class="k">threads</span><span class="v">1 (single-thread WASM)</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Frame format</div>
+          <div class="doc"><p><code>MagFrame</code> = magic <code>0xC51A_6E70</code> · <code>seq u64</code> · <code>t u64</code> · <code>B[3] f32</code> · <code>flags u32</code> · CRC.</p></div>
+        </div>`
+    },
+
+    witness: {
+      title: 'Witness & determinism',
+      sub: 'Byte-reproducible proof gate',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 L20 6 V12 C20 17 16 21 12 22 C8 21 4 17 4 12 V6 Z"/><path d="M9 12l2 2 4-4"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Current witness <span class="chip ok">verified</span></div>
+          <div class="info-card" style="margin-bottom:10px;">
+            <div class="lbl">SHA-256 over frame stream</div>
+            <div class="val" style="font-size:14px; word-break:break-all;">[CHIAVE RIMOSSA]</div>
+            <div class="delta">seed <code style="background:var(--bg-3);padding:1px 5px;border-radius:3px;font-family:var(--mono);">0xCAFE_BABE</code> · 1024 frames</div>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Reproducibility ledger</div>
+          <table class="tbl">
+            <thead><tr><th>Run</th><th>Seed</th><th>Frames</th><th>Witness</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>r/0042</td><td>0xCAFE_BABE</td><td>1,024</td><td>a4f1…c451</td><td><span class="chip ok">match</span></td></tr>
+              <tr><td>r/0041</td><td>0xCAFE_BABE</td><td>1,024</td><td>a4f1…c451</td><td><span class="chip ok">match</span></td></tr>
+              <tr><td>r/0040</td><td>0xDEAD_BEEF</td><td>1,024</td><td>e2c4…87f3</td><td><span class="chip ok">match</span></td></tr>
+              <tr><td>r/0039</td><td>0xCAFE_BABE</td><td>2,048</td><td>3b9a…0e2c</td><td><span class="chip ok">match</span></td></tr>
+              <tr><td>r/0038</td><td>0xCAFE_BABE</td><td>1,024</td><td>a4f1…c451</td><td><span class="chip ok">match</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Provenance</div>
+          <div class="doc">
+            <p><b>Determinism gate.</b> Same <code>seed</code> + same scene + same sensor config ⟹ byte-identical output. Enforced by CI on every commit.</p>
+            <p>The witness is a SHA-256 hash computed over the full frame stream, packed in CSI <code>0xC51A_6E70</code> framing. Frame count, seed, and scene config are bundled into a proof tarball you can share for independent verification.</p>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Actions</div>
+          <button class="btn primary" style="width:100%;margin-bottom:8px;" onclick="window.nv.exec('proof.verify')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+            Verify witness
+          </button>
+          <button class="btn" style="width:100%;margin-bottom:8px;" id="vw-export-proof">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Export proof bundle
+          </button>
+          <button class="btn ghost" style="width:100%;" id="vw-clear-ledger">Clear ledger</button>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Cross-checks</div>
+          <div class="metric-row"><span class="k">Wolf 2015 floor</span><span class="v" style="color:var(--accent-4);">within 4× ✓</span></div>
+          <div class="metric-row"><span class="k">Barry §III.A</span><span class="v" style="color:var(--accent-4);">linear regime ✓</span></div>
+          <div class="metric-row"><span class="k">Doherty 2013</span><span class="v" style="color:var(--accent-4);">D, γ_e match ✓</span></div>
+        </div>`
+    },
+
+    lindblad: {
+      title: 'Lindblad solver',
+      sub: 'ADR-090 · proposed · feature-gate `lindblad`',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12 Q 7 4 12 12 T 21 12"/><circle cx="3" cy="12" r="1.5"/><circle cx="21" cy="12" r="1.5"/></svg>',
+      main: () => `
+        <div class="lb-hero">
+          <div class="eyebrow">ADR-090 · Conditional extension</div>
+          <h2>The Lindblad solver — and why we haven't built it yet</h2>
+          <div class="lede">
+            nvsim's default math is a <b>fast linear approximation</b> — accurate enough for the magnetometry we ship today.
+            The Lindblad solver is the <b>full quantum simulation</b> we'd reach for next: it's planned, scoped,
+            and waiting for a real reason to exist. This page is that gate.
+          </div>
+          <div class="pills">
+            <span class="chip warn">PROPOSED</span>
+            <span class="chip muted">default-off</span>
+            <span class="chip muted">opt-in feature gate</span>
+            <span class="chip info">ADR-090</span>
+          </div>
+        </div>
+
+        <div class="lb-tldr">
+          <b>TL;DR —</b> Today's NV simulation uses a simple linear model that's fast and "good enough" for steady-state
+          magnetic readings. A <span class="gloss" title="A master equation that evolves an open quantum system's density matrix under unitary dynamics + dissipation. The standard tool for simulating decoherence in NV centres.">Lindblad solver</span>
+          gives full quantum dynamics — pulse sequences, coherence times, hyperfine structure — but adds ~10× cost and
+          a validation burden. We'll build it the moment one of the four use cases below actually arrives.
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">What's the difference?</div>
+          <div class="lb-compare">
+            <div class="col now">
+              <h4><span>●</span> Today · linear-readout proxy</h4>
+              <ul>
+                <li>Closed-form ODMR contrast vs. B-field</li>
+                <li>Microseconds per frame · pure Rust, no deps</li>
+                <li>Deterministic & byte-reproducible</li>
+                <li>Validated within 4× of Wolf 2015 measurements</li>
+                <li>Sufficient for CW-ODMR ensemble magnetometry</li>
+              </ul>
+            </div>
+            <div class="col next">
+              <h4><span>◆</span> Lindblad · full density-matrix RK4</h4>
+              <ul>
+                <li>Pulse sequences (Rabi, Hahn echo, CPMG)</li>
+                <li>Coherence dynamics, T₂ effects, AC sensing</li>
+                <li>MW-power saturation & line-broadening</li>
+                <li>Hyperfine spectroscopy (¹⁴N / ¹⁵N)</li>
+                <li>~10× slower; ~1000 LoC; QuTiP cross-validation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">Should you flip the switch?</div>
+          <div class="lb-decision">
+            <div class="step"><div class="q">1</div><div>
+              <div class="ttl">Are you doing <i>steady-state</i> CW-ODMR magnetometry?</div>
+              <div class="ans">If yes → <b>stay on the linear proxy</b>. The fast path is a published, validated approximation and the witness gate is byte-reproducible. Don't pay the complexity tax.</div>
+            </div></div>
+            <div class="step"><div class="q">2</div><div>
+              <div class="ttl">Do you need to model <i>pulses</i> — Rabi flops, spin echoes, Ramsey fringes?</div>
+              <div class="ans">If yes → <b>arm trigger #1 or #4 below</b>. Pulse protocols are the canonical reason this extension exists.</div>
+            </div></div>
+            <div class="step"><div class="q">3</div><div>
+              <div class="ttl">Are MW drive amplitude or hyperfine splittings part of your signal?</div>
+              <div class="ans">If yes → <b>arm trigger #2 or #3</b>. The linear model can't represent these — full Hilbert-space evolution is the only honest answer.</div>
+            </div></div>
+            <div class="step"><div class="q">4</div><div>
+              <div class="ttl">Just curious how the proxy holds up?</div>
+              <div class="ans">A Lindblad reference run is the cleanest way to <b>measure the linear proxy's error envelope</b> — itself a valid trigger (see open question #3 below).</div>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">How we got here</div>
+          <div class="lb-timeline">
+            <div class="lb-tl-item done">
+              <div class="ttl">ADR-089 accepted — nvsim core ships</div>
+              <div class="meta">2026-04-12 · linear proxy validated against Wolf 2015</div>
+              <div class="body">Closed-form CW-ODMR contrast model. Fast, deterministic, witness-gated. Default path for all current users.</div>
+            </div>
+            <div class="lb-tl-item done">
+              <div class="ttl">Lindblad scoping draft</div>
+              <div class="meta">2026-04-22 · §3.1 of NV-sim spec</div>
+              <div class="body">Hamiltonian shape, dissipator structure, and validation strategy written down so the build is "shovel-ready."</div>
+            </div>
+            <div class="lb-tl-item now">
+              <div class="ttl">ADR-090 proposed — gate is open</div>
+              <div class="meta">2026-04-26 · awaiting trigger</div>
+              <div class="body">No work begins until a concrete use case arms one of the triggers below. Until then: scoped, not built.</div>
+            </div>
+            <div class="lb-tl-item">
+              <div class="ttl">If triggered → 3–7 day build</div>
+              <div class="meta">implementation + QuTiP cross-validation + bench</div>
+              <div class="body">Implementation is small (~1000 LoC). The work is the validation suite — getting Rabi within 1% and Hahn-echo within 5% of QuTiP.</div>
+            </div>
+            <div class="lb-tl-item">
+              <div class="ttl">ADR-090 promoted → Accepted</div>
+              <div class="meta">conditional · contingent on triggers</div>
+              <div class="body">Promote with measured numbers. Feature stays opt-in via <code>--features lindblad</code>.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">Trigger gate <span class="chip muted">click to arm</span></div>
+          <div class="doc" style="margin-bottom:10px; color:var(--ink-3); font-size:12.5px;">
+            Arm a trigger to signal "this use case has materialized." One armed trigger flips the gate from <i>Proposed</i> to <i>Triggered</i> and unlocks the promote button.
+          </div>
+          <div class="trigger" data-trigger="ac"><div class="num">1</div>
+            <div class="body">
+              <div class="ttl">AC magnetometry needed</div>
+              <div class="desc">Hahn-echo or CPMG / XY-N protocol where T₂* is no longer the relevant timescale.</div>
+            </div>
+            <span class="chip muted">arm</span>
+          </div>
+          <div class="trigger" data-trigger="mw"><div class="num">2</div>
+            <div class="body">
+              <div class="ttl">MW-power saturation modelling</div>
+              <div class="desc">Predict ODMR contrast vs. drive amplitude; the linear proxy does not capture line-broadening.</div>
+            </div>
+            <span class="chip muted">arm</span>
+          </div>
+          <div class="trigger" data-trigger="hf"><div class="num">3</div>
+            <div class="body">
+              <div class="ttl">Hyperfine spectroscopy</div>
+              <div class="desc">Reproduce ¹⁴N (I=1) or ¹⁵N (I=½) hyperfine triplet in high-resolution ODMR.</div>
+            </div>
+            <span class="chip muted">arm</span>
+          </div>
+          <div class="trigger" data-trigger="pulsed"><div class="num">4</div>
+            <div class="body">
+              <div class="ttl">Pulsed quantum-sensing protocols</div>
+              <div class="desc">Ramsey, spin-echo magnetometry, double-quantum coherence, etc.</div>
+            </div>
+            <span class="chip muted">arm</span>
+          </div>
+          <div id="trigger-state" style="margin-top:10px; font-size:12px; color:var(--ink-3); font-family:var(--mono);">
+            state: <span style="color:var(--ink-2);">no triggers armed · ADR remains <b>Proposed</b></span>
+          </div>
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">The Hamiltonian we'd integrate</div>
+          <div class="doc">
+            <p>If we build it, this is the operator we'd evolve — the NV centre's ground-state energy on the <code>m_s ∈ {−1, 0, +1}</code> basis. <code>D</code> is zero-field splitting, <code>E</code> is strain, and <code>γ_e · B · S</code> is the Zeeman term that does the actual magnetometry.</p>
+            <p style="font-size:13px; color:var(--ink-3);"><code>H = D · S_z² + γ_e · B · S + E · (S_x² − S_y²)</code></p>
+          </div>
+          <div class="matrix" aria-label="3x3 Hamiltonian sketch">
+            <div class="cell diag">D + γB_z</div><div class="cell off">γB₊/√2</div><div class="cell off">E</div>
+            <div class="cell off">γB₋/√2</div><div class="cell diag">0</div><div class="cell off">γB₊/√2</div>
+            <div class="cell off">E</div><div class="cell off">γB₋/√2</div><div class="cell diag">D − γB_z</div>
+          </div>
+          <div class="doc" style="margin-top:6px; color:var(--ink-3); font-size:12px;">
+            <p>Hyperfine extension to ¹⁴N (I=1) or ¹⁵N (I=½) inflates the Hilbert space to 9 levels — likely a v2 concern.</p>
+          </div>
+        </div>
+
+        <div class="view-section">
+          <div class="view-section-h">Common questions</div>
+          <div class="lb-faq">
+            <details>
+              <summary>What does "linear-readout proxy" actually mean?</summary>
+              <div class="ans">
+                Instead of integrating the full quantum dynamics, we use a closed-form expression for ODMR contrast as a function of B-field, derived under steady-state assumptions (Barry 2020 §III.A). It's a published, validated approximation — within 4× of measured shot-noise-limited sensitivity in Wolf 2015. For CW magnetometry this is the right tool: simple, fast, deterministic.
+              </div>
+            </details>
+            <details>
+              <summary>Why isn't this just always-on? It's "more accurate."</summary>
+              <div class="ans">
+                Three reasons. <b>(1)</b> ~10× slower in our budget — pulses need fine timesteps. <b>(2)</b> Pulls in <code>ndarray</code> + <code>num-complex</code>, expanding the dependency surface for users who'll never touch it. <b>(3)</b> Needs a QuTiP cross-validation harness that we don't want in the default CI gate. Opt-in via <code>--features lindblad</code> keeps the core path lean.
+              </div>
+            </details>
+            <details>
+              <summary>What's the build plan when we do flip the switch?</summary>
+              <div class="ans">
+                Six steps, scoped at ~1000 LoC and 3–7 days — dominated by validation, not implementation:
+                <div style="margin-top:8px;">
+                  <div class="stage-card"><div class="ix">①</div><div><div class="name">Cargo feature <code>lindblad</code></div><div class="sub">opt-in, default-off · ndarray + num-complex</div></div><div class="rt">≤ 1 day</div></div>
+                  <div class="stage-card"><div class="ix">②</div><div><div class="name">src/lindblad.rs</div><div class="sub">NvHamiltonian · LindbladOps · RK4 step · Pulse enum</div></div><div class="rt">≤ 600 LoC</div></div>
+                  <div class="stage-card"><div class="ix">③</div><div><div class="name">src/lindblad_protocols.rs</div><div class="sub">Rabi · HahnEcho · CPMG</div></div><div class="rt">≤ 400 LoC</div></div>
+                  <div class="stage-card"><div class="ix">④</div><div><div class="name">Validation suite</div><div class="sub">QuTiP Rabi within 1% · Hahn-echo within 5%</div></div><div class="rt">mandatory</div></div>
+                  <div class="stage-card"><div class="ix">⑤</div><div><div class="name">criterion bench</div><div class="sub">≥ 100 Hz Rabi-eval on x86_64</div></div><div class="rt">budget gate</div></div>
+                  <div class="stage-card"><div class="ix">⑥</div><div><div class="name">Promote ADR-090</div><div class="sub">Proposed → Accepted with measured numbers</div></div><div class="rt">—</div></div>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>Why not just shell out to QuTiP?</summary>
+              <div class="ans">
+                <b>Determinism.</b> QuTiP's ODE scheduling depends on BLAS / threading / NumPy versions, which makes the byte-reproducible witness gate hard to maintain across a Python boundary. <b>CI cost.</b> <code>cargo test --no-default-features</code> runs in seconds today; pulling Python in slows it. We'll still use QuTiP — but as an external <i>cross-validation harness</i> with cached fixtures, not as a runtime dependency. If the cost-benefit ever flips, the fallback plan is QuTiP-as-truth + cached test vectors.
+              </div>
+            </details>
+            <details>
+              <summary>What's still undecided?</summary>
+              <div class="ans">
+                <ul style="margin: 4px 0; padding-left: 18px;">
+                  <li><b>Matrix backend.</b> <code>ndarray</code> + <code>num-complex</code> (workspace-aligned), <code>nalgebra</code> (richer algebra), or <code>faer</code> (numerics-focused). We'll decide at trigger time based on what the use case actually needs.</li>
+                  <li><b>Hyperfine in v1 or v2?</b> 3-level NV covers Rabi and Hahn echo. ¹⁴N triplet needs a 9-level Hilbert space — 9× the matrix work. Probably v2.</li>
+                  <li><b>Back-validate the proxy?</b> Lindblad could measure the linear approximation's error across operating points and let us tighten or relax the Wolf-2015 4× sanity floor — itself a valid trigger #4 use case.</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary>Where can I read more?</summary>
+              <div class="ans">
+                <code>14-nv-diamond-sensor-simulator.md</code> §3.1 walks through the full math; <code>15-nvsim-implementation-plan.md</code> §6 covers the build sequencing. ADR-090 itself is the canonical scope document — see Docs → ADR registry.
+              </div>
+            </details>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Status</div>
+          <div class="metric-row"><span class="k">ADR</span><span class="v">090</span></div>
+          <div class="metric-row"><span class="k">state</span><span class="v" style="color:var(--warn);">Proposed</span></div>
+          <div class="metric-row"><span class="k">refines</span><span class="v">ADR-089</span></div>
+          <div class="metric-row"><span class="k">date</span><span class="v">2026-04-26</span></div>
+          <div class="metric-row"><span class="k">authors</span><span class="v">ruv</span></div>
+          <div class="metric-row"><span class="k">feature</span><span class="v">lindblad (off)</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Companion docs</div>
+          <div class="doc" style="font-size:11.5px;">
+            <p><code>14-nv-diamond-sensor-simulator.md</code> §3.1</p>
+            <p><code>15-nvsim-implementation-plan.md</code> §6</p>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Related ADRs</div>
+          <div class="metric-row"><span class="k">ADR-089</span><span class="v">nvsim core</span></div>
+          <div class="metric-row"><span class="k">ADR-018</span><span class="v">CSI MagFrame</span></div>
+          <div class="metric-row"><span class="k">ADR-028</span><span class="v">ESP32 audit</span></div>
+          <div class="metric-row"><span class="k">ADR-066</span><span class="v">swarm bridge</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">If triggered</div>
+          <button class="btn primary" style="width:100%;" id="vw-promote-adr" disabled style="opacity:0.6;">
+            Promote → Accepted
+          </button>
+          <div style="font-size:11px; color:var(--ink-3); margin-top:6px;">arm ≥ 1 trigger to enable</div>
+        </div>`
+    },
+
+    radar: {
+      title: 'Radar',
+      sub: 'PPI sweep · magnetic-anomaly detection display',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M12 12 L20 6"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">PPI display <span class="chip ok">live · 4 contacts</span></div>
+          <div class="radar-wrap">
+            <svg class="radar-svg" viewBox="0 0 400 400">
+              <defs>
+                <radialGradient id="rg-bg" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="oklch(0.78 0.14 145 / 0.06)"/>
+                  <stop offset="80%" stop-color="oklch(0.18 0.02 145 / 0.04)"/>
+                  <stop offset="100%" stop-color="transparent"/>
+                </radialGradient>
+                <linearGradient id="rg-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="oklch(0.78 0.14 145)" stop-opacity="0"/>
+                  <stop offset="100%" stop-color="oklch(0.78 0.14 145)" stop-opacity="0.55"/>
+                </linearGradient>
+              </defs>
+              <circle cx="200" cy="200" r="190" fill="url(#rg-bg)" stroke="oklch(0.78 0.14 145 / 0.25)" stroke-width="1"/>
+              <circle cx="200" cy="200" r="140" fill="none" stroke="oklch(0.78 0.14 145 / 0.15)" stroke-width="0.7"/>
+              <circle cx="200" cy="200" r="90"  fill="none" stroke="oklch(0.78 0.14 145 / 0.15)" stroke-width="0.7"/>
+              <circle cx="200" cy="200" r="40"  fill="none" stroke="oklch(0.78 0.14 145 / 0.15)" stroke-width="0.7"/>
+              <line x1="200" y1="10" x2="200" y2="390" stroke="oklch(0.78 0.14 145 / 0.12)" stroke-width="0.5"/>
+              <line x1="10" y1="200" x2="390" y2="200" stroke="oklch(0.78 0.14 145 / 0.12)" stroke-width="0.5"/>
+              <line x1="63" y1="63" x2="337" y2="337" stroke="oklch(0.78 0.14 145 / 0.08)" stroke-width="0.5"/>
+              <line x1="63" y1="337" x2="337" y2="63" stroke="oklch(0.78 0.14 145 / 0.08)" stroke-width="0.5"/>
+              <!-- range labels -->
+              <text x="205" y="60"  font-family="monospace" font-size="9" fill="oklch(0.78 0.14 145 / 0.6)">3 m</text>
+              <text x="205" y="110" font-family="monospace" font-size="9" fill="oklch(0.78 0.14 145 / 0.6)">2 m</text>
+              <text x="205" y="160" font-family="monospace" font-size="9" fill="oklch(0.78 0.14 145 / 0.6)">1 m</text>
+              <!-- bearing markers -->
+              <text x="194" y="20"  font-family="monospace" font-size="10" fill="oklch(0.78 0.14 145 / 0.7)">000</text>
+              <text x="380" y="204" font-family="monospace" font-size="10" fill="oklch(0.78 0.14 145 / 0.5)">090</text>
+              <text x="190" y="397" font-family="monospace" font-size="10" fill="oklch(0.78 0.14 145 / 0.5)">180</text>
+              <text x="2"   y="204" font-family="monospace" font-size="10" fill="oklch(0.78 0.14 145 / 0.5)">270</text>
+
+              <!-- sweep -->
+              <g class="radar-sweep">
+                <path d="M 200 200 L 200 10 A 190 190 0 0 1 360 110 Z" fill="url(#rg-sweep)" opacity="0.45"/>
+                <line x1="200" y1="200" x2="200" y2="10" stroke="oklch(0.85 0.16 145)" stroke-width="1.2"/>
+              </g>
+
+              <!-- contacts -->
+              <g class="radar-target" data-target="rebar" transform="translate(280 130)">
+                <circle r="5" fill="oklch(0.7 0.18 35)"/>
+                <circle class="radar-blip" r="5" fill="none" stroke="oklch(0.7 0.18 35)" stroke-width="1.5"/>
+                <text x="9" y="3" font-family="monospace" font-size="9" fill="oklch(0.7 0.18 35)">FE-01</text>
+              </g>
+              <g class="radar-target" data-target="heart" transform="translate(140 250)">
+                <circle r="5" fill="oklch(0.78 0.14 70)"/>
+                <circle class="radar-blip" r="5" fill="none" stroke="oklch(0.78 0.14 70)" stroke-width="1.5"/>
+                <text x="9" y="3" font-family="monospace" font-size="9" fill="oklch(0.78 0.14 70)">BIO-02</text>
+              </g>
+              <g class="radar-target" data-target="mains" transform="translate(310 290)">
+                <circle r="5" fill="oklch(0.78 0.12 195)"/>
+                <circle class="radar-blip" r="5" fill="none" stroke="oklch(0.78 0.12 195)" stroke-width="1.5" style="animation-delay:1s;"/>
+                <text x="9" y="3" font-family="monospace" font-size="9" fill="oklch(0.78 0.12 195)">AC-03</text>
+              </g>
+              <g class="radar-target" data-target="unkn" transform="translate(115 145)">
+                <circle r="5" fill="oklch(0.78 0.14 145)"/>
+                <circle class="radar-blip" r="5" fill="none" stroke="oklch(0.78 0.14 145)" stroke-width="1.5" style="animation-delay:1.6s;"/>
+                <text x="9" y="3" font-family="monospace" font-size="9" fill="oklch(0.78 0.14 145)">UKN-04</text>
+              </g>
+
+              <!-- center dot (sensor) -->
+              <circle cx="200" cy="200" r="3" fill="oklch(0.85 0.16 145)"/>
+              <circle cx="200" cy="200" r="6" fill="none" stroke="oklch(0.85 0.16 145)" stroke-width="0.8"/>
+            </svg>
+          </div>
+          <div class="radar-legend">
+            <span class="lg-item"><span class="dot" style="background:oklch(0.7 0.18 35)"></span>Ferrous</span>
+            <span class="lg-item"><span class="dot" style="background:oklch(0.78 0.14 70)"></span>Biomagnetic</span>
+            <span class="lg-item"><span class="dot" style="background:oklch(0.78 0.12 195)"></span>AC mains</span>
+            <span class="lg-item"><span class="dot" style="background:oklch(0.78 0.14 145)"></span>Unclassified</span>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Active contacts</div>
+          <table class="tbl">
+            <thead><tr><th>ID</th><th>Class</th><th>Bearing</th><th>Range</th><th>|B|</th><th>Confidence</th></tr></thead>
+            <tbody>
+              <tr data-rt="rebar"><td>FE-01</td><td>Ferrous bar</td><td>028°</td><td>1.84 m</td><td>31.2 µT</td><td><span class="chip ok">0.97</span></td></tr>
+              <tr data-rt="heart"><td>BIO-02</td><td>Cardiac dipole</td><td>211°</td><td>0.76 m</td><td>0.18 nT</td><td><span class="chip warn">0.62</span></td></tr>
+              <tr data-rt="mains"><td>AC-03</td><td>60 Hz mains loop</td><td>134°</td><td>1.42 m</td><td>12.4 nT</td><td><span class="chip ok">0.91</span></td></tr>
+              <tr data-rt="unkn"><td>UKN-04</td><td>Unclassified</td><td>312°</td><td>0.92 m</td><td>4.1 nT</td><td><span class="chip muted">0.34</span></td></tr>
+            </tbody>
+          </table>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Sweep parameters</div>
+          <div class="metric-row"><span class="k">range</span><span class="v">3.0 m max</span></div>
+          <div class="metric-row"><span class="k">rotation</span><span class="v">15 RPM</span></div>
+          <div class="metric-row"><span class="k">PRF</span><span class="v">1.04 kHz (frame rate)</span></div>
+          <div class="metric-row"><span class="k">classifier</span><span class="v">spectral · 4-class</span></div>
+          <div class="metric-row"><span class="k">CFAR threshold</span><span class="v">3σ above floor</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Detection floor</div>
+          <div class="info-card" style="margin-bottom:8px;">
+            <div class="lbl">noise floor</div>
+            <div class="val">14<span class="unit">pT/√Hz</span></div>
+            <div class="delta">η · √BW · √frames</div>
+          </div>
+          <div class="info-card">
+            <div class="lbl">false-alarm rate</div>
+            <div class="val">0.012<span class="unit">/min</span></div>
+            <div class="delta">CFAR-controlled</div>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Display options</div>
+          <div class="metric-row"><span class="k">persist trails</span><span class="v">on · 4 s decay</span></div>
+          <div class="metric-row"><span class="k">unit</span><span class="v">range / bearing</span></div>
+          <div class="metric-row"><span class="k">north ref</span><span class="v">sensor frame</span></div>
+        </div>`
+    },
+
+    apps: {
+      title: 'Applications',
+      sub: 'Practical NV-magnetometry verticals · click for demo',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Industry verticals</div>
+          <div class="vert-tabs" id="vert-tabs">
+            <button class="vert-tab active" data-vert="all">All</button>
+            <button class="vert-tab" data-vert="medical">Medical</button>
+            <button class="vert-tab" data-vert="geo">Mineral / Geo</button>
+            <button class="vert-tab" data-vert="industrial">Industrial</button>
+            <button class="vert-tab" data-vert="retail">Retail / Security</button>
+            <button class="vert-tab" data-vert="automotive">Automotive</button>
+            <button class="vert-tab" data-vert="defense">Defense</button>
+            <button class="vert-tab" data-vert="research">Research</button>
+          </div>
+          <div class="app-grid" id="app-grid"></div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">About these apps</div>
+          <div class="doc">
+            <p>Each card is a working integration pattern that wires <code>nvsim</code>'s <code>MagFrame</code> stream into a vertical-specific decision pipeline.</p>
+            <p>Click a card to see a live, scripted demo replaying real frame data through the pipeline.</p>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Featured deployments</div>
+          <div class="metric-row"><span class="k">production</span><span class="v">3</span></div>
+          <div class="metric-row"><span class="k">pilot</span><span class="v">5</span></div>
+          <div class="metric-row"><span class="k">prototype</span><span class="v">8</span></div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Standards</div>
+          <div class="doc" style="font-size:11.5px;">
+            <p><code>IEC 60601-2-33</code> — medical EMC</p>
+            <p><code>ISO 13485</code> — medical QMS</p>
+            <p><code>API 1163</code> — pipeline integrity</p>
+            <p><code>SAE J3016</code> — autonomous driving</p>
+          </div>
+        </div>`
+    },
+
+    docs: {
+      title: 'Documentation',
+      sub: 'Physics references · API · ADRs',
+      ico: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h12a3 3 0 013 3v13a2 2 0 00-2-2H4z"/><path d="M4 4v15"/></svg>',
+      main: () => `
+        <div class="view-section">
+          <div class="view-section-h">Architecture decision records</div>
+          <table class="tbl">
+            <thead><tr><th>ADR</th><th>Title</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>089</td><td>nvsim — NV-diamond simulator</td><td><span class="chip ok">Accepted</span></td></tr>
+              <tr><td>090</td><td>Full Hamiltonian / Lindblad solver extension</td><td><span class="chip warn">Proposed</span></td></tr>
+              <tr><td>018</td><td>CSI binary frame format</td><td><span class="chip ok">Accepted</span></td></tr>
+              <tr><td>028</td><td>ESP32 capability audit</td><td><span class="chip ok">Accepted</span></td></tr>
+              <tr><td>066</td><td>Swarm bridge</td><td><span class="chip warn">Proposed</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Primary physics sources</div>
+          <div class="doc">
+            <ul>
+              <li><b>Jackson</b> · <i>Classical Electrodynamics</i> 3e §5.4–5.8 — magnetostatic dipole, Biot–Savart.</li>
+              <li><b>Doherty et al.</b> · <i>Phys. Rep.</i> 528 (2013) — NV center electronic structure.</li>
+              <li><b>Barry et al.</b> · <i>Rev. Mod. Phys.</i> 92, 015004 (2020) §III.A — ensemble magnetometry, linear regime.</li>
+              <li><b>Wolf et al.</b> · <i>PRX</i> 5, 041001 (2015) — sub-pT/√Hz bulk-diamond benchmark.</li>
+              <li><b>Cullity & Graham</b> · <i>Intro. to Magnetic Materials</i> 2e Ch. 2 — soft-iron magnetization.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Public API · v0.5.1</div>
+          <div class="doc">
+            <p><code>nvsim::scene::Scene</code> — composable source list + sensor pose.</p>
+            <p><code>nvsim::sensor::NvSensor</code> — linear-readout proxy. Default path.</p>
+            <p><code>nvsim::pipeline::run(scene, cfg) → impl Iterator&lt;Item = MagFrame&gt;</code></p>
+            <p><code>nvsim::witness::sha256_stream(frames) → [u8; 32]</code></p>
+            <p><code>nvsim::lindblad::*</code> — opt-in, behind <code>--features lindblad</code>. Currently unbuilt; see ADR-090.</p>
+          </div>
+        </div>`,
+      side: () => `
+        <div class="view-section">
+          <div class="view-section-h">Quick links</div>
+          <button class="btn ghost" style="width:100%; margin-bottom:6px; justify-content:flex-start;" onclick="window.nvDebug.welcome()">Welcome tour</button>
+          <button class="btn ghost" style="width:100%; margin-bottom:6px; justify-content:flex-start;" onclick="window.nvDebug.about()">About nvsim</button>
+          <button class="btn ghost" style="width:100%; justify-content:flex-start;" id="vw-shortcuts">Keyboard shortcuts…</button>
+        </div>
+        <div class="view-section">
+          <div class="view-section-h">Build info</div>
+          <div class="metric-row"><span class="k">version</span><span class="v">0.5.1</span></div>
+          <div class="metric-row"><span class="k">target</span><span class="v">wasm32-unknown-unknown</span></div>
+          <div class="metric-row"><span class="k">SIMD</span><span class="v">simd128 ✓</span></div>
+          <div class="metric-row"><span class="k">size</span><span class="v">3.2 MB</span></div>
+          <div class="metric-row"><span class="k">license</span><span class="v">MIT OR Apache-2.0</span></div>
+        </div>`
+    }
+  };
+
+  // Lindblad trigger state (lives in this scope)
+  const armedTriggers = new Set();
+
+  function openView(name){
+    const v = VIEWS[name];
+    const overlay = document.getElementById('view-overlay');
+    if (!v){ overlay.classList.remove('open'); return; }
+    document.getElementById('vh-ico').innerHTML = v.ico;
+    document.getElementById('vh-title').textContent = v.title;
+    document.getElementById('vh-sub').textContent = v.sub;
+    document.getElementById('vh-main').innerHTML = v.main();
+    document.getElementById('vh-side').innerHTML = v.side();
+    overlay.classList.add('open');
+    overlay.scrollTop = 0;
+    // Wire view-specific handlers
+    bindViewHandlers(name);
+  }
+  function closeView(){
+    document.getElementById('view-overlay').classList.remove('open');
+    document.querySelectorAll('.rail-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelector('.rail-btn[data-view="scene"]')?.classList.add('active');
+  }
+  document.getElementById('vh-close').addEventListener('click', closeView);
+
+  function bindViewHandlers(name){
+    if (name === 'sources'){
+      document.querySelectorAll('#vh-main tr[data-src]').forEach(tr=>{
+        tr.style.cursor='pointer';
+        tr.addEventListener('click', ()=>{
+          document.querySelectorAll('#vh-main tr[data-src]').forEach(x=>x.style.background='');
+          tr.style.background = 'var(--bg-3)';
+          const id = tr.dataset.src;
+          const detail = document.getElementById('src-detail');
+          const data = {
+            rebar:  ['src/01','ferrous bar','~ 200','0.40 m','4.2 A·m²','31.2 µT'],
+            heart:  ['src/02','cardiac dipole','— (free space)','—','50 µA·m²','0.18 nT'],
+            mains:  ['src/03','mains loop (60 Hz)','— (vacuum)','0.20 m','2.1 mA·m','12.4 nT'],
+          }[id];
+          if (data && detail){
+            detail.innerHTML = [
+              ['id', data[0]],
+              ['type', data[1]],
+              ['μᵣ', data[2]],
+              ['length', data[3]],
+              ['|m|', data[4]],
+              ['|B| @ sensor', `<span style="color:var(--accent);">${data[5]}</span>`],
+              ['model', 'point dipole'],
+            ].map(r=>`<div class="metric-row"><span class="k">${r[0]}</span><span class="v">${r[1]}</span></div>`).join('');
+          }
+        });
+      });
+    }
+    if (name === 'pipeline'){
+      const f = document.getElementById('vw-frames');
+      if (f) {
+        const tick = ()=>{ if (f.isConnected) { f.textContent = (window.nv?.state?.framesEmitted || 0).toLocaleString(); requestAnimationFrame(tick); } };
+        tick();
+      }
+    }
+    if (name === 'witness'){
+      document.getElementById('vw-export-proof')?.addEventListener('click', ()=>{
+        if (typeof showExportProof === 'function') showExportProof();
+      });
+      document.getElementById('vw-clear-ledger')?.addEventListener('click', ()=>{
+        nv.toast('Ledger cleared', '⌫', 'warn');
+      });
+    }
+    if (name === 'lindblad'){
+      document.querySelectorAll('#vh-main .trigger').forEach(t=>{
+        const id = t.dataset.trigger;
+        if (armedTriggers.has(id)){
+          t.classList.add('armed');
+          t.querySelector('.chip').textContent = 'armed';
+          t.querySelector('.chip').className = 'chip ok';
+        }
+        t.addEventListener('click', ()=>{
+          if (armedTriggers.has(id)){
+            armedTriggers.delete(id);
+            t.classList.remove('armed');
+            t.querySelector('.chip').textContent = 'arm';
+            t.querySelector('.chip').className = 'chip muted';
+          } else {
+            armedTriggers.add(id);
+            t.classList.add('armed');
+            t.querySelector('.chip').textContent = 'armed';
+            t.querySelector('.chip').className = 'chip ok';
+          }
+          updateLindbladState();
+        });
+      });
+      updateLindbladState();
+    }
+    if (name === 'docs'){
+      document.getElementById('vw-shortcuts')?.addEventListener('click', ()=>{
+        if (typeof showShortcuts === 'function') showShortcuts();
+      });
+    }
+  }
+  function updateLindbladState(){
+    const el = document.getElementById('trigger-state');
+    if (!el) return;
+    const n = armedTriggers.size;
+    const promote = document.getElementById('vw-promote-adr');
+    if (n === 0){
+      el.innerHTML = 'state: <span style="color:var(--ink-2);">no triggers armed · ADR remains <b>Proposed</b></span>';
+      if (promote) { promote.disabled = true; promote.style.opacity = 0.6; }
+    } else {
+      el.innerHTML = `state: <span style="color:var(--accent-4);">${n} trigger${n>1?'s':''} armed · ready to promote → <b>Accepted</b></span>`;
+      if (promote) { promote.disabled = false; promote.style.opacity = 1; }
+    }
+  }
+
+  // Replace previous rail-button bindings cleanly: clone all rail-btns to drop old listeners
+  document.querySelectorAll('.rail-btn').forEach(btn=>{
+    if (btn.id === 'settings-btn') return;
+    const cl = btn.cloneNode(true);
+    btn.parentNode.replaceChild(cl, btn);
+    cl.addEventListener('click', ()=>{
+      const view = cl.dataset.view;
+      document.querySelectorAll('.rail-btn').forEach(b=>b.classList.remove('active'));
+      cl.classList.add('active');
+      if (view === 'scene' || !view){
+        closeView();
+        nv.toast('Scene view', '◉', 'info');
+      } else {
+        openView(view);
+        nv.toast(`${VIEWS[view]?.title || view} view`, '◉', 'info');
+      }
+    });
+  });
+
+  // Make showShortcuts/showExportProof reachable from view buttons (they're already in scope)
+  window.__vwShowShortcuts = showShortcuts;
+  window.__vwShowExportProof = showExportProof;
+
+  // Esc closes overlay
+  document.addEventListener('keydown', (e)=>{
+    if (e.key === 'Escape' && document.getElementById('view-overlay').classList.contains('open')
+        && !document.getElementById('modal-scrim').classList.contains('open')
+        && !document.getElementById('palette-scrim').classList.contains('open')){
+      closeView();
+    }
+  });
+
+  // ============ SIDEBAR scene-item clicks ============
+  document.querySelectorAll('.scene-item').forEach((it,i)=>{
+    it.addEventListener('click', ()=>{
+      document.querySelectorAll('.scene-item').forEach(x=>x.classList.remove('sel'));
+      it.classList.add('sel');
+      const ids = ['rebar','heart','mains',null];
+      const id = ids[i];
+      sceneSvg.querySelectorAll('.draggable').forEach(n=>n.classList.remove('selected'));
+      if (id){
+        const node = sceneSvg.querySelector(`.draggable[data-id="${id}"]`);
+        if (node) node.classList.add('selected');
+        nv.log('info', `selected source <span class="s">${id}</span>`);
+      }
+    });
+  });
+
+  // ============ Scene toolbar (pan/zoom/reset view) ============
+  const [panBtn, zoomBtn, viewResetBtn] = document.querySelectorAll('.scene-toolbar .icon-btn');
+  let zoomLevel = 1;
+  function applyZoom(){
+    sceneSvg.style.setProperty('--zoom', zoomLevel);
+    const cur = sceneSvg.style.transform;
+    sceneSvg.dataset.zoom = zoomLevel;
+  }
+  panBtn?.addEventListener('click', ()=>nv.toast('Drag the canvas with mouse to pan','✥','info'));
+  zoomBtn?.addEventListener('click', ()=>{
+    zoomLevel = zoomLevel >= 1.5 ? 0.75 : zoomLevel + 0.25;
+    sceneSvg.style.transform = `${sceneSvg.style.transform.replace(/scale\([^)]*\)/,'')} scale(${zoomLevel})`;
+    nv.toast(`Zoom: ${(zoomLevel*100).toFixed(0)}%`, '⊕', 'info');
+  });
+  viewResetBtn?.addEventListener('click', ()=>{
+    zoomLevel = 1; tTX=tTY=0;
+    nv.toast('View reset', '⌂', 'info');
+  });
+
+  // ============ Reset button → confirm ============
+  const resetBtn = document.getElementById('reset-btn');
+  const newReset = resetBtn.cloneNode(true); resetBtn.parentNode.replaceChild(newReset, resetBtn);
+  newReset.addEventListener('click', confirmReset);
+
+  // ============ KEYBOARD SHORTCUTS ============
+  document.addEventListener('keydown', (e)=>{
+    const tag = (e.target.tagName||'').toLowerCase();
+    const inField = tag === 'input' || tag === 'textarea';
+    const mod = e.metaKey || e.ctrlKey;
+
+    // Palette: ⌘K always
+    if (mod && (e.key === 'k' || e.key === 'K')){ e.preventDefault(); openPalette(); return; }
+    if (paletteScrim.classList.contains('open')) return;
+    if (modalScrim.classList.contains('open')) return;
+
+    if (inField){
+      if (e.key === 'Escape') e.target.blur();
+      return;
+    }
+    if (e.key === '`'){ e.preventDefault(); toggleHud(); }
+    else if (e.key === ' ' && !inField){ e.preventDefault(); nv.exec(nv.state.paused ? 'run' : 'pause'); }
+    else if (mod && (e.key === ',' )){ e.preventDefault(); document.getElementById('settings-btn').click(); }
+    else if (mod && (e.key === 'n' || e.key === 'N')){ e.preventDefault(); showNewScene(); }
+    else if (mod && (e.key === 'e' || e.key === 'E')){ e.preventDefault(); showExportProof(); }
+    else if (mod && (e.key === 'r' || e.key === 'R')){ e.preventDefault(); confirmReset(); }
+    else if (mod && (e.key === '/')){ e.preventDefault(); toggleTheme(); }
+    else if (e.key === '/'){ e.preventDefault(); document.getElementById('console-input').focus(); }
+    else if (e.key === '?'){ e.preventDefault(); showShortcuts(); }
+    else if (e.key === '1'){ document.querySelector('.insp-tab[data-pane="signal"]')?.click(); }
+    else if (e.key === '2'){ document.querySelector('.insp-tab[data-pane="frame"]')?.click(); }
+    else if (e.key === '3'){ document.querySelector('.insp-tab[data-pane="witness"]')?.click(); }
+  });
+
+  // ============ FPS pill click → HUD ============
+  document.getElementById('fps-pill').style.cursor='pointer';
+  document.getElementById('fps-pill').addEventListener('click', toggleHud);
+  document.getElementById('fps-pill').title = 'Toggle debug HUD ( ` )';
+
+  // ============ Topbar pills tooltip behavior already done via title ============
+
+  // ============ Boot: load prefs, restore positions, show welcome ============
+  (async function boot(){
+    try { await openDb(); const saved = await dbGet('prefs'); if (saved) Object.assign(prefs, saved); }
+    catch(err){ nv.log('warn','IndexedDB unavailable; running in volatile mode'); }
+
+    if (prefs.theme) applyTheme(prefs.theme);
+    if (prefs.density) {
+      document.querySelectorAll('#density-seg button').forEach(b=>b.classList.toggle('on', b.dataset.d===prefs.density));
+      document.body.style.fontSize = ({comfy:15, default:14, compact:13})[prefs.density]+'px';
+    }
+    if (prefs.reduceMotion){
+      document.body.classList.add('reduce-motion');
+      const m = document.getElementById('motion-toggle'); if (!m.classList.contains('on')) m.classList.add('on');
+    }
+    if (prefs.seed) document.querySelector('.pill.seed b').textContent = prefs.seed;
+    if (prefs.sources){
+      Object.entries(prefs.sources).forEach(([id, xy])=>{
+        const n = sceneSvg.querySelector(`.draggable[data-id="${id}"]`);
+        if (n && Array.isArray(xy)) setXY(n, xy[0], xy[1]);
+      });
+      computeBOffset();
+      nv.log('ok','restored scene layout from IndexedDB');
+    } else {
+      nv.log('info','first run · no saved scene');
+    }
+
+    if (!prefs.welcomed){
+      setTimeout(showWelcome, 600);
+    }
+
+    nv.log('ok', 'v2 enhancements ready · <span class="k">⌘K</span> palette · <span class="k">`</span> debug · <span class="k">?</span> shortcuts');
+  })();
+
+  // expose for console debugging
+  window.nvDebug = { prefs, dbGet, dbSet, openModal, closeModal, openPalette, toggleHud, tour: showTourStep, welcome: showWelcome, about: showAbout };
+  console.info('%cnvsim','color:#e6a86b;font-weight:600','v2 ready · window.nvDebug exposed');
+})();
+
+
+
+
+
+

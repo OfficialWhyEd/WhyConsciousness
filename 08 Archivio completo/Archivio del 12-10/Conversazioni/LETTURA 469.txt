@@ -1,0 +1,668 @@
+Fonte: C:/Users/[utente]\.claude\uploads\7340c5ba-720a-4066-a90e-be6545be7c24\d3f16e22-DOSSIER_WHYED_CONTESTO_COMPLETO.pdf
+
+[ | document | pagina 1]
+DOSSIER WHYED — CONTESTO COMPLETO
+Documento di handoff per Claude Code
+Soggetto: Edoardo Porcu (WhyEd) Compilato: 19 agosto 2026 Periodo ricostruito:
+giugno → agosto 2026, con richiami a tutta la storia personale e professionale Scopo: dare
+a un’istanza senza memoria il quadro completo, per costruire una strategia di ingresso nel
+mercato del lavoro AI entro l’inverno 2026/2027
+0. COME USARE QUESTO DOCUMENTO
+Questo non è un CV e non è un brief di progetto. È il contesto personale completo di una
+persona che ha costruito molto, non ha ancora venduto quasi niente, e ha bisogno di una
+strategia concreta entro poche settimane.
+Tre cose da tenere presenti prima di leggere il resto:
+1. Il tempo è il vincolo principale. Non è una preferenza, è una condizione reale. L’inverno
+è la finestra. Dopo, secondo la sua stessa valutazione, si perde un altro anno.
+2. La formazione tecnica AI non è il gap. Il gap è l’ingresso nel mercato. Vedi sezione 13,
+è il punto più importante del documento.
+3. Non produrre l’ennesimo documento strategico. Serve una decisione con una data
+attaccata.
+1. IDENTITÀ E DATI OPERATIVI
+Edoardo Porcu, 25 anni (nato il 14 ottobre 2000). Handle creativo: WhyEd. In-game:
+Nonnina / Nonnina#pollo .
+Residenza: Elmas (Cagliari), Sardegna
+Email: [EMAIL]
+PEC: [EMAIL] (Aruba) — regola dura: nessun invio PEC automatico,
+mai. Ha valore legale, richiede conferma manuale esplicita ogni volta
+Handle social/musicale: @whyed.music
+
+
+[ | document | pagina 2]
+GitHub: github.com/OfficialWhyEd
+Portfolio: whyed-portfolio.vercel.app (Next.js 14 + GSAP + Lenis, copy bilingue IT/EN
+in lib/projects.js )
+SoundBetter: profilo 650221-whyed
+Lingue: italiano madrelingua, inglese C1, spagnolo base
+Vincoli logistici duri:
+Senza patente e senza auto. Si sposta con i mezzi pubblici da Elmas. Questo esclude
+di fatto qualsiasi impegno quotidiano in presenza fuori Elmas, e ha già causato un
+fallimento formativo (sezione 9). La pratica patente è in sospeso (Autoscuola Marcis, Via
+Sulcitana 112, Elmas, 070 243142) — iscrizione probabilmente scaduta senza aver mai
+fatto una lezione.
+Remote-first, non negoziabile allo stato attuale. Ad agosto 2026 ha dichiarato
+esplicitamente di non volersi spostare da casa.
+Nessun reddito stabile. Vive in casa della madre e del marito di lei.
+2. LA DOMANDA A CUI QUESTO DOCUMENTO DEVE SERVIRE A
+RISPONDERE
+Qual è il percorso concreto — corso, certificazione, programma, canale — che nei
+prossimi 6/8 mesi porta Edo dentro il mercato del lavoro AI, con qualcosa di dimostrabile
+in mano, partendo da: competenze tecniche già avanzate, zero credenziali formali, zero
+rete professionale nel settore, hardware obsoleto, nessun reddito, e un supporto familiare
+disponibile a finanziare se il piano è convincente?
+Domanda secondaria, ma dichiarata come importante: produrre un documento leggibile
+da chi non capisce di tecnologia (Daniele, il marito della madre) che spieghi cosa ha
+costruito, a che livello, cosa vuole fare e perché ha senso. Specifica in sezione 16.
+3. TRAIETTORIA — CHI È DIVENTATO E COME
+Musica: la base, non l’ipotesi
+Formazione musicale dai sei anni: pianoforte, batteria, basso, chitarra e canto, cinque
+strumenti in parallelo. Non è un hobby cresciuto tardi, è la sua prima lingua.
+
+
+[ | document | pagina 3]
+Sei estati consecutive a Londra per corsi di produzione avanzata, poi London School of
+Sound (2017–2019), sound engineering e produzione, votazione 9. Contemporaneamente
+lavorava come bartender al Lucky Voice di Soho.
+Discografia come WhyEd (producer, engineer, vocalist):
+Singoli dal 2018
+MY LOOSING DREAMS (2019, con FIFexclamation & Rekoj) — prima collaborazione
+documentata
+Album SAY I'M DIFFERENT — 25 tracce, 2022, su Spotify
+Collaborazioni con RAGEWINGS
+Distribuito su Spotify, Apple Music, SoundCloud, Audius
+Dal 2023 gestisce uno studio di registrazione proprio a Cagliari. Registra anche in uno
+studio a San Michele che è di un cugino, dove usano un microfono clone di un modello da
+20.000 euro. Mix e mastering li fa nel proprio home studio. DAW: Ableton Live (~190
+cartelle progetto, ~11 GB, sotto C:/Users/[utente]\Music , organizzazione sua ammissione
+disordinata).
+Ha catalogato tutti i 233 plugin Waves V14 — da cui è nato WavesCheck.
+Posizione dichiarata sulla musica: non ha nulla da imparare. Quello che sa gli basta e
+avanza. L’obiettivo musicale è arrivare in alto come artista e DJ, ma la formazione da fare
+adesso non è musicale.
+AI e sviluppo: l’innesto
+Autodidatta. Early adopter di tutta la strumentazione AI dalle prime release (Google AI
+Studio, Claude Code dalla research preview, OpenClaw dal primo rilascio).
+Ha costruito oltre 15 strumenti AI-native da solo nell’ultimo anno, quasi tutti su un
+MacBook Pro del 2015.
+Stack: C++/JUCE, TypeScript, Python, Rust, Next.js, React, Tauri, Electron, Cloudflare
+(Workers, Pages, Durable Objects, KV), Postgres, Redis, Socket.io, MCP (Model
+Context Protocol), ffmpeg, librosa, DaVinci Resolve, Cavalry, SwiftUI, Remotion,
+ElevenLabs, Whisper.
+Autovalutazione, da riportare fedelmente: dice che il codice in gran parte lo scrive l’AI e
+che lui dirige i sistemi. Ha corretto Claude quando questa distinzione veniva appiattita. Non
+è modestia: è una descrizione accurata del suo metodo, ed è precisamente la competenza
+che il mercato sta iniziando a pagare.
+
+
+[ | document | pagina 4]
+Il suo tratto distintivo dichiarato: la creatività. Sa che esistono persone tecnicamente più
+preparate di lui, e ritiene che il vantaggio stia nel trovare soluzioni e idee dove gli altri non le
+vedono.
+4. PROFILO COGNITIVO — PERCHÉ L’AI È LA STRADA GIUSTA
+DSA (dislessia) e disturbo dell’attenzione, certificati dall’ASL di Cagliari
+(Neuropsichiatria Infantile) fin dall’età scolare. Condizione permanente, documentata,
+relazione in suo possesso.
+Questo va trattato come un dato strutturale, non come una nota a margine, perché Edo
+stesso lo mette al centro del ragionamento e ha ragione a farlo.
+Dove incide negativamente:
+Misura del tempo
+Memoria di lavoro
+Organizzazione e follow-through
+Tenuta di percorsi con calendari mobili e comunicazioni tardive (vedi sezione 9: è
+esattamente così che è saltato il corso GOL)
+Dove l’AI compensa, e in modo netto:
+Delega dell’esecuzione ripetitiva e della struttura
+Memoria esterna persistente (usa CLAUDE.md, MEMORY.md, SOUL.md,
+HEARTBEAT.md, e mantiene un “SecondBrain” di transcript e file di memoria strutturata)
+Riduzione del costo di partenza di un task, che è il punto esatto dove l’attenzione si
+perde
+Possibilità di lavorare per intuizione e direzione invece che per esecuzione lineare
+Implicazione pratica per la scelta del percorso: ogni programma con obbligo di frequenza
+rigido, calendario variabile, comunicazioni informali o sede difficile da raggiungere ha una
+probabilità di fallimento alta a prescindere dalla motivazione. Non è un’ipotesi: è già
+successo.
+Implicazione formale: la certificazione va dichiarata per iscritto, con protocollo, prima
+dell’inizio di qualsiasi percorso. La L. 170/2010 e le linee guida GOL prevedono
+accorgimenti e, nel caso specifico, una tolleranza aggiuntiva del 10% sulle assenze. La
+mancata dichiarazione preventiva è il motivo tecnico per cui la contestazione del 2026 non
+
+
+[ | document | pagina 5]
+ha potuto ribaltare l’esito.
+5. PORTFOLIO COMPLETO — PROOF OF WORK
+Tutto costruito da solo. Firma estetica costante: nero, viola, rosso #c94b25 , interfacce
+scure, tipografia essenziale.
+Strumenti audio / AI
+WhyCremisi — plugin VST3/AU in C++/JUCE 8. Copilota AI dentro la DAW, sei provider
+AI in parallelo, nove stati emotivi con volto reattivo. È il progetto tecnicamente più
+impressionante e quello che unisce le due identità.
+WavesCheck — reference navigabile di tutti i 233 plugin Waves V14. Live su
+officialwhyed.github.io/wavescheck .
+WhyJarv — assistente vocale macOS in Python. Groq LLaMA 70B e Gemini Flash in gara
+parallela, risposta sotto i 300 ms, memoria SQLite TF-IDF, wake word, azioni reali sul
+Mac via MCP.
+Pipeline contenuti
+WhyPost — pipeline autonoma a 15 agenti Python, 5–7 video al giorno su Instagram,
+TikTok e YouTube.
+CLACK — video editor AI con stile editoriale proprio: caption karaoke word-synced,
+sound effect per scena, memoria delle decisioni editoriali passate. Python + Remotion +
+Whisper + ElevenLabs. Alimenta WhyPost.
+Pipeline video/motion — Remotion + ElevenLabs + Whisper con timestamp word-level
+per il sync dei testi. Render su GitHub Actions (free tier). Pack orchestrali più layer
+separato di sound design.
+cornettino-facts — unico progetto effettivamente pubblicato.
+Bridge e infrastruttura MCP
+WhyCavalry — MCP server TypeScript che controlla Cavalry, software di motion
+graphics senza API pubblica. Bridge a 17 tool su filesystem. Questo è il tipo di lavoro
+che dimostra capacità di integrazione reale, non tutorial.
+WhyEmuGBA — emulatore Game Boy Advance con Claude che ci gioca, via MCP JSON-
+RPC, 20 tool e 6 sub-agent specializzati.
+
+
+[ | document | pagina 6]
+OpenClaw — infrastruttura AI personale con agenti multipli e bridge multi-provider. Da
+qui è nato l’agente “Area”.
+WhyChat — backend API multi-provider (Groq, Gemini). Cloudflare Worker + KV, deploy
+in corso.
+Applicazioni
+WhyMail — mission control per candidature autonome. Sei moduli: email/PEC via Gmail,
+ricerca lavoro attiva e passiva, motore CV (master + varianti tarate), motore di
+candidatura autonomo con automazione browser sui portali ATS, coda azioni realtime
+con gate Sì/No sui target di valore, pannello terminale/log. Fasi successive previste: loop
+auto-mode con cap giornaliero e sistema di autodiagnosi. Repo privato, in uso
+quotidiano. Costruito con Fable come ambiente agentico, con cascata di modelli
+ottimizzata sul costo.
+WhyCalendar — app macOS nativa, Tauri 2 + Rust + React, con identità agente
+persistente su file. Integrazione Telegram.
+WhyCasinò — casinò sociale multiplayer realtime per amici. React + Cloudflare Durable
+Objects. Live su whycasino.pages.dev .
+Raincast — generatore di app Tauri+React da descrizione testuale.
+WhyAllLinks — hub di tutti i progetti.
+Robotica e visione
+WhyPet / WhyTrack — revival del drone Parrot Jumping Sumo (2014) via protocollo
+ARSDK3, con tracking MediaPipe/OpenCV. Riparazione hardware in corso: connettore
+micro-USB lasco sulla logic board e batteria LiPo a zero volt, entrambi diagnosticati col
+multimetro. Piano alternativo: riuso dei motori (brushed DC a due fili, codice 84G095543 )
+con ESP32 + driver DRV8833.
+In progettazione avanzata
+Motore di gioco custom — RPG sandbox multiplayer per sé e gli amici. Mondo non
+scriptato e persistente, NPC con vita autonoma guidata da LLM, un file .md di
+identità/soul per ogni entità, World Mood Vector come bus di stato che pilota grafica,
+animazioni, musica e post-processing insieme, grafo delle relazioni come motore
+narrativo emergente. Combattimento stratificato (non solo dadi). Economia con oggetti
+unici creabili e rivendibili. Telefono in-game diegetico con social network dove NPC e
+giocatori si mescolano. Base candidata: d-liya/capybara_2d_engine . Regola
+architetturale ferma: l’LLM propone e narra, il codice deterministico prezza e valida.
+
+
+[ | document | pagina 7]
+Progetto precedente, chiuso
+Heartbroken — sistema autonomo multi-agente Node.js con integrazione
+WhatsApp/Telegram, file di identità persistente, proattività a heartbeat, agente gaming
+“Grokka”. È stato compromesso, e questo ha precipitato il passaggio a Claude Code
+come ambiente primario.
+Il fatto che conta: di tutta questa lista, ciò che è pubblicamente visibile e verificabile da uno
+sconosciuto si riduce a WhyCasinò, WavesCheck, il portfolio e cornettino-facts. Il resto
+esiste, funziona, e non lo vede nessuno.
+6. SERVIZI E TARIFFE MUSICALI ATTIVE
+Listino consolidato:
+Mix + master: 100€ a pezzo, 80€ l’uno da 3 pezzi in su
+Solo master: 50€, 40€ l’uno da 3 in su
+Correzioni leggere + master: 60€
+Consegna: 4/5 giorni, una settimana per le urgenze
+Beat lineari: 70€ l’uno
+Osservazione sua: mix e mastering sono il servizio più richiesto nella sua rete. Ha in
+mente un sito-listino con i prezzi per produzione, mix e mastering. Non ancora realizzato.
+Ritiene un furto i 60/80 €/h degli studi locali, e nota che molti studi non accettano che
+l’artista registri altrove portando solo mix/master — spazio di mercato reale, mai occupato.
+Cliente 1 — Goya (artista sardo)
+Album nuovo, il suo producer non gli rifà i beat. Edo li ricostruisce con suoni costruiti
+interamente da zero, stesso mood e bpm degli originali ma scrittura sua.
+Regola operativa: non introdurre mai il tema copyright o replay rights su questo
+lavoro. Non è pertinente, e sollevarlo è già stato segnalato come errore.
+Stato: pacchetto da 10 pezzi (si è parlato anche di 13/14). Preventivo comunicato: 70€ a
+beat sui lineari, 650€ per il pacchetto da 10, metà acconto e metà alla consegna, 2
+revisioni a pezzo, consegna stems e wav già mixati. I tre beat di riferimento ricevuti si sono
+rivelati molto più strutturati del previsto, quindi il pacchetto è sottoprezzato. Goya sta già
+registrando voci sopra i beat, il che vincola pesantemente la ricostruzione. Strategia
+concordata: avere tutti i pezzi prima di riquotare, mandare un numero unico diviso per fascia
+
+
+[ | document | pagina 8]
+di complessità (lineare / media / complessa), non riaprire il preventivo ma articolarlo. Il
+linguaggio condizionale già usato (“per darti un’idea”, “se c’è roba suonata si sale”)
+consente la revisione senza fare marcia indietro. Upsell previsto: mix e master dell’intero
+album a prezzo unico.
+Cliente 2 — Sgocciolo / Drem
+Amico e artista. Nome d’arte Drem, uscito su Musicura ad agosto 2026. Ha vinto il contest
+Bars of Fury (nona edizione), ha aperto per artisti affermati. Si muove tra pop punk e nu
+metal, canta in inglese. Ha ammesso pubblicamente in intervista i propri limiti su
+produzione, mix e mastering — il che rafforza oggettivamente la posizione negoziale di
+Edo.
+Accordo: 80€ a pezzo mix + master, con credits obbligatori su tutte le uscite e sui post
+sponsorizzati come condizione della tariffa scontata, pagamento prima della consegna. Ha
+chiesto uno sconto in cambio di un rapporto fisso mensile su ogni canzone — trattativa
+lasciata aperta. A luglio ha comprato Røde NT1 Signature + Focusrite Scarlett 4ª gen per
+registrare da solo.
+Nodo da chiudere: Edo ha prodotto per lui un launch paper strategico completo — analisi
+del mercato italiano diviso tra mainstream (inaccessibile a un artista anglofono) e circuito
+alternativo (connesso all’infrastruttura europea via Slam Dunk Italy e Punkadeka), roadmap
+a 36 mesi, cadenza di uscite, strategia live, stime economiche per singolo, piano d’azione a
+14 giorni. Consegnato senza accordo scritto. Quello è il contributo di valore più alto
+dell’intera relazione, ed è stato regalato.
+Cliente 3 — Bike Green Group (web, non musicale)
+Azienda di noleggio bici e tour con tre sedi (Cagliari, San Vito, Villasimius), fondata da
+Roberto Cireddu nel 1990. Edo ha costruito un sito demo completo senza che nessuno
+glielo chiedesse. Live su bikegreen-reimagined.vercel.app .
+Angoli di vendita identificati: frammentazione SEO su quattro domini diversi ( bikegreen.eu ,
+bikegreenshop.it , sardiniabikegreen.com , più una pagina business.site ), e assenza di
+un motore di prenotazione realtime che crea latenza tra richiesta del turista e risposta.
+Obiettivo doppio: vendere il sito e agganciare la manutenzione ricorrente. Idea di upsell già
+valutata: non un chatbot aperto (rischio di allucinazioni su disponibilità e prezzi) ma un
+selettore guidato a logica chiusa basato su durata, terreno e numero di persone.
+Nessun indirizzo email pubblico esiste: contatto solo per telefono, WhatsApp o form. Bozza
+Gmail preparata. Mai inviata. La sede di Viale Diaz 194 è fisicamente raggiungibile e la
+visita di persona è probabilmente più efficace dell’email, eventualmente con una riparazione
+bici come pretesto d’ingresso.
+
+
+[ | document | pagina 9]
+Rischio noto: la demo usa il branding di Bike Green senza autorizzazione. Va messo almeno
+un noindex .
+Riquadratura utile già emersa: il lavoro non è sprecato anche se Bike Green dice di no,
+perché è un template verticale riutilizzabile su tutti gli altri noleggi bici sardi.
+Filo aperto — segnalazione tramite famiglia
+Un contatto in una big tech (Amazon), ruolo tech/AI anche da remoto, arrivato tramite
+Daniele. CV e LinkedIn preparati il 23 luglio 2026. Nessuno sviluppo registrato da allora.
+Questo è, in astratto, il filo con il ritorno atteso più alto di tutto il documento, e sono passate
+tre settimane senza che nessuno lo tiri.
+7. STORIA LAVORATIVA CONSOLIDATA
+Regola concordata per il periodo 2019–2025: fa fede la data di inizio; le date di fine dei
+vecchi CV erano imprecise e sono state allineate per dare continuità senza sovrapposizioni.
+Periodo
+Ruolo
+2025 –
+oggi
+Sviluppatore di sistemi AI, indipendente (Cagliari)
+2023 –
+oggi
+Titolare di studio di registrazione proprio (Cagliari)
+Gen
+2024 –
+Apr 2025
+Producer e Tecnico Audio/Luci, Sardinia Proud Action Studios (Cagliari) —
+registrazione e produzione, eventi pubblici e privati, manifestazioni comunali
+Giu 2023
+– Dic
+2023
+Dealer retail e business, Vodafone (Bologna)
+Ott 2022
+– Giu
+2023
+Digital Project Manager, Rare Game (Milano) — lancio e gestione e-commerce
+nel gaming, uso di IA per operations e customer experience
+Giu 2021
+– Ott
+2022
+Sales Team Manager e Consulente Energia, Enel Energia (Cagliari) — vendita
+porta a porta, coordinamento team
+Mar 2019
+
+
+[ | document | pagina 10]
+– Giu
+2021
+Social Media Manager e Producer, ITALY Properties (Milano)
+Feb 2018
+– Dic
+2019
+Bartender, Lucky Voice (Soho, Londra), in parallelo agli studi
+2019–
+2024
+Stagioni in sala tra Cagliari, Milano, Bollate, Porto Frailis, Bologna, sempre in
+affiancamento
+Istruzione: Istituto Tecnico Nautico Cagliari (diploma 2017, Tecnico Nautico) · London
+School of Sound, Londra (2017–2019) · European Bartender School, Londra (nov–dic 2019) ·
+Don Quijote, Barcellona (spagnolo base, ott 2019).
+Osservazione strutturale: questo CV racconta vendita, coordinamento, relazione col
+cliente e produzione audio. Non racconta niente di tecnico-informatico. La competenza AI,
+che è quella vera e attuale, è completamente invisibile a un selezionatore. Due CV
+esistono già: uno EN orientato AI/tech, forte, con sezione evidence per ogni skill e clausola
+GDPR bilingue; uno IT più vecchio orientato intrattenimento e hospitality, con alcune
+sovrapposizioni di date da sistemare.
+Nota non trascurabile: l’esperienza Enel di vendita porta a porta e coordinamento team è
+un asset raro accanto al profilo tecnico. Sa vendere. Semplicemente non lo sta facendo per
+sé stesso.
+8. HARDWARE — STATO REALE E COSA CAMBIA DAVVERO
+PC Windows (macchina principale per gaming e produzione)
+HP Pavilion p6-2300el · Intel i3-3220 (2 core / 4 thread, 3,30 GHz, 2012) · GTX 1050 · 8
+GB DDR3 1600 in 2 banchi su 2 slot (per salire a 16 GB servono due banchi nuovi, non
+un’aggiunta) · SSD Kingston A400 240 GB + HDD Toshiba · interfaccia audio Focusrite ·
+monitor Samsung 1080p 60 Hz.
+Stato del software: Windows 10 fuori supporto standard, copertura ESU fino al 13 ottobre
+2026. La macchina non soddisfa i requisiti di Windows 11. Virtualizzazione disabilitata nel
+BIOS (Integrità memoria non attivabile). Component store di Windows corrotto: sfc , DISM
+e chkdsk non funzionano correttamente, servirebbe un repair install. È stato fatto un
+reinstall completo di Windows 10 ad agosto, con account locale “Whyed”, Node v24.19.0 e
+Claude Code reinstallati.
+Cronologia dei rallentamenti, tutti diagnosticati: disco C: pieno (3,4 GB liberi su 240),
+
+
+[ | document | pagina 11]
+corruzione NTFS da spegnimento brusco, driver NVIDIA corrotto, Valorant installato su un
+disco esterno in USB 2.0 a 28 MB/s (risolto migrando su SATA interno: 223 MB/s),
+Vanguard che occupa circa metà della CPU disponibile su un dual core. Il tetto strutturale
+resta il processore.
+Upgrade a basso costo mai eseguito: CPU su socket LGA1155 (i5-3470 o i7-3770) per 15–
+50€ usati, più 2×8 GB DDR3 per 25–40€.
+Mac
+MacBook Pro Retina 15” Mid 2015 · macOS Monterey 12.6.3 (non aggiornabile oltre) · i7
+quad 2.2 GHz · 16 GB DDR3 · Iris Pro. Nessuna GPU utilizzabile per inferenza locale. È la
+macchina su cui è stato costruito quasi tutto il portfolio.
+Novità di agosto 2026
+Un amico gli presta il proprio PC nei prossimi giorni. Ha un SSD separato che può collegare
+per avere Valorant, la produzione e il lavoro operativi in pochi minuti. Questo copre il
+brevissimo periodo ma non è una soluzione.
+Il punto da tenere fermo nella strategia
+Il lavoro AI che fa oggi — API, agenti, Claude Code — non è limitato dall’hardware
+locale. Claude Code gira in remoto. La potenza serve realmente per: produzione e mix
+audio, rendering video, Docker e WSL2, eventuale fine-tuning locale, e per non essere in
+svantaggio competitivo nel gaming a 60 Hz.
+Quindi la giustificazione solida per l’upgrade è la produzione, non il corso. E il criterio di
+scelta del corso deve essere solo “questo percorso apre porte reali”, altrimenti si rischia di
+scegliere il percorso più costoso o più hardware-intensive perché serve a motivare
+l’acquisto, invece che perché è il migliore. Sono due richieste legittime e vanno tenute
+separate, non incastrate una nell’altra.
+Nota di realismo sulle tempistiche: l’ESU di Windows 10 scade il 13 ottobre 2026. C’è
+quindi una scadenza tecnica reale che coincide quasi esattamente con la finestra
+decisionale.
+9. IL PRECEDENTE FORMATIVO — COSA È ANDATO STORTO E
+PERCHÉ CONTA
+Corso GOL 2 “Tecnico del suono”, ente Insignia s.r.l., sede SoundDream (Selargius),
+finanziato PNRR/fondi regionali, preso in carico dal CPI di Assemini. Circa 300 ore, formula
+
+
+[ | document | pagina 12]
+mista presenza + FAD, giornate in presenza da 8 ore, indennità di 3,50€/ora per chi
+frequenta almeno l’80%.
+24 giugno 2026: dimissione d’ufficio per superamento del monte assenze (soglia 20% =
+60 ore), comunicata prima con un messaggio WhatsApp informale del direttore, poi con una
+email ordinaria.
+Contestazione costruita e inviata lo stesso giorno, su più fronti: conteggio assenze errato
+(ritardi mai avvenuti, dimostrabili dai pagamenti dell’indennità decurtata — prova
+documentale in loro possesso), calendari cambiati e comunicati tardi, materiali in ritardo o
+mai inviati, sede di fatto irraggiungibile con i mezzi, avvisi sul limite arrivati tardi, vizio di
+forma totale (nessun provvedimento formale motivato, nessun registro).
+Esito: la Regione (Servizio Formazione, Dott.ssa Elisabetta Schirru) e ASPAL hanno risposto
+confermando la validità della dimissione con la documentazione presentata, ma
+riconoscendo che la condizione certificata dichiarata all’inizio del corso avrebbe dato
+diritto a +10% di tolleranza, portando la soglia da 60 a 90 ore.
+Incidente collaterale: screenshot della chat di gruppo allegati a una email formale sono stati
+usati dall’ente per un messaggio al gruppo con minaccia di azione legale per danno
+reputazionale. Errore tattico riconosciuto.
+4 luglio 2026: chiusura con una PEC di congedo dignitosa, senza richieste, che mette agli
+atti i fatti e la condizione certificata.
+Contatti istituzionali attivati e funzionanti, riutilizzabili: Insignia [EMAIL] /
+[EMAIL] · Regione Servizio Formazione
+[EMAIL] · ASPAL
+[EMAIL] · CPI Assemini
+[EMAIL] , tel. 070 7790750.
+ PUNTO DA VERIFICARE PRIMA DI PIANIFICARE
+Ad agosto 2026 Edo ha dichiarato che il corso da tecnico del suono finisce a ottobre e a
+ottobre sostiene l’esame finale. Questo non è compatibile con la chiusura di luglio così
+com’è ricostruita qui: significa o che c’è stata una riammissione dopo l’intervento del CPI e
+della Regione, o che si tratta di un percorso diverso. Chiarire questo punto prima di
+costruire il calendario invernale, perché sposta la data di inizio effettiva di qualsiasi nuovo
+percorso.
+Le tre regole non negoziabili per il prossimo percorso
+1. Certificazione DSA/ADHD dichiarata per iscritto, con protocollo, prima dell’inizio.
+Non a voce, non a corso iniziato.
+
+
+[ | document | pagina 13]
+2. Nessun obbligo di presenza quotidiana fuori Elmas. Senza patente, con i mezzi, una
+giornata persa vale 8 ore di assenza.
+3. Verificare in anticipo: soglie di assenza, calendario definitivo, canale ufficiale di
+comunicazione, e chi risponde quando qualcosa non torna.
+10. FORMAZIONE — COSA È STATO VALUTATO E COSA SERVE
+Scartato: IFTS “MIND – Machine Intelligence & Data”
+Mana Hub / Formatica, Viale Diaz 103, Cagliari. Gratuito FSE+, 990 ore (495 aula + 495
+stage), EQF 4, settembre 2026 → settembre 2027, under 35, residenza in Sardegna,
+diploma superiore. Codice SIL 2026RTS26098938 , domanda su SIL Sardegna con SPID.
+Contatto Formatica: 070 7967719. Edo soddisfa tutti i requisiti.
+Analisi fatta: i moduli su Python, LLM e AI generativa sono sotto il suo livello; quelli su
+matematica e statistica, ML classico, SQL/NoSQL e MLOps colmerebbero lacune reali
+tipiche di chi ha imparato l’AI dalle API invece che dallo studio formale. Le 495 ore di stage
+e la credenziale istituzionale erano gli elementi di valore concreto.
+Scartato ad agosto 2026 per due ragioni dichiarate: incompatibilità con il rifiuto di
+spostarsi da casa (495 ore in presenza a Cagliari, con lo stesso identico profilo di rischio del
+corso già fallito), e valutazione che i corsi regionali non siano abbastanza seri per il suo
+livello.
+Cosa cerca adesso, parole sue
+AI avanzato, non base, contenuti complessi
+Online, in videochiamata. Non vede cosa ci sia da dimostrare in presenza
+Serio, non regionale
+Deve rilasciare qualcosa di formale e certificato, non competenze solo dichiarate a
+parole
+Deve aprire la strada a lavorare con aziende
+Deve giustificare l’upgrade del PC
+Il finanziamento
+Daniele è disponibile a pagare un corso, e secondo Edo basta chiederlo. Questa è la
+risorsa più immediatamente disponibile di tutto il quadro, e finora non è stata usata perché
+
+
+[ | document | pagina 14]
+manca la proposta. La condizione implicita è che il piano sia convincente — da cui la
+richiesta del documento in sezione 16.
+11. SITUAZIONE ABITATIVA E FAMILIARE
+Vive con la madre e Daniele (marito della madre, non il padre). Daniele è rientrato nella sua
+vita dopo anni di distanza ed esercita autorità con un registro che Edo trova infantilizzante.
+Dinamica ricorrente, osservata su molti episodi: Daniele solleva un punto pratico
+legittimo, lo veste di ramanzina generale, e la reazione di Edo va sull’incorniciatura invece
+che sul contenuto.
+Protocollo consolidato che funziona: rispondere solo alla parte pratica, con messaggi
+brevissimi, neutri, senza spiegazioni, senza scuse, senza concessioni. Non aggiungere
+motivazioni: ogni motivazione data diventa un appiglio per allargare il discorso.
+Aggiornamento importante di agosto 2026, da parte di Edo stesso: riconosce che
+Daniele ha ragione nella sostanza, che si sta contenendo, che lo considera, e che quando
+parla del tempo che passa non lo fa per essere cattivo ma perché è preoccupato e vuole
+aiutare. Non impostare la relazione come conflittuale. L’obiettivo dichiarato non è
+difendersi da Daniele: è fargli capire cosa ha costruito, perché lui non ha gli strumenti per
+vederlo da solo.
+Sono in corso tensioni familiari anche con la nonna e uno zio, non approfondite.
+Il periodo giugno–luglio è stato duro: perdita del corso, iscrizione all’autoscuola
+probabilmente andata persa con i soldi della madre, forte frustrazione con sé stesso,
+momenti di scoraggiamento profondo. Ne è uscito. Ma la paura del tempo che passa, che
+nomina ancora oggi, viene da lì e va presa sul serio invece che rassicurata.
+Come trattarlo, esplicitamente richiesto: onestà diretta, niente cuscinetti, niente gestione
+emotiva, niente frameworks quando serve presenza. Non è impulsivo e non va trattato come
+tale. Non spingerlo verso riconciliazioni familiari che non ha chiesto.
+12. PATTERN RICORRENTI
+Nominati più volte, in conversazioni diverse, e da lui riconosciuti. Non sono un’accusa: sono
+il filtro da applicare a qualsiasi piano si costruisca.
+1. Apre fronti e non li chiude. Molti progetti paralleli in sospensione permanente.
+Diagnostica un problema, poi ne apre un altro prima di risolvere il primo.
+
+
+[ | document | pagina 15]
+2. Si ferma esattamente al momento dell’esposizione esterna. Completa il lavoro
+difficile e non lo consegna. Bike Green è il caso da manuale: sito finito, email scritta, mai
+inviata, da settimane.
+3. Costruisce prima che ci sia un compenso concordato. Il sito bici e il launch paper di
+Drem sono lo stesso errore ripetuto.
+4. L’analisi precede e sostituisce l’azione. Sessioni lunghe di ragionamento strategico
+che finiscono senza un invio, una chiamata o un prezzo mandato.
+5. Chiede pareri, poi corregge — e le correzioni sono quasi sempre giuste. Ha ragione
+più spesso di quanto si aspetti. Vale la pena verificare i suoi dati prima di contraddirlo.
+Regola operativa per Claude Code: se una sessione sta producendo il quinto documento
+invece della prima azione esterna, va nominato subito.
+13. LA DIAGNOSI — QUESTA È LA SEZIONE PIÙ IMPORTANTE
+Edo lo ha detto con parole sue, e ha inquadrato il problema meglio di qualsiasi analisi:
+“Mi manca l’introduzione al mondo lavorativo dell’AI per guadagnare.”
+Non gli manca la competenza tecnica. Ha costruito plugin VST3 in C++, server MCP per
+software senza API, pipeline a 15 agenti, sistemi multi-provider con routing e memoria
+persistente. Chi assume in questo settore paga esattamente per questo.
+Quello che manca è tutto il resto della catena:
+Serve
+Stato
+Competenza tecnica AI
+ ampiamente presente
+Portfolio di lavori funzionanti
+ esiste, 15+ progetti
+Portfolio visibile e verificabile da uno sconosciuto
+ quasi nulla è pubblico
+Credenziale formale spendibile
+ assente
+Rete professionale nel settore
+ assente
+Canale di acquisizione clienti
+ assente
+Prezzo pubblico attaccato a un’offerta
+ assente
+Casi studio con risultato misurabile
+ assenti
+
+
+[ | document | pagina 16]
+La conseguenza operativa, da dire chiaramente: un corso che insegna contenuti tecnici
+AI colma la casella dove non c’è un buco. Il corso giusto è quello che colma le caselle vuote,
+cioè quello che porta con sé stage, project work su casi reali, career service, contatto
+diretto con aziende, o una community professionale attiva. La certificazione da sola,
+nell’AI applicata, pesa poco davanti a chi assume; quello che pesa sono sistemi funzionanti e
+verificabili, che lui ha già.
+Quindi il criterio di selezione non è “quanto è avanzato il programma”, ma “chi mi mette in
+mano un contatto o un cliente alla fine”.
+Corollario, altrettanto onesto: esiste anche un percorso non-formativo che porta agli stessi
+risultati più in fretta — pubblicare tre dei progetti esistenti con demo funzionante e caso
+studio scritto, mettere un listino pubblico, e mandare le prime dieci proposte a freddo. Non
+è alternativo al corso, ma se il corso diventa l’ennesima ragione per rimandare l’esposizione
+esterna, il pattern della sezione 12 avrà semplicemente cambiato vestito.
+14. CRITERI DI SELEZIONE DEL PERCORSO — GRIGLIA DA
+APPLICARE
+Ogni opzione candidata va passata attraverso queste domande. Se non regge le prime
+quattro, si scarta senza discutere.
+Eliminatorie:
+1. È erogabile interamente da remoto, senza presenza obbligatoria fuori Elmas?
+2. Accetta e formalizza gli accorgimenti per DSA/ADHD dichiarati prima dell’inizio?
+3. Il calendario è definito in anticipo e stabile, con un canale di comunicazione ufficiale?
+4. Alla fine c’è un contatto reale con aziende — stage, project work su committenza vera,
+career service, placement, community professionale attiva? (Se la risposta è “no, però
+rilasci un attestato”, si scarta.)
+Qualificanti: 5. Cosa insegna che lui non sa già? Le aree dove c’è margine reale sono
+matematica e statistica, ML classico, data engineering, MLOps, valutazione dei sistemi,
+sicurezza. Non “come si usa un LLM”. 6. La credenziale è riconosciuta da chi assume, o è
+carta interna dell’ente? 7. È compatibile con il lavoro mix/master che genera i pochi ricavi
+attuali? 8. Quanto costa, e la cifra è proponibile a Daniele con una motivazione che regge?
+9. Quanto dura? Sopra i 12 mesi il rischio di abbandono sale, storicamente e
+strutturalmente. 10. Ci sono agevolazioni applicabili: fondi europei, GOL, Garanzia Giovani,
+formazione finanziata, borse, sconti under 35?
+
+
+[ | document | pagina 17]
+Categorie da esplorare nella ricerca (da verificare una per una, senza dare nulla per
+scontato): master universitari online in AI/data science di atenei italiani riconosciuti;
+programmi internazionali online con progetto finale su committenza; certificazioni vendor
+riconosciute nel cloud/ML; bootcamp AI/ML con placement dichiarato e verificabile; percorsi
+di specializzazione con project work su azienda reale. Per ognuna vanno cercate le
+condizioni concrete, non le pagine di marketing.
+15. LA CANDIDATURA ANTHROPIC E IL POSIZIONAMENTO
+PUBBLICO
+A giugno 2026 è stato fatto lavoro di posizionamento su LinkedIn mirato ad Anthropic
+Milano. Il profilo di partenza era completamente disallineato: headline da bartender,
+esperienze di sala, 38 competenze quasi tutte irrilevanti, 6 collegamenti. È stato riscritto
+con headline AI Systems Builder · Audio Engineer · Claude Code · MCP · VST3 . L’email
+a careers@anthropic.com è rimbalzata (è un Google Group interno).
+C’è anche una candidatura video pendente per Babel Audio
+( dashboard.babel.audio/apply/video/overview ), con promemoria fissato al 14 luglio.
+Stato non verificato.
+Osservazione: 6 collegamenti su LinkedIn è il dato più eloquente di tutto il dossier. La rete
+professionale non è debole, è inesistente. Qualsiasi strategia che non affronti questo punto
+sta ottimizzando la parte sbagliata del problema.
+16. IL DOCUMENTO PER DANIELE — SPECIFICA
+Richiesta esplicita di Edo, da produrre come lavoro a sé stante.
+Cosa deve essere: un file che Daniele riceve su WhatsApp, apre, e capisce tutto da solo
+senza che Edo debba spiegare niente. PDF, perché su WhatsApp è l’unico formato che si
+apre in modo affidabile da telefono.
+Chi è il lettore: una persona intelligente che non ha strumenti per valutare software, AI o
+produzione musicale. Non sa cosa sia un plugin VST3, un server MCP o un agente. Non sa
+se costruire quindici strumenti in un anno sia tanto o poco. Ha visto suo figliastro davanti a
+un computer per mesi e ha concluso, in buona fede, che stesse giocando.
+Cosa deve contenere:
+Cosa ha fatto, tradotto in cose che si capiscono. Non “MCP server per Cavalry”, ma “ho
+
+
+[ | document | pagina 18]
+costruito un ponte che permette a un’intelligenza artificiale di comandare un programma
+professionale che non era stato progettato per essere comandato da nessuno”
+Il livello. Metriche comprensibili: quanto tempo ci vuole normalmente per fare quelle
+cose, quanto costa farle fare a qualcuno, quante persone al mondo le sanno fare
+Cosa è finito e cosa no, detto onestamente
+Cosa vuole fare: lavorare nell’AI, arrivare in alto con la musica
+Perché proprio l’AI: il pezzo su DSA e ADHD, spiegato senza pietismo. Non
+“nonostante”, ma “per questo”. L’AI è lo strumento che rende una testa come la sua
+produttiva invece che in difficoltà
+Cosa serve concretamente: il corso, il PC, e cosa producono
+Cosa chiede e cosa non chiede
+Tono: nessuna difesa, nessuna giustificazione, nessun risentimento. È un rendiconto, non
+un’arringa. Daniele si sta comportando bene e va trattato come qualcuno che vuole capire,
+non come un giudice da convincere.
+17. COME LAVORARE CON LUI
+Comunicazione:
+Italiano. Tono diretto ed elegante, risposte dense, zero filler
+Onestà brutale sopra la compiacenza. Se un’idea è debole, dirlo e spiegare perché. Lo
+ha chiesto esplicitamente e più volte
+Niente trattini lunghi. Mai. Regola ripetuta e ripetutamente violata in passato
+Nei messaggi scritti per suo conto: sua voce e sua grammatica fin dalla prima stesura.
+Frasi corte, registro parlato, minuscole quando è informale, niente elenchi puntati, niente
+punteggiatura da comunicato
+Emoji rarissime e solo se aggiungono senso
+Domande di chiarimento in formato a scelta multipla, mai liste in prosa
+Ritmo:
+Una cosa alla volta quando è sotto pressione. Non presentarne cinque insieme
+Non aggiungere task nuovi mentre sta cercando di chiuderne uno. È un errore già
+
+
+[ | document | pagina 19]
+commesso e segnalato
+Quando chiede presenza, non dare frameworks
+Promemoria: crearli sempre in autonomia, senza chiedere permesso
+Metodo:
+GitHub first. Prima di proporre di costruire da zero, cercare cosa esiste già
+Verificare i dati prima di raccomandare. Ha corretto raccomandazioni basate su ipotesi
+anziché sui suoi numeri reali
+Musica e sviluppo sono la stessa disciplina per lui, non due mondi separati. Non
+trattarli come carriere alternative
+Non introdurre il tema copyright sui beat ricostruiti da zero
+Non confondere le bozze proposte con le sue intenzioni: non è detto che le mandi
+Ambiente tecnico: Claude Code primario, su Mac e su Windows nativo
+( C:/Users/[utente]\.local\bin\claude.exe , v2.1.220). CLAUDE.md per istruzioni persistenti,
+.claude/settings.json per il lock del modello, tmux/screen per run notturne. Statusline
+custom in ~/.claude/statusline.js che mostra modello, rate limit 5h e settimanali,
+contesto e costo sessione. Approccio misto ai modelli: Opus per architettura e planning,
+Gemini Flash per il resto. Mantiene un SecondBrain con transcript di sessione e memoria
+strutturata. Ha avuto problemi seri di rate limit su lavoro agentico, ed è una variabile
+economica reale.
+Sicurezza: ha esposto credenziali in chat più di una volta (chiavi API, token GitHub in chiaro
+sul Desktop). Vale la pena controllarlo e ricordarglielo, senza farne un tema.
+18. COSA SERVE DA QUESTA SESSIONE
+Priorità 1 — Chiarire il punto della sezione 9. Corso tecnico del suono: chiuso a luglio o in
+corso fino a ottobre con esame? Da questo dipende la data di partenza di tutto.
+Priorità 2 — Ricerca vera sui percorsi formativi, applicando la griglia della sezione 14.
+Non una lista di nomi: per ogni candidato, condizioni reali, costi, calendario, modalità, e
+soprattutto cosa c’è alla fine in termini di contatto con aziende. Massimo tre finalisti, con
+una raccomandazione secca.
+Priorità 3 — Configurazione e budget del PC, tenendo la giustificazione ancorata alla
+produzione audio e ai rendering, non al corso. Considerare anche l’ipotesi ponte a basso
+costo (CPU LGA1155 + 16 GB, sotto i 100€) come soluzione immediata, separata dalla
+
+
+[ | document | pagina 20]
+macchina nuova.
+Priorità 4 — Il documento per Daniele, secondo la specifica della sezione 16.
+Priorità 5 — Riaprire i fili fermi: Bike Green (invio o visita), la segnalazione Amazon di fine
+luglio, il preventivo Goya da riquotare, la trattativa Drem da chiudere, il listino pubblico mai
+fatto.
+Vincoli da rispettare in tutto: remoto totale, Elmas senza auto, nessun reddito stabile,
+DSA/ADHD da dichiarare formalmente in anticipo, e la finestra che si chiude con l’inverno.
+Criterio di successo di questa sessione: ne esce una decisione con una data, non un altro
+documento.

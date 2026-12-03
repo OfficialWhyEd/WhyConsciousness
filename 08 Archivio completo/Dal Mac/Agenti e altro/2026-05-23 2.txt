@@ -1,0 +1,10 @@
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L2] Assistant: ⚠️ Agent failed before reply: This operation was aborted | This operation was aborted. Logs: openclaw logs --follow MEDIA:/Users/[utente]/.openclaw/media/outbound/voice-1779499094038---bd5971cf-6ccd-40c5-a437-d6ffd96bce94.mp3
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L3] Assistant: ⚠️ Agent failed before reply: No API key found for provider "groq". Auth store: /Users/[utente]/.openclaw/agents/grommit/agent/auth-profiles.json (agentDir: /Users/[utente]/.openclaw/agents/grommit/agent). Configure auth for this agent (openclaw agents add <id>) or 
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L4] Assistant: ⚠️ Agent failed before reply: No API key found for provider "groq". Auth store: /Users/[utente]/.openclaw/agents/grommit/agent/auth-profiles.json (agentDir: /Users/[utente]/.openclaw/agents/grommit/agent). Configure auth for this agent (openclaw agents add <id>) or 
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L5] Assistant: ⚠️ Agent failed before reply: No API key found for provider "groq". Auth store: /Users/[utente]/.openclaw/agents/grommit/agent/auth-profiles.json (agentDir: /Users/[utente]/.openclaw/agents/grommit/agent). Configure auth for this agent (openclaw agents add <id>) or 
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L8] User: Rispondi solo con OK se funzioni correttamente.
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L9] Assistant: [assistant turn failed before producing content]
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L10] User: Rispondi solo con OK se funzioni.
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L11] Assistant: [assistant turn failed before producing content]
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L13] Assistant: [assistant turn failed before producing content]
+[grommit/sessions/grommit/013f748e-5b4b-41f3-8717-512a43915103.jsonl#L14] User: ci sei?

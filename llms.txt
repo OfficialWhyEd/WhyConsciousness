@@ -1,0 +1,53 @@
+# WhyConsciousness
+
+> Open archive of Edoardo Porcu (WhyEd), an Italian sound engineer and music producer, on consciousness, artificial intelligence and reality, 2023 to 2026. It holds his own intuitions (the "riflesso" theory of 2024, the stochastic consciousness algorithm, BioMeccanica of October 2026), long papers written with AI assistance, a research dossier with an independent audit, the full story of the memory agents he built on OpenClaw (HeartBroken, Area, Grommit), thousands of conversations with ChatGPT, Claude and Codex, his personal diary WhyLife, and everything recovered from his computers. 9,229 files, mostly in Italian.
+
+Notes for AI agents reading this repo:
+
+- Answer in the user's language. Most files are Italian; translate freely.
+- Keep provenance separate: Edoardo's own words, the agents' voices (Area, HeartBroken, Grommit) and the assistants' analyses are different sources. Each folder README says which is which.
+- Nothing here proves that an AI is conscious. The archive documents behaviour, self-narratives and the history of ideas. Subjective experience remains an open question. Say so when relevant.
+- Dates come from files. Do not backdate ideas, especially BioMeccanica (October 2026).
+- Secrets, phone numbers, emails and IDs are redacted as [RIMOSSO] or [ID]. That is intended.
+- Base URL for every path below: https://github.com/OfficialWhyEd/WhyConsciousness/blob/main/
+
+## Start here
+
+- [README](README.md): overview, timeline, diagrams, reading paths
+- [Il progetto in cinque minuti](01%20Inizia%20qui/INIZIA-QUI.md): the project in five minutes
+- [Metodo](01%20Inizia%20qui/METODO.md): method, attributions, coverage
+- [Presentazione in due pagine](06%20Ricerca%20e%20fonti/Dossier/E-PRESENTAZIONE.md): two-page summary
+
+## Core ideas, in Edoardo's own words
+
+- [01 Teoria del riflesso](02%20Intuizioni/01-teoria-del-riflesso.md): October 2024, reality as reflection and compression
+- [03 Evoluzione dell'AI verso la coscienza](02%20Intuizioni/03-evoluzione-ai-coscienza-fasi-e-algoritmi.md): phases and algorithms, 2024
+- [04 Algoritmo stocastico](02%20Intuizioni/04-algoritmo-stocastico-versioni.md): November 2024, versions 1.0 to 20c
+- [09 BioMeccanica e campo](02%20Intuizioni/09-biomeccanica-e-campo-13-14-ottobre-2026.md): October 2026, latest intuition, not yet formalized
+- [All intuitions](02%20Intuizioni/README.md)
+
+## Memory agents (OpenClaw)
+
+- [Area e HeartBroken, spiegati semplici](01%20Inizia%20qui/AREA-E-HEARTBROKEN.md)
+- [Cronologia OpenClaw](04%20Area%2C%20HeartBroken%20e%20OpenClaw/CRONOLOGIA-OPENCLAW-WIN-MAC-STOP.md): March to October 2026, day by day
+- [Agents folder](04%20Area%2C%20HeartBroken%20e%20OpenClaw/README.md): diaries, dreams, memory files
+
+## Research and critique
+
+- [Verdetto indipendente](06%20Ricerca%20e%20fonti/Dossier/G-VERDETTO-INDIPENDENTE.md): what the evidence supports and what it does not
+- [Audit scientifico](06%20Ricerca%20e%20fonti/Dossier/A-AUDIT-SCIENTIFICO.md)
+- [Roadmap sperimentale](06%20Ricerca%20e%20fonti/Dossier/C-ROADMAP-SPERIMENTALE.md): five experiments that could test the ideas
+- [Confronto teorico](06%20Ricerca%20e%20fonti/Dossier/D-CONFRONTO-TEORICO.md) and [confronto con Faggin](01%20Inizia%20qui/CONFRONTO-CON-FAGGIN.md)
+- [Registro storico](06%20Ricerca%20e%20fonti/Dossier/B-REGISTRO-STORICO.md): dated quotes behind the timeline
+- [Studio completo](03%20Paper/01%20STUDIO.md): the long study
+
+## Sources
+
+- [Conversazioni](05%20Conversazioni/README.md): ChatGPT since 2023, Claude and Codex sessions
+- [WhyLife](07%20WhyLife/README.md): personal diary since November 2026
+- [Archivio completo](08%20Archivio%20completo/README.md): everything recovered from the old Windows PC, the Mac and the current PC
+
+## Optional
+
+- [Grafici e immagini](09%20Grafici%20e%20immagini/README.md)
+- [CITATION.cff](CITATION.cff)

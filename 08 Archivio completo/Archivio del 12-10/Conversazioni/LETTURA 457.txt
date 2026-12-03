@@ -1,0 +1,66 @@
+Fonte: C:/Users/[utente]\.claude\projects\C--Users-Whyed\memory\codex-in-parallelo.md
+
+[ | document | documento completo]
+---
+name: codex-in-parallelo
+description: "LEGGERE PRIMA DI TOCCARE FILE CONDIVISI O IL 3D DI APHI: Codex CLI (GPT Plus) in parallelo dal 15/09 al 14/10/2026; le parti 3D e rig complicate della mascotte vanno a gpt-6-astra guardando i due usage"
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: b49d54e7-23c6-44c0-9fd9-0f08fac95ba7
+  modified: 2026-09-15T11:01:26.725Z
+---
+
+Dal 15/09/2026 fino al 14/10/2026 Whyed usa in parallelo:
+- Claude Pro (Claude Code, questo)
+- ChatGPT Plus con Codex CLI
+
+Stato al 15/09: lo sta ancora sistemando. Alcune cose di Codex gli piacciono, altre no. Il remote control di Codex "funziona malissimo".
+
+**Why:** vuole confrontare i due strumenti per un mese e decidere. Ha chiesto "molta attenzione".
+
+**How to apply:**
+- Due AI sullo stesso PC: prima di modificare un file o una cartella, controllare che non l'abbia toccata Codex nel frattempo (date di modifica, git status).
+- Non cancellare o "sistemare" file, config o cartelle di Codex (`~/.codex`, `AGENTS.md`) senza chiederglielo.
+- Non parlare male di Codex per partito preso: lui sta valutando, dargli fatti.
+- Voce in lista lavori: "Codex in parallelo fino al 14 ottobre". Vedi [[lista-lavori-whyed]], [[chiavi-e-segreti]].
+
+## Cosa ho sistemato il 15/09/2026
+- `C:/Users/[utente]\.codex\AGENTS.md`: tutte le regole di CLAUDE.md e delle memorie, riscritte per Codex. E' il file che tiene aggiornato chi lavora con lui.
+- `config.toml`: `[features] memories = true` (era spenta). Backup: `config.toml.bak-2026-09-15-1312`.
+- Reinstallato con l'installer ufficiale (`chatgpt.com/codex/install.ps1`, hash verificato) in `~/.codex/packages/standalone`; **il npm `@openai/codex` e' stato tolto** perche' il demone del remote control gira solo con l'installer. Exe: `C:/Users/[utente]\AppData\Local\Programs\OpenAI\Codex\bin\codex.exe`.
+- Demone: `codex remote-control start` (stato "still connecting"), codice: `codex remote-control pair`. Manca l'abbinamento dal telefono.
+- Skill `whatsed` copiata in `~/.codex/skills/`.
+- I suoi 2 file di Codex (rapporto cronologico PDF + indice.html) stanno in `Documents\Codex\analisi-claude-2026-09-14`, glieli ho mandati io.
+- Suo giudizio del 15/09: "terribile", 50% dei token settimanali in 12 ore, dubita di continuare. Non spingerlo, dargli fatti.
+
+## Sua conclusione del 15/09/2026, dopo 12 ore di prova
+- Usa Codex **solo da terminale**; l'app (Chat / Work) non gli piace, e' confusa.
+- Parole sue sul terminale rispetto a Claude Code: "fa davvero schifo in confronto".
+- Si e' scusato per avermi "sottovalutato". Non ricordarglielo: e' una cosa chiusa.
+
+## Potenziato il 15/09/2026, pomeriggio
+- Codex ha ora: le 96 skill mie (copiate in `~/.codex/skills`), i 5 agenti personali come skill `agente-mixy/vally/whyrig/designo/clack`, AGENTS.md, memoria accesa.
+- **Io posso dargli lavori da qui**: skill `codex` in `~/.claude/skills/codex/SKILL.md` con il comando provato (`codex exec --skip-git-repo-check --sandbox workspace-write -C <dir> -o esito.txt "<compito>"`). Test riuscito: ha creato e verificato un file.
+- Non fatto: MCP Discord su Codex (il classificatore blocca la copia del token). Se lo vuole, lo fa lui: `codex mcp add discord --env DISCORD_TOKEN=<token> -- npx -y mcp-discord`.
+- Test: `codex exec` a cui chiedo "chi sono io" risponde giusto da AGENTS.md. Costo 14k token a domanda.
+
+## Mappa completa del 15/09/2026, pomeriggio (verificata dal vivo)
+- Modello impostato: `gpt-6-astra` (effort fino a `ultra`, che delega a sotto-agenti). Altri: gpt-5.6-sol/terra/luna, gpt-5.5. Tutti 272k contesto, testo+immagini.
+- **Generazione immagini funziona da terminale** (provata: goccia.png 1024x1024 in 1 minuto). Skill di sistema `imagegen`, PNG anche trasparenti, salvate in `~/.codex/generated_images`.
+- Ricerca web con `--search`. Browser/computer-use e plugin Office (Word, PDF, Excel, PowerPoint) attivi.
+- **Niente voce nel terminale**: la voce vera e' nell'app ChatGPT, separata da Codex e con limiti suoi.
+- Limiti: si leggono con `node C:/Users/[utente]/.claude/scripts/codex-usage.js` (JSON-RPC `account/rateLimits/read` sull'app-server). Il 15/09 alle 14: 5 ore al 98%, settimana al 47%.
+- Tutta la mappa sta nella skill [[codex]] (`~/.claude/skills/codex/SKILL.md`).
+
+## Divisione del lavoro decisa da lui il 15/09/2026, sera
+Parole sue: "le parti 3D e del rig della mascotte userai gpt 6 astra per fare le cose complicate guardando sia il tuo usage sia quello di codex".
+- **Le parti complicate di 3D, rig e ambienti 3D della mascotte** (Aphi) vanno a `gpt-6-astra` via `codex exec`, non le faccio io.
+- **Prima di darle a Codex controllo i due usage**: il mio (skill `claude-usage`) e quello di Codex (`node C:/Users/[utente]/.claude/scripts/codex-usage.js`). Chi ha piu' margine lavora.
+- Per immagini e ambienti 3D: usare gli strumenti gia' piu' usati e migliorarli sempre, non cambiare strada ogni volta. Stessa cosa concettuale in ogni sessione.
+- Codex entra nel lavoro **senza ricominciare da zero e senza duplicare**: io gli passo il contesto (SPECIFICA.md, reference, stato) e lui fa il pezzo, non riesplora tutto.
+- Progetto collegato: connectome della fruit fly in locale, prima esperimento, poi da provare sul comportamento e sul rig di Aphi. Vedi [[mascotte-whyed-personaggio]].
+
+**Come chiedere un parere a GPT Sol da qui (provato il 23/09/2026):**
+`codex exec --skip-git-repo-check -s read-only -C "<cartella>" -o "<file risposta>.md" "<richiesta>" < /dev/null`
+Senza `--skip-git-repo-check` si ferma (cartella non git); senza `< /dev/null` resta ad aspettare l'input. Il modello di default è gpt-5.6-sol. Usato come revisore severo dell'analisi quantica: ha trovato 30 esagerazioni vere. Lui vuole che lo si usi, soprattutto quando i crediti di Claude stanno finendo.

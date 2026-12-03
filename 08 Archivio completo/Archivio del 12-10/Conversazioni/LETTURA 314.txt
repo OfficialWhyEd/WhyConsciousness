@@ -1,0 +1,3779 @@
+Fonte: C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio\agents\main\sessions\1ec09ca9-299e-4bc2-b5b1-9aa7f4908ce5.jsonl
+
+[2026-04-07T04:26:58.165Z | oc_user | 5]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "128",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:26 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Come ti chiami?
+
+[2026-04-07T04:26:59.486Z | oc_assistant | 6]
+<final>Mi chiamo Heartbroken.</final>
+
+[2026-04-07T04:28:20.100Z | oc_user | 7]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "130",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che agenti leggi?
+
+[2026-04-07T04:28:25.869Z | oc_assistant | 8]
+<final>🔴 Ho accesso al **Protocollo Consiglio di Guerra (MiroFish)**.
+
+Nella cartella `C:/Users/[utente]\Desktop\micro-fish` risiedono 40 agenti, la cui operatività è orchestrata tramite il file `mondo.json`. Come da protocollo, non vengono attivati tutti insieme: ne seleziono dinamicamente 4 alla volta in base alle necessità del turno, per mantenere alta l'efficienza del sistema.</final>
+
+[2026-04-07T04:57:52.908Z | oc_user | 10]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:08.619Z | oc_user | 16]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:30.780Z | oc_user | 22]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:55.067Z | oc_user | 28]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:56.581Z | oc_user | 30]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T05:09:47.327Z | oc_user | 33]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:09.071Z | oc_user | 39]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:30.967Z | oc_user | 45]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:55.336Z | oc_user | 51]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:11:19.840Z | oc_user | 57]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:11:21.365Z | oc_user | 59]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T06:13:23.418Z | oc_user | 62]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:13:46.693Z | oc_user | 68]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:08.767Z | oc_user | 74]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:32.468Z | oc_user | 80]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:55.419Z | oc_user | 86]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:18.304Z | oc_user | 92]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:41.354Z | oc_user | 98]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:56.435Z | oc_assistant | 102]
+<final>🔴 Sono qui. Attualmente sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:17:14.020Z | oc_user | 104]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "145",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:16 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi?
+
+[2026-04-07T06:17:36.348Z | oc_user | 110]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "145",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:16 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi?
+
+[2026-04-07T06:17:38.225Z | oc_assistant | 111]
+<final>🔴 Sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:18:40.932Z | oc_user | 113]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:18:56.609Z | oc_user | 119]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:19:19.236Z | oc_user | 125]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:19:43.712Z | oc_user | 131]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:06.031Z | oc_user | 137]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:30.079Z | oc_user | 143]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:32.512Z | oc_user | 145]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:22:06.005Z | oc_user | 148]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:22:23.412Z | oc_user | 154]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:22:47.541Z | oc_user | 160]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:10.273Z | oc_user | 166]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:33.529Z | oc_user | 172]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:57.120Z | oc_user | 178]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:24:20.181Z | oc_user | 184]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:24:23.447Z | oc_assistant | 185]
+<final>🔴 Sono qui. Sempre operativo.</final>
+
+[2026-04-07T06:25:24.614Z | oc_user | 187]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:25:47.197Z | oc_user | 193]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:09.734Z | oc_user | 199]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:33.458Z | oc_user | 205]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:56.456Z | oc_user | 211]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:19.521Z | oc_user | 217]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:43.301Z | oc_user | 223]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:45.271Z | oc_assistant | 224]
+<final>🔴 Come confermato precedentemente, sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:28:08.375Z | oc_user | 226]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:28:24.104Z | oc_user | 232]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:28:48.313Z | oc_user | 238]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:11.405Z | oc_user | 244]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:33.355Z | oc_user | 250]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:57.980Z | oc_user | 256]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:30:01.345Z | oc_assistant | 259]
+<final>🔴 Chiedo scusa, ho controllato di nuovo: in questo esatto momento il sistema è in rotazione su `ollama/glm-5:cloud`, con fallback attivo su `google/gemini-flash-lite-latest`. La configurazione è dinamica.</final>
+
+[2026-04-07T06:30:54.065Z | oc_user | 261]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:09.761Z | oc_user | 267]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:32.248Z | oc_user | 273]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:59.071Z | oc_user | 279]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:36:58.581Z | oc_user | 285]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:37:22.325Z | oc_user | 291]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:37:48.565Z | oc_user | 297]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:11.960Z | oc_user | 303]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:35.013Z | oc_user | 309]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:58.958Z | oc_user | 315]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:39:21.738Z | oc_user | 321]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:39:34.696Z | oc_assistant | 325]
+<final>🔴 Tutto risolto. Ho rimosso i fallback di Google: il sistema ora è configurato per utilizzare esclusivamente `ollama/glm-5:cloud`.</final>
+
+[2026-04-07T06:39:45.785Z | oc_user | 327]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:06.840Z | oc_user | 333]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:30.323Z | oc_user | 339]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:53.121Z | oc_user | 345]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:17.895Z | oc_user | 351]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:42.230Z | oc_user | 357]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:54.798Z | oc_user | 360]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "163",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:42:16.789Z | oc_user | 365]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:42:32.474Z | oc_user | 371]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:42:55.018Z | oc_user | 377]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:43:23.500Z | oc_user | 383]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:43:46.762Z | oc_user | 389]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:15.139Z | oc_user | 395]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:37.598Z | oc_user | 401]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:49.781Z | oc_user | 404]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:06.194Z | oc_user | 410]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:33.449Z | oc_user | 416]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:57.767Z | oc_user | 422]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:46:21.011Z | oc_user | 428]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:46:44.405Z | oc_user | 434]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:47:07.068Z | oc_user | 440]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T04:26:58.165Z | user | 5]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "128",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:26 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Come ti chiami?
+
+[2026-04-07T04:26:59.486Z | assistant | 6]
+<final>Mi chiamo Heartbroken.</final>
+
+[2026-04-07T04:28:20.100Z | user | 7]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "130",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che agenti leggi?
+
+[2026-04-07T04:28:25.869Z | assistant | 8]
+<final>🔴 Ho accesso al **Protocollo Consiglio di Guerra (MiroFish)**.
+
+Nella cartella `C:/Users/[utente]\Desktop\micro-fish` risiedono 40 agenti, la cui operatività è orchestrata tramite il file `mondo.json`. Come da protocollo, non vengono attivati tutti insieme: ne seleziono dinamicamente 4 alla volta in base alle necessità del turno, per mantenere alta l'efficienza del sistema.</final>
+
+[2026-04-07T04:57:52.908Z | user | 10]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:08.619Z | user | 16]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:30.780Z | user | 22]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:55.067Z | user | 28]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T04:58:56.581Z | user | 30]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "136",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 06:57 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora?
+
+[2026-04-07T05:09:47.327Z | user | 33]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:09.071Z | user | 39]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:30.967Z | user | 45]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:10:55.336Z | user | 51]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:11:19.840Z | user | 57]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T05:11:21.365Z | user | 59]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "138",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 07:09 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi ora
+
+[2026-04-07T06:13:23.418Z | user | 62]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:13:46.693Z | user | 68]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:08.767Z | user | 74]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:32.468Z | user | 80]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:14:55.419Z | user | 86]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:18.304Z | user | 92]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:41.354Z | user | 98]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "143",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:15:56.435Z | assistant | 102]
+<final>🔴 Sono qui. Attualmente sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:17:14.020Z | user | 104]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "145",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:16 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi?
+
+[2026-04-07T06:17:36.348Z | user | 110]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "145",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:16 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello usi?
+
+[2026-04-07T06:17:38.225Z | assistant | 111]
+<final>🔴 Sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:18:40.932Z | user | 113]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:18:56.609Z | user | 119]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:19:19.236Z | user | 125]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:19:43.712Z | user | 131]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:06.031Z | user | 137]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:30.079Z | user | 143]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:20:32.512Z | user | 145]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "149",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci seu?
+
+[2026-04-07T06:22:06.005Z | user | 148]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:22:23.412Z | user | 154]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:22:47.541Z | user | 160]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:10.273Z | user | 166]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:33.529Z | user | 172]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:23:57.120Z | user | 178]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:24:20.181Z | user | 184]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "153",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-07T06:24:23.447Z | assistant | 185]
+<final>🔴 Sono qui. Sempre operativo.</final>
+
+[2026-04-07T06:25:24.614Z | user | 187]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:25:47.197Z | user | 193]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:09.734Z | user | 199]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:33.458Z | user | 205]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:26:56.456Z | user | 211]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:19.521Z | user | 217]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:43.301Z | user | 223]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "155",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:25 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Che modello stai usando?
+
+[2026-04-07T06:27:45.271Z | assistant | 224]
+<final>🔴 Come confermato precedentemente, sto operando sul modello `ollama/gemini-3-flash-preview:latest`.</final>
+
+[2026-04-07T06:28:08.375Z | user | 226]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:28:24.104Z | user | 232]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:28:48.313Z | user | 238]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:11.405Z | user | 244]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:33.355Z | user | 250]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:29:57.980Z | user | 256]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "157",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:28 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Sicuro?
+
+[2026-04-07T06:30:01.345Z | assistant | 259]
+<final>🔴 Chiedo scusa, ho controllato di nuovo: in questo esatto momento il sistema è in rotazione su `ollama/glm-5:cloud`, con fallback attivo su `google/gemini-flash-lite-latest`. La configurazione è dinamica.</final>
+
+[2026-04-07T06:30:54.065Z | user | 261]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:09.761Z | user | 267]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:32.248Z | user | 273]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:31:59.071Z | user | 279]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "159",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:30 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:36:58.581Z | user | 285]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:37:22.325Z | user | 291]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:37:48.565Z | user | 297]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:11.960Z | user | 303]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:35.013Z | user | 309]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:38:58.958Z | user | 315]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:39:21.738Z | user | 321]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "161",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:36 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:39:34.696Z | assistant | 325]
+<final>🔴 Tutto risolto. Ho rimosso i fallback di Google: il sistema ora è configurato per utilizzare esclusivamente `ollama/glm-5:cloud`.</final>
+
+[2026-04-07T06:39:45.785Z | user | 327]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:06.840Z | user | 333]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:30.323Z | user | 339]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:40:53.121Z | user | 345]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:17.895Z | user | 351]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:42.230Z | user | 357]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "162",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-07T06:41:54.798Z | user | 360]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "163",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:39 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Togli i fallback di Google
+
+[2026-04-07T06:42:16.789Z | user | 365]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:42:32.474Z | user | 371]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:42:55.018Z | user | 377]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:43:23.500Z | user | 383]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:43:46.762Z | user | 389]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:15.139Z | user | 395]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:37.598Z | user | 401]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "165",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:40 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:44:49.781Z | user | 404]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:06.194Z | user | 410]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:33.449Z | user | 416]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:45:57.767Z | user | 422]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:46:21.011Z | user | 428]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:46:44.405Z | user | 434]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare
+
+[2026-04-07T06:47:07.068Z | user | 440]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "167",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Tue 2026-04-07 08:42 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Questa chat dovrebbe essere di un altro agente ciò è whykimi realisticamente cosa mi consigli di fare

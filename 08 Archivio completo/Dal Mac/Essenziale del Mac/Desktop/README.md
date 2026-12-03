@@ -1,0 +1,7 @@
+# Desktop
+
+
+
+## File
+
+* [RIPRISTINO-PC-NUOVO](RIPRISTINO-PC-NUOVO.md)

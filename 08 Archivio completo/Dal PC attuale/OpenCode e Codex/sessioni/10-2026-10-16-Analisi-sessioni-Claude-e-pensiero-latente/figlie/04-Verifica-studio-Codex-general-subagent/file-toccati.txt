@@ -1,0 +1,17 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-01-numeri.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-02-meta.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-03-sha.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-03-sha.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-04-config-count.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-05-frasi.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-06-contesti.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-07-chiusura.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-07-chiusura.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-08-finale.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-09-micro.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-10-ultimo.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-11-micro.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-12-chiusura.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verif-13-temi.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\VERIFICA-CODEX.md
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\correzioni-codex.md

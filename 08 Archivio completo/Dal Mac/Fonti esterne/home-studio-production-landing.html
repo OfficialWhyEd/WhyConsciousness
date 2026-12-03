@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Studio Production — Sardinia Proud Action</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(97% 0.003 88);
+  --surface:oklch(92% 0.006 88);
+  --surface2:oklch(88% 0.008 88);
+  --accent:oklch(48% 0.20 145);
+  --accent-hi:oklch(62% 0.22 145);
+  --accent-bg:oklch(92% 0.07 145);
+  --text:oklch(8% 0.005 88);
+  --muted:oklch(42% 0.006 88);
+  --dim:oklch(68% 0.005 88);
+  --border:oklch(84% 0.008 88);
+  --e:cubic-bezier(0.16,1,0.3,1);
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Space Mono',monospace;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* VU METER PROGRESS */
+#vu{
+  position:fixed;top:0;left:0;right:0;z-index:300;
+  height:3px;background:var(--border);
+}
+#vu-fill{
+  height:100%;width:0%;
+  background:var(--accent);
+  transition:width 0.04s linear;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.4rem 4rem;
+  transition:background 0.4s var(--e), border-color 0.4s;
+  border-bottom:1px solid transparent;
+}
+nav.scrolled{
+  background:oklch(97% 0.003 88 / 0.94);
+  backdrop-filter:blur(12px);
+  border-color:var(--border);
+}
+.nav-logo{
+  font-family:'Space Mono',monospace;font-weight:700;
+  font-size:0.72rem;letter-spacing:0.18em;
+  color:var(--text);text-decoration:none;text-transform:uppercase;
+}
+.nav-logo span{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:3rem}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{
+  font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{
+  font-family:'Space Mono',monospace;font-size:0.7rem;
+  font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  background:var(--text);color:var(--bg);
+  padding:0.6rem 1.6rem;text-decoration:none;
+  transition:background 0.25s,color 0.25s;
+}
+.nav-cta:hover{background:var(--accent);color:var(--bg)}
+
+/* ══════════════════════════
+   HERO
+══════════════════════════ */
+#hero{
+  min-height:100dvh;
+  display:grid;
+  grid-template-columns:1fr 420px;
+  padding:0 4rem;
+  padding-top:6rem;
+  align-items:center;
+  gap:4rem;
+  border-bottom:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.hero-left{position:relative;z-index:1}
+.hero-eyebrow{
+  display:flex;align-items:center;gap:0.8rem;
+  font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:2.5rem;
+}
+.signal-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 0 oklch(48% 0.20 145 / 0.4);
+  animation:pulse 2s ease-out infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 oklch(48% 0.20 145 / 0.4)}
+  70%{box-shadow:0 0 0 8px oklch(48% 0.20 145 / 0)}
+  100%{box-shadow:0 0 0 0 oklch(48% 0.20 145 / 0)}
+}
+
+.hero-title{
+  font-family:'Syne',sans-serif;
+  font-weight:900;
+  font-size:clamp(5rem,13vw,12rem);
+  line-height:0.88;
+  letter-spacing:-0.03em;
+  color:var(--text);
+  margin-bottom:1rem;
+}
+.hero-title .line{display:block;overflow:hidden}
+.hero-title .line span{
+  display:block;
+  transform:translateY(110%);
+}
+.hero-sub{
+  font-family:'Instrument Serif',serif;
+  font-style:italic;
+  font-size:clamp(1.2rem,3vw,2rem);
+  color:var(--muted);
+  margin-bottom:3.5rem;
+  line-height:1.3;
+}
+.hero-stats{
+  display:flex;gap:0;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  margin-bottom:3rem;
+}
+.h-stat{
+  padding:1rem 2rem;
+  border-right:1px solid var(--border);
+  flex:1;
+}
+.h-stat:last-child{border-right:none}
+.h-stat-n{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:2.2rem;line-height:1;
+  color:var(--text);display:block;
+}
+.h-stat-l{
+  font-size:0.6rem;letter-spacing:0.18em;
+  color:var(--dim);text-transform:uppercase;
+  margin-top:0.2rem;display:block;
+}
+.hero-cta-row{display:flex;align-items:center;gap:2rem}
+.hero-btn{
+  font-family:'Space Mono',monospace;font-weight:700;
+  font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;
+  background:var(--accent);color:var(--bg);
+  padding:0.95rem 2.8rem;text-decoration:none;
+  transition:background 0.25s var(--e),transform 0.25s var(--e);
+  display:inline-block;
+}
+.hero-btn:hover{background:var(--accent-hi);transform:translateY(-2px)}
+.hero-scroll-hint{
+  font-size:0.62rem;letter-spacing:0.18em;color:var(--dim);
+  text-transform:uppercase;
+}
+
+.hero-right{
+  position:relative;z-index:1;
+  padding:3rem 0;
+  border-left:1px solid var(--border);
+  padding-left:3rem;
+  opacity:0;transform:translateX(30px);
+}
+.hero-statement{
+  font-family:'Instrument Serif',serif;
+  font-style:italic;
+  font-size:1.25rem;line-height:1.65;
+  color:var(--muted);
+  margin-bottom:3rem;
+}
+.hero-statement strong{
+  font-style:normal;
+  color:var(--text);font-weight:400;
+}
+.hero-tag-list{
+  display:flex;flex-direction:column;gap:0;
+}
+.hero-tag{
+  font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;
+  padding:0.7rem 0;
+  border-bottom:1px solid var(--border);
+  color:var(--muted);
+  display:flex;align-items:center;justify-content:space-between;
+  transition:color 0.2s;
+}
+.hero-tag:first-child{border-top:1px solid var(--border)}
+.hero-tag:hover{color:var(--text)}
+.hero-tag-arrow{
+  font-size:0.7rem;color:var(--dim);
+  transition:transform 0.2s,color 0.2s;
+}
+.hero-tag:hover .hero-tag-arrow{transform:translateX(4px);color:var(--accent)}
+
+/* ghost text behind hero */
+.hero-ghost{
+  position:absolute;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(18rem,38vw,34rem);
+  line-height:1;
+  color:oklch(92% 0.005 88);
+  pointer-events:none;user-select:none;
+  right:-0.05em;bottom:-0.08em;
+  z-index:0;letter-spacing:-0.04em;
+}
+
+/* ══════════════════════════
+   MARQUEE — dual direction
+══════════════════════════ */
+.marquee-block{
+  border-bottom:1px solid var(--border);
+  overflow:hidden;
+  padding:0;
+}
+.mq-row{
+  display:flex;
+  padding:0.7rem 0;
+  border-bottom:1px solid var(--border);
+}
+.mq-row:last-child{border-bottom:none}
+.mq-row.reverse .mq-track{animation-direction:reverse}
+.mq-track{
+  display:flex;gap:0;
+  animation:mq 30s linear infinite;
+  width:max-content;
+  flex-shrink:0;
+}
+.mq-track:hover{animation-play-state:paused}
+.mq-item{
+  font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--dim);
+  padding:0 3rem;
+  border-right:1px solid var(--border);
+  white-space:nowrap;
+}
+.mq-item.hi{color:var(--accent);font-weight:700}
+@keyframes mq{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+/* ══════════════════════════
+   SIGNAL SECTION
+══════════════════════════ */
+#signal{
+  padding:8rem 4rem;
+  border-bottom:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.signal-label{
+  font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:2rem;
+  display:flex;align-items:center;gap:0.8rem;
+}
+.signal-label::before{content:'';display:block;width:2rem;height:1px;background:var(--accent)}
+.signal-text{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(2.8rem,6.5vw,6rem);
+  letter-spacing:-0.03em;line-height:1.0;
+  color:var(--text);
+  max-width:18ch;
+}
+.signal-text em{
+  font-family:'Instrument Serif',serif;
+  font-weight:400;font-style:italic;
+  color:var(--accent);
+}
+.signal-aside{
+  position:absolute;right:4rem;top:50%;transform:translateY(-50%);
+  max-width:22rem;
+  font-size:0.92rem;line-height:1.85;
+  color:var(--muted);
+  border-left:1px solid var(--border);
+  padding-left:2rem;
+}
+
+/* ══════════════════════════
+   TOOLS — horizontal scroll hijack
+══════════════════════════ */
+#tools-wrap{
+  overflow:hidden;
+  border-bottom:1px solid var(--border);
+}
+#tools-pin{
+  display:flex;align-items:stretch;
+  height:100vh;
+  position:relative;
+}
+.tools-label-col{
+  width:220px;flex-shrink:0;
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:3rem 2.5rem;
+  position:sticky;left:0;z-index:10;
+  background:var(--bg);
+}
+.tools-label-col h2{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1.5rem;letter-spacing:-0.02em;
+  writing-mode:vertical-rl;text-orientation:mixed;
+  transform:rotate(180deg);
+  color:var(--text);line-height:1;
+  margin-bottom:1rem;
+}
+.tools-label-col p{
+  font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--dim);writing-mode:vertical-rl;
+  transform:rotate(180deg);
+}
+#tools-track{
+  display:flex;align-items:stretch;
+  will-change:transform;
+}
+.tool-item{
+  min-width:340px;
+  border-right:1px solid var(--border);
+  padding:3rem 2.5rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+  transition:background 0.3s;
+  cursor:default;
+}
+.tool-item:hover{background:var(--surface)}
+.tool-item:hover .tool-name{color:var(--accent)}
+.tool-n{
+  font-size:0.6rem;letter-spacing:0.2em;color:var(--dim);
+  font-weight:700;margin-bottom:auto;padding-top:1rem;
+}
+.tool-name{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:2.8rem;letter-spacing:-0.03em;line-height:1;
+  color:var(--text);
+  transition:color 0.3s;
+  margin-top:auto;
+}
+.tool-type{
+  font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--dim);margin-top:0.5rem;
+}
+
+/* ══════════════════════════
+   COUNTER — 120
+══════════════════════════ */
+#counter{
+  display:grid;grid-template-columns:1fr 1fr;
+  border-bottom:1px solid var(--border);
+  min-height:80vh;
+  align-items:stretch;
+}
+.counter-left{
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;justify-content:center;
+  padding:6rem 4rem;
+  position:relative;overflow:hidden;
+}
+.counter-n-wrap{
+  display:flex;align-items:flex-start;gap:0;
+  line-height:1;margin-bottom:1rem;
+}
+.counter-n{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(10rem,20vw,18rem);
+  letter-spacing:-0.04em;
+  color:var(--text);line-height:0.85;
+}
+.counter-unit-stack{
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding-bottom:0.8rem;
+  margin-left:0.5rem;
+}
+.counter-unit-main{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1.8rem;letter-spacing:-0.02em;
+  color:var(--accent);line-height:1;
+}
+.counter-unit-sub{
+  font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--dim);
+}
+.counter-zero{
+  font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;
+  border:1px solid var(--accent);
+  padding:0.35rem 0.9rem;display:inline-block;
+}
+
+.counter-right{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:6rem 4rem;
+}
+.counter-right h3{
+  font-family:'Instrument Serif',serif;font-style:italic;
+  font-size:clamp(1.8rem,3.5vw,2.8rem);
+  line-height:1.15;margin-bottom:2rem;color:var(--text);
+}
+.counter-right h3 strong{font-style:normal;color:var(--accent)}
+.counter-right p{
+  font-size:0.88rem;line-height:1.85;
+  color:var(--muted);max-width:42ch;margin-bottom:2.5rem;
+}
+.check-list{list-style:none;display:flex;flex-direction:column;gap:0}
+.check-list li{
+  font-size:0.72rem;letter-spacing:0.08em;
+  padding:0.8rem 0;
+  border-bottom:1px solid var(--border);
+  color:var(--muted);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.check-list li:first-child{border-top:1px solid var(--border)}
+.check-mark{
+  width:16px;height:16px;border:1px solid var(--accent);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.check-mark svg{width:9px;height:9px;color:var(--accent)}
+
+/* ══════════════════════════
+   FEATURES — 4 pillars vertical
+══════════════════════════ */
+#features{
+  border-bottom:1px solid var(--border);
+}
+.feat-header{
+  display:grid;grid-template-columns:220px 1fr 1fr;
+  gap:0;border-bottom:1px solid var(--border);
+  padding:0;
+}
+.feat-header-label{
+  border-right:1px solid var(--border);
+  padding:2.5rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.feat-header-label h2{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1.2rem;letter-spacing:-0.02em;color:var(--text);
+}
+.feat-header-label span{
+  font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--dim);
+}
+.feat-header-desc{
+  padding:2.5rem;
+  font-family:'Instrument Serif',serif;font-style:italic;
+  font-size:1.15rem;line-height:1.6;color:var(--muted);
+  border-right:1px solid var(--border);
+  grid-column:2/4;
+}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.feat-item{
+  border-right:1px solid var(--border);
+  padding:3rem 2.5rem;
+  position:relative;overflow:hidden;
+  transition:background 0.3s;
+  cursor:default;
+}
+.feat-item:last-child{border-right:none}
+.feat-item::after{
+  content:'';position:absolute;
+  top:0;left:0;right:0;height:2px;
+  background:var(--accent);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform 0.45s var(--e);
+}
+.feat-item:hover::after{transform:scaleX(1)}
+.feat-item:hover{background:var(--surface)}
+.feat-n{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:4rem;letter-spacing:-0.04em;
+  color:oklch(88% 0.008 88);line-height:1;
+  margin-bottom:2rem;display:block;
+  transition:color 0.3s;
+}
+.feat-item:hover .feat-n{color:oklch(80% 0.05 145)}
+.feat-title{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:1.1rem;letter-spacing:-0.01em;
+  color:var(--text);margin-bottom:0.8rem;
+}
+.feat-desc{font-size:0.78rem;line-height:1.75;color:var(--muted)}
+
+/* ══════════════════════════
+   CURRICULUM — 7 aree, 16 moduli
+══════════════════════════ */
+#curriculum{border-bottom:1px solid var(--border)}
+.curr-header{
+  display:grid;grid-template-columns:220px 1fr;
+  border-bottom:1px solid var(--border);
+}
+.curr-header-label{
+  border-right:1px solid var(--border);
+  padding:2.5rem;display:flex;align-items:flex-end;
+}
+.curr-header-label span{
+  font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--dim);
+}
+.curr-header h2{
+  padding:2.5rem;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(2rem,4vw,3.2rem);
+  letter-spacing:-0.03em;line-height:1;color:var(--text);
+}
+.curr-header h2 em{
+  font-family:'Instrument Serif',serif;
+  font-weight:400;font-style:italic;color:var(--accent);
+}
+.area-tabs-row{
+  display:flex;gap:0;
+  border-bottom:1px solid var(--border);
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.area-tabs-row::-webkit-scrollbar{display:none}
+.area-tab{
+  flex:1;min-width:max-content;
+  padding:1rem 1.5rem;
+  background:none;border:none;border-right:1px solid var(--border);
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);cursor:pointer;
+  transition:color 0.2s,background 0.2s;
+  text-align:left;
+}
+.area-tab:last-child{border-right:none}
+.area-tab:hover{color:var(--text);background:var(--surface)}
+.area-tab.active{
+  color:var(--bg);background:var(--accent);
+  font-weight:700;
+}
+.area-panels{position:relative}
+.area-panel{
+  display:none;
+  grid-template-columns:280px 1fr;
+}
+.area-panel.active{display:grid}
+.area-panel-info{
+  border-right:1px solid var(--border);
+  padding:3rem;
+  display:flex;flex-direction:column;
+}
+.area-panel-n{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:6rem;letter-spacing:-0.04em;
+  color:oklch(88% 0.008 88);line-height:1;
+  margin-bottom:1rem;
+}
+.area-panel-title{
+  font-family:'Instrument Serif',serif;
+  font-size:1.6rem;line-height:1.15;
+  color:var(--text);margin-bottom:0.5rem;
+}
+.area-panel-meta{
+  font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:1.5rem;
+  font-weight:700;
+}
+.area-panel-desc{
+  font-size:0.82rem;line-height:1.8;color:var(--muted);
+  flex:1;
+}
+.area-panel-modules{padding:3rem}
+.module-item{
+  padding:1.2rem 0;
+  border-bottom:1px solid var(--border);
+}
+.module-item:first-child{border-top:1px solid var(--border)}
+.module-header{
+  display:flex;justify-content:space-between;
+  align-items:flex-start;margin-bottom:0.4rem;
+}
+.module-name{
+  font-size:0.82rem;font-weight:700;
+  color:var(--text);letter-spacing:0.02em;
+  max-width:36ch;
+}
+.module-hours{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1rem;color:var(--accent);
+  white-space:nowrap;margin-left:1rem;
+}
+.module-lessons{
+  font-size:0.7rem;color:var(--dim);
+  letter-spacing:0.04em;line-height:1.6;
+}
+
+/* ══════════════════════════
+   TEACHERS
+══════════════════════════ */
+#teachers{border-bottom:1px solid var(--border)}
+.teachers-header{
+  display:grid;grid-template-columns:220px 1fr;
+  border-bottom:1px solid var(--border);
+}
+.teachers-header-label{
+  border-right:1px solid var(--border);
+  padding:2.5rem;
+  display:flex;align-items:flex-end;
+}
+.teachers-header-label span{
+  font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--dim);
+}
+.teachers-header h2{
+  padding:2.5rem;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(2rem,4vw,3.2rem);
+  letter-spacing:-0.03em;line-height:1;color:var(--text);
+}
+.teacher-row{
+  display:grid;grid-template-columns:220px 1fr 1fr;
+  border-bottom:1px solid var(--border);
+  min-height:240px;
+  transition:background 0.3s;
+}
+.teacher-row:last-child{border-bottom:none}
+.teacher-row:hover{background:var(--surface)}
+.teacher-index{
+  border-right:1px solid var(--border);
+  padding:2.5rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.teacher-n{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:5rem;letter-spacing:-0.04em;
+  color:oklch(88% 0.008 88);line-height:1;
+  transition:color 0.3s;
+}
+.teacher-row:hover .teacher-n{color:oklch(80% 0.05 145)}
+.teacher-hours-tag{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1.6rem;letter-spacing:-0.02em;
+  color:var(--accent);line-height:1;
+  margin-top:0.5rem;
+}
+.teacher-role-tag{
+  font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;
+  border:1px solid var(--border);
+  padding:0.3rem 0.7rem;color:var(--dim);
+  display:inline-block;margin-top:auto;
+}
+.teacher-main-col{
+  padding:2.5rem;
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.teacher-avatar{
+  width:64px;height:64px;
+  background:var(--surface2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:1.2rem;color:var(--text);
+  margin-bottom:1.5rem;
+  border:1px solid var(--border);
+}
+.teacher-name{
+  font-family:'Instrument Serif',serif;
+  font-size:2rem;line-height:1;color:var(--text);
+  margin-bottom:0.3rem;
+}
+.teacher-role{
+  font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--accent);
+}
+.teacher-bio-col{
+  padding:2.5rem;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.teacher-bio{font-size:0.82rem;line-height:1.8;color:var(--muted)}
+.teacher-tags{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:1.5rem}
+.ttag{
+  font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;
+  border:1px solid var(--border);color:var(--dim);
+  padding:0.25rem 0.6rem;
+}
+
+/* ══════════════════════════
+   MATERIALS
+══════════════════════════ */
+#materials{border-bottom:1px solid var(--border)}
+.mat-header{
+  display:grid;grid-template-columns:220px 1fr;
+  border-bottom:1px solid var(--border);
+}
+.mat-header-label{
+  border-right:1px solid var(--border);
+  padding:2.5rem;display:flex;align-items:flex-end;
+}
+.mat-header-label span{
+  font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--dim);
+}
+.mat-header h2{
+  padding:2.5rem;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(2rem,4vw,3.2rem);
+  letter-spacing:-0.03em;color:var(--text);
+}
+.mat-list{display:flex;flex-direction:column}
+.mat-row{
+  display:grid;grid-template-columns:220px 80px 1fr 1fr;
+  border-bottom:1px solid var(--border);
+  min-height:120px;
+  transition:background 0.3s;
+}
+.mat-row:last-child{border-bottom:none}
+.mat-row:hover{background:var(--surface)}
+.mat-label-col{
+  border-right:1px solid var(--border);
+  padding:2rem 2.5rem;
+  display:flex;align-items:center;
+}
+.mat-label-col span{
+  font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dim);
+}
+.mat-num-col{
+  border-right:1px solid var(--border);
+  padding:2rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.mat-num{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:2.2rem;letter-spacing:-0.03em;
+  color:oklch(85% 0.008 88);transition:color 0.3s;
+}
+.mat-row:hover .mat-num{color:var(--accent)}
+.mat-title-col{
+  border-right:1px solid var(--border);
+  padding:2rem 2.5rem;
+  display:flex;align-items:center;
+}
+.mat-title{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:1rem;letter-spacing:-0.01em;color:var(--text);
+}
+.mat-desc-col{padding:2rem 2.5rem;display:flex;align-items:center}
+.mat-desc{font-size:0.78rem;line-height:1.7;color:var(--muted);max-width:38ch}
+
+/* ══════════════════════════
+   CERTIFICATE
+══════════════════════════ */
+#certificate{
+  border-bottom:1px solid var(--border);
+  padding:7rem 4rem;
+  position:relative;overflow:hidden;
+}
+.cert-inner{
+  max-width:720px;
+  margin:0 auto;
+  text-align:center;
+}
+.cert-eyebrow{
+  font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:2.5rem;
+  display:flex;align-items:center;justify-content:center;gap:0.8rem;
+}
+.cert-eyebrow::before,.cert-eyebrow::after{
+  content:'';display:block;width:2rem;height:1px;background:var(--accent);
+}
+.cert-inner h2{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(2rem,5vw,4rem);
+  letter-spacing:-0.03em;line-height:1;
+  color:var(--text);margin-bottom:1rem;
+}
+.cert-inner .cert-sub{
+  font-family:'Instrument Serif',serif;font-style:italic;
+  font-size:1.2rem;color:var(--muted);margin-bottom:4rem;
+}
+.cert-frame{
+  border:1px solid var(--border);
+  padding:3.5rem;
+  position:relative;
+  text-align:center;
+}
+.cert-frame::before,.cert-frame::after{
+  content:'';position:absolute;
+  width:24px;height:24px;
+  border-color:var(--accent);border-style:solid;
+}
+.cert-frame::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+.cert-frame::after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}
+.cert-frame-title{
+  font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;
+  color:var(--dim);margin-bottom:1rem;
+}
+.cert-frame-course{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(1.8rem,4vw,3rem);
+  letter-spacing:-0.03em;color:var(--text);
+  margin-bottom:0.5rem;line-height:1;
+}
+.cert-frame-org{
+  font-family:'Instrument Serif',serif;font-style:italic;
+  font-size:1.1rem;color:var(--accent);margin-bottom:3rem;
+}
+.cert-frame-desc{
+  font-size:0.8rem;line-height:1.8;color:var(--muted);
+  max-width:36ch;margin:0 auto 3rem;
+}
+.cert-signers{
+  display:flex;justify-content:center;gap:4rem;
+  border-top:1px solid var(--border);
+  padding-top:2.5rem;
+}
+.cert-signer{text-align:center}
+.cert-signer-line{
+  width:80px;height:1px;
+  background:var(--border);
+  margin:0 auto 0.7rem;
+}
+.cert-signer-name{
+  font-size:0.78rem;font-weight:700;color:var(--text);
+  margin-bottom:0.2rem;
+}
+.cert-signer-role{
+  font-size:0.6rem;letter-spacing:0.1em;
+  text-transform:uppercase;color:var(--dim);
+}
+
+/* ══════════════════════════
+   CTA FINAL
+══════════════════════════ */
+#cta{
+  min-height:100dvh;
+  display:flex;flex-direction:column;
+  justify-content:center;
+  padding:8rem 4rem;
+  position:relative;overflow:hidden;
+}
+.cta-bg-text{
+  position:absolute;
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(18rem,38vw,34rem);
+  line-height:1;letter-spacing:-0.04em;
+  color:oklch(92% 0.005 88);
+  pointer-events:none;user-select:none;
+  right:-0.04em;bottom:-0.06em;z-index:0;
+}
+.cta-inner{position:relative;z-index:1;max-width:900px}
+.cta-eyebrow{
+  font-size:0.65rem;letter-spacing:0.28em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:2.5rem;
+  display:flex;align-items:center;gap:0.8rem;
+}
+.cta-eyebrow::before{content:'';display:block;width:2rem;height:1px;background:var(--accent)}
+.cta-title{
+  font-family:'Syne',sans-serif;font-weight:900;
+  font-size:clamp(4.5rem,12vw,11rem);
+  letter-spacing:-0.04em;line-height:0.88;
+  color:var(--text);margin-bottom:2rem;
+}
+.cta-sub{
+  font-family:'Instrument Serif',serif;font-style:italic;
+  font-size:clamp(1.1rem,2.5vw,1.6rem);
+  color:var(--muted);margin-bottom:4rem;
+  max-width:38ch;line-height:1.5;
+}
+.mag-wrap{display:inline-block}
+.mag-btn{
+  display:inline-flex;align-items:center;gap:1rem;
+  background:var(--text);color:var(--bg);
+  padding:1.1rem 3.2rem;
+  font-family:'Space Mono',monospace;font-weight:700;
+  font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;
+  text-decoration:none;border:none;cursor:pointer;
+  transition:background 0.25s;
+  will-change:transform;
+}
+.mag-btn:hover{background:var(--accent)}
+.mag-btn svg{width:16px;height:16px;transition:transform 0.3s var(--e)}
+.mag-btn:hover svg{transform:translateX(5px)}
+.cta-note{
+  margin-top:2rem;
+  font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--dim);
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--border);
+  padding:1.8rem 4rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.footer-logo{
+  font-family:'Space Mono',monospace;font-weight:700;
+  font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;
+  color:var(--text);
+}
+.footer-logo span{color:var(--accent)}
+.footer-copy{
+  font-size:0.6rem;letter-spacing:0.12em;color:var(--dim);
+}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(40px)}
+.reveal-l{opacity:0;transform:translateX(-40px)}
+.reveal-r{opacity:0;transform:translateX(40px)}
+.stagger-child{opacity:0;transform:translateY(30px)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  #hero{grid-template-columns:1fr;padding:1.5rem;padding-top:5rem;gap:2rem}
+  .hero-ghost{display:none}
+  .hero-right{padding-left:0;border-left:none;border-top:1px solid var(--border);padding-top:2rem;opacity:1;transform:none}
+  #signal{padding:5rem 1.5rem}
+  .signal-aside{display:none}
+  #tools-wrap{overflow-x:auto}
+  #tools-pin{height:auto;flex-direction:column}
+  .tools-label-col{width:100%;border-right:none;border-bottom:1px solid var(--border);writing-mode:horizontal-tb;flex-direction:row;align-items:center;gap:1rem}
+  .tools-label-col h2{writing-mode:horizontal-tb;transform:none}
+  .tools-label-col p{writing-mode:horizontal-tb;transform:none}
+  #counter{grid-template-columns:1fr;min-height:auto}
+  .counter-left{border-right:none;border-bottom:1px solid var(--border);padding:4rem 1.5rem}
+  .counter-right{padding:4rem 1.5rem}
+  .feat-header{grid-template-columns:1fr}
+  .feat-header-label{border-right:none;border-bottom:1px solid var(--border)}
+  .feat-header-desc{grid-column:1;border-right:none}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  .feat-item:nth-child(2n){border-right:none}
+  .curr-header{grid-template-columns:1fr}
+  .curr-header-label{display:none}
+  .area-panel.active{grid-template-columns:1fr}
+  .area-panel-info{border-right:none;border-bottom:1px solid var(--border)}
+  .teachers-header{grid-template-columns:1fr}
+  .teachers-header-label{display:none}
+  .teacher-row{grid-template-columns:1fr}
+  .teacher-index,.teacher-main-col{border-right:none;border-bottom:1px solid var(--border)}
+  .mat-header{grid-template-columns:1fr}
+  .mat-header-label{display:none}
+  .mat-row{grid-template-columns:60px 1fr}
+  .mat-label-col{display:none}
+  .mat-desc-col{grid-column:2}
+  #certificate{padding:5rem 1.5rem}
+  .cert-signers{gap:1.5rem;flex-wrap:wrap;justify-content:center}
+  #cta{padding:5rem 1.5rem}
+  .cta-bg-text{display:none}
+  footer{flex-direction:column;gap:0.8rem;text-align:center;padding:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+  .signal-dot{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div id="vu"><div id="vu-fill"></div></div>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">Sardinia Proud <span>Action</span></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#signal">Il Corso</a></li>
+      <li><a href="#curriculum">Programma</a></li>
+      <li><a href="#teachers">Docenti</a></li>
+      <li><a href="#materials">Contenuti</a></li>
+    </ul>
+    <a href="#cta" class="nav-cta">Iscriviti Ora</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-ghost" aria-hidden="true">120</div>
+
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <span class="signal-dot"></span>
+      <span>Master Course — In Produzione</span>
+    </div>
+
+    <h1 class="hero-title" aria-label="Home Studio Production">
+      <span class="line"><span id="hl1">HOME</span></span>
+      <span class="line"><span id="hl2">STUDIO</span></span>
+      <span class="line"><span id="hl3" style="color:var(--accent)">PRODUC-</span></span>
+      <span class="line"><span id="hl4">TION.</span></span>
+    </h1>
+
+    <p class="hero-sub" id="hsub">Dal rumore di fondo al mix finale.<br>Senza scorciatoie.</p>
+
+    <div class="hero-stats" id="hstats">
+      <div class="h-stat">
+        <span class="h-stat-n">120</span>
+        <span class="h-stat-l">Ore di corso</span>
+      </div>
+      <div class="h-stat">
+        <span class="h-stat-n">3</span>
+        <span class="h-stat-l">Docenti</span>
+      </div>
+      <div class="h-stat">
+        <span class="h-stat-n">16</span>
+        <span class="h-stat-l">Moduli</span>
+      </div>
+      <div class="h-stat">
+        <span class="h-stat-n">7</span>
+        <span class="h-stat-l">Aree</span>
+      </div>
+    </div>
+
+    <div class="hero-cta-row" id="hcta">
+      <a href="#curriculum" class="hero-btn">Scopri il programma</a>
+      <span class="hero-scroll-hint">Scorri per scoprire</span>
+    </div>
+  </div>
+
+  <div class="hero-right" id="hero-right">
+    <p class="hero-statement">
+      Non stai comprando lezioni.<br>
+      Stai comprando il <strong>metodo</strong> che i producer professionisti hanno impiegato anni a costruire — concentrato in 120 ore.
+    </p>
+    <div class="hero-tag-list">
+      <div class="hero-tag">Home studio dalla A alla Z <span class="hero-tag-arrow">→</span></div>
+      <div class="hero-tag">REAPER, Ableton, FL Studio <span class="hero-tag-arrow">→</span></div>
+      <div class="hero-tag">Sound design con Serum e Vital <span class="hero-tag-arrow">→</span></div>
+      <div class="hero-tag">Mix &amp; mastering per lo streaming <span class="hero-tag-arrow">→</span></div>
+      <div class="hero-tag">Music business e distribuzione <span class="hero-tag-arrow">→</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARQUEE ── -->
+<div class="marquee-block">
+  <div class="mq-row">
+    <div class="mq-track">
+      <span class="mq-item hi">Reaper</span><span class="mq-item">Ableton Live</span><span class="mq-item">FL Studio</span><span class="mq-item hi">Serum</span><span class="mq-item">Vital</span><span class="mq-item">Superior Drummer</span><span class="mq-item hi">Kontakt</span><span class="mq-item">Pro Tools</span><span class="mq-item">Logic Pro</span><span class="mq-item hi">Studio One</span><span class="mq-item">Cubase</span><span class="mq-item">Bitwig</span><span class="mq-item hi">Reason</span><span class="mq-item">Audacity</span>
+      <span class="mq-item hi">Reaper</span><span class="mq-item">Ableton Live</span><span class="mq-item">FL Studio</span><span class="mq-item hi">Serum</span><span class="mq-item">Vital</span><span class="mq-item">Superior Drummer</span><span class="mq-item hi">Kontakt</span><span class="mq-item">Pro Tools</span><span class="mq-item">Logic Pro</span><span class="mq-item hi">Studio One</span><span class="mq-item">Cubase</span><span class="mq-item">Bitwig</span><span class="mq-item hi">Reason</span><span class="mq-item">Audacity</span>
+    </div>
+  </div>
+  <div class="mq-row reverse">
+    <div class="mq-track">
+      <span class="mq-item">Mix</span><span class="mq-item hi">Mastering</span><span class="mq-item">Registrazione</span><span class="mq-item hi">Sound Design</span><span class="mq-item">Acustica</span><span class="mq-item hi">Produzione</span><span class="mq-item">Arrangement</span><span class="mq-item hi">Home Studio</span><span class="mq-item">Ear Training</span><span class="mq-item hi">Beat Making</span><span class="mq-item">Songwriting</span><span class="mq-item hi">Music Business</span>
+      <span class="mq-item">Mix</span><span class="mq-item hi">Mastering</span><span class="mq-item">Registrazione</span><span class="mq-item hi">Sound Design</span><span class="mq-item">Acustica</span><span class="mq-item hi">Produzione</span><span class="mq-item">Arrangement</span><span class="mq-item hi">Home Studio</span><span class="mq-item">Ear Training</span><span class="mq-item hi">Beat Making</span><span class="mq-item">Songwriting</span><span class="mq-item hi">Music Business</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── SIGNAL STATEMENT ── -->
+<section id="signal">
+  <div class="signal-label reveal">Il punto di partenza</div>
+  <p class="signal-text reveal">
+    Il tuo studio non è nel<br>
+    <em>luogo.</em> È nel<br>
+    metodo.
+  </p>
+  <div class="signal-aside reveal-r">
+    Qualsiasi stanza può diventare uno studio professionale. Non serve un budget impossibile — serve sapere cosa fare, in che ordine, e perché. Questo è esattamente ciò che insegna questo corso.
+  </div>
+</section>
+
+<!-- ── TOOLS — horizontal scroll ── -->
+<div id="tools-wrap">
+  <div id="tools-pin">
+    <div class="tools-label-col">
+      <h2>14 DAW</h2>
+      <p>Coperte nel corso</p>
+    </div>
+    <div id="tools-track">
+      <div class="tool-item"><span class="tool-n">01</span><div><div class="tool-name">REAPER</div><div class="tool-type">DAW Principale</div></div></div>
+      <div class="tool-item"><span class="tool-n">02</span><div><div class="tool-name">ABLETON</div><div class="tool-type">DAW — Live</div></div></div>
+      <div class="tool-item"><span class="tool-n">03</span><div><div class="tool-name">FL STUDIO</div><div class="tool-type">DAW Beat</div></div></div>
+      <div class="tool-item"><span class="tool-n">04</span><div><div class="tool-name">PRO TOOLS</div><div class="tool-type">Industry Standard</div></div></div>
+      <div class="tool-item"><span class="tool-n">05</span><div><div class="tool-name">LOGIC PRO</div><div class="tool-type">macOS — DAW</div></div></div>
+      <div class="tool-item"><span class="tool-n">06</span><div><div class="tool-name">CUBASE</div><div class="tool-type">DAW</div></div></div>
+      <div class="tool-item"><span class="tool-n">07</span><div><div class="tool-name">STUDIO ONE</div><div class="tool-type">DAW</div></div></div>
+      <div class="tool-item"><span class="tool-n">08</span><div><div class="tool-name">BITWIG</div><div class="tool-type">DAW — Modular</div></div></div>
+      <div class="tool-item"><span class="tool-n">09</span><div><div class="tool-name">REASON</div><div class="tool-type">DAW + Rack</div></div></div>
+      <div class="tool-item"><span class="tool-n">10</span><div><div class="tool-name">AUDACITY</div><div class="tool-type">Open Source</div></div></div>
+      <div class="tool-item"><span class="tool-n">11</span><div><div class="tool-name">GARAGEBAND</div><div class="tool-type">macOS / iOS</div></div></div>
+      <div class="tool-item"><span class="tool-n">12</span><div><div class="tool-name">ARDOUR</div><div class="tool-type">Open Source DAW</div></div></div>
+      <div class="tool-item"><span class="tool-n">13</span><div><div class="tool-name">MIXCRAFT</div><div class="tool-type">DAW</div></div></div>
+      <div class="tool-item"><span class="tool-n">14</span><div><div class="tool-name">PODCASTLE</div><div class="tool-type">Cloud Recording</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── COUNTER ── -->
+<section id="counter">
+  <div class="counter-left">
+    <div class="counter-n-wrap">
+      <span class="counter-n" id="counter-n">0</span>
+      <div class="counter-unit-stack">
+        <span class="counter-unit-main">ORE</span>
+        <span class="counter-unit-sub">di formazione</span>
+      </div>
+    </div>
+    <span class="counter-zero reveal">Zero. Padding.</span>
+  </div>
+  <div class="counter-right">
+    <h3 class="reveal">Ogni ora progettata per <strong>avanzare</strong>, non per riempire.</h3>
+    <p class="reveal">120 ore dense, strutturate in 7 aree e 16 moduli. Dalla teoria musicale alla distribuzione su Spotify — un percorso completo, senza lacune.</p>
+    <ul class="check-list">
+      <li class="stagger-child">Lezioni video in HD con sottotitoli<span class="check-mark"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l2.5 2.5L8 3"/></svg></span></li>
+      <li class="stagger-child">Project files originali da scaricare<span class="check-mark"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l2.5 2.5L8 3"/></svg></span></li>
+      <li class="stagger-child">Template REAPER professionali<span class="check-mark"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l2.5 2.5L8 3"/></svg></span></li>
+      <li class="stagger-child">Sessioni Q&amp;A con i docenti<span class="check-mark"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l2.5 2.5L8 3"/></svg></span></li>
+      <li class="stagger-child">Attestato di completamento ufficiale<span class="check-mark"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l2.5 2.5L8 3"/></svg></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── FEATURES ── -->
+<section id="features">
+  <div class="feat-header">
+    <div class="feat-header-label">
+      <h2>4 Pilastri</h2>
+      <span>Il metodo del corso</span>
+    </div>
+    <div class="feat-header-desc reveal">
+      Quattro aree di competenza che, insieme, coprono l'intero percorso dalla stanza vuota al release professionale.
+    </div>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-item stagger-child">
+      <span class="feat-n">01</span>
+      <div class="feat-title">Recording &amp; Mixing</div>
+      <p class="feat-desc">REAPER, Superior Drummer, plugin processing. Il flusso completo dalla registrazione al mix professionale.</p>
+    </div>
+    <div class="feat-item stagger-child">
+      <span class="feat-n">02</span>
+      <div class="feat-title">Electronic Production</div>
+      <p class="feat-desc">Ableton, FL Studio, Serum, Vital. Sound design EDM / Trap / Pop da zero fino alle transizioni.</p>
+    </div>
+    <div class="feat-item stagger-child">
+      <span class="feat-n">03</span>
+      <div class="feat-title">Teoria &amp; Arrangement</div>
+      <p class="feat-desc">Armonia moderna, ear training, pianoforte per producer. La teoria che si usa, non quella che si studia.</p>
+    </div>
+    <div class="feat-item stagger-child">
+      <span class="feat-n">04</span>
+      <div class="feat-title">Music Business</div>
+      <p class="feat-desc">Distribuzione Spotify, branding artista, release strategy. Dal brano finito al pubblico reale.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── CURRICULUM ── -->
+<section id="curriculum">
+  <div class="curr-header">
+    <div class="curr-header-label"><span>Programma</span></div>
+    <h2 class="reveal">7 aree, <em>16 moduli</em></h2>
+  </div>
+
+  <div class="area-tabs-row">
+    <button class="area-tab active" onclick="showArea(0)">01 — Foundations</button>
+    <button class="area-tab" onclick="showArea(1)">02 — MIDI &amp; Produzione</button>
+    <button class="area-tab" onclick="showArea(2)">03 — Recording</button>
+    <button class="area-tab" onclick="showArea(3)">04 — Mix &amp; Mastering</button>
+    <button class="area-tab" onclick="showArea(4)">05 — Electronic</button>
+    <button class="area-tab" onclick="showArea(5)">06 — Teoria Musicale</button>
+    <button class="area-tab" onclick="showArea(6)">07 — Music Business</button>
+  </div>
+
+  <div class="area-panels">
+    <!-- AREA 01 -->
+    <div class="area-panel active" id="area-0">
+      <div class="area-panel-info">
+        <div class="area-panel-n">01</div>
+        <div class="area-panel-title">Home Studio Foundations</div>
+        <div class="area-panel-meta">Carlo Figus · 14 ore</div>
+        <p class="area-panel-desc">Basi solide su audio digitale, gain staging, acustica e workflow professionale in REAPER. Il punto di partenza per chiunque voglia lavorare con standard elevati, indipendentemente dal budget.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 1 — Fondamenti Audio &amp; Home Studio</span>
+            <span class="module-hours">6h</span>
+          </div>
+          <div class="module-lessons">Analogico vs digitale · Sample rate &amp; bit depth · Gain staging · Setup microfono e interfaccia · Acustica pratica</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 2 — Workflow in REAPER</span>
+            <span class="module-hours">8h</span>
+          </div>
+          <div class="module-lessons">Interfaccia e navigazione · Routing &amp; Bus · MIDI editing · Automazioni · Template professionali riutilizzabili</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 02 -->
+    <div class="area-panel" id="area-1">
+      <div class="area-panel-info">
+        <div class="area-panel-n">02</div>
+        <div class="area-panel-title">MIDI &amp; Music Production</div>
+        <div class="area-panel-meta">Carlo Figus · 18 ore</div>
+        <p class="area-panel-desc">Drum programming avanzato, groove e humanization, beatmaking moderno, layering e arrangiamento con Superior Drummer, Kontakt e drum machines. Tutto ciò che serve per costruire una base ritmica professionale.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 3 — MIDI &amp; Drum Programming</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">MIDI base e avanzato · Drum programming · Groove &amp; humanization · Beatmaking moderno · Layering percussioni</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 4 — Produzione Musicale Moderna</span>
+            <span class="module-hours">8h</span>
+          </div>
+          <div class="module-lessons">Arrangiamento per generi · Sound selection · Layering &amp; texture · Workflow da producer professionista</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 03 -->
+    <div class="area-panel" id="area-2">
+      <div class="area-panel-info">
+        <div class="area-panel-n">03</div>
+        <div class="area-panel-title">Recording &amp; Editing</div>
+        <div class="area-panel-meta">Carlo Figus · 14 ore</div>
+        <p class="area-panel-desc">Tecniche di registrazione per voce, chitarra e basso. Editing professionale, comping, correzione timing e preparazione del mix. Il suono catturato bene è metà del lavoro di mix.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 5 — Recording Home Studio</span>
+            <span class="module-hours">6h</span>
+          </div>
+          <div class="module-lessons">Recording voce professionale · Chitarra &amp; basso · Microfonazione · Editing take &amp; comping</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 6 — Editing Professionale</span>
+            <span class="module-hours">8h</span>
+          </div>
+          <div class="module-lessons">Audio editing avanzato · Vocal editing · Correzione timing · Preparazione sessione al mix</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 04 -->
+    <div class="area-panel" id="area-3">
+      <div class="area-panel-info">
+        <div class="area-panel-n">04</div>
+        <div class="area-panel-title">Mixing &amp; Mastering</div>
+        <div class="area-panel-meta">Carlo Figus · 16 ore</div>
+        <p class="area-panel-desc">EQ, compressione, riverberi, stereo image, vocal processing e mix bus. Mastering per lo streaming: loudness, limiting ed export ottimizzato per tutte le piattaforme DSP.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 7 — Mixing Professionale</span>
+            <span class="module-hours">12h</span>
+          </div>
+          <div class="module-lessons">EQ chirurgico &amp; creativo · Compressione · Riverberi &amp; delay · Stereo image · Vocal processing · Mix bus</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 8 — Mastering Base</span>
+            <span class="module-hours">4h</span>
+          </div>
+          <div class="module-lessons">Loudness &amp; limiting · Export ottimizzato · Streaming (Spotify, Apple Music, YouTube)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 05 -->
+    <div class="area-panel" id="area-4">
+      <div class="area-panel-info">
+        <div class="area-panel-n">05</div>
+        <div class="area-panel-title">Electronic Music Production</div>
+        <div class="area-panel-meta">WhyEd · 28 ore</div>
+        <p class="area-panel-desc">Workflow completo in Ableton e FL Studio, sound design da zero con Serum e Vital, produzione EDM, Trap e Modern Pop. Sampling, vocal FX e transizioni creative per brani pronti alla release.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 9 — Ableton &amp; FL Studio</span>
+            <span class="module-hours">8h</span>
+          </div>
+          <div class="module-lessons">Workflow Ableton Live · FL Studio produzione · Arrangement avanzato · Automation creative</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 10 — Sound Design</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">Sintesi subtrattiva e additiva · Serum · Vital · Bass design · Lead &amp; pad · FX e transizioni</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 11 — Electronic Production</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">Produzione EDM · Trap · Modern Pop · Sampling &amp; vocal FX · Workflow finale release-ready</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 06 -->
+    <div class="area-panel" id="area-5">
+      <div class="area-panel-info">
+        <div class="area-panel-n">06</div>
+        <div class="area-panel-title">Music Theory for Producers</div>
+        <div class="area-panel-meta">Maria Michela Mura · 30 ore</div>
+        <p class="area-panel-desc">Teoria applicata alla produzione moderna: scale, accordi, progressioni armoniche, ear training, arrangiamento e pianoforte con MIDI keyboard. La musica che si capisce cambia la musica che si fa.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 12 — Teoria Musicale Moderna</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">Scale e modi · Accordi e progressioni · Ritmica &amp; groove · Analisi di produzioni reali</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 13 — Ear Training &amp; Arrangiamento</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">Riconoscimento intervalli · Accordi ad orecchio · Ascolto critico · Layering armonico</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 14 — Pianoforte per Producer</span>
+            <span class="module-hours">10h</span>
+          </div>
+          <div class="module-lessons">Triadi &amp; voicing · Settime · MIDI keyboard workflow · Songwriting applicato</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AREA 07 -->
+    <div class="area-panel" id="area-6">
+      <div class="area-panel-info">
+        <div class="area-panel-n">07</div>
+        <div class="area-panel-title">Music Business</div>
+        <div class="area-panel-meta">Carlo Figus · 10 ore</div>
+        <p class="area-panel-desc">Distribuzione su Spotify e DSP, branding dell'artista, release strategy. Il modulo finale include il project work supervisionato: produrre, arrangiare, mixare e masterizzare un brano completo.</p>
+      </div>
+      <div class="area-panel-modules">
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 15 — Distribuzione &amp; Branding</span>
+            <span class="module-hours">6h</span>
+          </div>
+          <div class="module-lessons">Spotify &amp; DistroKid/Amuse · Branding artista · Release strategy · Playlist pitching</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header">
+            <span class="module-name">Modulo 16 — Project Work Finale</span>
+            <span class="module-hours">4h</span>
+          </div>
+          <div class="module-lessons">Produrre · arrangiare · mixare · masterizzare · presentare un brano completo con supervisione docenti</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TEACHERS ── -->
+<section id="teachers">
+  <div class="teachers-header">
+    <div class="teachers-header-label"><span>Chi insegna</span></div>
+    <h2 class="reveal">Tre docenti.<br>Nessuna teoria vuota.</h2>
+  </div>
+
+  <div class="teacher-row">
+    <div class="teacher-index">
+      <span class="teacher-n">01</span>
+      <span class="teacher-hours-tag">62h</span>
+      <span class="teacher-role-tag">Principale</span>
+    </div>
+    <div class="teacher-main-col">
+      <div>
+        <div class="teacher-avatar">CF</div>
+        <div class="teacher-name">Carlo Figus</div>
+        <div class="teacher-role">Home Studio · Recording · Mixing</div>
+      </div>
+    </div>
+    <div class="teacher-bio-col">
+      <p class="teacher-bio">La colonna portante del corso. Copre fondamenti audio, workflow REAPER, drum programming, registrazione, editing, mixing e music business. Il suo approccio: meno magia, più metodo. Costruisce ogni lezione partendo dal problema reale del producer in erba, non dalla teoria astratta.</p>
+      <div class="teacher-tags">
+        <span class="ttag">REAPER</span><span class="ttag">Mixing</span><span class="ttag">Mastering</span><span class="ttag">Recording</span><span class="ttag">MIDI</span><span class="ttag">Music Business</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="teacher-row">
+    <div class="teacher-index">
+      <span class="teacher-n">02</span>
+      <span class="teacher-hours-tag">28h</span>
+      <span class="teacher-role-tag">Electronic</span>
+    </div>
+    <div class="teacher-main-col">
+      <div>
+        <div class="teacher-avatar">WE</div>
+        <div class="teacher-name">WhyEd</div>
+        <div class="teacher-role">Electronic Production · Sound Design</div>
+      </div>
+    </div>
+    <div class="teacher-bio-col">
+      <p class="teacher-bio">Specializzato in produzione elettronica e sound design avanzato. Porta un approccio moderno, diretto e privo di formalismi — lo stesso che usa in studio ogni giorno. Sa spiegare la sintesi con Serum e Vital in modo che si capisca al primo ascolto, non al terzo riascolto.</p>
+      <div class="teacher-tags">
+        <span class="ttag">Ableton</span><span class="ttag">FL Studio</span><span class="ttag">Serum</span><span class="ttag">Vital</span><span class="ttag">EDM</span><span class="ttag">Trap</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="teacher-row">
+    <div class="teacher-index">
+      <span class="teacher-n">03</span>
+      <span class="teacher-hours-tag">30h</span>
+      <span class="teacher-role-tag">Teoria</span>
+    </div>
+    <div class="teacher-main-col">
+      <div>
+        <div class="teacher-avatar">MM</div>
+        <div class="teacher-name">Maria Michela Mura</div>
+        <div class="teacher-role">Teoria Moderna · Pianoforte</div>
+      </div>
+    </div>
+    <div class="teacher-bio-col">
+      <p class="teacher-bio">Copre la parte teorica del percorso con un approccio che non è da conservatorio: armonia moderna, ear training orientato alla produzione, pianoforte con MIDI keyboard e songwriting applicato. Il suo obiettivo è che ogni studente esca con un orecchio allenato, non solo con nozioni.</p>
+      <div class="teacher-tags">
+        <span class="ttag">Armonia</span><span class="ttag">Ear Training</span><span class="ttag">Pianoforte</span><span class="ttag">Arrangiamento</span><span class="ttag">Songwriting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MATERIALS ── -->
+<section id="materials">
+  <div class="mat-header">
+    <div class="mat-header-label"><span>Cosa ottieni</span></div>
+    <h2 class="reveal">Tutto il necessario,<br>incluso nel corso.</h2>
+  </div>
+  <div class="mat-list">
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Studio</span></div>
+      <div class="mat-num-col"><span class="mat-num">01</span></div>
+      <div class="mat-title-col"><span class="mat-title">Dispense PDF</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Materiale scritto per ogni modulo. Stampabile, consultabile in sessione, aggiornato con ogni edizione del corso.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Template</span></div>
+      <div class="mat-num-col"><span class="mat-num">02</span></div>
+      <div class="mat-title-col"><span class="mat-title">Template REAPER</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Sessioni REAPER pre-configurate usate dai docenti. Routing, bus, plugin chain pronti. Parti subito a lavorare.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Pratica</span></div>
+      <div class="mat-num-col"><span class="mat-num">03</span></div>
+      <div class="mat-title-col"><span class="mat-title">Sessioni Esempio</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Sessioni complete da smontare pezzo per pezzo. Stessa tecnica dei docenti, disponibile da analizzare.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>MIDI</span></div>
+      <div class="mat-num-col"><span class="mat-num">04</span></div>
+      <div class="mat-title-col"><span class="mat-title">MIDI Pack</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Libreria di pattern MIDI per drum, melodie e chord progressions. Da usare, modificare, studiare.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Reference</span></div>
+      <div class="mat-num-col"><span class="mat-num">05</span></div>
+      <div class="mat-title-col"><span class="mat-title">Reference Tracks</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Tracce di riferimento selezionate per ogni genere trattato. L'orecchio si allena ascoltando i giusti esempi.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Files</span></div>
+      <div class="mat-num-col"><span class="mat-num">06</span></div>
+      <div class="mat-title-col"><span class="mat-title">Project Files</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Tutti i progetti originali dei docenti scaricabili. Il file di sessione del docente, non uno screenshot.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Esercizi</span></div>
+      <div class="mat-num-col"><span class="mat-num">07</span></div>
+      <div class="mat-title-col"><span class="mat-title">Esercitazioni</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Esercizi pratici per ogni modulo con istruzioni dettagliate. Imparare facendo, non solo guardando.</p></div>
+    </div>
+    <div class="mat-row stagger-child">
+      <div class="mat-label-col"><span>Live</span></div>
+      <div class="mat-num-col"><span class="mat-num">08</span></div>
+      <div class="mat-title-col"><span class="mat-title">Feedback Personali</span></div>
+      <div class="mat-desc-col"><p class="mat-desc">Sessioni di feedback sui tuoi lavori con i docenti. Porta il tuo mix, ricevi una revisione vera.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CERTIFICATE ── -->
+<section id="certificate">
+  <div class="cert-inner">
+    <div class="cert-eyebrow reveal">Attestato</div>
+    <h2 class="reveal">Al termine del percorso</h2>
+    <p class="cert-sub reveal">un riconoscimento ufficiale firmato dai docenti</p>
+    <div class="cert-frame reveal">
+      <div class="cert-frame-title">Attestato di completamento del</div>
+      <div class="cert-frame-course">Home Studio Production Course</div>
+      <div class="cert-frame-org">Sardinia Proud Action Studio</div>
+      <p class="cert-frame-desc">Attestato di partecipazione professionale rilasciato al termine del percorso completo, con le firme di tutti e tre i docenti.</p>
+      <div class="cert-signers">
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">Carlo Figus</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">WhyEd</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">Maria Michela Mura</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section id="cta">
+  <div class="cta-bg-text" aria-hidden="true">GO.</div>
+  <div class="cta-inner">
+    <div class="cta-eyebrow reveal">Pronto a iniziare?</div>
+    <h2 class="cta-title reveal">COSTRUI-<br>SCI IL<br>TUO STU-<br>DIO.</h2>
+    <p class="cta-sub reveal">Da zero. Al tuo ritmo.<br>Con chi l'ha fatto davvero.</p>
+    <div class="mag-wrap" id="mag-wrap">
+      <a href="mailto:[EMAIL]" class="mag-btn" id="mag-btn">
+        <span>Iscriviti Adesso</span>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4"/>
+        </svg>
+      </a>
+    </div>
+    <p class="cta-note reveal">120 ore · 3 docenti · 16 moduli · Attestato incluso</p>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Sardinia Proud <span>Action</span></span>
+  <span class="footer-copy">© 2026 — Home Studio Production Course · 120h · 7 Aree · 16 Moduli</span>
+</footer>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+/* VU METER */
+const vuFill = document.getElementById('vu-fill');
+window.addEventListener('scroll', () => {
+  const s = document.documentElement.scrollTop;
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  vuFill.style.width = (s / h * 100) + '%';
+}, {passive:true});
+
+/* NAV */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+}, {passive:true});
+
+/* HERO — line reveals on load */
+const heroLines = ['#hl1','#hl2','#hl3','#hl4'];
+gsap.set(heroLines, {y:'110%'});
+gsap.set('#hsub', {opacity:0, y:20});
+gsap.set('#hstats', {opacity:0, y:20});
+gsap.set('#hcta', {opacity:0, y:20});
+
+const heroIn = gsap.timeline({delay:0.1});
+heroLines.forEach((id,i) => {
+  heroIn.to(id, {y:'0%', duration:0.9, ease:'power4.out'}, i*0.1);
+});
+heroIn
+  .to('#hsub', {opacity:1, y:0, duration:0.7, ease:'power3.out'}, 0.5)
+  .to('#hstats', {opacity:1, y:0, duration:0.6, ease:'power3.out'}, 0.65)
+  .to('#hcta', {opacity:1, y:0, duration:0.6, ease:'power3.out'}, 0.75)
+  .to('#hero-right', {opacity:1, x:0, duration:0.8, ease:'power3.out'}, 0.5);
+
+/* TOOLS — horizontal scroll hijack */
+const toolsTrack = document.getElementById('tools-track');
+const toolsWrap  = document.getElementById('tools-wrap');
+const toolsPin   = document.getElementById('tools-pin');
+
+if (window.innerWidth > 900) {
+  gsap.to(toolsTrack, {
+    x: () => -(toolsTrack.scrollWidth - (window.innerWidth - 220)),
+    ease: 'none',
+    scrollTrigger: {
+      trigger: toolsWrap,
+      pin: true,
+      scrub: 1,
+      end: () => '+=' + (toolsTrack.scrollWidth - (window.innerWidth - 220)),
+      invalidateOnRefresh: true,
+    }
+  });
+}
+
+/* CURRICULUM TABS */
+function showArea(index) {
+  document.querySelectorAll('.area-tab').forEach((t,i) => {
+    t.classList.toggle('active', i === index);
+  });
+  document.querySelectorAll('.area-panel').forEach((p,i) => {
+    p.classList.toggle('active', i === index);
+  });
+}
+
+/* REVEALS */
+gsap.utils.toArray('.reveal').forEach(el => {
+  gsap.fromTo(el,
+    {opacity:0, y:40},
+    {opacity:1, y:0, duration:0.9, ease:'power3.out',
+     scrollTrigger:{trigger:el, start:'top 86%', toggleActions:'play none none none'}}
+  );
+});
+gsap.utils.toArray('.reveal-l').forEach(el => {
+  gsap.fromTo(el,
+    {opacity:0, x:-40},
+    {opacity:1, x:0, duration:1, ease:'power3.out',
+     scrollTrigger:{trigger:el, start:'top 86%', toggleActions:'play none none none'}}
+  );
+});
+gsap.utils.toArray('.reveal-r').forEach(el => {
+  gsap.fromTo(el,
+    {opacity:0, x:40},
+    {opacity:1, x:0, duration:1, ease:'power3.out',
+     scrollTrigger:{trigger:el, start:'top 86%', toggleActions:'play none none none'}}
+  );
+});
+
+/* STAGGER GROUPS */
+const staggerGroups = new Map();
+document.querySelectorAll('.stagger-child').forEach(el => {
+  const p = el.parentElement;
+  if (!staggerGroups.has(p)) staggerGroups.set(p, []);
+  staggerGroups.get(p).push(el);
+});
+staggerGroups.forEach((children, parent) => {
+  gsap.fromTo(children,
+    {opacity:0, y:30},
+    {opacity:1, y:0, duration:0.65, ease:'power3.out', stagger:0.1,
+     scrollTrigger:{trigger:parent, start:'top 82%', toggleActions:'play none none none'}}
+  );
+});
+
+/* COUNTER */
+const counterEl = document.getElementById('counter-n');
+let counted = false;
+ScrollTrigger.create({
+  trigger: '#counter',
+  start: 'top 75%',
+  onEnter: () => {
+    if (counted) return;
+    counted = true;
+    const obj = {val: 0};
+    gsap.to(obj, {
+      val: 120, duration: 2.5, ease:'power2.out',
+      onUpdate: () => { counterEl.textContent = Math.round(obj.val); }
+    });
+  }
+});
+
+/* MAGNETIC BUTTON */
+const magWrap = document.getElementById('mag-wrap');
+const magBtn  = document.getElementById('mag-btn');
+if (magWrap && magBtn) {
+  magWrap.addEventListener('mousemove', e => {
+    const r  = magBtn.getBoundingClientRect();
+    const dx = (e.clientX - (r.left + r.width / 2)) * 0.4;
+    const dy = (e.clientY - (r.top  + r.height/ 2)) * 0.4;
+    gsap.to(magBtn, {x:dx, y:dy, duration:0.4, ease:'power2.out'});
+  });
+  magWrap.addEventListener('mouseleave', () => {
+    gsap.to(magBtn, {x:0, y:0, duration:0.7, ease:'elastic.out(1, 0.45)'});
+  });
+}
+
+/* TEACHER ROW hover reveal */
+document.querySelectorAll('.teacher-row').forEach(row => {
+  row.addEventListener('mouseenter', () => {
+    gsap.to(row.querySelector('.teacher-n'), {color:'oklch(62% 0.22 145)', duration:0.3});
+  });
+  row.addEventListener('mouseleave', () => {
+    gsap.to(row.querySelector('.teacher-n'), {color:'oklch(88% 0.008 88)', duration:0.3});
+  });
+});
+
+/* CTA title parallax */
+gsap.to('.cta-bg-text', {
+  yPercent: -10,
+  ease:'none',
+  scrollTrigger:{trigger:'#cta', start:'top bottom', end:'bottom top', scrub:1}
+});
+</script>
+</body>
+</html>

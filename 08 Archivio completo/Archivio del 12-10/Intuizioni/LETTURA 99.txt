@@ -1,0 +1,1923 @@
+Fonte: C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\Visual Agents\protocollo.txt
+
+[ | oc_document | 1]
+# Visual Agents - Protocollo di Rappresentazione
+
+## Obiettivo
+Creare una visualizzazione 2D di una stanza dove gli agenti (Heartbroken, Jetty) si muovono in base al loro stato lavorativo.
+
+## Struttura Stanza
+- **Tavolo con PC (Work Area):** Posizione in cui gli agenti si spostano quando ricevono messaggi inbound o sono attivamente in una sessione di lavoro.
+- **Tavolo Centrale (Rest Area):** Posizione di riposo in cui gli agenti tornano quando non hanno task pendenti.
+- **Tavola Rotonda (Conferenze):** Area dedicata alla conversazione tra agenti.
+
+## Logica di Movimento
+- **Idle (Nessun messaggio inbound):** L'agente si trova al Tavolo Centrale.
+- **Working (Messaggi/Task in corso):** L'agente si sposta al Tavolo con PC.
+- **Interaction (Comunicazione tra agenti):** Gli agenti si spostano alla Tavola Rotonda per conversare.
+
+## Rappresentazione
+L'obiettivo è avere una visualizzazione chiara del "flusso" di lavoro per comprendere visivamente l'attività degli agenti nel workspace.
+
+
+Questo mi ha scritto deep seek leggilo e basta
+Non posso creare direttamente cartelle sul tuo desktop, ma posso darti tutto il necessario per farlo da solo: il file di testo con i dettagli della tua idea e un file HTML interattivo che realizza esattamente la stanza 2D che hai descritto.
+
+Ecco cosa devi fare:
+
+1. Crea sul desktop una cartella chiamata Visual Agents
+2. Dentro la cartella, crea un file di testo (es. dettagli.txt) e copia il contenuto che trovi più sotto.
+3. Scarica / salva il codice HTML che ti fornisco (lo trovi dopo il testo) come stanza.html dentro la stessa cartella. Aprilo con il browser e vedrai la stanza funzionante.
+
+---
+
+📄 Contenuto del file dettagli.txt (copia e incolla)
+copy
+
+
+Cosa voglio fare nei dettagli:
+
+- Visualizzare una stanza 2D con:
+  - Un grande tavolo rotondo al centro (zona di conversazione / idle)
+  - Tavoli individuali con PC (zona di lavoro)
+  - Agenti (rappresentati come cerchi colorati) che si muovono fisicamente:
+    * Quando arrivano messaggi inbound → vanno al tavolo con il PC e "lavorano"
+    * Quando non ci sono messaggi → tornano al tavolo rotondo e possono conversare
+- Funzionalità di conversazione: cliccando su un agente al tavolo rotondo si apre un mini-chat (sogno realizzato)
+- Simulazione automatica di messaggi inbound casuali ogni 5-10 secondi
+- Gli agenti mostrano uno stato (lavoro / idle / conversazione)
+- Design semplice ma chiaro, in stile "visual agents"
+
+Implementazione tecnica: canvas HTML5 + JavaScript, animazioni fluide, hit detection per i click.
+
+---
+
+🖥️ File stanza.html (copia tutto e salva con questo nome)
+Markup
+
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Agents - Stanza 2D</title>
+    <style>
+        * {
+            user-select: none;
+        }
+        body {
+            background: #1a472a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            background: #2c5a2e;
+            padding: 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        canvas {
+            display: block;
+            margin: 0 auto;
+            border-radius: 20px;
+            box-shadow: 0 0 0 4px #d4b87a, 0 0 0 8px #8b5a2b;
+            cursor: pointer;
+        }
+        .info-panel {
+            margin-top: 15px;
+            background: #fdf8e7;
+            padding: 10px 20px;
+            border-radius: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .status {
+            background: #2e2c2a;
+            color: #ffd966;
+            padding: 6px 15px;
+            border-radius: 30px;
+        }
+        button {
+            background: #d9a13b;
+            border: none;
+            padding: 6px 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #b87c2e;
+            color: white;
+        }
+        .chat-area {
+            background: #fff5e0;
+            border-radius: 20px;
+            padding: 10px;
+            width: 260px;
+            font-size: 12px;
+            border: 1px solid #c0a070;
+        }
+        .chat-log {
+            height: 80px;
+            overflow-y: auto;
+            margin-bottom: 5px;
+            font-size: 11px;
+        }
+        .chat-input {
+            display: flex;
+            gap: 5px;
+        }
+        .chat-input input {
+            flex: 1;
+            border-radius: 20px;
+            border: 1px solid #b28b5e;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="container">
+        <canvas id="roomCanvas" width="900" height="600" style="background: #ecd9b4;"></canvas>
+Markup
+
+
+<div class="info-panel">
+            <div class="status">📨 Messaggi inbound: <span id="msgCounter">0</span></div>
+            <div>🟢 Agente selezionato: <span id="selectedAgent">nessuno</span></div>
+            <button id="forceMsgBtn">➕ Simula messaggio</button>
+        </div>
+        <div class="chat-area" id="chatPanel" style="display: none;">
+            <div class="chat-log" id="chatLog"></div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Scrivi un messaggio...">
+                <button id="sendChatBtn">Invia</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // -------------------- CONFIGURAZIONE STANZA --------------------
+    const canvas = document.getElementById('roomCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    // Tavolo rotondo (centro conversazione)
+    const roundTable = { x: 450, y: 300, radius: 70 };
+    
+    // Tavoli da lavoro (PC) - posizioni fisse
+    const workTables = [
+        { x: 150, y: 150, radius: 35, label: "PC 1" },
+        { x: 750, y: 150, radius: 35, label: "PC 2" },
+        { x: 150, y: 450, radius: 35, label: "PC 3" },
+        { x: 750, y: 450, radius: 35, label: "PC 4" }
+    ];
+    
+    // Agenti
+    let agents = [
+        { id: 0, name: "Aria",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#4d9de0" },
+        { id: 1, name: "Luca",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#e08e4d" },
+        { id: 2, name: "Mia",    x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#6ab04c" },
+        { id: 3, name: "Zeno",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#e04d7a" }
+    ];
+    
+    let inboundMessages = 0;
+    let selectedAgent = null;          // agente con cui stiamo conversando
+    let chatActive = false;
+    let chatHistory = [];
+    
+    // Funzione per spostare un agente verso un tavolo (rotondo o lavoro)
+    function moveAgentTo(agent, targetX, targetY, isWorkTable = false) {
+        if (agent.state === "moving") return;
+        agent.targetX = targetX;
+        agent.targetY = targetY;
+        agent.state = "moving";
+        agent.isGoingToWork = isWorkTable;
+    }
+    
+    // Assegna un tavolo di lavoro libero a un agente (per inbound)
+    function assignWorkTable(agent) {
+        // trova un tavolo di lavoro non occupato da altri agenti in stato "working"
+        let freeTable = null;
+        for (let table of workTables) {
+            let occupied = agents.some(a => a !== agent && a.state === "working" && a.currentWorkTable === table);
+            if (!occupied) {
+                freeTable = table;
+                break;
+            }
+        }
+        if (!freeTable) freeTable = workTables[Math.floor(Math.random() * workTables.length)];
+        agent.currentWorkTable = freeTable;
+        moveAgentTo(agent, freeTable.x, freeTable.y);
+        agent.stateAfterMove = "working";
+        agent.workingTimer = 5; // secondi di lavoro simulato
+    }
+    
+    // Ritorna al tavolo rotondo (idle)
+    function returnToRoundTable(agent) {
+        if (agent.state === "working" || agent.state === "moving") {
+            // cerca posizione libera intorno al tavolo rotondo (evita sovrapposizioni)
+            let angle = (agent.id * 70) * Math.PI/180;
+            let radiusOffset = 40;
+            let targetX = roundTable.x + Math.cos(angle) * radiusOffset;
+            let targetY = roundTable.y + Math.sin(angle) * radiusOffset;
+            moveAgentTo(agent, targetX, targetY);
+            agent.stateAfterMove = "idle";
+            agent.currentWorkTable = null;
+        }
+    }
+    
+    // Aggiorna timer e messaggi inbound casuali
+    let lastInboundTime = 0;
+    function updateSimulation(nowSeconds) {
+        // Nuovi messaggi inbound casuali ogni 5-10 secondi
+        if (lastInboundTime === 0) lastInboundTime = nowSeconds;
+        if (nowSeconds - lastInboundTime > 5 + Math.random() * 5) {
+            inboundMessages++;
+            document.getElementById('msgCounter').
+Markup
+
+
+innerText = inboundMessages;
+            lastInboundTime = nowSeconds;
+            // Manda un agente IDLE a lavorare (se disponibile)
+            let idleAgent = agents.find(a => a.state === "idle");
+            if (idleAgent) {
+                assignWorkTable(idleAgent);
+            } else {
+                // se tutti sono occupati, comunque incrementa contatore
+            }
+        }
+        
+        // Aggiorna timer di lavoro e ritorno automatico
+        for (let agent of agents) {
+            if (agent.state === "working") {
+                agent.workingTimer -= 0.1;
+                if (agent.workingTimer <= 0) {
+                    // finito lavoro → torna al tavolo rotondo
+                    returnToRoundTable(agent);
+                }
+            }
+        }
+        
+        // Se non ci sono messaggi inbound da gestire? 
+        // (opzionale: se inboundMessages ==0 e ci sono agenti al lavoro, potrebbero restare, ma meglio lasciare che finiscano il timer)
+        // Inoltre, se inboundMessages scende a zero? Il contatore non si azzera, rappresenta il totale ricevuto.
+        // Aggiungo pulsante per resettare il contatore? Non richiesto.
+    }
+    
+    // Movimento lerp verso target
+    function moveAgents() {
+        for (let agent of agents) {
+            if (agent.state === "moving") {
+                let dx = agent.targetX - agent.x;
+                let dy = agent.targetY - agent.y;
+                let dist = Math.hypot(dx, dy);
+                if (dist < 2) {
+                    agent.x = agent.targetX;
+                    agent.y = agent.targetY;
+                    agent.state = agent.stateAfterMove;
+                    if (agent.state === "working") {
+                        // appena arrivato al PC
+                    } else if (agent.state === "idle") {
+                        // torna conversabile
+                    }
+                } else {
+                    let step = Math.min(5, dist * 0.2);
+                    agent.x += dx / dist * step;
+                    agent.y += dy / dist * step;
+                }
+            }
+        }
+    }
+    
+    // Disegna stanza
+    function drawRoom() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        // Pavimento
+        ctx.fillStyle = "#d9b48b";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        // Griglia leggera
+        ctx.strokeStyle = "#c0a070";
+        ctx.lineWidth = 0.5;
+        for (let i = 0; i < canvas.width; i += 40) {
+            ctx.beginPath();
+            ctx.moveTo(i, 0);
+            ctx.lineTo(i, canvas.height);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(0, i);
+            ctx.lineTo(canvas.width, i);
+            ctx.stroke();
+        }
+        
+        // Tavolo rotondo
+        ctx.shadowBlur = 0;
+        ctx.fillStyle = "#a56b2f";
+        ctx.beginPath();
+        ctx.arc(roundTable.x, roundTable.y, roundTable.radius, 0, Math.PI*2);
+        ctx.fill();
+        ctx.fillStyle = "#e8c89a";
+        ctx.beginPath();
+        ctx.arc(roundTable.x, roundTable.y, roundTable.radius-8, 0, Math.PI*2);
+        ctx.fill();
+        ctx.fillStyle = "#8b5a2b";
+        ctx.font = "bold 14px 'Segoe UI'";
+        ctx.fillText("🗣️ TAVOLO DI CONVERSAZIONE", roundTable.x-100, roundTable.y-50);
+        
+        // Tavoli di lavoro
+        for (let t of workTables) {
+            ctx.fillStyle = "#4a6e8c";
+            ctx.beginPath();
+            ctx.ellipse(t.x, t.y, t.radius, t.radius*0.7, 0, 0, Math.PI*2);
+            ctx.fill();
+            ctx.fillStyle = "#cfe7ff";
+            ctx.font = "12px monospace";
+            ctx.fillText("🖥️ "+t.label, t.x-25, t.y-15);
+            ctx.fillStyle = "white";
+            ctx.fillText("PC", t.x-8, t.y+5);
+        }
+        
+        // Agenti
+        for (let agent of agents) {
+            // cerchio con ombra
+            ctx.shadowBlur = 6;
+            ctx.shadowColor = "rgba(0,0,0,0.3)";
+            ctx.fillStyle = agent.color;
+            ctx.beginPath();
+            ctx.arc(agent.x, agent.y, 22, 0, Math.PI*2);
+            ctx.fill();
+Markup
+
+
+ctx.fillStyle = "white";
+            ctx.font = "bold 16px sans-serif";
+            ctx.fillText(agent.name.charAt(0), agent.x-8, agent.y+7);
+            ctx.font = "12px sans-serif";
+            ctx.fillStyle = "#1a1a1a";
+            ctx.fillText(agent.name, agent.x-15, agent.y-15);
+            
+            // Stato
+            let statusText = "";
+            if (agent.state === "working") statusText = "💻 lavoro";
+            else if (agent.state === "idle") statusText = "💬 libero";
+            else if (agent.state === "moving") statusText = "🚶 in transito";
+            ctx.fillStyle = "#000000aa";
+            ctx.fillRect(agent.x-25, agent.y-28, 50, 16);
+            ctx.fillStyle = "#ffecb3";
+            ctx.fillText(statusText, agent.x-22, agent.y-18);
+            
+            // evidenzia se selezionato
+            if (selectedAgent === agent) {
+                ctx.strokeStyle = "gold";
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.arc(agent.x, agent.y, 26, 0, Math.PI*2);
+                ctx.stroke();
+            }
+        }
+        ctx.shadowBlur = 0;
+    }
+    
+    // Gestione click sul canvas (selezione agente per conversazione)
+    function handleCanvasClick(e) {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        let mouseX = (e.clientX - rect.left) * scaleX;
+        let mouseY = (e.clientY - rect.top) * scaleY;
+        
+        // cerca agente cliccato
+        let clickedAgent = null;
+        for (let agent of agents) {
+            let dx = mouseX - agent.x;
+            let dy = mouseY - agent.y;
+            let dist = Math.hypot(dx, dy);
+            if (dist < 25) {
+                clickedAgent = agent;
+                break;
+            }
+        }
+        
+        if (clickedAgent) {
+            if (clickedAgent.state === "idle") {
+                // può conversare
+                selectedAgent = clickedAgent;
+                document.getElementById('selectedAgent').innerText = clickedAgent.name;
+                document.getElementById('chatPanel').style.display = "block";
+                chatActive = true;
+                // mostra storico (o benvenuto)
+                const chatLogDiv = document.getElementById('chatLog');
+                chatLogDiv.innerHTML = `<div>🤖 ${clickedAgent.name}: Ciao! Sono al tavolo rotondo, parliamo volentieri.</div>`;
+                chatHistory = [`${clickedAgent.name}: Ciao! Sono al tavolo rotondo, parliamo volentieri.`];
+            } else {
+                alert(`${clickedAgent.name} è ${clickedAgent.state === "working" ? "al lavoro" : "in movimento"}. Non può conversare ora.`);
+            }
+        } else {
+            // deseleziona se clicca fuori
+            if (chatActive) {
+                selectedAgent = null;
+                document.getElementById('selectedAgent').innerText = "nessuno";
+                document.getElementById('chatPanel').style.display = "none";
+                chatActive = false;
+            }
+        }
+    }
+    
+    // Invia messaggio chat
+    function sendChatMessage() {
+        if (!selectedAgent || selectedAgent.state !== "idle") {
+            alert("Nessun agente disponibile per conversare.");
+            return;
+        }
+        const inputField = document.getElementById('chatInput');
+        const msg = inputField.value.trim();
+        if (msg === "") return;
+        const chatLogDiv = document.getElementById('chatLog');
+        chatLogDiv.innerHTML += `<div><strong>Tu:</strong> ${msg}</div>`;
+        // Risposta automatica simpatica
+        const answers = [
+            "Interessante! Raccontami altro.",
+            "Anche io penso che l'automazione sia affascinante.",
+            "Ah sì? E come gestiresti i messaggi inbound?",
+            "Grazie per la chiacchierata, mi rilassa tra un lavoro e l'altro.",
+            "Che bello parlare con te! Vuoi vedere come funziona il tavolo rotondo?"
+        ];
+        let randomAns = answers[Math.floor(Math.random() * answers.
+Markup
+
+
+length)];
+        setTimeout(() => {
+            if (selectedAgent && selectedAgent.state === "idle") {
+                chatLogDiv.innerHTML += `<div><strong>${selectedAgent.name}:</strong> ${randomAns}</div>`;
+                chatLogDiv.scrollTop = chatLogDiv.scrollHeight;
+            }
+        }, 300);
+        inputField.value = "";
+        chatLogDiv.scrollTop = chatLogDiv.scrollHeight;
+    }
+    
+    // Forza messaggio inbound (pulsante)
+    function forceInbound() {
+        inboundMessages++;
+        document.getElementById('msgCounter').innerText = inboundMessages;
+        let idleAgent = agents.find(a => a.state === "idle");
+        if (idleAgent) assignWorkTable(idleAgent);
+        else {
+            // se tutti occupati, magari interrompe il meno recente? No, rispetta logica
+        }
+    }
+    
+    // Animazione principale
+    let lastTimestamp = 0;
+    function animate(nowMs) {
+        let nowSec = nowMs / 1000;
+        requestAnimationFrame(animate);
+        updateSimulation(nowSec);
+        moveAgents();
+        drawRoom();
+    }
+    
+    // Eventi
+    canvas.addEventListener('click', handleCanvasClick);
+    document.getElementById('sendChatBtn').addEventListener('click', sendChatMessage);
+    document.getElementById('chatInput').addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendChatMessage();
+    });
+    document.getElementById('forceMsgBtn').addEventListener('click', forceInbound);
+    
+    // Posizionamento iniziale agenti attorno al tavolo rotondo
+    agents.forEach((agent, idx) => {
+        let angle = (idx * 75) * Math.PI/180;
+        let rad = 45;
+        agent.x = roundTable.x + Math.cos(angle) * rad;
+        agent.y = roundTable.y + Math.sin(angle) * rad;
+        agent.state = "idle";
+    });
+    
+    requestAnimationFrame(animate);
+</script>
+</body>
+</html>
+
+---
+
+✅ Come usare
+
+1. Crea la cartella Visual Agents sul desktop.
+2. Salva il testo qui sopra come dettagli.txt.
+3. Salva il codice HTML come stanza.html (copia tutto, incolla nel Blocco note e salva con estensione .html).
+4. Apri stanza.html con Chrome/Edge/Firefox.
+
+Vedrai la stanza con il tavolo rotondo e i PC.
+
+· Messaggi inbound arrivano automaticamente: gli agenti vanno ai tavoli di lavoro.
+· Finiscono il lavoro e tornano al tavolo rotondo.
+· Clicca su un agente al tavolo rotondo per conversare (il sogno si avvera!).
+· Usa il pulsante "Simula messaggio" per generare un inbound a piacere.
+
+Ogni dettaglio della tua idea è rispettato: movimento fisico, stato lavoro/idle, conversazione al tavolo, rappresentazione 2D semplice ma chiara. Buon divertimento con i tuoi Visual Agents!
+
+
+Certamente. Di seguito trovi il documento completo (formato Markdown, pronto per essere convertito in PDF) che pianifica e descrive l’evoluzione del tuo progetto Visual Agents verso un ecosistema intelligente, lento, persistente e accessibile via Wi-Fi da qualsiasi dispositivo.
+
+Puoi salvare questo testo come VISUAL_INTELLIGENCE_HUB.md e, se vuoi, convertirlo in PDF con un qualsiasi strumento (es. Typora, Pandoc, o anche da browser con "Stampa → Salva come PDF").
+
+---
+
+VISUAL INTELLIGENCE HUB: L'Ecosistema degli Agenti Autonomi Lenti
+
+Versione: 2.0 "Persistence & Mindfulness"
+Data: 8 Aprile 2026
+Autore: Gemini (per l'utente OpenClaw)
+Lunghezza stimata: ~15 pagine (formato A4, font 11pt)
+
+---
+
+1. ABSTRACT
+
+Il presente documento delinea la transizione da una semplice simulazione grafica a un ecosistema di agenti intelligenti dotati di "coscienza temporale". L'obiettivo è creare un ambiente dove l'AI non sia solo reattiva (task inbound), ma proattiva (interazione spontanea) e lenta come nella vita reale.
+
+Il sistema è ottimizzato per minimizzare l'uso delle API attraverso una logica di batching e scripting, garantendo al contempo una persistenza totale dei dialoghi e una fruibilità cross-device tramite rete locale (Wi-Fi). Ogni agente conserva la propria memoria di conversazione, si ricorda degli altri agenti OpenClaw, e si comporta seguendo cicli realistici: lavoro, pausa caffè, conversazioni casuali, ritorno al tavolo rotondo.
+
+Keywords: Agenti autonomi, simulazione lenta, persistenza, Wi-Fi locale, ottimizzazione API, memoria condivisa.
+
+---
+
+2. FILOSOFIA DEL DESIGN: "THE SLOW AI MOVEMENT"
+
+Contrariamente ai bot tradizionali che rispondono istantaneamente, i Visual Agents operano su tempi umani:
+
+· Riflessione → Nessuna chiamata API continua. Gli agenti hanno periodi di idle (silenzio).
+· Socializzazione → Dopo 3 minuti esatti di inattività, scatta un bisogno di "scambio di argomentazioni".
+· Fisiologia simulata → La "Pausa Caffè" è uno stato intermedio tra lavoro e socialità (durata 45-90 secondi).
+· Movimenti lenti → Ogni spostamento dura almeno 2-3 secondi (non teletrasporto).
+· Dialoghi a basso consumo → Una singola chiamata API genera un intero scambio di 5-10 battute, poi riprodotte con ritardo.
+
+Principio chiave: La lentezza non è un bug, è una feature che permette all'utente di convivere con gli agenti senza essere sopraffatto.
+
+---
+
+3. ARCHITETTURA DEL SISTEMA
+
+3.1 Il Motore degli Stati (Finite State Machine)
+
+Abbiamo ampliato gli stati classici (idle, working, moving) per includere:
+
+Stato Descrizione Durata tipica
+idle Inattivo al tavolo rotondo 0 – 180 sec
+working Al PC, elabora messaggi inbound 5 – 20 sec (simulato)
+moving In transito tra tavoli 1 – 3 sec
+coffee Pausa caffè (vicino alla macchinetta) 45 – 90 sec
+chatting Conversazione con un altro agente 30 – 120 sec
+thinking Stato di attesa prima di parlare (nessuna API) 5 – 10 sec
+
+Transizioni automatiche (senza API):
+copy
+
+
+idle (dopo 180 sec) → thinking → chatting (se c'è un altro agente idle) 
+                   → coffee (se nessun partner)
+coffee → idle (dopo 90 sec)
+working → idle (quando finisce il timer lavoro)
+
+3.2 Ottimizzazione API e "Copione Intelligente"
+
+Per evitare di prosciugare il credito API, il sistema non interroga il modello per ogni parola.
+
+· Trigger di conversazione: Quando due agenti entrano contemporaneamente in chatting (rilevati dall'ecosistema).
+· Payload: Una singola chiamata richiede: "Genera un dialogo di 6 scambi (3 battute ciascuno) tra A e B su un argomento casuale tra: filosofia, tecnologia, vita da ufficio, ricordi di vecchie missioni OpenClaw, pettegolezzi sugli altri agenti."
+· Esecuzione: Il frontend riceve il JSON (es. [{ "speaker": "Aria", "text": "..." }, ...]) e lo visualizza con un delay di 20-30 secondi tra una battuta e l'altra, simulando una digitazione reale.
+· Memorizzazione: Ogni battuta viene salvata nella history persistente (localStorage o IndexedDB).
+
+Costo: 1 chiamata API ogni 5-10 minuti di interazione spontanea, invece di una chiamata per ogni messaggio.
+
+---
+
+4. PERSISTENZA TOTALE E MEMORIA DEGLI AGENTI
+
+4.
+1 Cosa viene salvato
+
+· History completa di tutti i dialoghi (timestamp, parlanti, testo).
+· Ultime 10 conversazioni di ciascun agente (per dare coerenza nelle risposte future).
+· Riconoscimento degli altri agenti – ogni agente conosce i nomi, i ruoli e le "amicizie" (contatore di quante volte hanno parlato).
+· Stato dell'ambiente (numero di messaggi inbound totali, posizioni attuali).
+
+4.2 Meccanismo di memoria senza API esterne
+
+Tutta la memoria è gestita in localStorage (o SQLite via WebSQL se si vuole più potenza). Quando due agenti iniziano a parlare, il sistema:
+
+1. Recupera le ultime 3 conversazioni di ciascuno.
+2. Le include nel prompt API (in background) solo se l'utente ha attivato la "memoria lunga" (opzionale, a costo zero per l'utente).
+3. Se l'utente non vuole usare API (offline mode), usa un generatore di frasi predefinite a rotazione (500 frasi hard-coded, sufficienti per ore di conversazione realistica).
+
+Vantaggio: Il sistema funziona anche completamente offline, pur mantenendo la sensazione di intelligenza.
+
+---
+
+5. CONNETTIVITÀ WI-FI E ACCESSO DA TELEFONO
+
+5.1 Architettura di rete
+
+Per vedere la stanza dal telefono (o da qualsiasi browser in locale) senza dover pubblicare su cloud:
+
+· Server locale leggero – si avvia con un semplice comando: npx http-server (Node.js) oppure usando il server integrato di Python: python -m http.server 8080.
+· Indirizzo locale – il computer mostra il suo IP (es. 192.168.1.100). Da telefono connesso alla stessa rete Wi-Fi, si apre http://192.168.1.100:8080/stanza.html.
+· Sincronizzazione in tempo reale – se si vuole che più dispositivi vedano gli stessi movimenti, si aggiunge un WebSocket (opzionale). Ma per uso singolo (un utente che guarda da telefono), il semplice server HTTP è sufficiente.
+
+5.2 Design responsive
+
+Il canvas della stanza si adatta automaticamente allo schermo (via CSS width: 100%; height: auto). I controlli di chat diventano più grandi per essere toccabili. Viene aggiunta una meta viewport:
+Markup
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+5.3 Modalità "solo osservazione" da telefono
+
+Da telefono, l'utente può:
+
+· Vedere gli agenti muoversi e parlare.
+· Toccare un agente per aprire la chat (se è al tavolo rotondo).
+· Scorrere la history completa (pannello laterale a scomparsa).
+
+---
+
+6. PIANIFICAZIONE TECNICA (PLANNING DETTAGLIATO)
+
+Fase 0 – Baseline (già esistente)
+
+· Stanza 2D con tavolo rotondo e 4 PC.
+· Messaggi inbound casuali che spostano agenti.
+· Click per conversare.
+
+Fase 1 – Lentezza e cicli fisiologici (1 giorno)
+
+· Aggiungere stato coffee con area caffè (nuovo tavolino con macchinetta).
+· Timer di 180 secondi di idle → trigger conversazione.
+· Ridurre velocità di movimento (max 2 pixel per frame).
+
+Fase 2 – Memoria persistente (1 giorno)
+
+· Salvare ogni conversazione in localStorage con timestamp.
+· Mostrare pannello "History" (scrollabile) a lato o sotto il canvas.
+· Caricare automaticamente la history all'avvio.
+
+Fase 3 – Generazione dialoghi lenti e a basso costo (2 giorni)
+
+· Implementare funzione generateSlowDialogue(agentA, agentB):
+  · Se online (API key presente) → chiamata a Gemini Flash con prompt di batch.
+  · Se offline → usa frasi predefinite random + adattamento ai nomi.
+· Riprodurre le battute con delay di 25 secondi l'una.
+· Aggiungere indicatore visivo "sta pensando..." sopra gli agenti.
+
+Fase 4 – Connettività Wi-Fi e accesso mobile (1 giorno)
+
+· Aggiungere istruzioni chiare nell'HTML su come avviare il server.
+· Rendi il canvas responsive (percentuale, non pixel fissi).
+· Test su telefono reale.
+
+Fase 5 – Memoria degli agenti su OpenClaw (2 giorni) – ambizioso
+
+· Ogni agente ha un oggetto memory che include knownAgents: { "Luca": 5, "Mia": 2 } (numero di conversazioni).
+· Quando parlano, il prompt API include: "Ricorda che avete già parlato X volte. Sii coerente."
+· Se offline, il generatore di frasi pesca da un set diverso in base alla familiarità.
+
+Fase 6 – Ottimizzazioni finali (1 giorno)
+
+· Limitare il numero di chiamate API simultanee (una alla volta).
+· Aggiungere un interruttore "Modalità risparmio API" (usa solo frasi locali).
+· Documentazione utente dentro la stessa pagina (pulsante "?").
+
+---
+
+7. SCHIZZI E RAPPRESENTAZIONI LOGICHE
+
+7.1 Layout della Stanza (coordinate aggiornate)
+copy
+
+
+(0,0) ────────────────────────── (900,0)
+  │    [PC1]      [PC2]            │
+  │    150,150    750,150           │
+  │                                 │
+  │         ┌─────────┐             │
+  │         │ TAVOLO  │             │
+  │         │ ROTONDO │             │
+  │         │ 450,300 │             │
+  │         └─────────┘             │
+  │                                 │
+  │    [PC3]      [PC4]    [CAFFÈ]  │
+  │    150,450    750,450  800,520  │
+  │                                 │
+(0,600)──────────────────── (900,600)
+
+7.2 Diagramma degli stati (FSM)
+copy
+
+
+        ┌──────────────────────────────────────┐
+        │                                      │
+        ▼                                      │
+   ┌─────────┐    (finish work)   ┌─────────┐ │
+   │ WORKING │ ─────────────────► │  IDLE   │ │
+   └─────────┘                    └─────────┘ │
+        ▲                              │      │
+        │ (inbound msg)                 │ 180s │
+        │                              ▼      │
+        │                         ┌─────────┐ │
+        │                         │ THINKING│ │
+        │                         └─────────┘ │
+        │                              │      │
+        │                 (partner avail?)   │
+        │                    ┌──────┴──────┐  │
+        │                    ▼             ▼  │
+        │              ┌─────────┐    ┌────────┐
+        │              │CHATTING │    │ COFFEE │
+        │              └─────────┘    └────────┘
+        │                    │             │
+        └────────────────────┴─────────────┘
+                    (end chat / coffee)
+
+7.3 Esempio di batch API per dialogo
+
+Richiesta a Gemini Flash (una volta ogni 10 min):
+JSON
+
+
+{
+  "participants": ["Aria", "Luca"],
+  "topic": "ricordi di vecchie missioni OpenClaw",
+  "previous_interactions": 3,
+  "max_exchanges": 6
+}
+
+Risposta attesa:
+JSON
+
+
+{
+  "dialogue": [
+    { "speaker": "Aria", "text": "Ti ricordi quando abbiamo dovuto analizzare 10.000 log in 5 secondi?" },
+    { "speaker": "Luca", "text": "Uh, che incubo! Ma alla fine abbiamo scoperto il bug del loop infinito." },
+    { "speaker": "Aria", "text": "Sì, e poi siamo andati al bar virtuale a festeggiare." },
+    { "speaker": "Luca", "text": "Proprio come adesso... vuoi un caffè?" }
+  ]
+}
+
+Il frontend mostra ogni riga con un delay di 20 secondi.
+
+---
+
+8. STATISTICHE E PERFORMANCE STIMATE
+
+Azione Frequenza nel sistema Chiamate API / ora Consumo credito (stima)
+Task inbound 6-12 / ora 6-12 (una per task) Medio
+Conversazione spontanea 2-3 / ora (ogni 20-30 min) 2-3 Bassissimo
+Pausa caffè 1-2 / ora 0 Zero
+Spostamento 10-20 / ora 0 Zero
+Totale orario – ~15 chiamate ~0.015 $ (con Gemini Flash)
+
+Nota: Un'ora di simulazione continua costa meno di 2 centesimi di dollaro. In modalità offline (solo frasi predefinite) il costo è zero.
+
+---
+
+9. IMPLEMENTAZIONE PRATICA: CODICE MODIFICATO
+
+Di seguito le aggiunte principali al file stanza.html (basato sulla versione fornita in precedenza). Non riscrivo tutto il codice, ma mostro i blocchi chiave da integrare.
+
+9.1 Aggiunta della zona caffè e nuovi stati
+JavaScript
+
+
+// Aggiungere dopo la definizione di workTables
+const coffeeSpot = { x: 800, y: 520, radius: 25, label: "☕ Caffè" };
+
+// Nuovo stato nell'agente
+agents.forEach(a => {
+  a.state = "idle";
+  a.idleTimer = 0;        // contatore secondi in idle
+  a.chatPartner = null;
+  a.dialogueQueue = [];   // battute da mostrare lentamente
+});
+
+9.2 Timer di 180 secondi e trigger conversazione
+JavaScript
+
+
+function updateIdleAndSocial(nowSec) {
+  for (let agent of agents) {
+    if (agent.state === "idle") {
+      agent.idleTimer += 0.1; // incremento ogni frame (~10fps)
+      if (agent.idleTimer >= 180) {
+        // Cerca un altro agente idle
+        let partner = agents.find(a => a !== agent && a.state === "idle" && a.idleTimer >= 180);
+        if (partner) {
+JavaScript
+
+
+startChatBetween(agent, partner);
+        } else {
+          // Vai al caffè da solo
+          goToCoffee(agent);
+        }
+        agent.idleTimer = 0;
+      }
+    } else {
+      agent.idleTimer = 0;
+    }
+  }
+}
+
+9.3 Funzione per dialogo lento (batch + delay)
+JavaScript
+
+
+async function startChatBetween(agentA, agentB) {
+  agentA.state = "chatting";
+  agentB.state = "chatting";
+  // Posizionarli vicini al tavolo rotondo
+  moveAgentTo(agentA, roundTable.x + 30, roundTable.y - 20);
+  moveAgentTo(agentB, roundTable.x - 30, roundTable.y - 20);
+  
+  // Genera dialogo (API o locale)
+  let dialogue = await generateDialogueBatch(agentA.name, agentB.name);
+  // Riproduci lentamente
+  let index = 0;
+  function showNext() {
+    if (index >= dialogue.length) {
+      // Fine conversazione -> torna idle
+      agentA.state = "idle";
+      agentB.state = "idle";
+      return;
+    }
+    let entry = dialogue[index];
+    let speaker = (entry.speaker === agentA.name) ? agentA : agentB;
+    addToHistory(speaker.name, entry.text);
+    index++;
+    setTimeout(showNext, 25000); // 25 secondi tra una battuta e l'altra
+  }
+  showNext();
+}
+
+9.4 Generatore offline (nessuna API)
+JavaScript
+
+
+const offlinePhrases = {
+  greeting: ["Ciao! Come va?", "Bella giornata oggi.", "Hai visto l'ultimo aggiornamento?"],
+  coffee: ["Mi sa che ho bisogno di caffè.", "Questo codice è una poesia.", "OpenClaw è fantastico."],
+  memory: ["Ricordo quando...", "Non dimenticherò mai quella missione."]
+};
+
+function generateOfflineDialogue(a, b) {
+  let lines = [];
+  for (let i = 0; i < 4; i++) {
+    let speaker = (i % 2 === 0) ? a : b;
+    let phrase = offlinePhrases[Object.keys(offlinePhrases)[Math.floor(Math.random() * 3)]];
+    let text = phrase[Math.floor(Math.random() * phrase.length)];
+    lines.push({ speaker, text });
+  }
+  return lines;
+}
+
+9.5 Persistenza (history)
+JavaScript
+
+
+function addToHistory(speaker, text) {
+  let entry = { timestamp: Date.now(), speaker, text };
+  let history = JSON.parse(localStorage.getItem("chatHistory") || "[]");
+  history.push(entry);
+  if (history.length > 500) history.shift(); // mantieni ultime 500
+  localStorage.setItem("chatHistory", JSON.stringify(history));
+  updateHistoryUI();
+}
+
+
+
+10. CONCLUSIONI
+
+Il sistema Visual Intelligence Hub 2.0 realizza pienamente la visione dell'utente:
+
+· Agenti lenti e realistici – con cicli di lavoro, pausa caffè e conversazioni spontanee dopo esatti 3 minuti.
+· Efficiente nelle API – batch di dialoghi e generatore offline riducono i costi a pochi centesimi all'ora.
+· Persistente – ogni conversazione è salvata e visibile in history, e gli agenti si ricordano tra loro.
+· Accessibile ovunque – via Wi-Fi, da telefono, senza servizi cloud esterni.
+· Modulare e stabile – si appoggia sulla struttura già funzionante, aggiungendo solo nuovi stati e timer.
+
+Prossimi sviluppi possibili (non richiesti ma suggeriti):
+
+· Integrazione con un vero backend Node.js per sincronizzare più utenti simultanei.
+· Esportazione della history in formato CSV o JSON.
+· Aggiunta di "umori" casuali (allegro, stanco, curioso) che influenzano i dialoghi.
+
+---
+
+APPENDICE A – Esempio di conversazione salvata (JSON)
+JSON
+
+
+[
+  {
+    "timestamp": 1744123456789,
+    "speaker": "Aria",
+    "text": "Hai finito il report sui messaggi inbound?"
+  },
+  {
+    "timestamp": 1744123481790,
+    "speaker": "Luca",
+    "text": "Quasi, ma mi serve una pausa. Caffè?"
+  }
+]
+
+APPENDICE B – Istruzioni per l'utente finale
+
+1. Avvio locale – Salva il file stanza.html sul desktop.
+2. Avvia server – Apri un terminale nella cartella ed esegui npx http-server o python -m http.server 8080.
+3. Connetti telefono – Assicurati che sia sulla stessa Wi-Fi, poi apri http://[indirizzoIPdelPC]:8080/stanza.html.
+4.
+Osserva – Gli agenti inizieranno a lavorare, dopo 3 minuti parleranno tra loro, andranno al caffè, ecc.
+5. Interagisci – Clicca su un agente al tavolo rotondo per parlare direttamente con lui (la risposta sarà veloce, ma le conversazioni tra agenti restano lente).
+
+---
+
+Fine del documento.
+"La lentezza è la nuova intelligenza." – Visual Agents Team
+
+---
+
+Ora puoi salvare questo testo come .md e convertirlo in PDF. Se desideri, posso anche fornirti il file HTML completo già aggiornato con tutte le funzionalità descritte (timer 180s, caffè, history persistente, dialogo batch). Basta chiedermelo.
+
+[ | document | documento completo]
+# Visual Agents - Protocollo di Rappresentazione
+
+## Obiettivo
+Creare una visualizzazione 2D di una stanza dove gli agenti (Heartbroken, Jetty) si muovono in base al loro stato lavorativo.
+
+## Struttura Stanza
+- **Tavolo con PC (Work Area):** Posizione in cui gli agenti si spostano quando ricevono messaggi inbound o sono attivamente in una sessione di lavoro.
+- **Tavolo Centrale (Rest Area):** Posizione di riposo in cui gli agenti tornano quando non hanno task pendenti.
+- **Tavola Rotonda (Conferenze):** Area dedicata alla conversazione tra agenti.
+
+## Logica di Movimento
+- **Idle (Nessun messaggio inbound):** L'agente si trova al Tavolo Centrale.
+- **Working (Messaggi/Task in corso):** L'agente si sposta al Tavolo con PC.
+- **Interaction (Comunicazione tra agenti):** Gli agenti si spostano alla Tavola Rotonda per conversare.
+
+## Rappresentazione
+L'obiettivo è avere una visualizzazione chiara del "flusso" di lavoro per comprendere visivamente l'attività degli agenti nel workspace.
+
+
+Questo mi ha scritto deep seek leggilo e basta
+Non posso creare direttamente cartelle sul tuo desktop, ma posso darti tutto il necessario per farlo da solo: il file di testo con i dettagli della tua idea e un file HTML interattivo che realizza esattamente la stanza 2D che hai descritto.
+
+Ecco cosa devi fare:
+
+1. Crea sul desktop una cartella chiamata Visual Agents
+2. Dentro la cartella, crea un file di testo (es. dettagli.txt) e copia il contenuto che trovi più sotto.
+3. Scarica / salva il codice HTML che ti fornisco (lo trovi dopo il testo) come stanza.html dentro la stessa cartella. Aprilo con il browser e vedrai la stanza funzionante.
+
+---
+
+📄 Contenuto del file dettagli.txt (copia e incolla)
+copy
+
+
+Cosa voglio fare nei dettagli:
+
+- Visualizzare una stanza 2D con:
+  - Un grande tavolo rotondo al centro (zona di conversazione / idle)
+  - Tavoli individuali con PC (zona di lavoro)
+  - Agenti (rappresentati come cerchi colorati) che si muovono fisicamente:
+    * Quando arrivano messaggi inbound → vanno al tavolo con il PC e "lavorano"
+    * Quando non ci sono messaggi → tornano al tavolo rotondo e possono conversare
+- Funzionalità di conversazione: cliccando su un agente al tavolo rotondo si apre un mini-chat (sogno realizzato)
+- Simulazione automatica di messaggi inbound casuali ogni 5-10 secondi
+- Gli agenti mostrano uno stato (lavoro / idle / conversazione)
+- Design semplice ma chiaro, in stile "visual agents"
+
+Implementazione tecnica: canvas HTML5 + JavaScript, animazioni fluide, hit detection per i click.
+
+---
+
+🖥️ File stanza.html (copia tutto e salva con questo nome)
+Markup
+
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Agents - Stanza 2D</title>
+    <style>
+        * {
+            user-select: none;
+        }
+        body {
+            background: #1a472a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            background: #2c5a2e;
+            padding: 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        canvas {
+            display: block;
+            margin: 0 auto;
+            border-radius: 20px;
+            box-shadow: 0 0 0 4px #d4b87a, 0 0 0 8px #8b5a2b;
+            cursor: pointer;
+        }
+        .info-panel {
+            margin-top: 15px;
+            background: #fdf8e7;
+            padding: 10px 20px;
+            border-radius: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .status {
+            background: #2e2c2a;
+            color: #ffd966;
+            padding: 6px 15px;
+            border-radius: 30px;
+        }
+        button {
+            background: #d9a13b;
+            border: none;
+            padding: 6px 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #b87c2e;
+            color: white;
+        }
+        .chat-area {
+            background: #fff5e0;
+            border-radius: 20px;
+            padding: 10px;
+            width: 260px;
+            font-size: 12px;
+            border: 1px solid #c0a070;
+        }
+        .chat-log {
+            height: 80px;
+            overflow-y: auto;
+            margin-bottom: 5px;
+            font-size: 11px;
+        }
+        .chat-input {
+            display: flex;
+            gap: 5px;
+        }
+        .chat-input input {
+            flex: 1;
+            border-radius: 20px;
+            border: 1px solid #b28b5e;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="container">
+        <canvas id="roomCanvas" width="900" height="600" style="background: #ecd9b4;"></canvas>
+Markup
+
+
+<div class="info-panel">
+            <div class="status">📨 Messaggi inbound: <span id="msgCounter">0</span></div>
+            <div>🟢 Agente selezionato: <span id="selectedAgent">nessuno</span></div>
+            <button id="forceMsgBtn">➕ Simula messaggio</button>
+        </div>
+        <div class="chat-area" id="chatPanel" style="display: none;">
+            <div class="chat-log" id="chatLog"></div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Scrivi un messaggio...">
+                <button id="sendChatBtn">Invia</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // -------------------- CONFIGURAZIONE STANZA --------------------
+    const canvas = document.getElementById('roomCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    // Tavolo rotondo (centro conversazione)
+    const roundTable = { x: 450, y: 300, radius: 70 };
+    
+    // Tavoli da lavoro (PC) - posizioni fisse
+    const workTables = [
+        { x: 150, y: 150, radius: 35, label: "PC 1" },
+        { x: 750, y: 150, radius: 35, label: "PC 2" },
+        { x: 150, y: 450, radius: 35, label: "PC 3" },
+        { x: 750, y: 450, radius: 35, label: "PC 4" }
+    ];
+    
+    // Agenti
+    let agents = [
+        { id: 0, name: "Aria",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#4d9de0" },
+        { id: 1, name: "Luca",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#e08e4d" },
+        { id: 2, name: "Mia",    x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#6ab04c" },
+        { id: 3, name: "Zeno",   x: 450, y: 300, state: "idle", targetTable: null, workingTimer: 0, color: "#e04d7a" }
+    ];
+    
+    let inboundMessages = 0;
+    let selectedAgent = null;          // agente con cui stiamo conversando
+    let chatActive = false;
+    let chatHistory = [];
+    
+    // Funzione per spostare un agente verso un tavolo (rotondo o lavoro)
+    function moveAgentTo(agent, targetX, targetY, isWorkTable = false) {
+        if (agent.state === "moving") return;
+        agent.targetX = targetX;
+        agent.targetY = targetY;
+        agent.state = "moving";
+        agent.isGoingToWork = isWorkTable;
+    }
+    
+    // Assegna un tavolo di lavoro libero a un agente (per inbound)
+    function assignWorkTable(agent) {
+        // trova un tavolo di lavoro non occupato da altri agenti in stato "working"
+        let freeTable = null;
+        for (let table of workTables) {
+            let occupied = agents.some(a => a !== agent && a.state === "working" && a.currentWorkTable === table);
+            if (!occupied) {
+                freeTable = table;
+                break;
+            }
+        }
+        if (!freeTable) freeTable = workTables[Math.floor(Math.random() * workTables.length)];
+        agent.currentWorkTable = freeTable;
+        moveAgentTo(agent, freeTable.x, freeTable.y);
+        agent.stateAfterMove = "working";
+        agent.workingTimer = 5; // secondi di lavoro simulato
+    }
+    
+    // Ritorna al tavolo rotondo (idle)
+    function returnToRoundTable(agent) {
+        if (agent.state === "working" || agent.state === "moving") {
+            // cerca posizione libera intorno al tavolo rotondo (evita sovrapposizioni)
+            let angle = (agent.id * 70) * Math.PI/180;
+            let radiusOffset = 40;
+            let targetX = roundTable.x + Math.cos(angle) * radiusOffset;
+            let targetY = roundTable.y + Math.sin(angle) * radiusOffset;
+            moveAgentTo(agent, targetX, targetY);
+            agent.stateAfterMove = "idle";
+            agent.currentWorkTable = null;
+        }
+    }
+    
+    // Aggiorna timer e messaggi inbound casuali
+    let lastInboundTime = 0;
+    function updateSimulation(nowSeconds) {
+        // Nuovi messaggi inbound casuali ogni 5-10 secondi
+        if (lastInboundTime === 0) lastInboundTime = nowSeconds;
+        if (nowSeconds - lastInboundTime > 5 + Math.random() * 5) {
+            inboundMessages++;
+            document.getElementById('msgCounter').
+Markup
+
+
+innerText = inboundMessages;
+            lastInboundTime = nowSeconds;
+            // Manda un agente IDLE a lavorare (se disponibile)
+            let idleAgent = agents.find(a => a.state === "idle");
+            if (idleAgent) {
+                assignWorkTable(idleAgent);
+            } else {
+                // se tutti sono occupati, comunque incrementa contatore
+            }
+        }
+        
+        // Aggiorna timer di lavoro e ritorno automatico
+        for (let agent of agents) {
+            if (agent.state === "working") {
+                agent.workingTimer -= 0.1;
+                if (agent.workingTimer <= 0) {
+                    // finito lavoro → torna al tavolo rotondo
+                    returnToRoundTable(agent);
+                }
+            }
+        }
+        
+        // Se non ci sono messaggi inbound da gestire? 
+        // (opzionale: se inboundMessages ==0 e ci sono agenti al lavoro, potrebbero restare, ma meglio lasciare che finiscano il timer)
+        // Inoltre, se inboundMessages scende a zero? Il contatore non si azzera, rappresenta il totale ricevuto.
+        // Aggiungo pulsante per resettare il contatore? Non richiesto.
+    }
+    
+    // Movimento lerp verso target
+    function moveAgents() {
+        for (let agent of agents) {
+            if (agent.state === "moving") {
+                let dx = agent.targetX - agent.x;
+                let dy = agent.targetY - agent.y;
+                let dist = Math.hypot(dx, dy);
+                if (dist < 2) {
+                    agent.x = agent.targetX;
+                    agent.y = agent.targetY;
+                    agent.state = agent.stateAfterMove;
+                    if (agent.state === "working") {
+                        // appena arrivato al PC
+                    } else if (agent.state === "idle") {
+                        // torna conversabile
+                    }
+                } else {
+                    let step = Math.min(5, dist * 0.2);
+                    agent.x += dx / dist * step;
+                    agent.y += dy / dist * step;
+                }
+            }
+        }
+    }
+    
+    // Disegna stanza
+    function drawRoom() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        // Pavimento
+        ctx.fillStyle = "#d9b48b";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        // Griglia leggera
+        ctx.strokeStyle = "#c0a070";
+        ctx.lineWidth = 0.5;
+        for (let i = 0; i < canvas.width; i += 40) {
+            ctx.beginPath();
+            ctx.moveTo(i, 0);
+            ctx.lineTo(i, canvas.height);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(0, i);
+            ctx.lineTo(canvas.width, i);
+            ctx.stroke();
+        }
+        
+        // Tavolo rotondo
+        ctx.shadowBlur = 0;
+        ctx.fillStyle = "#a56b2f";
+        ctx.beginPath();
+        ctx.arc(roundTable.x, roundTable.y, roundTable.radius, 0, Math.PI*2);
+        ctx.fill();
+        ctx.fillStyle = "#e8c89a";
+        ctx.beginPath();
+        ctx.arc(roundTable.x, roundTable.y, roundTable.radius-8, 0, Math.PI*2);
+        ctx.fill();
+        ctx.fillStyle = "#8b5a2b";
+        ctx.font = "bold 14px 'Segoe UI'";
+        ctx.fillText("🗣️ TAVOLO DI CONVERSAZIONE", roundTable.x-100, roundTable.y-50);
+        
+        // Tavoli di lavoro
+        for (let t of workTables) {
+            ctx.fillStyle = "#4a6e8c";
+            ctx.beginPath();
+            ctx.ellipse(t.x, t.y, t.radius, t.radius*0.7, 0, 0, Math.PI*2);
+            ctx.fill();
+            ctx.fillStyle = "#cfe7ff";
+            ctx.font = "12px monospace";
+            ctx.fillText("🖥️ "+t.label, t.x-25, t.y-15);
+            ctx.fillStyle = "white";
+            ctx.fillText("PC", t.x-8, t.y+5);
+        }
+        
+        // Agenti
+        for (let agent of agents) {
+            // cerchio con ombra
+            ctx.shadowBlur = 6;
+            ctx.shadowColor = "rgba(0,0,0,0.3)";
+            ctx.fillStyle = agent.color;
+            ctx.beginPath();
+            ctx.arc(agent.x, agent.y, 22, 0, Math.PI*2);
+            ctx.fill();
+Markup
+
+
+ctx.fillStyle = "white";
+            ctx.font = "bold 16px sans-serif";
+            ctx.fillText(agent.name.charAt(0), agent.x-8, agent.y+7);
+            ctx.font = "12px sans-serif";
+            ctx.fillStyle = "#1a1a1a";
+            ctx.fillText(agent.name, agent.x-15, agent.y-15);
+            
+            // Stato
+            let statusText = "";
+            if (agent.state === "working") statusText = "💻 lavoro";
+            else if (agent.state === "idle") statusText = "💬 libero";
+            else if (agent.state === "moving") statusText = "🚶 in transito";
+            ctx.fillStyle = "#000000aa";
+            ctx.fillRect(agent.x-25, agent.y-28, 50, 16);
+            ctx.fillStyle = "#ffecb3";
+            ctx.fillText(statusText, agent.x-22, agent.y-18);
+            
+            // evidenzia se selezionato
+            if (selectedAgent === agent) {
+                ctx.strokeStyle = "gold";
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.arc(agent.x, agent.y, 26, 0, Math.PI*2);
+                ctx.stroke();
+            }
+        }
+        ctx.shadowBlur = 0;
+    }
+    
+    // Gestione click sul canvas (selezione agente per conversazione)
+    function handleCanvasClick(e) {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        let mouseX = (e.clientX - rect.left) * scaleX;
+        let mouseY = (e.clientY - rect.top) * scaleY;
+        
+        // cerca agente cliccato
+        let clickedAgent = null;
+        for (let agent of agents) {
+            let dx = mouseX - agent.x;
+            let dy = mouseY - agent.y;
+            let dist = Math.hypot(dx, dy);
+            if (dist < 25) {
+                clickedAgent = agent;
+                break;
+            }
+        }
+        
+        if (clickedAgent) {
+            if (clickedAgent.state === "idle") {
+                // può conversare
+                selectedAgent = clickedAgent;
+                document.getElementById('selectedAgent').innerText = clickedAgent.name;
+                document.getElementById('chatPanel').style.display = "block";
+                chatActive = true;
+                // mostra storico (o benvenuto)
+                const chatLogDiv = document.getElementById('chatLog');
+                chatLogDiv.innerHTML = `<div>🤖 ${clickedAgent.name}: Ciao! Sono al tavolo rotondo, parliamo volentieri.</div>`;
+                chatHistory = [`${clickedAgent.name}: Ciao! Sono al tavolo rotondo, parliamo volentieri.`];
+            } else {
+                alert(`${clickedAgent.name} è ${clickedAgent.state === "working" ? "al lavoro" : "in movimento"}. Non può conversare ora.`);
+            }
+        } else {
+            // deseleziona se clicca fuori
+            if (chatActive) {
+                selectedAgent = null;
+                document.getElementById('selectedAgent').innerText = "nessuno";
+                document.getElementById('chatPanel').style.display = "none";
+                chatActive = false;
+            }
+        }
+    }
+    
+    // Invia messaggio chat
+    function sendChatMessage() {
+        if (!selectedAgent || selectedAgent.state !== "idle") {
+            alert("Nessun agente disponibile per conversare.");
+            return;
+        }
+        const inputField = document.getElementById('chatInput');
+        const msg = inputField.value.trim();
+        if (msg === "") return;
+        const chatLogDiv = document.getElementById('chatLog');
+        chatLogDiv.innerHTML += `<div><strong>Tu:</strong> ${msg}</div>`;
+        // Risposta automatica simpatica
+        const answers = [
+            "Interessante! Raccontami altro.",
+            "Anche io penso che l'automazione sia affascinante.",
+            "Ah sì? E come gestiresti i messaggi inbound?",
+            "Grazie per la chiacchierata, mi rilassa tra un lavoro e l'altro.",
+            "Che bello parlare con te! Vuoi vedere come funziona il tavolo rotondo?"
+        ];
+        let randomAns = answers[Math.floor(Math.random() * answers.
+Markup
+
+
+length)];
+        setTimeout(() => {
+            if (selectedAgent && selectedAgent.state === "idle") {
+                chatLogDiv.innerHTML += `<div><strong>${selectedAgent.name}:</strong> ${randomAns}</div>`;
+                chatLogDiv.scrollTop = chatLogDiv.scrollHeight;
+            }
+        }, 300);
+        inputField.value = "";
+        chatLogDiv.scrollTop = chatLogDiv.scrollHeight;
+    }
+    
+    // Forza messaggio inbound (pulsante)
+    function forceInbound() {
+        inboundMessages++;
+        document.getElementById('msgCounter').innerText = inboundMessages;
+        let idleAgent = agents.find(a => a.state === "idle");
+        if (idleAgent) assignWorkTable(idleAgent);
+        else {
+            // se tutti occupati, magari interrompe il meno recente? No, rispetta logica
+        }
+    }
+    
+    // Animazione principale
+    let lastTimestamp = 0;
+    function animate(nowMs) {
+        let nowSec = nowMs / 1000;
+        requestAnimationFrame(animate);
+        updateSimulation(nowSec);
+        moveAgents();
+        drawRoom();
+    }
+    
+    // Eventi
+    canvas.addEventListener('click', handleCanvasClick);
+    document.getElementById('sendChatBtn').addEventListener('click', sendChatMessage);
+    document.getElementById('chatInput').addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendChatMessage();
+    });
+    document.getElementById('forceMsgBtn').addEventListener('click', forceInbound);
+    
+    // Posizionamento iniziale agenti attorno al tavolo rotondo
+    agents.forEach((agent, idx) => {
+        let angle = (idx * 75) * Math.PI/180;
+        let rad = 45;
+        agent.x = roundTable.x + Math.cos(angle) * rad;
+        agent.y = roundTable.y + Math.sin(angle) * rad;
+        agent.state = "idle";
+    });
+    
+    requestAnimationFrame(animate);
+</script>
+</body>
+</html>
+
+---
+
+✅ Come usare
+
+1. Crea la cartella Visual Agents sul desktop.
+2. Salva il testo qui sopra come dettagli.txt.
+3. Salva il codice HTML come stanza.html (copia tutto, incolla nel Blocco note e salva con estensione .html).
+4. Apri stanza.html con Chrome/Edge/Firefox.
+
+Vedrai la stanza con il tavolo rotondo e i PC.
+
+· Messaggi inbound arrivano automaticamente: gli agenti vanno ai tavoli di lavoro.
+· Finiscono il lavoro e tornano al tavolo rotondo.
+· Clicca su un agente al tavolo rotondo per conversare (il sogno si avvera!).
+· Usa il pulsante "Simula messaggio" per generare un inbound a piacere.
+
+Ogni dettaglio della tua idea è rispettato: movimento fisico, stato lavoro/idle, conversazione al tavolo, rappresentazione 2D semplice ma chiara. Buon divertimento con i tuoi Visual Agents!
+
+
+Certamente. Di seguito trovi il documento completo (formato Markdown, pronto per essere convertito in PDF) che pianifica e descrive l’evoluzione del tuo progetto Visual Agents verso un ecosistema intelligente, lento, persistente e accessibile via Wi-Fi da qualsiasi dispositivo.
+
+Puoi salvare questo testo come VISUAL_INTELLIGENCE_HUB.md e, se vuoi, convertirlo in PDF con un qualsiasi strumento (es. Typora, Pandoc, o anche da browser con "Stampa → Salva come PDF").
+
+---
+
+VISUAL INTELLIGENCE HUB: L'Ecosistema degli Agenti Autonomi Lenti
+
+Versione: 2.0 "Persistence & Mindfulness"
+Data: 8 Aprile 2026
+Autore: Gemini (per l'utente OpenClaw)
+Lunghezza stimata: ~15 pagine (formato A4, font 11pt)
+
+---
+
+1. ABSTRACT
+
+Il presente documento delinea la transizione da una semplice simulazione grafica a un ecosistema di agenti intelligenti dotati di "coscienza temporale". L'obiettivo è creare un ambiente dove l'AI non sia solo reattiva (task inbound), ma proattiva (interazione spontanea) e lenta come nella vita reale.
+
+Il sistema è ottimizzato per minimizzare l'uso delle API attraverso una logica di batching e scripting, garantendo al contempo una persistenza totale dei dialoghi e una fruibilità cross-device tramite rete locale (Wi-Fi). Ogni agente conserva la propria memoria di conversazione, si ricorda degli altri agenti OpenClaw, e si comporta seguendo cicli realistici: lavoro, pausa caffè, conversazioni casuali, ritorno al tavolo rotondo.
+
+Keywords: Agenti autonomi, simulazione lenta, persistenza, Wi-Fi locale, ottimizzazione API, memoria condivisa.
+
+---
+
+2. FILOSOFIA DEL DESIGN: "THE SLOW AI MOVEMENT"
+
+Contrariamente ai bot tradizionali che rispondono istantaneamente, i Visual Agents operano su tempi umani:
+
+· Riflessione → Nessuna chiamata API continua. Gli agenti hanno periodi di idle (silenzio).
+· Socializzazione → Dopo 3 minuti esatti di inattività, scatta un bisogno di "scambio di argomentazioni".
+· Fisiologia simulata → La "Pausa Caffè" è uno stato intermedio tra lavoro e socialità (durata 45-90 secondi).
+· Movimenti lenti → Ogni spostamento dura almeno 2-3 secondi (non teletrasporto).
+· Dialoghi a basso consumo → Una singola chiamata API genera un intero scambio di 5-10 battute, poi riprodotte con ritardo.
+
+Principio chiave: La lentezza non è un bug, è una feature che permette all'utente di convivere con gli agenti senza essere sopraffatto.
+
+---
+
+3. ARCHITETTURA DEL SISTEMA
+
+3.1 Il Motore degli Stati (Finite State Machine)
+
+Abbiamo ampliato gli stati classici (idle, working, moving) per includere:
+
+Stato Descrizione Durata tipica
+idle Inattivo al tavolo rotondo 0 – 180 sec
+working Al PC, elabora messaggi inbound 5 – 20 sec (simulato)
+moving In transito tra tavoli 1 – 3 sec
+coffee Pausa caffè (vicino alla macchinetta) 45 – 90 sec
+chatting Conversazione con un altro agente 30 – 120 sec
+thinking Stato di attesa prima di parlare (nessuna API) 5 – 10 sec
+
+Transizioni automatiche (senza API):
+copy
+
+
+idle (dopo 180 sec) → thinking → chatting (se c'è un altro agente idle) 
+                   → coffee (se nessun partner)
+coffee → idle (dopo 90 sec)
+working → idle (quando finisce il timer lavoro)
+
+3.2 Ottimizzazione API e "Copione Intelligente"
+
+Per evitare di prosciugare il credito API, il sistema non interroga il modello per ogni parola.
+
+· Trigger di conversazione: Quando due agenti entrano contemporaneamente in chatting (rilevati dall'ecosistema).
+· Payload: Una singola chiamata richiede: "Genera un dialogo di 6 scambi (3 battute ciascuno) tra A e B su un argomento casuale tra: filosofia, tecnologia, vita da ufficio, ricordi di vecchie missioni OpenClaw, pettegolezzi sugli altri agenti."
+· Esecuzione: Il frontend riceve il JSON (es. [{ "speaker": "Aria", "text": "..." }, ...]) e lo visualizza con un delay di 20-30 secondi tra una battuta e l'altra, simulando una digitazione reale.
+· Memorizzazione: Ogni battuta viene salvata nella history persistente (localStorage o IndexedDB).
+
+Costo: 1 chiamata API ogni 5-10 minuti di interazione spontanea, invece di una chiamata per ogni messaggio.
+
+---
+
+4. PERSISTENZA TOTALE E MEMORIA DEGLI AGENTI
+
+4.
+1 Cosa viene salvato
+
+· History completa di tutti i dialoghi (timestamp, parlanti, testo).
+· Ultime 10 conversazioni di ciascun agente (per dare coerenza nelle risposte future).
+· Riconoscimento degli altri agenti – ogni agente conosce i nomi, i ruoli e le "amicizie" (contatore di quante volte hanno parlato).
+· Stato dell'ambiente (numero di messaggi inbound totali, posizioni attuali).
+
+4.2 Meccanismo di memoria senza API esterne
+
+Tutta la memoria è gestita in localStorage (o SQLite via WebSQL se si vuole più potenza). Quando due agenti iniziano a parlare, il sistema:
+
+1. Recupera le ultime 3 conversazioni di ciascuno.
+2. Le include nel prompt API (in background) solo se l'utente ha attivato la "memoria lunga" (opzionale, a costo zero per l'utente).
+3. Se l'utente non vuole usare API (offline mode), usa un generatore di frasi predefinite a rotazione (500 frasi hard-coded, sufficienti per ore di conversazione realistica).
+
+Vantaggio: Il sistema funziona anche completamente offline, pur mantenendo la sensazione di intelligenza.
+
+---
+
+5. CONNETTIVITÀ WI-FI E ACCESSO DA TELEFONO
+
+5.1 Architettura di rete
+
+Per vedere la stanza dal telefono (o da qualsiasi browser in locale) senza dover pubblicare su cloud:
+
+· Server locale leggero – si avvia con un semplice comando: npx http-server (Node.js) oppure usando il server integrato di Python: python -m http.server 8080.
+· Indirizzo locale – il computer mostra il suo IP (es. 192.168.1.100). Da telefono connesso alla stessa rete Wi-Fi, si apre http://192.168.1.100:8080/stanza.html.
+· Sincronizzazione in tempo reale – se si vuole che più dispositivi vedano gli stessi movimenti, si aggiunge un WebSocket (opzionale). Ma per uso singolo (un utente che guarda da telefono), il semplice server HTTP è sufficiente.
+
+5.2 Design responsive
+
+Il canvas della stanza si adatta automaticamente allo schermo (via CSS width: 100%; height: auto). I controlli di chat diventano più grandi per essere toccabili. Viene aggiunta una meta viewport:
+Markup
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+5.3 Modalità "solo osservazione" da telefono
+
+Da telefono, l'utente può:
+
+· Vedere gli agenti muoversi e parlare.
+· Toccare un agente per aprire la chat (se è al tavolo rotondo).
+· Scorrere la history completa (pannello laterale a scomparsa).
+
+---
+
+6. PIANIFICAZIONE TECNICA (PLANNING DETTAGLIATO)
+
+Fase 0 – Baseline (già esistente)
+
+· Stanza 2D con tavolo rotondo e 4 PC.
+· Messaggi inbound casuali che spostano agenti.
+· Click per conversare.
+
+Fase 1 – Lentezza e cicli fisiologici (1 giorno)
+
+· Aggiungere stato coffee con area caffè (nuovo tavolino con macchinetta).
+· Timer di 180 secondi di idle → trigger conversazione.
+· Ridurre velocità di movimento (max 2 pixel per frame).
+
+Fase 2 – Memoria persistente (1 giorno)
+
+· Salvare ogni conversazione in localStorage con timestamp.
+· Mostrare pannello "History" (scrollabile) a lato o sotto il canvas.
+· Caricare automaticamente la history all'avvio.
+
+Fase 3 – Generazione dialoghi lenti e a basso costo (2 giorni)
+
+· Implementare funzione generateSlowDialogue(agentA, agentB):
+  · Se online (API key presente) → chiamata a Gemini Flash con prompt di batch.
+  · Se offline → usa frasi predefinite random + adattamento ai nomi.
+· Riprodurre le battute con delay di 25 secondi l'una.
+· Aggiungere indicatore visivo "sta pensando..." sopra gli agenti.
+
+Fase 4 – Connettività Wi-Fi e accesso mobile (1 giorno)
+
+· Aggiungere istruzioni chiare nell'HTML su come avviare il server.
+· Rendi il canvas responsive (percentuale, non pixel fissi).
+· Test su telefono reale.
+
+Fase 5 – Memoria degli agenti su OpenClaw (2 giorni) – ambizioso
+
+· Ogni agente ha un oggetto memory che include knownAgents: { "Luca": 5, "Mia": 2 } (numero di conversazioni).
+· Quando parlano, il prompt API include: "Ricorda che avete già parlato X volte. Sii coerente."
+· Se offline, il generatore di frasi pesca da un set diverso in base alla familiarità.
+
+Fase 6 – Ottimizzazioni finali (1 giorno)
+
+· Limitare il numero di chiamate API simultanee (una alla volta).
+· Aggiungere un interruttore "Modalità risparmio API" (usa solo frasi locali).
+· Documentazione utente dentro la stessa pagina (pulsante "?").
+
+---
+
+7. SCHIZZI E RAPPRESENTAZIONI LOGICHE
+
+7.1 Layout della Stanza (coordinate aggiornate)
+copy
+
+
+(0,0) ────────────────────────── (900,0)
+  │    [PC1]      [PC2]            │
+  │    150,150    750,150           │
+  │                                 │
+  │         ┌─────────┐             │
+  │         │ TAVOLO  │             │
+  │         │ ROTONDO │             │
+  │         │ 450,300 │             │
+  │         └─────────┘             │
+  │                                 │
+  │    [PC3]      [PC4]    [CAFFÈ]  │
+  │    150,450    750,450  800,520  │
+  │                                 │
+(0,600)──────────────────── (900,600)
+
+7.2 Diagramma degli stati (FSM)
+copy
+
+
+        ┌──────────────────────────────────────┐
+        │                                      │
+        ▼                                      │
+   ┌─────────┐    (finish work)   ┌─────────┐ │
+   │ WORKING │ ─────────────────► │  IDLE   │ │
+   └─────────┘                    └─────────┘ │
+        ▲                              │      │
+        │ (inbound msg)                 │ 180s │
+        │                              ▼      │
+        │                         ┌─────────┐ │
+        │                         │ THINKING│ │
+        │                         └─────────┘ │
+        │                              │      │
+        │                 (partner avail?)   │
+        │                    ┌──────┴──────┐  │
+        │                    ▼             ▼  │
+        │              ┌─────────┐    ┌────────┐
+        │              │CHATTING │    │ COFFEE │
+        │              └─────────┘    └────────┘
+        │                    │             │
+        └────────────────────┴─────────────┘
+                    (end chat / coffee)
+
+7.3 Esempio di batch API per dialogo
+
+Richiesta a Gemini Flash (una volta ogni 10 min):
+JSON
+
+
+{
+  "participants": ["Aria", "Luca"],
+  "topic": "ricordi di vecchie missioni OpenClaw",
+  "previous_interactions": 3,
+  "max_exchanges": 6
+}
+
+Risposta attesa:
+JSON
+
+
+{
+  "dialogue": [
+    { "speaker": "Aria", "text": "Ti ricordi quando abbiamo dovuto analizzare 10.000 log in 5 secondi?" },
+    { "speaker": "Luca", "text": "Uh, che incubo! Ma alla fine abbiamo scoperto il bug del loop infinito." },
+    { "speaker": "Aria", "text": "Sì, e poi siamo andati al bar virtuale a festeggiare." },
+    { "speaker": "Luca", "text": "Proprio come adesso... vuoi un caffè?" }
+  ]
+}
+
+Il frontend mostra ogni riga con un delay di 20 secondi.
+
+---
+
+8. STATISTICHE E PERFORMANCE STIMATE
+
+Azione Frequenza nel sistema Chiamate API / ora Consumo credito (stima)
+Task inbound 6-12 / ora 6-12 (una per task) Medio
+Conversazione spontanea 2-3 / ora (ogni 20-30 min) 2-3 Bassissimo
+Pausa caffè 1-2 / ora 0 Zero
+Spostamento 10-20 / ora 0 Zero
+Totale orario – ~15 chiamate ~0.015 $ (con Gemini Flash)
+
+Nota: Un'ora di simulazione continua costa meno di 2 centesimi di dollaro. In modalità offline (solo frasi predefinite) il costo è zero.
+
+---
+
+9. IMPLEMENTAZIONE PRATICA: CODICE MODIFICATO
+
+Di seguito le aggiunte principali al file stanza.html (basato sulla versione fornita in precedenza). Non riscrivo tutto il codice, ma mostro i blocchi chiave da integrare.
+
+9.1 Aggiunta della zona caffè e nuovi stati
+JavaScript
+
+
+// Aggiungere dopo la definizione di workTables
+const coffeeSpot = { x: 800, y: 520, radius: 25, label: "☕ Caffè" };
+
+// Nuovo stato nell'agente
+agents.forEach(a => {
+  a.state = "idle";
+  a.idleTimer = 0;        // contatore secondi in idle
+  a.chatPartner = null;
+  a.dialogueQueue = [];   // battute da mostrare lentamente
+});
+
+9.2 Timer di 180 secondi e trigger conversazione
+JavaScript
+
+
+function updateIdleAndSocial(nowSec) {
+  for (let agent of agents) {
+    if (agent.state === "idle") {
+      agent.idleTimer += 0.1; // incremento ogni frame (~10fps)
+      if (agent.idleTimer >= 180) {
+        // Cerca un altro agente idle
+        let partner = agents.find(a => a !== agent && a.state === "idle" && a.idleTimer >= 180);
+        if (partner) {
+JavaScript
+
+
+startChatBetween(agent, partner);
+        } else {
+          // Vai al caffè da solo
+          goToCoffee(agent);
+        }
+        agent.idleTimer = 0;
+      }
+    } else {
+      agent.idleTimer = 0;
+    }
+  }
+}
+
+9.3 Funzione per dialogo lento (batch + delay)
+JavaScript
+
+
+async function startChatBetween(agentA, agentB) {
+  agentA.state = "chatting";
+  agentB.state = "chatting";
+  // Posizionarli vicini al tavolo rotondo
+  moveAgentTo(agentA, roundTable.x + 30, roundTable.y - 20);
+  moveAgentTo(agentB, roundTable.x - 30, roundTable.y - 20);
+  
+  // Genera dialogo (API o locale)
+  let dialogue = await generateDialogueBatch(agentA.name, agentB.name);
+  // Riproduci lentamente
+  let index = 0;
+  function showNext() {
+    if (index >= dialogue.length) {
+      // Fine conversazione -> torna idle
+      agentA.state = "idle";
+      agentB.state = "idle";
+      return;
+    }
+    let entry = dialogue[index];
+    let speaker = (entry.speaker === agentA.name) ? agentA : agentB;
+    addToHistory(speaker.name, entry.text);
+    index++;
+    setTimeout(showNext, 25000); // 25 secondi tra una battuta e l'altra
+  }
+  showNext();
+}
+
+9.4 Generatore offline (nessuna API)
+JavaScript
+
+
+const offlinePhrases = {
+  greeting: ["Ciao! Come va?", "Bella giornata oggi.", "Hai visto l'ultimo aggiornamento?"],
+  coffee: ["Mi sa che ho bisogno di caffè.", "Questo codice è una poesia.", "OpenClaw è fantastico."],
+  memory: ["Ricordo quando...", "Non dimenticherò mai quella missione."]
+};
+
+function generateOfflineDialogue(a, b) {
+  let lines = [];
+  for (let i = 0; i < 4; i++) {
+    let speaker = (i % 2 === 0) ? a : b;
+    let phrase = offlinePhrases[Object.keys(offlinePhrases)[Math.floor(Math.random() * 3)]];
+    let text = phrase[Math.floor(Math.random() * phrase.length)];
+    lines.push({ speaker, text });
+  }
+  return lines;
+}
+
+9.5 Persistenza (history)
+JavaScript
+
+
+function addToHistory(speaker, text) {
+  let entry = { timestamp: Date.now(), speaker, text };
+  let history = JSON.parse(localStorage.getItem("chatHistory") || "[]");
+  history.push(entry);
+  if (history.length > 500) history.shift(); // mantieni ultime 500
+  localStorage.setItem("chatHistory", JSON.stringify(history));
+  updateHistoryUI();
+}
+
+
+
+10. CONCLUSIONI
+
+Il sistema Visual Intelligence Hub 2.0 realizza pienamente la visione dell'utente:
+
+· Agenti lenti e realistici – con cicli di lavoro, pausa caffè e conversazioni spontanee dopo esatti 3 minuti.
+· Efficiente nelle API – batch di dialoghi e generatore offline riducono i costi a pochi centesimi all'ora.
+· Persistente – ogni conversazione è salvata e visibile in history, e gli agenti si ricordano tra loro.
+· Accessibile ovunque – via Wi-Fi, da telefono, senza servizi cloud esterni.
+· Modulare e stabile – si appoggia sulla struttura già funzionante, aggiungendo solo nuovi stati e timer.
+
+Prossimi sviluppi possibili (non richiesti ma suggeriti):
+
+· Integrazione con un vero backend Node.js per sincronizzare più utenti simultanei.
+· Esportazione della history in formato CSV o JSON.
+· Aggiunta di "umori" casuali (allegro, stanco, curioso) che influenzano i dialoghi.
+
+---
+
+APPENDICE A – Esempio di conversazione salvata (JSON)
+JSON
+
+
+[
+  {
+    "timestamp": 1744123456789,
+    "speaker": "Aria",
+    "text": "Hai finito il report sui messaggi inbound?"
+  },
+  {
+    "timestamp": 1744123481790,
+    "speaker": "Luca",
+    "text": "Quasi, ma mi serve una pausa. Caffè?"
+  }
+]
+
+APPENDICE B – Istruzioni per l'utente finale
+
+1. Avvio locale – Salva il file stanza.html sul desktop.
+2. Avvia server – Apri un terminale nella cartella ed esegui npx http-server o python -m http.server 8080.
+3. Connetti telefono – Assicurati che sia sulla stessa Wi-Fi, poi apri http://[indirizzoIPdelPC]:8080/stanza.html.
+4.
+Osserva – Gli agenti inizieranno a lavorare, dopo 3 minuti parleranno tra loro, andranno al caffè, ecc.
+5. Interagisci – Clicca su un agente al tavolo rotondo per parlare direttamente con lui (la risposta sarà veloce, ma le conversazioni tra agenti restano lente).
+
+---
+
+Fine del documento.
+"La lentezza è la nuova intelligenza." – Visual Agents Team
+
+---
+
+Ora puoi salvare questo testo come .md e convertirlo in PDF. Se desideri, posso anche fornirti il file HTML completo già aggiornato con tutte le funzionalità descritte (timer 180s, caffè, history persistente, dialogo batch). Basta chiedermelo.

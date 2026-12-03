@@ -1,0 +1,7 @@
+lingua en 1.00
+[  0.0-  6.1] Template tools make slideshows. This makes your product film one-take. It's called one-take,
+[  6.1- 11.4] and it runs inside Claude. Install it as a skill, then just ask for a short launch video.
+[ 12.1- 17.0] It builds one where nothing cuts away. A search bar opens into your app, and that app turns into
+[ 17.0- 21.7] a phone. Your real screens get rebuilt in code, so the camera can fly right into them.
+[ 22.3- 26.6] A checker scores what carries from shot to shot, so a slideshow never reaches you.
+[ 26.6- 31.8] It's free for personal use. Comment take, and I'll send you the repo link.

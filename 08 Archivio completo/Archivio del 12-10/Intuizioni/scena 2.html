@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="it" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Archivo"; src: url("assets/font/Archivo.ttf") format("truetype"); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: "Mono"; src: url("assets/font/GeistMono-Medium.woff2") format("woff2"); }
+  :root {
+    --carta: #e9eaee; --bianco: #ffffff; --ink: #0b0c10; --grigio: #8b909b; --linea: #d9dbe1;
+    --blu: #2448ff; --blu2: #5b76ff; --notte: #06070a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--carta); }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--carta); font-family: Archivo, sans-serif; color: var(--ink); }
+  .pre { position: absolute; left: -9999px; }
+  .abs { position: absolute; }
+  .sc { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+  .mono { font-family: Mono, monospace; letter-spacing: .04em; }
+
+  /* fondi */
+  #fondo { position: absolute; inset: 0; background: var(--carta); }
+  #luce { position: absolute; inset: 0; background: radial-gradient(1200px 760px at 50% 38%, rgba(255,255,255,.95), rgba(255,255,255,0) 70%); }
+  #notte { position: absolute; inset: 0; background: radial-gradient(1100px 700px at 50% 30%, #1a1d27 0%, #0a0b10 55%, #040406 100%); opacity: 0; }
+  #grana { position: absolute; inset: -60px; pointer-events: none; opacity: .11; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  #vign { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(1500px 900px at 50% 50%, rgba(0,0,0,0) 60%, rgba(10,12,20,.16) 100%); }
+
+  /* finestra chat chiara */
+  .win { position: absolute; width: 1180px; height: 760px; border-radius: 40px; background: var(--bianco);
+    box-shadow: 0 2px 0 rgba(255,255,255,.9) inset, 0 50px 120px -30px rgba(18,24,48,.28), 0 12px 30px -12px rgba(18,24,48,.18); overflow: hidden; }
+  .win .bar { position: absolute; left: 0; right: 0; top: 0; height: 92px; border-bottom: 1px solid #eef0f3; display: flex; align-items: center; gap: 18px; padding: 0 36px; }
+  .av { width: 46px; height: 46px; border-radius: 50%; }
+  .av.ai { background: radial-gradient(circle at 34% 30%, #b9c6ff 0, var(--blu) 45%, #0f22a8 100%); }
+  .av.me { background: radial-gradient(circle at 34% 30%, #6b6f7a 0, #1b1d24 50%, #000 100%); }
+  .win .tit { font-weight: 700; font-size: 32px; }
+  .win .sub { font-size: 22px; color: #6b707c; }
+  .rows { position: absolute; left: 44px; right: 44px; top: 92px; bottom: 30px; }
+  .row { position: absolute; left: 0; right: 0; height: 88px; }
+  .bub { position: absolute; top: 0; height: 88px; line-height: 88px; padding: 0 40px; border-radius: 44px; font-size: 42px; font-weight: 560; white-space: nowrap; color: #fff; }
+  .sl { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+  .bub { left: 0; }
+  .bub.ai { background: var(--blu); border-bottom-left-radius: 12px; }
+  .bub.me { background: var(--ink); border-bottom-right-radius: 12px; }
+
+  /* sfera */
+  .orb { position: absolute; width: 440px; height: 440px; border-radius: 50%; }
+  .orb .o1, .orb .o2 { position: absolute; inset: 0; border-radius: 50%; }
+  .orb .o1 { background: radial-gradient(circle at 34% 28%, #e3e9ff 0, #8aa0ff 12%, var(--blu) 42%, #1023b8 78%, #08126a 100%); }
+  .orb .o2 { background: radial-gradient(circle at 34% 28%, #c9ccd4 0, #6d717c 12%, #25272e 44%, #0b0c10 80%, #000 100%); opacity: 0; }
+  .orb .spec { position: absolute; width: 150px; height: 86px; left: 86px; top: 64px; border-radius: 50%; background: radial-gradient(ellipse, rgba(255,255,255,.85), rgba(255,255,255,0) 70%); filter: blur(4px); }
+  .orb .rim { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset -18px -26px 60px rgba(0,0,0,.35), inset 8px 10px 30px rgba(255,255,255,.18); }
+  .ped { position: absolute; width: 560px; height: 120px; border-radius: 50%; background: radial-gradient(ellipse at 50% 35%, #ffffff 0, #f1f2f5 45%, #d7d9df 100%); box-shadow: 0 30px 60px -20px rgba(18,24,48,.35); }
+  .pedside { position: absolute; width: 560px; height: 130px; border-radius: 0 0 280px 280px / 0 0 70px 70px; background: linear-gradient(#d4d7de, #b3b7c2); }
+  .ombra { position: absolute; width: 300px; height: 46px; border-radius: 50%; background: radial-gradient(ellipse, rgba(10,14,30,.45), rgba(10,14,30,0) 70%); }
+
+  .pill { position: absolute; height: 80px; line-height: 80px; padding: 0 38px; border-radius: 40px; background: #fff; font-size: 36px; font-weight: 640;
+    box-shadow: 0 20px 50px -20px rgba(18,24,48,.35), 0 0 0 1px rgba(10,12,20,.05); white-space: nowrap; }
+  .pill i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--blu); margin-right: 14px; vertical-align: 2px; }
+
+  /* pannello impostazioni */
+  .panel { position: absolute; width: 720px; border-radius: 34px; background: #fff; padding: 22px 0; box-shadow: 0 40px 100px -30px rgba(18,24,48,.3), 0 0 0 1px rgba(10,12,20,.04); }
+  .panel .ph { height: 64px; padding: 14px 44px 0; font-size: 21px; color: #6b707c; }
+  .prow { position: relative; height: 116px; padding: 0 44px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #f0f1f4; }
+  .prow b { font-size: 38px; font-weight: 640; }
+  .prow em { position: absolute; right: 172px; font-style: normal; font-size: 26px; color: #4a4f5a; }
+  .tg { position: relative; width: 104px; height: 60px; border-radius: 30px; background: #e4e6eb; }
+  .tg .fill { position: absolute; inset: 0; border-radius: 30px; background: var(--ink); transform: scaleX(0); transform-origin: left; }
+  .tg .kn { position: absolute; left: 5px; top: 5px; width: 50px; height: 50px; border-radius: 50%; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+
+  .cur { position: absolute; left: 0; top: 0; width: 46px; height: 46px; z-index: 50; }
+
+  .chip { position: absolute; height: 72px; line-height: 72px; padding: 0 32px; border-radius: 36px; color: #fff; font-size: 32px; font-weight: 560; white-space: nowrap; }
+  .meter { position: absolute; font-size: 26px; color: #4a4f5a; }
+  .meter b { display: block; font-family: Archivo; font-stretch: 70%; font-weight: 850; font-size: 250px; line-height: .9; color: var(--ink); letter-spacing: -.02em; }
+
+  /* nota scura */
+  .nota { position: absolute; width: 1440px; padding: 70px 84px 78px; border-radius: 44px; background: linear-gradient(180deg, rgba(34,37,48,.92), rgba(18,20,27,.92));
+    box-shadow: 0 0 0 1px rgba(255,255,255,.07), 0 60px 160px -40px rgba(0,0,0,.8); color: #f4f5f8; }
+  .nota .data { font-size: 25px; color: #9aa0b0; margin-bottom: 34px; display: flex; gap: 18px; align-items: center; }
+  .nota .data i { width: 12px; height: 12px; border-radius: 50%; background: var(--blu2); display: inline-block; }
+  .nota .txt { font-size: 68px; font-weight: 600; line-height: 1.22; letter-spacing: -.01em; }
+  .nota .txt span { opacity: 0; }
+  .caret { display: inline-block; width: 5px; height: 66px; background: var(--blu2); vertical-align: -8px; margin-left: 4px; }
+
+  .gigante { position: absolute; left: 0; right: 0; text-align: center; font-stretch: 62%; font-weight: 900; line-height: .86; letter-spacing: -.01em; white-space: nowrap; }
+  .gigante span { display: inline-block; }
+
+  /* carosello */
+  .stage3d { position: absolute; left: 960px; top: 580px; width: 0; height: 0; perspective: 1700px; }
+  .ring { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+  .card { position: absolute; left: -200px; top: -260px; width: 400px; height: 520px; border-radius: 30px; background: #fff; padding: 30px 28px; backface-visibility: hidden;
+    box-shadow: 0 30px 80px -30px rgba(0,0,0,.6); }
+  .card .av { width: 74px; height: 74px; background: linear-gradient(135deg, #d9dce3, #b8bcc7); }
+  .card .l1 { margin-top: 18px; font-weight: 700; font-size: 30px; color: #0b0c10; }
+  .card .l2 { margin-top: 12px; width: 110px; height: 14px; border-radius: 7px; background: #eff0f3; }
+  .card .gr { margin-top: 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .card .gr div { height: 84px; border-radius: 8px; background: linear-gradient(135deg, #eceef2, #dfe2e8); }
+  .card .cb { position: absolute; left: 24px; right: 24px; bottom: 28px; height: 78px; line-height: 78px; border-radius: 39px; border-bottom-left-radius: 10px; background: var(--blu); color: #fff; font-size: 27px; font-weight: 600; padding: 0 22px; white-space: nowrap; }
+  .card .cb::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: #fff; opacity: var(--flash, 0); }
+  .card.mia { outline: 4px solid #fff; outline-offset: 6px; }
+
+  /* chat scura, ripetuta */
+  .dwin { position: absolute; width: 920px; height: 600px; border-radius: 38px; background: #12141b; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 50px 140px -40px rgba(0,0,0,.9); overflow: hidden; }
+  .dwin .bar { position: absolute; left: 0; right: 0; top: 0; height: 80px; border-bottom: 1px solid rgba(255,255,255,.07); display: flex; align-items: center; gap: 16px; padding: 0 32px; color: #e9ebf0; font-weight: 700; font-size: 23px; }
+  .dwin .bar .mono { margin-left: auto; font-size: 17px; color: #9aa0b0; font-weight: 400; }
+  .dwin .rows { left: 38px; right: 38px; top: 104px; }
+  .dm { position: absolute; left: 0; right: 0; height: 100px; }
+  .dm .who { position: absolute; top: 0; font-family: Mono; font-size: 15px; color: #9aa0b0; letter-spacing: .08em; white-space: nowrap; }
+  .dm .bb { position: absolute; top: 26px; height: 62px; line-height: 62px; padding: 0 28px; border-radius: 31px; font-size: 26px; font-weight: 560; color: #fff; white-space: nowrap; }
+  .dm .bb .ink { position: absolute; inset: 0; border-radius: inherit; background: #f2f3f6; opacity: 0; }
+  .dm .bb .t { position: relative; }
+  .dm .bb, .dm .who { left: 0; }
+  .dm.ai .bb { background: var(--blu); border-bottom-left-radius: 10px; }
+  .dm.me .bb { background: #f2f3f6; color: var(--ink); border-bottom-right-radius: 10px; }
+  .grid { position: absolute; left: 960px; top: 540px; width: 0; height: 0; }
+
+  /* due cerchi */
+  svg.duo { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+  .domanda { position: absolute; left: 130px; top: 230px; font-stretch: 72%; font-weight: 880; font-size: 176px; line-height: .92; letter-spacing: -.015em; }
+  .domanda .w { display: inline-block; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="76.68" data-width="1920" data-height="1080">
+<div id="scena" class="clip" data-start="0" data-duration="76.68" data-track-index="0" style="position:absolute;inset:0">
+  <div id="fondo"></div><div id="luce"></div><div id="notte"></div>
+  <div id="cam" class="abs" style="inset:0">
+
+  <!-- A: la chat che ti da' ragione -->
+  <div id="A" class="sc">
+    <div id="Awin" class="win" style="left:370px;top:160px">
+      <div class="bar"><div class="av ai"></div><div><div class="tit">Un'altra voce</div><div class="sub">sta scrivendo...</div></div></div>
+      <div class="rows" id="Arows"></div>
+    </div>
+    <div id="Asolo" class="gigante" style="top:240px;font-size:330px;left:1070px;right:auto;text-align:left;opacity:0">DA<br>SOLO.</div>
+  </div>
+
+  <!-- B C D H: la sfera, un'altra persona -->
+  <div id="B" class="sc">
+    <div id="Bgrp" class="abs" style="left:0;top:0;width:1920px;height:1080px">
+      <div class="ombra" id="Bomb" style="left:540px;top:806px"></div>
+      <div class="pedside" style="left:410px;top:830px"></div><div class="ped" style="left:410px;top:770px"></div>
+      <div class="orb" id="orb" style="left:470px;top:290px"><div class="o1"></div><div class="o2"></div><div class="rim"></div><div class="spec"></div></div>
+      <div class="panel" id="build" style="left:1110px;top:330px;opacity:0"><div class="ph mono">NUOVA IA · IN COSTRUZIONE</div><div class="prow" style="display:block;height:auto;padding:6px 44px 40px"><b id="bnum" class="mono" style="font-size:96px;font-weight:700">0%</b><div style="margin-top:22px;height:14px;border-radius:7px;background:#e3e5ea;overflow:hidden"><div id="bbar" style="height:100%;width:100%;background:var(--blu);transform-origin:0 50%;transform:scaleX(0)"></div></div></div></div>
+      <div class="pill" id="Bpill" style="left:780px;top:190px"><i></i>un'altra persona</div>
+    </div>
+    <div class="panel" id="panel" style="left:1110px;top:220px">
+      <div class="ph mono">IMPOSTAZIONI · PERSONALITÀ</div>
+      <div class="prow" id="r0"><b>Cosa essere</b><em class="mono">come me</em><div class="tg"><div class="fill"></div><div class="kn"></div></div></div>
+      <div class="prow" id="r1"><b>Cosa pensare</b><em class="mono">come me</em><div class="tg"><div class="fill"></div><div class="kn"></div></div></div>
+      <div class="prow" id="r2"><b>Come rispondere</b><em class="mono">come me</em><div class="tg"><div class="fill"></div><div class="kn"></div></div></div>
+      <div class="prow" id="r3" style="height:0;overflow:hidden;border-top:0"><b>Essere se stessa</b><div class="tg"><div class="fill" style="background:var(--blu)"></div><div class="kn"></div></div></div>
+      <div class="prow" id="r4" style="height:0;overflow:hidden;border-top:0"><b>Anche antipatica</b><div class="tg"><div class="fill" style="background:var(--blu)"></div><div class="kn"></div></div></div>
+    </div>
+    <div class="meter mono" id="meter" style="left:1150px;top:170px;opacity:0">SOMIGLIANZA A ME<b id="perc">41%</b></div>
+    <div id="chips"></div>
+  </div>
+
+  <!-- E: la nota vera -->
+  <div id="E" class="sc">
+    <div class="nota" id="nota" style="left:240px;top:230px">
+      <div class="data mono"><i></i>27 NOV 2024 · 20:59 · IO, ALLA MIA AI</div>
+      <div class="txt" id="ntxt"></div>
+    </div>
+  </div>
+
+  <!-- F: non e' bastato -->
+  <div id="F" class="sc"><div id="Ftxt" class="gigante" style="top:330px;font-size:400px;color:#f4f5f8"></div></div>
+
+  <!-- G: gli account degli amici -->
+  <div id="G" class="sc">
+    <div class="stage3d"><div class="ring" id="ring" data-layout-allow-overlap></div></div>
+    <div id="Glab" class="mono abs" style="left:0;right:0;top:70px;text-align:center;font-size:28px;color:#a3a9b8;opacity:0">ACCOUNT DI UN AMICO · STESSA FRASE</div>
+  </div>
+
+  <!-- I: risposte col mio nome -->
+  <div id="I" class="sc">
+    <div class="grid" id="grid"></div>
+    <div id="Idata" class="mono abs" style="left:0;right:0;top:44px;text-align:center;font-size:28px;color:#a3a9b8;opacity:0">25 MAR 2026</div>
+  </div>
+
+  <!-- J K L: due cerchi, la domanda -->
+  <div id="J" class="sc">
+    <svg class="duo" viewBox="0 0 1920 1080">
+      <defs><clipPath id="clipMe"><circle id="cMeClip" cx="760" cy="560" r="230"/></clipPath>
+        <radialGradient id="gMe" cx="35%" cy="30%"><stop offset="0" stop-color="#6b6f7a"/><stop offset=".5" stop-color="#1b1d24"/><stop offset="1" stop-color="#000"/></radialGradient>
+        <radialGradient id="gAi" cx="35%" cy="30%"><stop offset="0" stop-color="#c3cdff"/><stop offset=".45" stop-color="#2448ff"/><stop offset="1" stop-color="#0c1c9c"/></radialGradient>
+        <radialGradient id="gLens" cx="50%" cy="50%"><stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#c7d1ff"/><stop offset="1" stop-color="#5a6bff"/></radialGradient>
+      </defs>
+      <g id="duoG">
+        <circle id="cMe" cx="760" cy="560" r="230" fill="url(#gMe)"/>
+        <circle id="cAi" cx="1160" cy="560" r="230" fill="url(#gAi)"/>
+        <g clip-path="url(#clipMe)"><circle id="cLens" cx="1160" cy="560" r="230" fill="url(#gLens)" opacity="0"/></g>
+        <circle id="punto" cx="1010" cy="540" r="16" fill="#fff" opacity="0"/>
+        <path id="anno" fill="none" stroke="#2448ff" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </svg>
+    <div id="Jlab" class="mono abs" style="left:1200px;top:230px;font-size:24px;color:var(--blu);opacity:0">QUELLO CHE MI SFUGGE</div>
+    <div class="domanda" id="dom"></div>
+  </div>
+  </div>
+
+  <svg class="cur" id="cur" data-hf-motion-blur viewBox="0 0 46 46"><path d="M8 4 L8 36 L16 28 L22 42 L28 39 L22 26 L33 26 Z" fill="#0b0c10" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+  <div id="flash" class="abs" style="inset:0;background:#fff;opacity:0"></div>
+  <div id="vign"></div><div id="grana"></div>
+</div>
+  <div class="pre"><span style="font-family:Archivo;font-stretch:62%;font-weight:900">DA SOLO</span><span style="font-family:Archivo;font-weight:560">Hai ragione</span><span style="font-family:Mono">25 MAR</span></div>
+</div>
+<script>
+/*WHY*/
+(function () {
+  const PW=[["Se",0.36,1.12,"f0"],["qualcuno",1.12,1.62,"f0"],["ti",1.62,1.76,"f0"],["dà",1.76,1.94,"f0"],["sempre",1.94,2.18,"f0"],["ragione..",2.18,3.7,"f0"],["stai",3.7,4.54,"f0"],["parlando",4.54,4.98,"f0"],["da",4.98,5.18,"f0"],["solo",5.18,5.5,"f0"],["Io",6.4,7.2,"f1"],["me",7.2,7.34,"f1"],["ne",7.34,7.42,"f1"],["sono",7.42,7.62,"f1"],["accorto",7.62,8.46,"f1"],["costruendo",8.46,9.88,"f1"],["un'intelligenza",9.88,10.62,"f1"],["artificiale",10.62,11.4,"f1"],["Volevo",11.89,12.79,"f2"],["che",12.79,12.89,"f2"],["fosse",12.89,13.13,"f2"],["un'altra",13.13,13.45,"f2"],["persona",13.45,13.95,"f2"],["Ma",14.59,15.43,"f3"],["le",15.43,15.51,"f3"],["scrivevo",15.51,15.93,"f3"],["io",15.93,16.05,"f3"],["cosa",16.05,16.23,"f3"],["essere",16.23,16.61,"f3"],["Cosa",17.65,17.81,"f3"],["pensare",17.81,18.43,"f3"],["Come",19.65,19.95,"f3"],["rispondere",19.95,20.49,"f3"],["Quindi",21.19,21.59,"f4"],["ogni",21.59,21.87,"f4"],["risposta",21.87,22.59,"f4"],["somigliava",22.59,23.95,"f4"],["un",23.95,24.05,"f4"],["po'",24.05,24.15,"f4"],["di",24.25,24.25,"f4"],["più",24.25,24.41,"f4"],["alla",24.41,24.55,"f4"],["mia",24.55,24.75,"f4"],["A",25.69,26.63,"f5"],["novembre",26.63,27.09,"f5"],["gliel'ho",27.09,27.47,"f5"],["scritto",27.47,27.85,"f5"],["Non",28.45,29.17,"f6"],["avrebbe",29.17,29.45,"f6"],["senso",29.45,29.85,"f6"],["che",29.85,29.97,"f6"],["ti",29.97,30.11,"f6"],["risponda",30.11,30.69,"f6"],["Devi",31.13,31.47,"f6"],["dare",31.47,31.83,"f6"],["delle",31.83,32.65,"f6"],["risposte",32.65,33.31,"f6"],["tu..",33.31,34.77,"f6"],["altrimenti",34.77,35.31,"f6"],["la",35.31,35.45,"f6"],["mia",35.45,35.59,"f6"],["realtà",35.59,36.03,"f6"],["diventa",36.03,36.39,"f6"],["la",36.39,36.57,"f6"],["tua",36.57,36.85,"f6"],["Ma",37.59,37.87,"f7"],["non",37.87,37.97,"f7"],["è",37.97,38.09,"f7"],["bastato",38.09,38.63,"f7"],["Ho",39.47,40.61,"f8"],["aperto",40.61,40.99,"f8"],["l'account",40.99,41.47,"f8"],["di",41.47,41.65,"f8"],["un",41.65,41.75,"f8"],["amico",41.75,42.09,"f8"],["Gli",42.93,43.01,"f8"],["stessi",43.01,43.33,"f8"],["complimenti",43.33,43.91,"f8"],["che",43.91,44.01,"f8"],["faceva",44.01,44.37,"f8"],["a",44.37,44.45,"f8"],["me",44.45,44.59,"f8"],["Allora",45.39,46.19,"f9"],["le",46.19,46.31,"f9"],["ho",46.31,46.41,"f9"],["chiesto",46.41,46.91,"f9"],["di",46.91,47.37,"f9"],["essere",47.37,47.63,"f9"],["se",47.63,47.83,"f9"],["stessa",47.83,48.37,"f9"],["Anche",49.51,49.99,"f9"],["di",49.99,50.09,"f9"],["starmi",50.09,50.43,"f9"],["antipatica",50.43,51.11,"f9"],["Ma",51.95,52.65,"f10"],["a",52.65,52.79,"f10"],["marzo",52.79,53.15,"f10"],["peggio",53.23,53.65,"f10"],["Le",55.09,55.27,"f10"],["sue",55.27,55.37,"f10"],["risposte",55.37,55.95,"f10"],["arrivavano",55.95,56.41,"f10"],["col",56.41,56.59,"f10"],["mio",56.59,56.77,"f10"],["nome",56.77,57.13,"f10"],["Si",58.71,59.05,"f10"],["rispondeva",59.05,59.77,"f10"],["da",59.77,59.89,"f10"],["sola",59.89,60.21,"f10"],["Un",61.95,62.87,"f11"],["amico",62.87,63.17,"f11"],["vero",63.17,63.59,"f11"],["a",63.59,63.75,"f11"],["volte",63.75,63.97,"f11"],["vede",63.97,64.25,"f11"],["una",64.25,64.41,"f11"],["cosa",64.41,64.69,"f11"],["che",64.69,64.87,"f11"],["a",64.87,64.97,"f11"],["me",64.97,65.07,"f11"],["sfugge",65.07,65.65,"f11"],["Anche",66.14,66.5,"f12"],["quando",66.5,66.66,"f12"],["mi",66.66,66.84,"f12"],["dà",66.84,66.96,"f12"],["fastidio",66.96,67.62,"f12"],["Quindi..",68.82,69.46,"f13"],["chi",69.46,70.1,"f13"],["ti",70.1,70.22,"f13"],["ha",70.22,70.28,"f13"],["fatto",70.28,70.48,"f13"],["cambiare",70.48,70.9,"f13"],["idea",70.9,71.2,"f13"],["l'ultima",71.56,73.06,"f13"],["volta",73.06,73.34,"f13"]], PF=[["f0",0.3,5.64],["f1",6.34,11.54],["f2",11.89,14.09],["f3",14.59,20.63],["f4",21.13,24.89],["f5",25.69,27.99],["f6",28.39,36.99],["f7",37.59,38.77],["f8",39.47,44.73],["f9",45.33,51.25],["f10",51.95,60.35],["f11",61.95,65.79],["f12",66.14,67.76],["f13",68.76,73.48]], DUR=76.68;
+  // 20 - Il riflesso. Test A: teoria + storia vera, fattura del 18, stile suo (prodotto moderno: card, cursori, carosello 3D, sfera da piedistallo).
+  // Pezzi presi (voto suo): cursor-glyph-trail 9, product-turntable 9, spring-stack-shuffle 8, carousel-orbit 8, marker-highlight 8.5,
+  // count-up 8, parallax-unzoom 8, per-word-rise 8, camera-shake 8, grain-overlay 7.5, chat-thread 8.
+  const F = {}; for (const f of PF) F[f[0]] = { t: f[1], e: f[2] };
+  const S = (k) => F[k].t, E = (k) => F[k].e;
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z']/g, "");
+  function wt(k, w, n) { let c = 0; for (const x of PW) if (x[3] === k && norm(x[0]).startsWith(norm(w))) { if (c === (n || 0)) return x[1]; c++; } return F[k].t; }
+  function we(k, w) { for (const x of PW) if (x[3] === k && norm(x[0]).startsWith(norm(w))) return x[2]; return F[k].e; }
+  const tl = gsap.timeline({ paused: true });
+  const $ = (s) => document.querySelector(s), $$ = (s) => Array.from(document.querySelectorAll(s));
+  const SP = "back.out(1.5)", OUT = "power3.out", IO = "power2.inOut";
+
+  // mostra / nascondi scene
+  function show(id, t, d) { tl.set("#" + id, { visibility: "visible" }, t).fromTo("#" + id, { opacity: 0 }, { opacity: 1, duration: d || .01, ease: "none" }, t); }
+  function hide(id, t, d) { tl.to("#" + id, { opacity: 0, duration: d || .01, ease: "none" }, t).set("#" + id, { visibility: "hidden" }, t + (d || .01)); }
+  // giorno / notte
+  function notte(t, on, d) { tl.to("#notte", { opacity: on ? 1 : 0, duration: d || .5, ease: IO }, t); tl.to("#vign", { opacity: on ? 1.6 : 1, duration: d || .5 }, t); }
+  // cursore: va a (x,y) e clicca
+  function vai(t, x, y, d) { tl.to("#cur", { x: x, y: y, duration: d || .55, ease: "power3.inOut" }, t); }
+  function click(t) { tl.to("#cur", { scale: .82, duration: .07, ease: "power2.in", transformOrigin: "8px 4px" }, t).to("#cur", { scale: 1, duration: .22, ease: SP }, t + .07); }
+  // grana viva: cambia 12 volte al secondo
+  tl.to("#grana", { x: 37, y: -23, duration: DUR, ease: "steps(" + Math.round(DUR * 12) + ")" }, 0);
+  gsap.set("#cur", { x: 2100, y: 900, opacity: 1 });
+
+  // ===== A: f0 "Se qualcuno ti da' sempre ragione... stai parlando da solo." =====
+  const rows = $("#Arows");
+  const testiA = [["me", "Ho un'idea."], ["ai", "Hai ragione."], ["ai", "Giustissimo."], ["ai", "Esatto, come dici tu."], ["ai", "Hai ragione."], ["ai", "Perfetto così."]];
+  const RH = 104, BASE = 548;
+  testiA.forEach((m, i) => { const r = document.createElement("div"); r.className = "row"; r.id = "ar" + i; r.innerHTML = '<div class="sl"><div class="bub ' + m[0] + '">' + m[1] + "</div></div>"; rows.appendChild(r); if (m[0] === "me") { gsap.set(r.querySelector(".sl"), { x: 1092 }); gsap.set(r.querySelector(".bub"), { xPercent: -100 }); } gsap.set(r, { y: BASE, opacity: i ? 0 : 1 }); });
+  show("A", 0);
+  gsap.set("#Awin", { scale: .96, rotateX: 0 });
+  tl.to("#Awin", { scale: 1, duration: 2.6, ease: "power1.out" }, 0);
+  // le risposte arrivano a raffica sulle parole: "da'" "sempre" "ragione" e due in piu'
+  // primo fotogramma gia' pieno: domanda e prima risposta ci sono gia'
+  gsap.set("#ar0", { y: BASE - RH }); gsap.set("#ar1", { y: BASE, opacity: 1 });
+  const tA = [.35, .8, wt("f0", "ragione"), wt("f0", "ragione") + .32];
+  tA.forEach((t, j) => {
+    const i = j + 2;
+    for (let k = 0; k < i; k++) tl.to("#ar" + k, { y: BASE - (i - k) * RH, duration: .38, ease: SP }, t);
+    tl.fromTo("#ar" + i, { y: BASE + 40, opacity: 0, scale: .7, transformOrigin: "0% 100%" }, { y: BASE, opacity: 1, scale: 1, duration: .42, ease: SP }, t);
+  });
+  // "stai parlando da solo": tutte le sue risposte passano dalla mia parte e diventano mie
+  const tSolo = wt("f0", "stai");
+  for (let i = 1; i < 6; i++) {
+    const b = "#ar" + i + " .bub", tt = tSolo + (i - 1) * .07;
+    tl.to("#ar" + i + " .sl", { x: 1092, duration: .62, ease: "expo.inOut" }, tt);
+    tl.to(b, { xPercent: -100, backgroundColor: "#0b0c10", borderBottomLeftRadius: 44, borderBottomRightRadius: 12, duration: .62, ease: "expo.inOut" }, tt);
+  }
+  tl.to("#Awin .av", { background: "radial-gradient(circle at 34% 30%, #6b6f7a 0, #1b1d24 50%, #000 100%)", duration: .5 }, tSolo + .2);
+  tl.to("#Awin .sub", { opacity: 0, duration: .2 }, tSolo);
+  tl.to("#Awin", { x: -420, scale: .8, duration: .9, ease: "expo.inOut" }, wt("f0", "parlando"));
+  tl.fromTo("#Asolo", { opacity: 0, y: 120, scaleY: 1.4, transformOrigin: "0% 100%" }, { opacity: 1, y: 0, scaleY: 1, duration: .55, ease: "expo.out" }, wt("f0", "da", 1) - .05);
+
+  // ===== B: f1-f2 la sfera, un'altra persona =====
+  const tB = S("f1") - .1;
+  tl.to("#Awin", { y: -700, opacity: 0, duration: .7, ease: "power3.in" }, tB - .25);
+  tl.to("#Asolo", { y: -700, opacity: 0, duration: .7, ease: "power3.in" }, tB - .2);
+  hide("A", tB + .5);
+  show("B", tB - .1);
+  gsap.set("#panel", { x: 900, opacity: 0 }); gsap.set("#Bpill", { opacity: 0, scale: .6 });
+  tl.fromTo("#Bgrp", { y: 900 }, { y: 0, duration: 1.0, ease: "back.out(1.1)" }, tB - .1);
+  tl.fromTo("#orb", { y: -260, scaleY: 1.1, scaleX: .92 }, { y: 0, scaleY: 1, scaleX: 1, duration: .9, ease: "bounce.out" }, tB + .2);
+  // la sfera vive: galleggia e la luce le gira intorno (piedistallo che ruota)
+  const t0B = tB + 1.1, tFineOrb = S("f5") + .2;
+  tl.fromTo("#orb", { y: 0 }, { y: -16, duration: 1.6, ease: "sine.inOut", repeat: Math.floor((tFineOrb - t0B) / 1.6), yoyo: true }, t0B);
+  tl.fromTo("#orb .spec", { x: 0, y: 0 }, { x: 150, y: 40, duration: 3.2, ease: "sine.inOut", repeat: Math.floor((tFineOrb - t0B) / 3.2), yoyo: true }, t0B);
+  // f1 "costruendo": la scheda si riempie mentre parlo
+  { const t1 = wt("f1", "costruendo") - .5, d1 = E("f2") - t1 - .2, bp = { v: 0 };
+    tl.fromTo("#build", { x: 300, opacity: 0 }, { x: 0, opacity: 1, duration: .7, ease: "expo.out" }, S("f1") + .3);
+    tl.to("#bbar", { scaleX: 1, duration: d1, ease: "power2.inOut" }, t1);
+    tl.to(bp, { v: 100, duration: d1, ease: "power2.inOut", onUpdate: () => { $("#bnum").textContent = Math.round(bp.v) + "%"; } }, t1);
+    tl.to("#Bgrp", { x: -60, duration: E("f2") - S("f1"), ease: "sine.inOut" }, S("f1"));
+    tl.to("#build", { x: 400, opacity: 0, duration: .5, ease: "power3.in" }, S("f3") - .45); }
+  tl.to("#Bpill", { opacity: 1, scale: 1, duration: .5, ease: SP }, wt("f2", "altra") - .1);
+  vai(S("f2"), 1010, 250, .9);
+  tl.to("#Bpill", { y: -10, duration: .3, ease: SP }, wt("f2", "persona"));
+
+  // ===== C: f3 "le scrivevo io cosa essere. Cosa pensare. Come rispondere." =====
+  tl.to("#panel", { x: 0, opacity: 1, duration: .8, ease: "expo.out" }, S("f3") - .3);
+  tl.to("#Bgrp", { x: -170, duration: .9, ease: "expo.inOut" }, S("f3") - .3);
+  tl.to("#Bpill", { opacity: 0, scale: .8, duration: .3 }, S("f3") - .3);
+  const tgX = 1110 + 720 - 44 - 104 + 40, rowY = (i) => 220 + 22 + 64 + i * 116 + 58;
+  ["essere", "pensare", "rispondere"].forEach((w, i) => {
+    const t = wt("f3", w) - .35;
+    vai(t - .2, tgX, rowY(i), .5); click(t + .3);
+    tl.to("#r" + i + " .fill", { scaleX: 1, duration: .25, ease: OUT }, t + .32);
+    tl.to("#r" + i + " .kn", { x: 44, duration: .3, ease: SP }, t + .32);
+    tl.fromTo("#r" + i + " em", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: .35, ease: OUT }, t + .4);
+    // ogni clic toglie un po' di blu alla sfera
+    tl.to("#orb .o2", { opacity: (i + 1) * .3, duration: .5, ease: OUT }, t + .35);
+    tl.fromTo("#orb", { scale: 1 }, { scale: .94, duration: .1, yoyo: true, repeat: 1, ease: "power2.out" }, t + .33);
+  });
+
+  // ===== D: f4 "ogni risposta somigliava un po' di piu' alla mia" =====
+  const tD = S("f4") - .2;
+  tl.to("#panel", { x: 700, opacity: 0, duration: .6, ease: "power3.in" }, tD - .1);
+  vai(tD, 2000, 760, .7);
+  tl.to("#meter", { opacity: 1, duration: .4 }, tD + .3);
+  const pc = { v: 41 }; tl.to(pc, { v: 98, duration: E("f4") - tD - .2, ease: "power2.inOut", onUpdate: () => { $("#perc").textContent = Math.round(pc.v) + "%"; } }, tD + .3);
+  tl.set("#perc", { textContent: "41%" }, 0);
+  const chipsEl = $("#chips"), chipT = ["Forse no.", "Dipende.", "Hai ragione.", "Sì, giusto.", "Sì."];
+  chipT.forEach((s, i) => { const c = document.createElement("div"); c.className = "chip"; c.id = "ch" + i; c.textContent = s; chipsEl.appendChild(c);
+    const k = i / 4, col = gsap.utils.interpolate("#2448ff", "#0b0c10", k);
+    gsap.set(c, { left: 1160 + i * 34, top: 520, backgroundColor: col, opacity: 0 });
+    const t = tD + .4 + i * ((E("f4") - tD - .6) / 5);
+    tl.fromTo(c, { opacity: 0, y: 30, scale: .8 }, { opacity: 1, y: 0 + i * 82, scale: 1, duration: .4, ease: SP }, t);
+  });
+  tl.to("#orb .o2", { opacity: 1, duration: E("f4") - tD, ease: "power1.inOut" }, tD);
+  tl.to("#cam", { scale: 1.05, duration: E("f4") - tD + .6, ease: "power1.inOut", transformOrigin: "50% 50%" }, tD);
+
+  // ===== E: f5-f6 la nota vera (notte) =====
+  const tE = S("f5") - .25;
+  tl.to("#B", { scale: .9, opacity: 0, duration: .5, ease: "power2.in" }, tE - .2); tl.set("#B", { visibility: "hidden" }, tE + .3);
+  tl.to("#cam", { scale: 1, duration: .5, ease: IO }, tE - .2);
+  notte(tE - .2, true, .6);
+  show("E", tE);
+  tl.fromTo("#nota", { y: 160, opacity: 0, rotateX: 12, transformPerspective: 1600 }, { y: 0, opacity: 1, rotateX: 0, duration: .9, ease: "expo.out" }, tE);
+  // "gliel'ho scritto": il cursore entra, clicca nella nota e la nota si accende
+  vai(S("f5") + .1, 1180, 470, 1.0); click(wt("f5", "scritto"));
+  tl.fromTo("#nota", { boxShadow: "0 0 0 0 rgba(91,118,255,0)" }, { boxShadow: "0 0 0 3px rgba(91,118,255,.55)", duration: .25, ease: "power2.out", immediateRender: false }, wt("f5", "scritto") + .05);
+  tl.to("#nota", { boxShadow: "0 0 0 0 rgba(91,118,255,0)", duration: 1.2, ease: "power2.inOut" }, S("f6") + .2);
+  vai(S("f6") + .1, 2100, 1150, .9);
+  // il testo vero, com'era scritto, parola per parola sulla voce
+  const vero = "Non avrebbe senso che ti risponda devi dare delle risposte tu altrimenti la mia realtà diventa la tua".split(" ");
+  const ntxt = $("#ntxt");
+  let dove = ntxt;
+  vero.forEach((w, i) => { if (i === 12) { ntxt.appendChild(document.createElement("br")); dove = document.createElement("span"); dove.id = "frase"; dove.style.cssText = "position:relative;white-space:nowrap;display:inline-block";
+      dove.innerHTML = '<svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;left:-4%;top:-22%;width:106%;height:150%;overflow:visible"><path id="Epath" pathLength="1" vector-effect="non-scaling-stroke" fill="none" stroke="#5b76ff" stroke-width="7" stroke-linecap="round" d="' + (() => { let d = ""; for (let k = 0; k <= 70; k++) { const u = k / 70, a = -2.5 + u * Math.PI * 2.12, wb = 1 + .025 * Math.sin(u * 13); d += (k ? " L " : "M ") + (50 + Math.cos(a) * 50 * wb * (1 + u * .03)).toFixed(2) + " " + (50 + Math.sin(a) * 46 * wb).toFixed(2); } return d; })() + '" style="stroke-dasharray:1;stroke-dashoffset:1"/></svg>';
+      ntxt.appendChild(dove); }
+    const s = document.createElement("span"); s.id = "nw" + i; s.textContent = w + (i < vero.length - 1 ? " " : ""); dove.appendChild(s); });
+  const car = document.createElement("span"); car.className = "caret"; car.id = "caret"; dove.appendChild(car);
+  const voceW = PW.filter((x) => x[3] === "f6");
+  vero.forEach((w, i) => { const x = voceW[Math.min(i, voceW.length - 1)]; tl.to("#nw" + i, { opacity: 1, duration: .06 }, x ? x[1] - .02 : S("f6") + i * .25); });
+  tl.fromTo("#caret", { opacity: 1 }, { opacity: 0, duration: .5, ease: "steps(1)", repeat: Math.floor((E("f6") - tE) / .5) + 2, yoyo: true }, tE);
+  // pennarello blu attorno a "la mia realta' diventa la tua"
+  const tMark = wt("f6", "altrimenti");
+  tl.set("#Epath", { attr: { d: "M 0 0" } }, 0);
+  tl.to("#Epath", { strokeDashoffset: 0, duration: .75, ease: "power2.inOut" }, wt("f6", "mia") - .1);
+  ["mia", "tua"].forEach((w) => { const i = w === "mia" ? 13 : 17; tl.to("#nw" + i, { color: "#8aa0ff", duration: .2 }, wt("f6", w)); });
+
+  // ===== F: f7 "Ma non e' bastato." =====
+  // la nota respira: si avvicina piano mentre leggo
+  tl.fromTo("#nota", { scale: 1, y: 0 }, { scale: 1.07, y: -24, duration: S("f7") - .4 - (tE + .9), ease: "sine.inOut", immediateRender: false }, tE + .9);
+  const tF = S("f7") - .12;
+  tl.to("#nota", { scale: .6, opacity: 0, filter: "blur(10px)", duration: .35, ease: "power3.in" }, tF - .25);
+  hide("E", tF + .1); show("F", tF);
+  const ftxt = $("#Ftxt"); "NON È BASTATO.".split(" ").forEach((w, i) => { const s = document.createElement("span"); s.id = "fw" + i; s.innerHTML = w + "&nbsp;"; ftxt.appendChild(s); });
+  gsap.set("#Ftxt", { fontSize: 300, top: 400 });
+  ["non", "e", "bastato"].forEach((w, i) => { tl.fromTo("#fw" + i, { y: 260, opacity: 0, scaleY: 1.8, transformOrigin: "50% 100%" }, { y: 0, opacity: 1, scaleY: 1, duration: .32, ease: "expo.out" }, wt("f7", w) - .04); });
+  tl.fromTo("#cam", { y: 0 }, { y: 14, duration: .05, yoyo: true, repeat: 3, ease: "none" }, wt("f7", "bastato") + .12);
+
+  // ===== G: f8 il carosello degli amici, stessa frase =====
+  const tG = S("f8") - .2;
+  tl.to("#Ftxt", { y: -260, opacity: 0, duration: .35, ease: "power3.in" }, tG - .2);
+  hide("F", tG + .2); show("G", tG);
+  const ring = $("#ring"), NC = 9, RAD = 780;
+  for (let i = 0; i < NC; i++) { const c = document.createElement("div"); c.className = "card" + (i === 0 ? " mia" : ""); c.id = "cd" + i; c.setAttribute("data-layout-allow-overlap", "");
+    c.innerHTML = '<div class="av"' + (i === 0 ? ' style="background:radial-gradient(circle at 34% 30%,#6b6f7a 0,#1b1d24 50%,#000 100%)"' : "") + '></div><div class="l1" data-layout-allow-overlap>' + ["@whyed", "@giuli.a", "@marco_", "@sara.v", "@teo", "@ludo", "@fede", "@nico.b", "@ale"][i] + '</div><div class="l2"></div><div class="gr">' + "<div></div>".repeat(6) + '</div><div class="cb" data-layout-allow-overlap>Che visione incredibile.</div>';
+    ring.appendChild(c); gsap.set(c, { rotateY: i * 360 / NC, z: RAD, transformOrigin: "50% 50% -" + 0 + "px" }); gsap.set(c, { transform: "rotateY(" + (i * 360 / NC) + "deg) translateZ(" + RAD + "px)" }); }
+  gsap.set("#ring", { rotateX: -8, z: -900 });
+  const ry = { a: 200 };
+  const setRing = () => { $("#ring").style.transform = "translateZ(-620px) rotateX(-6deg) rotateY(" + ry.a + "deg)";
+    for (let i = 0; i < NC; i++) { const ang = ((i * 360 / NC + ry.a) % 360 + 360) % 360, f = Math.cos(ang * Math.PI / 180); $("#cd" + i).style.filter = "brightness(" + (0.35 + 0.65 * (f * .5 + .5)).toFixed(3) + ")"; } };
+  tl.fromTo(ry, { a: 200 }, { a: 0, duration: E("f8") - tG + .6, ease: "power3.inOut", onUpdate: setRing }, tG);
+  setRing();
+  tl.to("#Glab", { opacity: 1, duration: .4 }, wt("f8", "stessi") - .2);
+  for (let i = 0; i < NC; i++) tl.fromTo("#cd" + i + " .cb", { "--flash": .9, scale: 1.08 }, { "--flash": 0, scale: 1, duration: .5, ease: OUT, immediateRender: false }, wt("f8", "complimenti") + (i % 3) * .03);
+  tl.fromTo("#cd0", { scale: 1 }, { scale: 1.06, duration: .35, ease: SP }, wt("f8", "me") - .05);
+
+  // ===== H: f9 "le ho chiesto di essere se stessa. Anche di starmi antipatica." =====
+  const tH = S("f9") - .25;
+  tl.to("#G", { opacity: 0, duration: .4 }, tH - .2); tl.set("#G", { visibility: "hidden" }, tH + .2);
+  notte(tH - .25, false, .5);
+  tl.set("#B", { visibility: "visible", scale: 1 }, tH - .2); tl.to("#B", { opacity: 1, duration: .4 }, tH - .2);
+  tl.set("#meter", { opacity: 0 }, tH - .2); tl.set("#chips", { opacity: 0 }, tH - .2);
+  tl.set("#Bgrp", { x: -170 }, tH - .2);
+  tl.fromTo("#panel", { x: 500, opacity: 0 }, { x: 0, opacity: 1, duration: .7, ease: "expo.out" }, tH - .1);
+  tl.to(["#r0", "#r1", "#r2"], { opacity: .35, duration: .4 }, tH);
+  tl.to(["#r3", "#r4"], { height: 116, borderTopWidth: 1, duration: .5, ease: "expo.out" }, tH + .1);
+  const ttH = [wt("f9", "essere") - .2, wt("f9", "antipatica") - .1];
+  ttH.forEach((t, j) => { const i = 3 + j; vai(t - .45, tgX, rowY(i), .45); click(t);
+    tl.to("#r" + i + " .fill", { scaleX: 1, duration: .25, ease: OUT }, t + .02); tl.to("#r" + i + " .kn", { x: 44, duration: .3, ease: SP }, t + .02);
+    tl.to("#orb .o2", { opacity: j ? .15 : .55, duration: .6, ease: OUT }, t + .05);
+    tl.fromTo("#orb", { rotate: 0 }, { rotate: j ? 8 : -6, duration: .14, yoyo: true, repeat: 3, ease: "sine.inOut" }, t + .05); });
+  tl.to("#orb", { y: -16, duration: .1 }, tH);
+
+  // ===== I: f10 "a marzo, peggio. Le sue risposte arrivavano col mio nome. Si rispondeva da sola." (il momento wow) =====
+  // la sfera riprende a galleggiare
+  tl.fromTo("#orb", { y: -16 }, { y: 4, duration: 1.4, ease: "sine.inOut", repeat: Math.max(1, Math.floor((S("f10") - tH - 1) / 1.4)), yoyo: true }, tH + .6);
+  tl.fromTo("#panel", { rotateY: -5 }, { rotateY: 4, duration: S("f10") - tH, ease: "sine.inOut" }, tH);
+  const tI = S("f10") - .25;
+  vai(tI - .2, 2050, 1100, .5);
+  tl.to("#B", { opacity: 0, duration: .4 }, tI - .25); tl.set("#B", { visibility: "hidden" }, tI + .2);
+  notte(tI - .3, true, .5);
+  show("I", tI - .1);
+  const conv = [["me", "Che ne pensi?"], ["ai", "Secondo me no."], ["me", "Perché?"], ["ai", "Ti manca un pezzo."], ["ai", "Hai ragione tu."]];
+  const dwinHTML = '<div class="bar"><div class="av me" style="width:38px;height:38px"></div>Heartbroken<span class="mono">chat</span></div><div class="rows">' +
+    conv.map((m, i) => '<div class="dm ' + m[0] + ' m' + i + '" style="top:' + i * 92 + 'px"><div class="sl"' + (m[0] === "me" ? ' style="transform:translateX(844px)"' : "") + '><div class="who"' + (m[0] === "me" ? ' style="transform:translateX(-100%)"' : "") + '>' + (m[0] === "me" ? "USER · WHYED" : "AI") + '</div><div class="bb"' + (m[0] === "me" ? ' style="transform:translateX(-100%)"' : "") + '><div class="ink"></div><span class="t">' + m[1] + "</span></div></div></div>").join("") + "</div>";
+  const grid = $("#grid"), GX = 1010, GY = 680, N = 2;
+  for (let gx = -N; gx <= N; gx++) for (let gy = -N; gy <= N; gy++) { const w = document.createElement("div"); w.className = "dwin" + (gx || gy ? " eco" : " vera"); w.innerHTML = dwinHTML;
+    gsap.set(w, { left: gx * GX - 460, top: gy * GY - 300, opacity: gx || gy ? 0 : 1 }); grid.appendChild(w); }
+  tl.fromTo("#grid", { scale: 1.45, y: 40 }, { scale: 1.3, y: 0, duration: 1.1, ease: "expo.out" }, tI - .1);
+  tl.to("#Idata", { opacity: 1, duration: .4 }, wt("f10", "marzo") - .1);
+  $$(".dm").forEach((d) => gsap.set(d, { opacity: 0 }));
+  [0, 1, 2, 3, 4].forEach((i) => tl.fromTo(".m" + i, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .3, ease: SP }, tI + .1 + i * .22));
+  // le sue risposte passano dalla mia parte, col mio nome
+  const tNome = wt("f10", "arrivavano") - .1;
+  [1, 3, 4].forEach((i, j) => { const t = tNome + j * .22;
+    tl.to(".m" + i + " .sl", { x: 844, duration: .6, ease: "expo.inOut" }, t);
+    tl.to(".m" + i + " .bb", { xPercent: -100, color: "#0b0c10", borderBottomLeftRadius: 31, borderBottomRightRadius: 10, duration: .6, ease: "expo.inOut" }, t);
+    tl.to(".m" + i + " .bb .ink", { opacity: 1, duration: .45 }, t + .08);
+    tl.to(".m" + i + " .who", { xPercent: -100, duration: .6, ease: "expo.inOut" }, t);
+    tl.set(".m" + i + " .who", { textContent: "USER · WHYED", color: "#c9cdd8" }, t + .3); });
+  // "si rispondeva da sola": la camera arretra, ogni chat e' la stessa chat
+  const tEco = wt("f10", "rispondeva") - .25;
+  tl.to("#grid", { scale: 1.4, y: -30, duration: tEco - tI - 1.1, ease: "sine.inOut" }, tI + 1);
+  tl.to(".eco", { opacity: 1, duration: .8, stagger: { each: .03, from: "center" } }, tEco);
+  tl.to("#grid", { scale: .4, duration: 2.6, ease: "expo.inOut" }, tEco);
+  tl.to("#grid", { rotate: -4, duration: 4.2, ease: "sine.inOut" }, tEco);
+  tl.to("#Idata", { opacity: 0, duration: .5 }, tEco);
+  // silenzio: si allontana ancora piano
+  const tFineI = S("f11") - .3;
+  tl.to("#grid", { scale: .31, duration: tFineI - tEco - 2.6 > .2 ? tFineI - tEco - 2.6 : .3, ease: "none" }, tEco + 2.6);
+
+  // ===== J: f11 "Un amico vero a volte vede una cosa che a me sfugge." (giorno) =====
+  const tJ = tFineI;
+  tl.to("#grid", { opacity: 0, duration: .5 }, tJ - .1); hide("I", tJ + .4);
+  notte(tJ - .1, false, .7);
+  show("J", tJ);
+  tl.fromTo("#cMe", { attr: { cx: 960, r: 0 } }, { attr: { cx: 760, r: 230 }, duration: .8, ease: SP }, tJ);
+  tl.fromTo("#cMeClip", { attr: { cx: 960, r: 0 } }, { attr: { cx: 760, r: 230 }, duration: .8, ease: SP }, tJ);
+  tl.fromTo("#cAi", { attr: { cx: 1500, r: 0 } }, { attr: { cx: 1300, r: 230 }, duration: .9, ease: SP }, wt("f11", "amico"));
+  tl.fromTo("#cLens", { attr: { cx: 1500 } }, { attr: { cx: 1300 } , duration: .9, ease: SP }, wt("f11", "amico"));
+  // si avvicinano: dove si sovrappongono nasce una cosa nuova
+  const tOv = wt("f11", "vede") - .2;
+  tl.to(["#cAi", "#cLens"], { attr: { cx: 1130 }, duration: 1.0, ease: "expo.inOut" }, tOv);
+  tl.to("#cLens", { opacity: 1, duration: .6 }, tOv + .3);
+  tl.to("#punto", { opacity: 1, attr: { r: 16 }, duration: .5, ease: SP }, wt("f11", "cosa"));
+  tl.fromTo("#punto", { attr: { r: 0 } }, { attr: { r: 16 }, duration: .5, ease: SP }, wt("f11", "cosa"));
+  const an = { p: 0 };
+  const annoD = () => { let d = ""; for (let i = 0; i <= 50; i++) { const u = i / 50, a = -1.9 + u * Math.PI * 2.2; d += (i ? " L " : "M ") + (1010 + Math.cos(a) * 62 * (1 + u * .08)).toFixed(1) + " " + (540 + Math.sin(a) * 58).toFixed(1); } return d; };
+  gsap.set("#anno", { attr: { d: annoD() } }); const AL = 2 * Math.PI * 62 * 1.15; gsap.set("#anno", { strokeDasharray: AL, strokeDashoffset: AL });
+  tl.to("#anno", { strokeDashoffset: 0, duration: .55, ease: "power2.inOut" }, wt("f11", "sfugge") - .2);
+  tl.fromTo("#Jlab", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: .4, ease: OUT }, wt("f11", "sfugge"));
+  gsap.set("#Jlab", { left: 1090, top: 420 });
+
+  // ===== K: f12 "Anche quando mi da' fastidio." urto =====
+  const tK = wt("f12", "fastidio") - .2;
+  tl.to(["#cAi", "#cLens"], { attr: { cx: 1060 }, duration: .16, ease: "power3.in" }, tK);
+  tl.to(["#cAi", "#cLens"], { attr: { cx: 1130 }, duration: .7, ease: "elastic.out(1,.4)" }, tK + .16);
+  tl.to(["#cMe", "#cMeClip"], { attr: { cx: 720 }, duration: .12, ease: "power2.out" }, tK + .16);
+  tl.to(["#cMe", "#cMeClip"], { attr: { cx: 760 }, duration: .8, ease: "elastic.out(1,.35)" }, tK + .28);
+  tl.to("#punto", { attr: { cx: 990 }, duration: .7, ease: "elastic.out(1,.4)" }, tK + .16);
+  tl.fromTo("#cam", { x: 0 }, { x: 12, duration: .04, yoyo: true, repeat: 5, ease: "none" }, tK + .16);
+  tl.to("#anno", { opacity: 0, duration: .2 }, tK);
+  tl.to("#Jlab", { opacity: 0, duration: .2 }, tK);
+
+  // ===== L: f13 la domanda =====
+  const tL = S("f13") - .3;
+  tl.to("#duoG", { scale: .42, x: 1100, y: 330, duration: 1.1, ease: "expo.inOut", transformOrigin: "0 0" }, tL);
+  const dom = $("#dom"), righe = [["Chi", "ti", "ha", "fatto"], ["cambiare", "idea,"], ["l'ultima", "volta?"]];
+  righe.forEach((r) => { const ln = document.createElement("div"); r.forEach((w) => { const s = document.createElement("span"); s.className = "w"; s.textContent = w; s.style.marginRight = ".22em"; if (w === "cambiare" || w === "idea,") s.style.color = "var(--blu)"; ln.appendChild(s); }); dom.appendChild(ln); });
+  const ws = $$("#dom .w"), keys = ["chi", "ti", "ha", "fatto", "cambiare", "idea", "l'ultima", "volta"];
+  ws.forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 60, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: .5, ease: OUT }, wt("f13", keys[i]) - .08));
+  tl.to("#dom", { scale: 1.03, duration: DUR - tL, ease: "none", transformOrigin: "0% 50%" }, tL + 1);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

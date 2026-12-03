@@ -1,0 +1,262 @@
+Fonte: E:\Cervello\1 DAL MAC\estratto\ESSENZIALE\Documents\SecondBrain\20 - Projects\WhyCremisi\Sessione 09-05-2026 â€” Heartbroken Claude.md
+
+[ | document | 1]
+# Sessione 09/05/2026 — Heartbroken Claude
+
+> Diario tecnico della sessione di sviluppo. Cosa è stato fatto, perché, cosa ha funzionato.
+
+---
+
+## Cosa è stato completato
+
+### 1. Rename OpenClaw → WhyCremisi
+Rinominata tutta la cartella, tutti i file sorgente, tutti i riferimenti. 304 file rimossi (prototipi, vecchio frontend, script Windows). Cartella ora si chiama `WhyCremisi`.
+
+### 2. SessionManager — Flight Recorder v2
+Riscritta completamente. Il plugin ora registra **ogni singola azione** mentre è aperto:
+- Formato JSONL append-only → O(1) per evento, nessun read-modify-write
+- `current.json` sempre aggiornato (snapshot live)
+- `memory.json` indice storico ultime 500 sessioni
+- Prompt AI e risposte AI salvati **completi** senza troncamento
+- macOS path corretta: `~/Library/Application Support/WhyCremisi/`
+- Verificato: eventi scritti correttamente con timestamp precisi
+
+### 3. OscBridge — Async AI Dispatch
+L'AI era sincrona e bloccava tutto il WebSocket handler durante una chiamata.
+Ora: `std::thread` dedicato per ogni prompt. "Thinking" inviato immediatamente. Risposta quando il thread finisce. Busy-rejection se già in processing.
+
+### 4. AbletonOSC — Pattern Completi
+Aggiunti tutti gli indirizzi AbletonOSC standard:
+- `/live/song/get/is_playing`, `/tempo`, `/current_song_time`
+- `/live/song/start_playing`, `/stop_playing`
+- `/live/track/N/set/volume`, `/panning`, `/mute`, `/solo`
+- Dual-send: ogni comando va sia ad AbletonOSC che REAPER simultaneously
+
+### 5. Optimistic Transport Updates
+I comandi play/stop/record ora aggiornano lo stato interno immediatamente e broadcastano alla UI senza aspettare il feedback OSC dal DAW. UI sempre reattiva.
+
+### 6. juce::Timer @30fps
+OscBridge eredita da `juce::Timer`. Timer callback ogni 33ms:
+- Broadcast meter al 30fps anche senza processBlock attivo
+- Avanza la posizione mentre playing
+- Risolto: meter funzionano anche senza audio device nel Standalone
+
+### 7. getPlayHead() — Transport Universale
+Implementato in processBlock. Usa l'API VST3/AU nativa per leggere transport da QUALSIASI DAW. Zero configurazione. Funziona con Logic, FL Studio, Cubase, Studio One — tutti i DAW che prima non erano supportati.
+
+### 8. AU Format — Logic Pro / GarageBand
+Aggiunto `AU` a `FORMATS` in CMakeLists.txt. Il plugin ora compila anche come AudioUnit. Questo lo rende compatibile con Logic Pro e GarageBand.
+
+### 9. Test Suite 14/14 sul Plugin Reale
+Tutti i test passano sul binario compilato (non sul mock):
+- plugin.init, transport, play/stop, tempo, volume, daw.request
+- AI prompt/response (con graceful skip se Ollama non disponibile)
+- Meter broadcast, config, OSC send
+- 3 mock server: WebSocket (protocollo), UDP OSC (AbletonOSC), test suite automatica
+
+### 10. BotFace — Alive
+7 layer di animazione: bob biologico, pupil drift, glow reattivo allo stato, pulse rings su ogni state change, burst per success, tears per sad, glitch per error, corona ring respirante.
+
+### 11. SessionPanel.jsx — Flight Recorder nella UI ✅
+Componente React nuovo che mostra il flight recorder **in tempo reale** nella UI:
+- Tab SESSIONS ora è completamente funzionale (animated transition)
+- Timeline eventi filtrabili per tipo (transport, daw_command, ai_prompt, ai_response, osc, ws_connect, error, note, session_open)
+- Stats bar: eventi totali, elapsed, AI calls, errors
+- Auto-scroll (toggle manuale con scroll della rotella)
+- Aggiornamento live via `session.event` WebSocket push
+- Refresh completo ogni 5s via `session.get` (legge events.jsonl + current.json)
+- Footer mostra path della sessione su disco
+
+### 12. Protocol: session.get / session.data / session.event
+Nuovo set di messaggi WebSocket (protocol-json-v1):
+- `session.get` (UI→Plugin): richiede dati sessione corrente
+- `session.data` (Plugin→UI): risponde con current.json + ultimi 200 eventi da events.jsonl
+- `session.event` (Plugin→UI): push live di ogni nuovo evento (transport, daw_command, ai_prompt, ai_response)
+- Implementato in `OscBridge::dispatchSessionGet()` e `OscBridge::broadcastSessionEvent()`
+
+---
+
+## Cosa ha Funzionato Bene
+
+- **JSONL append-only** è la scelta giusta per il flight recorder. Veloce, sicuro, robusto.
+- **Dual-send OSC** (AbletonOSC + REAPER) elegante — zero config per l'utente.
+- **juce::Timer come fallback meter** risolve il problema Standalone senza audio device.
+- **getPlayHead()** è la scoperta più importante: rende il plugin compatibile con ogni DAW senza OSC.
+- Il **test suite automatico** contro il plugin reale è fondamentale — ha trovato bug reali che i mock non avrebbero trovato (ordinamento messaggi, ottimistic updates).
+- **SessionPanel** mostra che l'architettura JSONL era la scelta giusta: leggere le ultime 200 righe di un file append-only è istantaneo.
+
+---
+
+## Problemi Trovati e Risolti
+
+| Problema | Causa | Fix |
+|---|---|---|
+| prepareToPlay non chiamato in Standalone | Audio device non pronto | Bridge start nel costruttore |
+| daw.transport non ricevuto dal test | Inviato prima di plugin.init response | Scambiato l'ordine: init prima, transport dopo |
+| play/stop non aggiornano la UI | Plugin aspettava feedback OSC | Optimistic update immediato |
+| meter sempre -60dB | processBlock non chiamato senza audio | juce::Timer @30fps come fallback |
+| CMake cache con percorsi vecchi | Rename della cartella | `rm -rf build` + riconfigure |
+| macOS app data directory errata | userApplicationDataDirectory = ~/Library (non Application Support) | Fix con path esplicita macOS/Win/Linux |
+| current.json senza eventi array | Solo last_event nel snapshot | dispatchSessionGet legge events.jsonl separatamente |
+| session.event formato diverso da JSONL | Push live usa {event_type, data}, JSONL usa flat keys | normalise() in SessionPanel unifica i due formati |
+
+---
+
+## Stato Branch
+
+```
+heartbroken-claude (5 commit avanti)
+├── feat: session memory + async AI + AbletonOSC + test suite
+├── fix: bridge start constructor + optimistic transport + 30fps timer
+├── feat: flight recorder v2 — ogni evento, ogni millisecondo
+├── feat: universal DAW support — getPlayHead() + AU format + cross-platform
+└── feat: SessionPanel live flight recorder UI + session.get protocol
+
+master: merged tutti tranne l'ultimo (fef3089)
+```
+
+---
+
+## Next — Priorità
+
+1. **AI context injection** — passare gli ultimi N eventi come contesto all'AI prompt
+2. **Testare build Windows** — `cmake -B build -G "Visual Studio 17 2022"`
+3. **Testare build Linux** — Ubuntu 22.04 + `apt install libgtk-3-dev libwebkit2gtk-4.1-dev`
+4. **MIDI CC output** — livello 3 di controllo, universale per ogni DAW
+5. **SessionPanel history** — tab "HISTORY" che mostra le sessioni precedenti da memory.json
+6. **AAX format** — Pro Tools (richiede Avid SDK, complesso)
+
+---
+
+*Sessione: continua | Build status: ✅ | Test: 14/14 ✅ | Branch: heartbroken-claude | Commit: fef3089*
+
+
+[ | document | documento completo]
+# Sessione 09/05/2026 — Heartbroken Claude
+
+> Diario tecnico della sessione di sviluppo. Cosa è stato fatto, perché, cosa ha funzionato.
+
+---
+
+## Cosa è stato completato
+
+### 1. Rename OpenClaw → WhyCremisi
+Rinominata tutta la cartella, tutti i file sorgente, tutti i riferimenti. 304 file rimossi (prototipi, vecchio frontend, script Windows). Cartella ora si chiama `WhyCremisi`.
+
+### 2. SessionManager — Flight Recorder v2
+Riscritta completamente. Il plugin ora registra **ogni singola azione** mentre è aperto:
+- Formato JSONL append-only → O(1) per evento, nessun read-modify-write
+- `current.json` sempre aggiornato (snapshot live)
+- `memory.json` indice storico ultime 500 sessioni
+- Prompt AI e risposte AI salvati **completi** senza troncamento
+- macOS path corretta: `~/Library/Application Support/WhyCremisi/`
+- Verificato: eventi scritti correttamente con timestamp precisi
+
+### 3. OscBridge — Async AI Dispatch
+L'AI era sincrona e bloccava tutto il WebSocket handler durante una chiamata.
+Ora: `std::thread` dedicato per ogni prompt. "Thinking" inviato immediatamente. Risposta quando il thread finisce. Busy-rejection se già in processing.
+
+### 4. AbletonOSC — Pattern Completi
+Aggiunti tutti gli indirizzi AbletonOSC standard:
+- `/live/song/get/is_playing`, `/tempo`, `/current_song_time`
+- `/live/song/start_playing`, `/stop_playing`
+- `/live/track/N/set/volume`, `/panning`, `/mute`, `/solo`
+- Dual-send: ogni comando va sia ad AbletonOSC che REAPER simultaneously
+
+### 5. Optimistic Transport Updates
+I comandi play/stop/record ora aggiornano lo stato interno immediatamente e broadcastano alla UI senza aspettare il feedback OSC dal DAW. UI sempre reattiva.
+
+### 6. juce::Timer @30fps
+OscBridge eredita da `juce::Timer`. Timer callback ogni 33ms:
+- Broadcast meter al 30fps anche senza processBlock attivo
+- Avanza la posizione mentre playing
+- Risolto: meter funzionano anche senza audio device nel Standalone
+
+### 7. getPlayHead() — Transport Universale
+Implementato in processBlock. Usa l'API VST3/AU nativa per leggere transport da QUALSIASI DAW. Zero configurazione. Funziona con Logic, FL Studio, Cubase, Studio One — tutti i DAW che prima non erano supportati.
+
+### 8. AU Format — Logic Pro / GarageBand
+Aggiunto `AU` a `FORMATS` in CMakeLists.txt. Il plugin ora compila anche come AudioUnit. Questo lo rende compatibile con Logic Pro e GarageBand.
+
+### 9. Test Suite 14/14 sul Plugin Reale
+Tutti i test passano sul binario compilato (non sul mock):
+- plugin.init, transport, play/stop, tempo, volume, daw.request
+- AI prompt/response (con graceful skip se Ollama non disponibile)
+- Meter broadcast, config, OSC send
+- 3 mock server: WebSocket (protocollo), UDP OSC (AbletonOSC), test suite automatica
+
+### 10. BotFace — Alive
+7 layer di animazione: bob biologico, pupil drift, glow reattivo allo stato, pulse rings su ogni state change, burst per success, tears per sad, glitch per error, corona ring respirante.
+
+### 11. SessionPanel.jsx — Flight Recorder nella UI ✅
+Componente React nuovo che mostra il flight recorder **in tempo reale** nella UI:
+- Tab SESSIONS ora è completamente funzionale (animated transition)
+- Timeline eventi filtrabili per tipo (transport, daw_command, ai_prompt, ai_response, osc, ws_connect, error, note, session_open)
+- Stats bar: eventi totali, elapsed, AI calls, errors
+- Auto-scroll (toggle manuale con scroll della rotella)
+- Aggiornamento live via `session.event` WebSocket push
+- Refresh completo ogni 5s via `session.get` (legge events.jsonl + current.json)
+- Footer mostra path della sessione su disco
+
+### 12. Protocol: session.get / session.data / session.event
+Nuovo set di messaggi WebSocket (protocol-json-v1):
+- `session.get` (UI→Plugin): richiede dati sessione corrente
+- `session.data` (Plugin→UI): risponde con current.json + ultimi 200 eventi da events.jsonl
+- `session.event` (Plugin→UI): push live di ogni nuovo evento (transport, daw_command, ai_prompt, ai_response)
+- Implementato in `OscBridge::dispatchSessionGet()` e `OscBridge::broadcastSessionEvent()`
+
+---
+
+## Cosa ha Funzionato Bene
+
+- **JSONL append-only** è la scelta giusta per il flight recorder. Veloce, sicuro, robusto.
+- **Dual-send OSC** (AbletonOSC + REAPER) elegante — zero config per l'utente.
+- **juce::Timer come fallback meter** risolve il problema Standalone senza audio device.
+- **getPlayHead()** è la scoperta più importante: rende il plugin compatibile con ogni DAW senza OSC.
+- Il **test suite automatico** contro il plugin reale è fondamentale — ha trovato bug reali che i mock non avrebbero trovato (ordinamento messaggi, ottimistic updates).
+- **SessionPanel** mostra che l'architettura JSONL era la scelta giusta: leggere le ultime 200 righe di un file append-only è istantaneo.
+
+---
+
+## Problemi Trovati e Risolti
+
+| Problema | Causa | Fix |
+|---|---|---|
+| prepareToPlay non chiamato in Standalone | Audio device non pronto | Bridge start nel costruttore |
+| daw.transport non ricevuto dal test | Inviato prima di plugin.init response | Scambiato l'ordine: init prima, transport dopo |
+| play/stop non aggiornano la UI | Plugin aspettava feedback OSC | Optimistic update immediato |
+| meter sempre -60dB | processBlock non chiamato senza audio | juce::Timer @30fps come fallback |
+| CMake cache con percorsi vecchi | Rename della cartella | `rm -rf build` + riconfigure |
+| macOS app data directory errata | userApplicationDataDirectory = ~/Library (non Application Support) | Fix con path esplicita macOS/Win/Linux |
+| current.json senza eventi array | Solo last_event nel snapshot | dispatchSessionGet legge events.jsonl separatamente |
+| session.event formato diverso da JSONL | Push live usa {event_type, data}, JSONL usa flat keys | normalise() in SessionPanel unifica i due formati |
+
+---
+
+## Stato Branch
+
+```
+heartbroken-claude (5 commit avanti)
+├── feat: session memory + async AI + AbletonOSC + test suite
+├── fix: bridge start constructor + optimistic transport + 30fps timer
+├── feat: flight recorder v2 — ogni evento, ogni millisecondo
+├── feat: universal DAW support — getPlayHead() + AU format + cross-platform
+└── feat: SessionPanel live flight recorder UI + session.get protocol
+
+master: merged tutti tranne l'ultimo (fef3089)
+```
+
+---
+
+## Next — Priorità
+
+1. **AI context injection** — passare gli ultimi N eventi come contesto all'AI prompt
+2. **Testare build Windows** — `cmake -B build -G "Visual Studio 17 2022"`
+3. **Testare build Linux** — Ubuntu 22.04 + `apt install libgtk-3-dev libwebkit2gtk-4.1-dev`
+4. **MIDI CC output** — livello 3 di controllo, universale per ogni DAW
+5. **SessionPanel history** — tab "HISTORY" che mostra le sessioni precedenti da memory.json
+6. **AAX format** — Pro Tools (richiede Avid SDK, complesso)
+
+---
+
+*Sessione: continua | Build status: ✅ | Test: 14/14 ✅ | Branch: heartbroken-claude | Commit: fef3089*

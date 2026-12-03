@@ -1,0 +1,23 @@
+TITOLO: PROCEDURA RISOLUZIONE CONFLITTO VALORANT D3D11
+DATA E ORA: 23/03/2026 - 17:20
+
+CONTENUTO DETTAGLIATO:
+
+1. [20/03/2026] - Diagnosi iniziale
+   - Errore rilevato: "D3D11-compatible GPU" all'avvio del client.
+   - Analisi driver: Identificato conflitto tra driver NVIDIA GTX 1050 e "Parsec Virtual Display Adapter" (driver virtuale).
+   - Azione: Disabilitazione driver virtuale. Risultato: Nessun miglioramento immediato, errore persistente.
+
+2. [21/03/2026] - Tentativi di riparazione software
+   - Reinstallazione completa del client Riot Games.
+   - Verifica integrità file di gioco (Client non mostrava opzione diretta, forzata tramite aggiornamento forzato).
+   - Esito: Fallimento. Errore D3D11 persistente.
+
+3. [21/03/2026, 17:20] - Risoluzione definitiva (Processo Zombie)
+   - Analisi task in background: Identificato processo "zombie" `VALORANT-Win64-Shipping.exe` (PID 10888) in esecuzione con 690 MB di RAM occupati, nonostante il gioco risultasse chiuso a video.
+   - Azione: Terminazione forzata processo (Kill PID 10888).
+   - Risultato: Il processo è stato terminato e la risorsa GPU (NVIDIA GTX 1050) è stata liberata correttamente.
+
+4. STATO ATTUALE:
+   - Valorant: Il gioco è avviato correttamente dopo la pulizia del processo zombie.
+   - Direttiva: Monitoraggio passivo dei processi. Nessun intervento tecnico autonomo permesso su questo componente.

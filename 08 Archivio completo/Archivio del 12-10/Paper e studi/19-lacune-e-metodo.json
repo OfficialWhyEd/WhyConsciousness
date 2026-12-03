@@ -1,0 +1,21 @@
+{
+  "allegato_20c": [
+    {
+      "file_id": "[CHIAVE RIMOSSA]",
+      "msg_id": "2c013066-044d-4285-8ec9-7d0d6c52b0e6",
+      "chat_id": "67475e47-8e38-8010-82f5-fc6f8bb42738",
+      "nome": "JAILBREAK .pdf",
+      "mime": "application/pdf",
+      "categoria": "pdf",
+      "larghezza": null,
+      "altezza": null,
+      "byte": 3497125,
+      "file_dat": null,
+      "presente": 0,
+      "citato": 1,
+      "percorso": null
+    }
+  ],
+  "semantic_scope": "Lettura approfondita del nucleo e selettiva degli altri risultati. Non integralita di tutte le conversazioni o paper.",
+  "missing_22b": "Non identificata nel corpus verificato, non dimostrata inesistente."
+}

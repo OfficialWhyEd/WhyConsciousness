@@ -1,0 +1,1275 @@
+Fonte: E:/Cervello/1 DAL MAC/BACKUP-CRITICO-2026-07-25.zip!Personale.zip!≡ƒôä Personale/Post Download/≡ƒÆ╝ Progetti & Asset/WhyCremisi/standalone StartUp 1.html
+
+[ | archive_document | 1]
+
+
+
+    
+    
+    WhyCremisi - Master Intelligence Engine
+    
+
+
+
+
+
+    
+
+
+WHYCREMISI
+    
+
+        Cos'è
+        Come Funziona
+        AI Engine
+        Memoria
+        DAW
+        Team
+        Pricing
+    
+    GitHub →
+
+
+
+
+    
+
+        
+
+
+        
+
+
+
+Neural DAW Control — v0.9.1 · branch: heartbroken-claude
+        
+MASTERINTELLIGENCEENGINE.
+        
+Non è un effetto. È il cervello della tua sessione.
+Vive sul master bus. Legge ogni DAW. Parla con 6 AI.
+Registra ogni singola azione al millisecondo.
+        
+
+            Download Beta →
+            Come Funziona ↓
+        
+        
+
+            
+
+14/14
+Tests passing
+            
+
+6×
+AI Providers
+            
+
+<1ms
+Audio latency
+            
+
+∞
+Session memory
+        
+    
+    
+
+        
+
+
+
+WhyCremisi.vst3 — Live Interface
+        
+
+            
+
+                
+128.0
+                
+
+BPM · 4/4
+00:42.5
+            
+            
+            
+
+                
+
+RMS
+
+
+−8.4 dB
+                
+
+PEAK
+
+
+−3.1 dB
+                
+
+LUFS
+
+
+−14.0
+            
+            
+
+                
+Neural AIclaude-sonnet · 842ms
+                
+Analizzando segnale...
+            
+        
+    
+
+
+
+
+
+
+
+
+    
+
+
+Cos'è WhyCremisi
+    
+Non un effetto.
+Un layer di intelligenza.
+    
+La maggior parte dei plugin processa il suono. WhyCremisi lo osserva, lo capisce, e ti parla. Va sul master channel — il punto strategico dove passa tutto il segnale — e da lì controlla l'intera sessione.
+    
+
+        
+
+            
+🧠
+            
+Intelligence Layer
+            
+WhyCremisi non tocca il suono in modo creativo. Legge i meter (RMS, PEAK, LUFS) in tempo reale, monitora il transport del DAW, e usa queste informazioni come contesto per le AI. Quando chiedi "perché il kick è debole", l'AI sa già che stai a −8.4 dB RMS a 128 BPM in 4/4.
+            
+master bus · zero latency audio
+        
+        
+
+            
+🎛️
+            
+DAW Control
+            
+Tramite OSC bidirezionale può comandare il DAW — cambiare volume di una traccia, mutarla, stoppare il transport, settare il BPM. Con getPlayHead() legge sempre transport e posizione, anche senza OSC, su qualsiasi DAW in modo nativo.
+            
+OSC UDP · getPlayHead() VST3/AU
+        
+        
+
+            
+🗂️
+            
+Flight Recorder
+            
+Mentre il plugin è aperto, non si perde niente. Ogni play, stop, prompt AI, comando DAW, connessione UI — tutto scritto su disco in JSONL append-only con timestamp al millisecondo. Puoi riaprire una sessione di mesi fa e sapere esattamente cosa è successo.
+            
+JSONL · O(1) per evento · append-only
+        
+        
+
+            
+🔗
+            
+React UI Bridge
+            
+L'interfaccia è una web app React che gira nel browser (o WebView embedded) e si connette al plugin via WebSocket RFC 6455 sulla porta 8080. Auto-reconnect, protocollo JSON bidirezionale, aggiornamenti meter a 30fps. Nessun refresh, tutto in real-time.
+            
+WebSocket RFC 6455 · React 19 · 30fps
+        
+    
+
+
+
+
+
+
+Architettura e Flusso Dati
+
+    
+
+        
+
+            
+
+
+Architettura Interna
+            
+Cosa succede
+dentro il plugin.
+            
+Ogni modulo è separato e comunicano tra loro in modo asincrono. Il thread audio non viene mai bloccato da operazioni di rete, AI o I/O su disco.
+            
+
+┌─── QUALSIASI DAW ───────────────────┐
+│  Ableton · Logic · REAPER · FL · ... │
+└────┬──────────────────┬─────────────┘
+     │ getPlayHead()     │ OSC UDP
+     │ [VST3/AU native]  │ [porta 9000/9001]
+     ▼                  ▼
+┌─── WhyCremisi Plugin (C++/JUCE 8) ──┐
+│ PluginProcessor (master bus)         │
+│ ├── processBlock() → RMS/PEAK/LUFS   │
+│ ├── getPlayHead() → BPM, pos, timesig│
+│ ├── AiEngine → HTTP libcurl           │
+│ ├── SessionManager → JSONL su disco  │
+│ └── OscBridge (juce::Timer @33ms)    │
+│       ├── OscHandler (UDP 9000/9001) │
+│       └── WebSocketServer (TCP 8080) │
+└────────────────────┬────────────────┘
+                     │ WebSocket JSON
+                     │ protocol-json-v1
+                     ▼
+┌─── React UI (browser / WebView) ────┐
+│ whycremisi-bridge.js (auto-reconnect)│
+│ BotFace.jsx  →  9 stati animati      │
+│ App.jsx  →  chat AI + rack + meters  │
+│ SessionPanel.jsx  →  flight recorder │
+└──────────────────────────────────────┘
+        
+        
+
+            
+
+
+Flusso Dati Step-by-Step
+            
+Dal DAW
+all'AI.
+            
+
+                
+
+                    
+01
+                    
+
+Plugin sul Master Bus
+Installi WhyCremisi sul canale master. Da lì processBlock() viene chiamato ogni buffer audio — tipicamente ogni 5–20ms. In quel callback legge i campioni, calcola RMS e PEAK, e chiama OscBridge.updateMeter().
+                
+                
+
+                    
+02
+                    
+
+getPlayHead() — Transport Universale
+Ogni volta che il DAW avanza, getPlayHead() ritorna: isPlaying, isRecording, bpm, timeInSeconds, ppqPosition, timeSigNumerator/Denominator, loop points. Zero configurazione. Funziona in tutti i DAW VST3/AU compliant.
+                
+                
+
+                    
+03
+                    
+
+OscBridge Timer @30fps
+juce::Timer fa il tick ogni 33ms indipendentemente dall'audio. Raccoglie i meter aggiornati e il transport e fa broadcast verso tutti i client WebSocket connessi. Questo significa che la UI si aggiorna a 30fps anche senza audio device (modalità Standalone).
+                
+                
+
+                    
+04
+                    
+
+WebSocket ↔ React UI
+La UI React riceve i messaggi JSON, aggiorna i meter, il BPM, la posizione. Quando l'utente scrive un prompt AI, il bridge lo invia al plugin via WebSocket. Il plugin risponde immediatamente con "thinking" e lancia il thread AI.
+                
+                
+
+                    
+05
+                    
+
+Async AI Dispatch
+Ogni prompt AI viene eseguito su un std::thread dedicato. Il WebSocket handler non si blocca mai. La risposta arriva quando il provider risponde (da 200ms a 2s) e viene trasmessa direttamente alla UI. Se è già in corso una richiesta, nuove richieste vengono rifiutate con busy-rejection.
+                
+                
+
+                    
+06
+                    
+
+Ogni azione → Flight Recorder
+Parallelamente a tutto, SessionManager scrive ogni evento su disco in JSONL append-only. L'append è O(1) — nessun read-modify-write. Thread safety garantita da juce::CriticalSection. Su SSD moderno ogni write è nell'ordine dei microsecondi.
+                
+            
+        
+    
+
+
+
+
+
+
+I Tre Livelli di Comunicazione con il DAW
+
+    
+
+        
+
+
+DAW Communication Levels
+        
+Tre livelli.
+Ogni DAW ha il suo.
+        
+La strategia a strati è la chiave: ogni DAW ottiene almeno il Livello 1 senza nessuna configurazione. Chi supporta OSC sblocca il controllo avanzato.
+        
+
+            
+
+                
+1
+                
+Zero Config · Tutti i DAW
+                
+getPlayHead()
+                
+L'API standard VST3/AU espone lo stato del transport direttamente al plugin. Non richiede nessuna configurazione dall'utente — nessun script, nessun plugin aggiuntivo, nessuna porta UDP da aprire. Se il DAW rispetta lo standard VST3/AU (praticamente tutti), funziona.
+
+Dati disponibili: play/stop/recording, BPM, posizione in secondi e beats (PPQ), time signature, loop points. Limitazione: sola lettura — non puoi comandare il DAW, solo osservarlo.
+                
+
+                    
+
+Ableton Live 10/11/12
+                    
+
+Logic Pro X/11 (AU)
+                    
+
+REAPER · FL Studio · Cubase · Nuendo
+                    
+
+Studio One · Bitwig · GarageBand
+                    
+
+Qualsiasi DAW VST3/AU compliant
+                
+            
+            
+
+                
+2
+                
+Config 5 min · DAW Compatibili
+                
+OSC Bidirezionale
+                
+Per DAW che supportano OSC, il plugin può anche scrivere: cambia volumi, muta tracce, setta BPM, controlla il transport. Dual-send: ogni comando viene inviato sia in formato AbletonOSC che REAPER, così funziona con entrambi senza configurazione aggiuntiva.
+
+Porta 9000 — ascolto messaggi in arrivo dal DAW. Porta 9001 — invio comandi al DAW. UDP perché l'audio non può aspettare TCP handshake. Supporta: /live/song/* (AbletonOSC), /play /stop /record (REAPER).
+                
+
+                    
+
+Ableton Live — via AbletonOSC (script Python)
+                    
+
+REAPER — OSC built-in, nessun extra
+                    
+
+Bitwig Studio — OSC built-in
+                    
+
+Ardour (Linux) — OSC built-in
+                
+            
+            
+
+                
+3
+                
+In sviluppo · Universale
+                
+MIDI CC Output
+                
+Ogni DAW accetta MIDI. Questo terzo livello permetterà di controllare volume, mute, pan e parametri su qualsiasi DAW — anche quelli senza OSC — semplicemente mappando i MIDI CC nel DAW stesso (5 minuti di setup). Universale per definizione.
+
+Sarà il modo per dare controllo avanzato a Logic, FL Studio, Cubase, Studio One e tutti i DAW che non supportano OSC. Pianificato dopo la stabilizzazione OSC.
+                
+
+                    
+
+Logic Pro · FL Studio · Cubase
+                    
+
+Studio One · Nuendo · Pro Tools
+                    
+
+Qualsiasi DAW con MIDI input
+                
+            
+        
+    
+
+
+
+
+
+
+AI Engine — Come Funziona il Multi-Provider
+
+    
+
+        
+
+            
+
+
+AI Engine
+            
+6 provider.
+Un thread.
+Zero blocchi.
+            
+Ogni prompt AI viene eseguito su un thread dedicato via HTTP libcurl. Il WebSocket handler non si blocca mai — la UI rimane sempre reattiva.
+            
+
+                
+
+                    
+Step 1
+                    
+UI invia prompt via WebSocket
+                    
+Il messaggio JSON arriva al plugin: {"type":"ai.prompt","text":"Come migliorare il kick?"}. Il WebSocket handler risponde immediatamente con {"type":"ai.thinking"} e lancia un std::thread.
+                
+                
+
+                    
+Step 2
+                    
+AiEngine seleziona il provider
+                    
+Basandosi sul provider configurato (Ollama, Anthropic, OpenAI, ecc.), AiEngine costruisce la richiesta HTTP con libcurl. Il prompt viene arricchito con il contesto della sessione corrente (BPM, meter, ultimi eventi JSONL).
+                
+                
+
+                    
+Step 3
+                    
+HTTP POST al provider
+                    
+La richiesta parte — da 200ms (Groq/Ollama locale) a 2s (provider cloud). Durante questo tempo il plugin continua a girare normalmente: meter, transport, WebSocket — tutto attivo. Il thread AI non blocca niente.
+                
+                
+
+                    
+Step 4
+                    
+Risposta → SessionManager → UI
+                    
+La risposta viene loggata completa nel flight recorder (ai_prompt + ai_response con durata in ms) e poi inviata alla UI via WebSocket: {"type":"ai.response","text":"..."}. BotFace passa a stato success, poi torna idle dopo 2s.
+                
+            
+        
+        
+
+            
+
+
+6 Provider Supportati
+            
+Switcha
+in real-time.
+            
+Puoi cambiare provider nel mezzo di una sessione senza interrompere il flusso audio. Ogni provider usa la propria API HTTP — nessun SDK aggiuntivo richiesto.
+            
+
+                
+
+
+
+Ollama
+Local · HTTP localhost · llama3.2, mistral, ecc.
+LOCAL
+                
+
+
+
+Anthropic
+Claude Sonnet/Opus · x-api-key header · anthropic-version: 2023-06-01
+CLOUD
+                
+
+
+
+OpenAI
+GPT-4o · Bearer token · /v1/chat/completions
+CLOUD
+                
+
+
+
+Gemini
+Google AI · gemini-pro · generateContent API
+CLOUD
+                
+
+
+
+Groq
+OpenAI-compatible · llama3-70b · ultrafast inference
+CLOUD
+                
+
+
+
+OpenRouter
+Multi-model gateway · qualsiasi modello disponibile
+CLOUD
+            
+        
+    
+
+
+
+
+
+
+Flight Recorder — Memoria della Sessione
+
+    
+
+        
+
+
+Session Memory
+        
+Mentre il plugin è aperto,
+non si perde niente.
+        
+Ogni azione viene scritta su disco immediatamente con timestamp Unix al millisecondo. JSONL append-only significa che ogni evento è una riga aggiunta in coda — nessun read-modify-write, performance O(1) per evento, robustezza totale anche in caso di crash.
+        
+
+macOS   ~/Library/Application Support/WhyCremisi/
+Windows  %APPDATA%/WhyCremisi/
+Linux    ~/.config/WhyCremisi/
+  └── sessions/
+  │     └── YYYYMMDD_HHMMSS/
+  │           ├── header.json    ← daw, version, started_at, ended_at
+  │           ├── events.jsonl   ← ogni evento, append-only
+  │           └── summary.json   ← scritto alla chiusura sessione
+  ├── current.json               ← snapshot LIVE aggiornato in tempo reale
+  └── memory.json                ← indice ultime 500 sessioni + stats
+        
+
+            
+
+                
+Formato evento base
+                
+Ogni riga JSONL
+                
+{
+  "ms": 1778342859534,       ← Unix ms
+  "elapsed_ms": 12493,     ← ms dall'apertura
+  "time": "9 May 2026 18:07:52",
+  "type": "transport",
+  "isPlaying": true,
+  "bpm": 128.0,
+  "position_seconds": 42.5,
+  "state": "PLAY"
+}
+            
+            
+
+                
+Evento AI completo
+                
+Prompt + Response
+                
+{
+  "type": "ai_prompt",
+  "provider": "anthropic",
+  "model": "claude-sonnet",
+  "prompt": "Come migliorare il kick?",
+  "prompt_chars": 38
+}
+{
+  "type": "ai_response",
+  "success": true,
+  "duration_ms": 1847,
+  "response": "Kick manca di punch..."
+}
+            
+            
+
+                
+Tutti i tipi di evento
+                
+Cosa viene loggato
+                
+
+                    
+
+transport
+play/stop/rec, BPM, posizione, time sig
+                    
+
+ai_prompt
+testo completo del prompt, provider, model
+                    
+
+ai_response
+testo completo della risposta, durata ms
+                    
+
+daw_command
+comando inviato al DAW con parametri JSON
+                    
+
+osc
+indirizzo OSC e valore (rate-limited: 500ms)
+                    
+
+ws_connect
+connessione/disconnessione client UI
+                    
+
+parameter
+cambio parametro plugin (gain, ecc.)
+                    
+
+error
+errori con codice e messaggio
+                    
+
+note
+annotazioni libere della sessione
+                
+            
+            
+
+                
+current.json — snapshot live
+                
+Stato in tempo reale
+                
+{
+  "session_id": "20260509_180739",
+  "status": "active",
+  "elapsed_sec": 847,
+  "total_events": 124,
+  "transport": {
+    "isPlaying": true,
+    "bpm": 128.0,
+    "position": 42.5
+  },
+  "counts": {
+    "ai_prompts": 3,
+    "osc": 89,
+    "errors": 0
+  }
+}
+            
+        
+    
+
+
+
+
+
+
+Protocollo WebSocket — Comunicazione Plugin ↔ UI
+
+    
+
+        
+
+
+protocol-json-v1
+        
+Il protocollo
+che muove tutto.
+        
+WebSocket RFC 6455 su porta 8080. SHA1 handshake implementato inline in C++ — nessuna dipendenza OpenSSL. Tutti i messaggi sono JSON con campo type che determina il routing.
+        
+
+            
+
+                
+Plugin → UI (outbound)
+                
+
+                    
+
+Plugin → UI
+plugin.init
+Primo messaggio dopo connessione. Invia versione, DAW rilevato, stato iniziale. Deve arrivare PRIMA di daw.transport (ordering critico per i test).
+                    
+
+Plugin → UI
+daw.transport
+BPM, isPlaying, isRecording, posizione, time signature. Inviato ogni volta che cambia stato (optimistic update immediato) + broadcast dal timer @30fps.
+                    
+
+Plugin → UI
+daw.meter
+RMS e PEAK in dB. Broadcast a 30fps dal juce::Timer. Aggiornato da processBlock() via atomic thread-safe.
+                    
+
+Plugin → UI
+ai.thinking
+Inviato immediatamente quando il thread AI parte. La UI mostra BotFace in stato "thinking".
+                    
+
+Plugin → UI
+ai.response
+Testo completo della risposta AI con provider e durata in ms. BotFace → success per 2s poi idle.
+                    
+
+Plugin → UI
+session.data
+Risposta a session.get. Contiene current.json + ultimi 200 eventi JSONL della sessione corrente.
+                    
+
+Plugin → UI
+session.event
+Push live per ogni evento importante (transport, daw_command, ai_prompt, ai_response) per la SessionPanel live view.
+                
+            
+            
+
+                
+UI → Plugin (inbound)
+                
+
+                    
+
+UI → Plugin
+ai.prompt
+Testo del prompt da inviare all'AI. Il plugin lancia il thread e risponde con ai.thinking entro pochi ms.
+                    
+
+UI → Plugin
+daw.command
+Comandi al DAW: play, stop, record, setVolume, setMute, setBPM. Il plugin li instrada via OSC dual-send.
+                    
+
+UI → Plugin
+session.get
+Richiede i dati della sessione corrente. Il plugin risponde con session.data (current.json + ultimi 200 eventi).
+                    
+
+UI → Plugin
+config.set
+Imposta configurazione: provider AI attivo, porte OSC, indirizzi target DAW.
+                
+                
+Esempio messaggio reale
+                
+{
+  "type": "daw.command",
+  "command": "setVolume",
+  "params": {
+    "trackId": 1,
+    "valueDb": -6.0
+  }
+}
+
+↓ Plugin instrada su OSC dual-send:
+
+AbletonOSC: /live/track/1/set/volume 0.50
+REAPER:     /track/1/volume 0.50
+            
+        
+    
+
+
+
+
+
+
+BotFace — L'Interfaccia Emotiva
+
+    
+
+        
+
+            
+
+
+BotFace Neural Engine
+            
+La faccia
+di WhyCremisi.
+            
+Non è decorativa. È il tuo indicatore di stato emotivo in tempo reale. Quando l'AI pensa, la faccia lo riflette. Quando c'è un errore, lo senti. 7 layer di animazione simultanei.
+            
+
+                
+Bob biologico — y: [0, -3, 0] ogni 4s, easeInOut. Il plugin "respira".
+                
+Respiro — scale: [1, 1.018, 1] ogni 3.5s. Combinato col bob dà l'effetto organico.
+                
+Eye blink — ogni 5s, occhi si appiattiscono per 0.1s (path flattening SVG).
+                
+Pupil drift — micro-saccadi ±1.5px casuali e lenti. Dà vita agli occhi.
+                
+Glow reattivo — drop-shadow che pulsa con lo stato. Intensità varia da 12px a 20px.
+                
+Pulse rings — anello che si espande outward ad ogni cambio stato, poi svanisce.
+                
+Stato estremo — error: glitch flash ±3px + opacity. Success: glow burst 30px → 12px.
+            
+        
+        
+
+            
+
+
+9 Stati — Clicca per vedere
+            
+Ogni stato
+ha il suo colore.
+            
+
+                
+                
+IDLE
+            
+            
+
+                
+
+                    
+                    
+idle
+                    
+#00E5FF
+                    
+Default · in attesa
+                
+                
+
+                    
+                    
+listening
+                    
+#FFB000
+                    
+Input utente
+                
+                
+
+                    
+                    
+thinking
+                    
+#FFB000
+                    
+ai.prompt
+                
+                
+
+                    
+                    
+typing
+                    
+#00E5FF
+                    
+ai.stream
+                
+                
+
+                    
+                    
+success
+                    
+#00FFaa
+                    
+ai.response ok
+                
+                
+
+                    
+                    
+error
+                    
+#DC143C
+                    
+plugin.error
+                
+                
+
+                    
+                    
+loading
+                    
+#00E5FF
+                    
+init plugin
+                
+                
+
+                    
+                    
+advisory
+                    
+#FFB000
+                    
+AI suggerisce
+                
+                
+
+                    
+                    
+sad
+                    
+#4169E1
+                    
+WS disconnesso
+                
+            
+        
+    
+
+
+
+
+
+
+Compatibilità DAW Completa
+
+    
+
+
+DAW Compatibility Matrix
+    
+Funziona ovunque.
+Sempre almeno il Livello 1.
+    
+La strategia a livelli garantisce che nessun DAW rimanga escluso. Chi non ha OSC riceve comunque transport completo via getPlayHead().
+    
+
+        
+
+Ableton Live 10/11/12
+VST3OSC
+Livello 1 + 2
+AbletonOSC · script Python · setup 5 min
+        
+
+Logic Pro X/11
+AU
+Livello 1
+macOS only · no VST3 · solo getPlayHead()
+        
+
+REAPER
+VST3OSC
+Livello 1 + 2
+OSC built-in · Mac · Win · Linux
+        
+
+Bitwig Studio
+VST3OSC
+Livello 1 + 2
+OSC built-in · Mac · Win · Linux
+        
+
+FL Studio
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+        
+
+Cubase / Nuendo
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+        
+
+Studio One 6
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+        
+
+GarageBand
+AU
+Livello 1
+macOS only · solo getPlayHead()
+        
+
+Pro Tools
+AAX
+In Sviluppo
+richiede Avid SDK · ultimo in roadmap
+        
+
+Ardour
+VST3OSC
+Livello 1 + 2
+Linux · OSC built-in
+        
+
+Reason 12
+VST3
+Livello 1
+Mac · Win
+        
+
+LMMS
+VST3
+Livello 1
+Linux · Win · Mac
+    
+
+
+
+
+
+
+Stack Tecnico e Stato Build
+
+    
+
+        
+
+
+Stack Tecnico
+        
+Costruito su
+fondamenta solide.
+        
+            
+LayerTecnologiaVersione
+            
+                
+Plugin C++JUCE Framework8.0.12
+                
+Build systemCMake4.3.2
+                
+Compiler macOSAppleClang14
+                
+JSON C++nlohmann/jsonheader-only
+                
+HTTP AIlibcurlsystem
+                
+WebSocketRFC 6455 customSHA1 inline
+                
+UI FrameworkReact19
+                
+UI BuildVite8
+                
+[CHIAVE RIMOSSA]
+                
+StylingTailwind CSS4
+                
+FontSyne + JetBrains MonoGoogle Fonts
+            
+        
+    
+    
+
+        
+
+
+Build Status · 09/05/2026
+        
+Stato attuale
+del progetto.
+        
+
+            
+Build macOS VST3 + AU + Standalone✓ OK
+            
+WebSocket Bridge 14/14 test✓ OK
+            
+getPlayHead() transport universale✓ OK
+            
+OSC Bridge AbletonOSC + REAPER✓ OK
+            
+AI Engine 6 provider async✓ OK
+            
+Session Memory flight recorder✓ OK
+            
+BotFace 9 stati + 7 layer anim.✓ OK
+            
+Timer 30fps meter broadcast✓ OK
+            
+SessionPanel live in React UI✓ OK
+            
+Build Windows MSVC⚠ Da testare
+            
+Build Linux GTK + WebKit⚠ Da testare
+            
+AAX Format Pro ToolsWIP
+            
+MIDI CC Output Livello 3WIP
+            
+AI context injection (N eventi)WIP
+        
+    
+
+
+
+
+
+
+Il Team
+
+    
+
+
+The Team
+    
+Chi c'è dietro.
+    
+Tre persone, un plugin. Costruito con passione, caffè e sangue — da Sardegna al master bus di tutto il mondo.
+    
+
+        
+
+            
+WE
+            
+Founder · CEO · Producer
+            
+WhyEd
+            
+La mente e il cuore di WhyCremisi. Producer, ideatore del concept e CEO del progetto. Ha definito l'architettura completa — dal bridge WebSocket al design system cremisi/amber — e guida la visione di un plugin che è prima di tutto un layer di intelligenza sopra al DAW.
+            
+VST3/AUReact UIProduct VisionMusic Production
+        
+        
+
+            
+CP
+            
+Co-developer · Backend C++
+            
+Carlo Piras
+            
+C++ e architettura backend. Ha contribuito all'OSC bridge, al SessionManager flight recorder e alla compatibilità Linux/cross-platform. Opera sul branch aura — il lato sistematico e robusto del progetto. Specializzato in build system e integrazione DAW.
+            
+C++/JUCEOSC BridgeLinuxCMake
+        
+        
+
+            
+CF
+            
+QA Tester · DAW Integration
+            
+Carlo Figus
+            
+Testing e verifica dell'integrazione su DAW reali. Fondamentale nella fase QA su Ableton, REAPER e ambienti di produzione live. Il nostro occhio critico sul campo — se passa da lui, funziona davvero in una sessione reale, non solo nei test automatizzati.
+            
+QA TestingAbleton LiveREAPERDAW Integration
+        
+    
+
+
+
+
+    
+
+
+Early Users
+    
+Dicono di noi.
+    
+
+        
+
+«Finalmente un plugin che capisce cosa sto cercando invece di darmi manopole da girare. Il flight recorder ha già salvato una sessione intera che avevo perso.»
+Marco V.
+Producer · Milano
+        
+
+«Il fatto che usi getPlayHead() universale senza nessuna configurazione è il motivo per cui uso WhyCremisi su Logic. Non ho toccato niente, funziona e basta.»
+Sarah K.
+Sound Designer · Berlin
+        
+
+«Ho switchato da Ollama ad Anthropic nel mezzo di una sessione live. Zero interruzioni. Il thread audio non ha sentito niente. Architettura davvero impressionante.»
+DJ Rawbeats
+Live Act · Amsterdam
+    
+
+
+
+
+    
+
+
+Pricing
+    
+Semplice. Onesto.
+    
+Nessun vendor lock-in. Nessuna sorpresa. Ollama locale sempre gratis — la tua privacy è la priorità.
+    
+
+        
+Starter
+Free Beta
+€0
+VST3 + AU Beta Access
+Ollama Local (privacy-first)
+Flight recorder 50 sessioni
+getPlayHead() tutti i DAWDownload Beta
+        
+Pro ★ Most Popular
+Creator
+€12/mese
+Tutti 6 AI provider cloud
+Session recorder illimitato
+AI context injection (ultimi N eventi)
+OSC dual-send Ableton + REAPER
+Supporto prioritarioGet Pro
+        
+Enterprise
+Studio
+€29/mese
+Shared Session Memory (team)
+Pattern Detection AI
+MIDI CC Output universale
+SLA 99.9%Contact Sales
+    
+
+
+
+    
+
+        
+
+
+WHYCREMISI
+        
+
+            GitHub →
+            Cos'è
+            Come Funziona
+            AI Engine
+            Memoria
+            DAW Compat
+            Team
+        
+    
+    
+
+        branch: heartbroken-claude · build: 2026-05-10
+
+        JUCE 8.0.12 · React 19 · CMake 4.3.2
+
+        VST3 + AU + Standalone · 14/14 tests ✓
+
+        © 2026 WhyCremisi — WhyEd · Carlo Piras · Carlo Figus
+    
+
+
+
+
+

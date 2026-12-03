@@ -1,0 +1,12 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-agent.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-mac-pattern.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-pc-attuale.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-vecchie-mac.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-vecchie-mac.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\campione-seed42.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\diff-whymotion.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\diff-whymotion.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\estrai-sintesi.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\pattern-seed42.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\STUDIO-CLAUDE-PROFONDO.md
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\dati-claude.json

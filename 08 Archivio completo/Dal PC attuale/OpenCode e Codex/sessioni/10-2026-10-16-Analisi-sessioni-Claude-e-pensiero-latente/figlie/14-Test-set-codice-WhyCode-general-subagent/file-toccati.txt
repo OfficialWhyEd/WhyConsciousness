@@ -1,0 +1,3 @@
+write	E:\Dev\WhyLocalLM\valutazione\test-set\LEGGIMI.md
+write	E:\Dev\WhyLocalLM\valutazione\test-set\fonti-TS2.json
+write	E:\Dev\WhyLocalLM\valutazione\test-set\items-D.jsonl

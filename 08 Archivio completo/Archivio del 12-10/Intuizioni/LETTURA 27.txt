@@ -1,0 +1,197 @@
+Fonte: E:\Dev\Opus55-riferimenti\02_ANALISI\REF-005_ANALISI.md
+
+[ | document | documento completo]
+# REF-005, riferimenti inviati direttamente da Whyed
+
+## Verdetto
+
+Sono stati controllati **124 allegati**, di cui **115 unici** e **9 duplicati SHA-256 esatti**.
+
+Prima di questa analisi erano tutti nella categoria generica `Chat` e nessuno aveva una categoria manuale. Le migliaia di elementi raccolti automaticamente da Claude non sono inclusi in questo catalogo.
+
+## Regola di utilizzo
+
+- Opus 5.5 fa direzione, scelta, gerarchia, racconto e limiti.
+- Sonnet 5.5 fa esecuzione, varianti, timing, curve e implementazione riproducibile.
+- Il deterministico governa struttura, seed, timing e verificabilita.
+- Lo stocastico entra solo in texture, particelle, rumore e variazioni artistiche autorizzate.
+- Designo apre la direzione estetica. WhyMotion traduce la direzione in movimento. Impeccable rifinisce il risultato finale quando serve.
+
+## Categorie dinamiche
+
+| ID | Nome | Elementi | Uso |
+|---|---|---:|---|
+| W01 | Bestiario Tagliente | 12 | Identita, silhouette e carattere. Opus decide personalita e regole. Sonnet costruisce forme, peso della linea e spazio negativo senza copiare i personaggi. |
+| W02 | Alfabeto Emotivo | 25 | Occhi, sopracciglia, bocche e stati. Opus definisce la grammatica emotiva. Sonnet realizza moduli e tre livelli di intensita. |
+| W03 | Segnaletica Orbitale | 14 | Icone, HUD e informazione. Opus decide la gerarchia. Sonnet implementa griglia, indicatori, numeri e icone senza falsi alfabeti orientali. |
+| W04 | Corpo a Scatti | 14 | Pose, recitazione e timing. Opus sceglie i beat. Sonnet costruisce pose chiave, anticipazione, overshoot e follow-through. |
+| W05 | Bocca Ritmica | 8 | Dialogo, lipsync e impatto. Opus pianifica battute ed emozione. Sonnet interpola fonemi, aperture e accenti. |
+| W06 | Rumore che Pensa | 13 | ASCII, dither, pixel e particelle. Opus decide cosa emerge dal caos. Sonnet usa seed fissi e simulazioni riproducibili. |
+| W07 | Ponti di Forma | 3 | Morph e raccordi visivi. Opus progetta il legame narrativo. Sonnet realizza topologia, maschere e match cut. |
+| W08 | Luce di Soglia | 5 | Bloom, flare e rivelazioni. Opus li limita ai momenti emotivi. Sonnet controlla esposizione e durata senza trasformarli nello stile dominante. |
+| W09 | Tipo Vivo | 5 | Tipografia cinetica e gerarchia. Opus decide frase, pausa e accento. Sonnet realizza impaginazione, entrate e movimento a gradini. |
+| W10 | Bio-Tech Totem | 13 | Simboli, occhi e oggetti eroe. Opus ne definisce il significato. Sonnet lavora su silhouette e spazio negativo. Il 3D si usa solo quando scelto esplicitamente. |
+| W11 | Manuale del Movimento | 3 | Schemi e principi tecnici. Opus li usa come vocabolario. Sonnet applica curve, squash, anticipazione e archi. Non e uno stile finale. |
+| W99 | Duplicati Esatti | 9 | Copie SHA-256 identiche. Non vanno date agli agenti e possono essere eliminate solo con operazione recuperabile approvata. |
+
+## Scala di coerenza
+
+- **A, Core**: entra direttamente nel linguaggio.
+- **B, Supporto**: si usa il principio, non il look completo.
+- **C, Sperimentale**: entra soltanto con un limite dichiarato.
+- **D, Duplicato**: escluso dagli input degli agenti.
+
+## Analisi individuale
+
+| N | File | Tipo | Categoria | Coerenza | Nota |
+|---:|---|---|---|:---:|---|
+| 1 | IMG_0151.jpeg | image | Bestiario Tagliente | **A** | Mascotte a inchiostro, utile per silhouette e segno irregolare. |
+| 2 | IMG_0122.jpeg | image | Segnaletica Orbitale | **A** | Sistema grafico orbitale, utile per indicatori e composizione. |
+| 3 | IMG_0115.jpeg | image | Segnaletica Orbitale | **A** | Segni tecnici e pittogrammi, da ridurre a un alfabeto coerente. |
+| 4 | 9EE11728-479B-4487-BE99-1BE840DD3B9B.png | image | Bestiario Tagliente | **A** | Creatura grafica ad alto contrasto, forte come identita. |
+| 5 | IMG_0081.jpeg | image | Tipo Vivo | **A** | Tipografia espressiva, riferimento per ritmo e deformazione. |
+| 6 | IMG_0079.jpeg | image | Segnaletica Orbitale | **A** | Iconografia tecnica, utile se resa piu minimale. |
+| 7 | IMG_0080.jpeg | image | Segnaletica Orbitale | **A** | HUD e simboli, da usare come informazione e non decorazione. |
+| 8 | IMG_0062.jpeg | image | Bestiario Tagliente | **A** | Mostro piatto in bianco e nero, buona massa e spazio negativo. |
+| 9 | IMG_0060.jpeg | image | Bestiario Tagliente | **A** | Carattere illustrato, buona energia ma da adattare ad Aphi. |
+| 10 | IMG_0086.jpeg | image | Bio-Tech Totem | **C** | Oggetto eroe materico, interessante ma fuori palette come stile dominante. |
+| 11 | IMG_0190.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 12 | IMG_0151.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 1. |
+| 13 | IMG_0131.jpeg | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 14 | IMG_0130.jpeg | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 15 | IMG_0132.jpeg | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 16 | IMG_0121.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 17 | IMG_0120.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 18 | IMG_0119.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 19 | IMG_0123.jpeg | image | Bestiario Tagliente | **A** | Quasi duplicato visivo del 9, ma file diverso: conservare una sola variante nei prompt. |
+| 20 | IMG_0118.jpeg | image | Bocca Ritmica | **A** | Bocca Ritmica: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 21 | IMG_0117.jpeg | image | Bocca Ritmica | **A** | Bocca Ritmica: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 22 | IMG_0116.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 23 | 81D2B126-EE24-4B4F-A087-0D9846EC6038.png | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 24 | IMG_0086.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 10. |
+| 25 | IMG_0097.jpeg | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 26 | IMG_0096.jpeg | image | Bestiario Tagliente | **A** | Bestiario Tagliente: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 27 | IMG_0081.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 5. |
+| 28 | 9EE11728-479B-4487-BE99-1BE840DD3B9B.png | image | Duplicati Esatti | **D** | Duplicato esatto di 4. |
+| 29 | IMG_0062.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 8. |
+| 30 | IMG_0060.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 9. |
+| 31 | 42F8B763-FDE2-4AB6-A6CE-9F8C698E5BE8.gif | gif | Manuale del Movimento | **B** | GIF didattica sul movimento, principio tecnico e non direzione visiva. |
+| 32 | IMG_0222.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 33 | IMG_0227.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 34 | IMG_0226.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 35 | IMG_0225.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 36 | IMG_0224.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 37 | IMG_0223.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 38 | IMG_0228.jpeg | image | Rumore che Pensa | **B** | Dither e trama digitale, utile come trasformazione controllata. |
+| 39 | IMG_0229.jpeg | image | Corpo a Scatti | **B** | Schema di animazione, riferimento tecnico per pose e timing. |
+| 40 | IMG_0230.jpeg | image | Segnaletica Orbitale | **A** | Segnaletica Orbitale: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 41 | IMG_0232.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 42 | IMG_0233.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 43 | IMG_0234.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 44 | IMG_0235.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 45 | IMG_0236.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 46 | IMG_0237.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 47 | IMG_0238.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 48 | IMG_0239.jpeg | image | Bocca Ritmica | **B** | Bocca Ritmica: Supporto: usare il principio, non copiare l aspetto. |
+| 49 | IMG_0240.jpeg | image | Bocca Ritmica | **B** | Bocca Ritmica: Supporto: usare il principio, non copiare l aspetto. |
+| 50 | IMG_0241.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 51 | IMG_0242.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 52 | IMG_0243.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 53 | IMG_0244.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 54 | IMG_0249.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 55 | IMG_0248.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 56 | IMG_0247.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 57 | IMG_0246.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 58 | IMG_0245.jpeg | image | Alfabeto Emotivo | **C** | Alfabeto Emotivo: Sperimentale: utile solo con limiti espliciti. |
+| 59 | IMG_0250.jpeg | image | Alfabeto Emotivo | **C** | Alfabeto Emotivo: Sperimentale: utile solo con limiti espliciti. |
+| 60 | 9B45479C-0C0D-454E-A2EC-F68CD2FEB032.gif | gif | Manuale del Movimento | **B** | GIF didattica, utile per leggere archi e spaziatura. |
+| 61 | 64CADF13-1B6D-4186-A65E-004B51CF7F86.gif | gif | Manuale del Movimento | **B** | GIF didattica, utile per easing e anticipazione. |
+| 62 | IMG_0252.jpeg | image | Alfabeto Emotivo | **A** | Alfabeto Emotivo: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 63 | IMG_0251.jpeg | image | Bocca Ritmica | **A** | Bocca Ritmica: Core: puo entrare direttamente nel linguaggio WhyMotion. |
+| 64 | IMG_0261.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 65 | IMG_0260.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 66 | 7F981645-3C44-477A-A220-01D7E0E46EA7.gif | gif | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 67 | 8D101D5E-3E23-41FD-A77C-A161BDBF9BCA.gif | gif | Corpo a Scatti | **C** | Corpo a Scatti: Sperimentale: utile solo con limiti espliciti. |
+| 68 | F9F14C02-F9E6-416F-9D18-7D71A671EC93.gif | gif | Corpo a Scatti | **C** | Corpo a Scatti: Sperimentale: utile solo con limiti espliciti. |
+| 69 | D4B18D61-66A4-4FF0-8D92-CFB678F5D943.gif | gif | Tipo Vivo | **A** | Tipografia cinetica scelta come starting point concettuale. |
+| 70 | B87EDB78-5191-43DB-9BFE-6396D969EAB0.gif | gif | Tipo Vivo | **B** | Starting point valido per ritmo, non per copiare colore o materiale. |
+| 71 | 057BF6FE-47CE-4D58-BCFB-6D41AF67D5B6.gif | gif | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 72 | IMG_0263.jpeg | image | Corpo a Scatti | **B** | Corpo a Scatti: Supporto: usare il principio, non copiare l aspetto. |
+| 73 | IMG_0264.jpeg | image | Bocca Ritmica | **B** | Bocca Ritmica: Supporto: usare il principio, non copiare l aspetto. |
+| 74 | IMG_0265.jpeg | image | Bocca Ritmica | **B** | Bocca Ritmica: Supporto: usare il principio, non copiare l aspetto. |
+| 75 | IMG_0266.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 76 | IMG_0267.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 77 | IMG_0268.jpeg | image | Alfabeto Emotivo | **B** | Alfabeto Emotivo: Supporto: usare il principio, non copiare l aspetto. |
+| 78 | IMG_0280.jpeg | image | Rumore che Pensa | **A** | ASCII statico, base del linguaggio di dissoluzione. |
+| 79 | 67A0ACC2-4E69-4778-AD56-A5FEEDCE3D58.gif | gif | Rumore che Pensa | **A** | ASCII animato, leggibilita che emerge dal rumore. |
+| 80 | FFA9DAA7-F5BC-4A21-9EFE-8812AFC8BBA3.gif | gif | Rumore che Pensa | **A** | Dither in movimento, utile per transizioni a soglia. |
+| 81 | 3D8B5C17-4AB5-4A66-9B80-6A321B05D9EF.gif | gif | Rumore che Pensa | **A** | Campo di caratteri animato, adatto a reveal deterministici. |
+| 82 | 975BC5A6-E23E-4131-9AF2-AC0F2D88CB57.gif | gif | Rumore che Pensa | **B** | Particelle e raster, studio tecnico. |
+| 83 | 5429038D-EA90-420A-A522-EA4344D858ED.gif | gif | Rumore che Pensa | **B** | Texture digitale temporale, da usare in brevi accenti. |
+| 84 | 905DFF3A-434E-4C7F-B380-9B30B157D14E.gif | gif | Rumore che Pensa | **B** | Pixel e rumore organizzato, utile per ricomposizione. |
+| 85 | 08415C6A-CC0E-402E-A7BF-7CD9CC046E70.gif | gif | Rumore che Pensa | **B** | Trasformazione ASCII, valida se mantiene una sagoma leggibile. |
+| 86 | 4B0BD781-677E-4E71-BA2D-0639A8D88173.gif | gif | Luce di Soglia | **B** | Bloom di transizione, solo come accento. |
+| 87 | 68477BCF-941F-48F0-9F84-19CD6B4A4667.gif | gif | Ponti di Forma | **A** | Morph di forma, raccordo narrativo forte. |
+| 88 | 03F16160-AC63-4C26-BC7D-1C6901D8255A.gif | gif | Bio-Tech Totem | **B** | Simbolo luminoso, valido come oggetto eroe ma non come look globale. |
+| 89 | 56D4430D-1BC5-4E1B-80AD-BAEA49AE5A74.gif | gif | Bocca Ritmica | **B** | Bocca e forma ritmica, utile per accenti sonori. |
+| 90 | F86D5E6D-D795-43E4-AB64-2B6CCBD8B1DF.gif | gif | Ponti di Forma | **B** | Raccordo tra forme, da ricostruire con topologia stabile. |
+| 91 | IMG_0278.jpeg | image | Luce di Soglia | **C** | Bloom fotografico, materiale sperimentale e non stile finale. |
+| 92 | IMG_0279.jpeg | image | Luce di Soglia | **C** | Luce e flare, rischio estetica generica se abusata. |
+| 93 | D65233AB-8E78-4D10-94AB-266FE47DD9E5.gif | gif | Bio-Tech Totem | **B** | Totem animato, utile per entrata o chiusura. |
+| 94 | 987A1FE7-8E45-480A-BF7C-3B14148A003C.gif | gif | Ponti di Forma | **B** | Transizione grafica, buona continuita tra scene. |
+| 95 | 56D4430D-1BC5-4E1B-80AD-BAEA49AE5A74.gif | gif | Duplicati Esatti | **D** | Duplicato esatto di 89. |
+| 96 | 68477BCF-941F-48F0-9F84-19CD6B4A4667.gif | gif | Duplicati Esatti | **D** | Duplicato esatto di 87. |
+| 97 | IMG_0287.jpeg | image | Rumore che Pensa | **A** | Forma raster e dither, adatta a ricomposizione. |
+| 98 | IMG_0288.jpeg | image | Tipo Vivo | **A** | Tipografia o logo modulare, buona logica di assemblaggio. |
+| 99 | IMG_0290.jpeg | image | Alfabeto Emotivo | **C** | Alfabeto Emotivo: Sperimentale: utile solo con limiti espliciti. |
+| 100 | IMG_0291.jpeg | image | Alfabeto Emotivo | **C** | Alfabeto Emotivo: Sperimentale: utile solo con limiti espliciti. |
+| 101 | IMG_0292.jpeg | image | Alfabeto Emotivo | **C** | Alfabeto Emotivo: Sperimentale: utile solo con limiti espliciti. |
+| 102 | DD3B992F-5136-43AC-B703-5744BCEF125F.gif | gif | Luce di Soglia | **C** | Effetto luminoso, sperimentale e da dosare. |
+| 103 | IMG_0287.jpeg | image | Duplicati Esatti | **D** | Duplicato esatto di 97. |
+| 104 | IMG_0294.jpeg | image | Corpo a Scatti | **B** | Guanti e gesto, riferimento per recitazione della mascotte. |
+| 105 | IMG_0295.jpeg | image | Alfabeto Emotivo | **B** | Tre intensita emotive, modello operativo corretto. |
+| 106 | IMG_0296.jpeg | image | Segnaletica Orbitale | **A** | Font a blocchi e occhi, utile per unire segno e informazione. |
+| 107 | IMG_0297.jpeg | image | Segnaletica Orbitale | **A** | Motivo oculare, utile come icona ricorrente. |
+| 108 | IMG_0300.jpeg | image | Tipo Vivo | **A** | Sequenza di inizializzazione, buona grammatica di apertura. |
+| 109 | IMG_0301.jpeg | image | Rumore che Pensa | **B** | Forme guidate dal suono, forte per audiovisivo. |
+| 110 | IMG_0302.jpeg | image | Bio-Tech Totem | **C** | Sticker cromato, fuori direzione se usato come stile. |
+| 111 | IMG_0298.jpeg | image | Segnaletica Orbitale | **A** | Sistema di simboli, utile senza testo pseudo-giapponese. |
+| 112 | IMG_0299.jpeg | image | Rumore che Pensa | **B** | Forma sonora astratta, utile come accento musicale. |
+| 113 | IMG_0303.jpeg | image | Bio-Tech Totem | **C** | Chrome 3D, solo esperimento o Vetrina. |
+| 114 | IMG_0304.jpeg | image | Bio-Tech Totem | **B** | Totem organico, buona silhouette centrale. |
+| 115 | IMG_0305.jpeg | image | Bio-Tech Totem | **B** | Occhio o portale, forte per reveal. |
+| 116 | IMG_0306.jpeg | image | Bio-Tech Totem | **B** | Simbolo bio-tech, valido con palette piatta. |
+| 117 | IMG_0307.jpeg | image | Bio-Tech Totem | **C** | Materiale 3D lucido, da non rendere dominante. |
+| 118 | IMG_0308.jpeg | image | Bestiario Tagliente | **A** | Creatura o emblema nero, coerente con il bestiario. |
+| 119 | IMG_0309.jpeg | image | Bio-Tech Totem | **C** | Oggetto cromato, sperimentale. |
+| 120 | IMG_0310.jpeg | image | Bio-Tech Totem | **C** | Neon e volume, sperimentale e lontano dal minimalismo piatto. |
+| 121 | IMG_0311.jpeg | image | Bio-Tech Totem | **C** | Occhio 3D, utile solo come concept. |
+| 122 | IMG_0312.jpeg | image | Bio-Tech Totem | **B** | Iride di punti, buona fusione tra organico e sistema. |
+| 123 | IMG_0313.jpeg | image | Rumore che Pensa | **A** | Dissoluzione puntinata, forte per transizioni. |
+| 124 | B729C67E-D9C2-47B5-A516-081FD8BBE1EA.gif | gif | Luce di Soglia | **B** | Maschera sfocata che rivela parole chiave, buona tecnica di enfasi. |
+
+## Riferimenti arrivati da link
+
+| Gruppo | Contenuto | Categoria | Coerenza | Decisione |
+|---|---|---|:---:|---|
+| 01 | Wabi, identita modulare e bolle | Segnaletica Orbitale | B | Studiare struttura e sistema, non palette iridescente o fotografia. |
+| 02 | Multipin, astronauta pixel | Non assegnato | C | Solo copertina. Non dare agli agenti finche mancano i pin originali. |
+| 03 | Enle Li, rumore che diventa titolo | Rumore che Pensa, Tipo Vivo | A | Esempio primario di emersione dal caos. |
+| 04 | BBC The Listeners, materia audio-reattiva | Rumore che Pensa, Luce di Soglia | A | Forte per visualizzare suono e densita. |
+| 05 | Pattern Recognition, griglia bianco nero blu | Segnaletica Orbitale, Tipo Vivo | A | Sistema minimale molto coerente. |
+| 06 | Lettere costruite da punti | Rumore che Pensa, Tipo Vivo | A | Esempio primario per testo particellare. |
+| 07 | Ciclo di corsa del gatto | Corpo a Scatti | B | Studio di timing, non stile finale. |
+| 08 | Studio Innate, toolkit icone | Segnaletica Orbitale | B | Studiare grammatica. Asset commerciale, non copiare. |
+| 09 | Asset sheet cyberpunk con testo cinese | Segnaletica Orbitale | C | Escludere dagli input finali: provenienza debole e linguaggio non coerente. |
+| 10 | Generated Pattern, TouchDesigner, 34.08 s con audio | Rumore che Pensa | A | Riferimento audiovisivo forte, tagli principali a 3.64, 16.84 e 29.04 s. |
+| 11 | Multipin, sola copertina | Non assegnato | C | Incompleto. Recuperare i singoli originali prima dell uso. |
+| mp-12 | Multipin, sola copertina | Non assegnato | C | Incompleto. Recuperare i singoli originali prima dell uso. |
+| mp-13 | Multipin, sola copertina | Non assegnato | C | Incompleto. Recuperare i singoli originali prima dell uso. |
+
+## Collegamento alla libreria video
+
+REF-003, EXPLORE di Guijaune, resta l esempio primario di **Ponti di Forma**. Non viene duplicato qui: il catalogo lo collega alla sua analisi completa.
+
+## Sicurezza del catalogo
+
+Nessun file e stato cancellato. I duplicati sono soltanto marcati. Il materiale aggiunto automaticamente da Claude resta separato e non viene dato a Opus o Sonnet finche non supera la stessa verifica.

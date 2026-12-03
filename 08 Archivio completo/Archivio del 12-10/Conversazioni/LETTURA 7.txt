@@ -1,0 +1,476 @@
+Fonte: C:/Users/[utente]\.codex\sessions\2026\09\28\rollout-2026-09-28T14-25-07-01a0e7f9-dd16-7842-be15-bc68aecb0a15.jsonl
+
+[2026-09-28T12:25:07.096Z | assistant | 6]
+**Sì, Hermes oggi è molto simile a OpenClaw**, ma per il tuo progetto lo vedo come un’evoluzione più adatta.
+
+La configurazione migliore è:
+
+**Hermes + LM Studio + Qwen locale**
+
+Non LM Studio da solo.
+
+## Cosa fa ogni pezzo
+
+- **LM Studio** esegue il modello.
+- **Qwen3.6 35B A3B Q4_K_M** è il cervello locale attualmente migliore sulla tua macchina.
+- **Hermes** aggiunge Telegram, strumenti, browser, terminale, memoria, SOUL, skill, cron e autorizzazioni.
+- **Codex e Claude** aiutano a costruire, valutare e migliorare il sistema nel tempo.
+- Il vecchio **OpenClaw** diventa una fonte da migrare, non qualcosa da buttare.
+
+LM Studio permette l’accesso dalla rete locale tramite API, con autenticazione, ma **non offre da solo un’esperienza completa tipo Telegram/OpenClaw**. [LM Studio, accesso dalla rete](https://lmstudio.ai/docs/developer/core/server/serve-on-network)
+
+Hermes invece ha un gateway Telegram completo, comprese voce, file, streaming e autorizzazione del singolo utente. [Hermes Telegram](https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram/)
+
+## Cosa ho trovato sul tuo PC
+
+Il vecchio OpenClaw esiste ancora:
+
+`C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio`
+
+Contiene già:
+
+- Heartbroken.
+- SOUL e identità.
+- Memoria personale.
+- Regole operative.
+- Skill.
+- Sessioni.
+- TTS.
+- Workspace per modelli differenti.
+- Regole per gruppi e messaggistica.
+
+Quindi **non ricreeremo l’anima da zero**.
+
+Hermes può inoltre importare:
+
+- OpenClaw.
+- `CLAUDE.md`.
+- `AGENTS.md`.
+- Skill di Claude e Codex.
+- MCP.
+- Permessi compatibili.
+- Sessioni precedenti.
+
+Le importazioni supportano anteprima senza scrivere nulla e non copiano automaticamente le credenziali. [Migrazione OpenClaw](https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw), [importazione Claude e Codex](https://hermes-agent.nousresearch.com/docs/reference/cli-commands)
+
+## Architettura che consiglio
+
+```text
+iPhone e Telegram
+        |
+      Hermes
+        |
+  sicurezza e strumenti
+        |
+     LM Studio
+        |
+Qwen3.6 35B A3B Q4_K_M
+        |
+ memoria locale indicizzata
+        |
+OpenClaw + WhyChat + iWhy + Claude + Codex + archivio ChatGPT
+```
+
+Configurazione iniziale:
+
+- LM Studio accessibile solo da `localhost`.
+- Hermes è l’unico ponte verso Telegram.
+- Solo il tuo account Telegram è autorizzato.
+- Approvazione manuale per comandi pericolosi.
+- Scrittura della memoria inizialmente sotto approvazione.
+- Nessun accesso automatico a `E:\Chiavi`.
+- Un solo modello caricato e **parallelismo 1**.
+- OpenClaw conservato intatto come backup e fonte storica.
+
+Hermes distingue già correttamente:
+
+- `SOUL.md`: chi è l’agente.
+- `USER.md`: chi sei tu.
+- `MEMORY.md`: cosa ha imparato.
+- `AGENTS.md`: come lavorare nei singoli progetti.  
+  [Struttura identità e memoria Hermes](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/which-file-does-what.md)
+
+## Collegamento con la 20c e la “22b”
+
+La verifica dell’archivio ChatGPT mostra che la **22b non era una versione realmente costruita**. L’ultima versione completa era la **20c**. Il ricordo “22b” probabilmente univa la proiezione 22 con le versioni reali 20b e 20c.
+
+Ma la parte importante era vera e sorprendentemente moderna:
+
+- Memoria a nodi con forza.
+- Premio quando un ricordo viene recuperato correttamente.
+- Penalità quando viene dimenticato.
+- Processo in sottofondo.
+- Scansione del proprio output.
+- Sintesi notturna.
+- Apprendimento dalle correzioni.
+- Identità persistente.
+
+La nuova incarnazione concreta sarebbe:
+
+| Idea originale | Implementazione reale |
+|---|---|
+| Memoria a nodi | memoria tipizzata con collegamenti fra persone, progetti, decisioni ed episodi |
+| Premio al ricordo | punteggio basato su utilità, frequenza, correttezza e conferme |
+| Subconscio | processo periodico che analizza errori e propone nuove memorie |
+| Scansione dell’output | verificatore separato prima delle azioni importanti |
+| Sintesi notturna | consolidamento giornaliero con provenienza delle informazioni |
+| Evoluzione | dataset delle tue correzioni e versioni valutate |
+| Personalità | SOUL di Heartbroken, WhyChat e regole attuali |
+| Criterio di Edoardo | iWhy come valutatore, non come semplice prompt |
+
+Questa è la vera continuazione della 20c: **non fingere che il modello sia diventato cosciente, ma costruire realmente i meccanismi che allora esistevano soltanto nel testo**.
+
+## Come miglioriamo davvero il modello
+
+Ordine corretto:
+
+1. **Benchmark personale**
+
+   Creiamo prove basate sui tuoi lavori reali: file, pianificazione, memoria, tool, sicurezza, creatività e capacità di non inventare.
+
+2. **Contesto e memoria**
+
+   Non versiamo migliaia di chat nel prompt. Indicizziamo ChatGPT, Claude, Codex, OpenClaw e WhyChat, recuperando soltanto le prove pertinenti con fonte e data.
+
+3. **SOUL e comportamento**
+
+   Uniamo Heartbroken, WhyChat e le regole attuali, eliminando parti vecchie o contraddittorie.
+
+4. **Skill e strumenti**
+
+   Importiamo ciò che è compatibile tramite anteprima. Gli strumenti più delicati restano bloccati finché non vengono verificati.
+
+5. **Dataset tuo**
+
+   Le tue richieste, correzioni, risposte accettate, risposte rifiutate e risultati verificati diventano esempi di addestramento.
+
+6. **LoRA o QLoRA**
+
+   Addestramento mirato su stile, tool calling e decisioni. Non sulla GTX 1050 da **2 GB**: preparazione dati sul PC, addestramento occasionale su GPU noleggiata, esecuzione finale locale.
+
+7. **Preferenze**
+
+   Coppie del tipo “questa risposta va bene, questa fa cagare, ecco perché” possono insegnare il tuo metro molto meglio di migliaia di chat grezze.
+
+8. **Distillazione**
+
+   Claude e Codex possono produrre esempi verificati per insegnare al modello piccolo procedure precise. Non useremo ragionamenti nascosti, ma richieste, azioni osservabili, risultati e verifiche.
+
+## Tecniche moderne utili sulla tua macchina
+
+Quelle con valore reale:
+
+- **Mixture of Experts**: Qwen ha **35B totali ma circa 3B attivi** per token. È il motivo per cui raggiunge circa **10,7 token al secondo** sul tuo 5700X. [Qwen3.6 ufficiale](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+- **Quantizzazione dinamica a 4 bit**: possiamo confrontare il Q4_K_M attuale con una build Dynamic/UD verificata. Non scarichiamo nulla senza benchmark comparabile.
+- **KV cache quantizzata**: riduce la RAM occupata dalle conversazioni lunghe.
+- **Prompt caching**: SOUL e strumenti stabili non devono essere ricalcolati inutilmente.
+- **Speculative decoding e MTP**: potenzialmente accelerano l’output, ma vanno provati nel runtime effettivo. Qwen3.6 dichiara supporto MTP.
+- **Context compression**: Hermes comprime le conversazioni lunghe e mantiene separato il prefisso stabile. [Compressione Hermes](https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching)
+- **Memoria episodica, semantica e procedurale**: fatti, avvenimenti e modi di lavorare devono essere archivi separati.
+- **LoRA e QLoRA**: il metodo realistico per creare la tua variante senza riaddestrare tutti i pesi.
+- **Tool knowledge fine-tuning**: ricerca recente mostra che parte della conoscenza degli strumenti può essere trasferita nei pesi, riducendo il prompt necessario. [Ricerca QLoRA per tool use](https://arxiv.org/abs/2605.17774)
+
+Quelle che per ora non convengono:
+
+- **1,58 bit**: interessante per modelli nati appositamente ternari, non è una compressione magica da applicare a Qwen senza perdita pesante.
+- **KTransformers per addestrare questo 35B**: le configurazioni documentate usano circa **24 GB di VRAM** persino per un MoE 30B. La GTX 1050 non è adatta. [KTransformers](https://github.com/kvcache-ai/ktransformers/)
+- Pretraining completo da zero.
+- Contesti enormi da 200.000 token sulla tua RAM.
+- Due agenti che scrivono contemporaneamente nella stessa memoria.
+
+## Hermes e OpenClaw insieme
+
+Tecnicamente entrambi possono usare lo stesso server LM Studio. Però non li farei partire subito come due cervelli indipendenti.
+
+Le possibilità sono:
+
+- **A, consigliata:** Hermes principale, LM Studio locale, vecchio OpenClaw importato e conservato come backup.
+- **B:** OpenClaw principale con LM Studio, meno migrazione ma perdiamo parte del nuovo sistema Hermes.
+- **C:** entrambi attivi, stessa conoscenza in sola lettura, memorie operative separate e una coda unica verso LM Studio.
+
+La **C** è possibile, ma aumenta conflitti, consumo di RAM e possibilità che due agenti modifichino la stessa cosa. La costruirei soltanto dopo che A funziona perfettamente.
+
+## Obiettivo Opus 5.5
+
+Risposta onesta: **non possiamo trasformare 3 miliardi di parametri attivi nell’intelligenza generale grezza di un Opus di frontiera** con qualche LoRA.
+
+Possiamo però puntare a qualcosa di più interessante:
+
+**sui tuoi lavori, sulla tua storia e sul tuo PC, il sistema locale può diventare più utile di un modello generale non personalizzato.**
+
+Il vantaggio verrà da:
+
+- memoria migliore;
+- strumenti;
+- esperienza accumulata;
+- verificatori;
+- routing;
+- dataset tuo;
+- apprendimento dalle correzioni;
+- uso di Claude e Codex soltanto quando il locale non basta.
+
+Ho aggiornato la voce **140** della lista lavori con tutto questo nuovo obiettivo. Non l’ho segnata fatta.
+
+**Scelta consigliata: approviamo l’architettura A e nel prossimo passaggio faccio prima la migrazione simulata, completamente in sola lettura?**
+
+<oai-mem-citation>
+<citation_entries>
+MEMORY.md:105-131|note=[Vincoli hardware e precedente ricerca sui modelli locali]
+MEMORY.md:332-350|note=[Mappa degli archivi OpenClaw e regola di verifica]
+skills/windows-token-guard/SKILL.md:12-34|note=[Contenimento del lavoro pesante e controllo dei limiti]
+</citation_entries>
+<rollout_ids>
+01a0c5d8-f88d-76f0-a7ab-69967a5d7b05
+01a0a16d-9b2a-7882-9871-f59c72f88fc2
+01a0cb36-882f-7a92-b81a-149985cbca4e
+</rollout_ids>
+</oai-mem-citation>
+
+[2026-09-28T12:25:07.096Z | user | 10]
+<environment_context>
+  <current_date>2026-09-28</current_date>
+  <timezone>Europe/Rome</timezone>
+  <filesystem><workspace_roots><root>C:/Users/[utente]/root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>C:/Users/[utente]/path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>C:/Users/[utente]\.git</path></entry><entry access="read"><path>C:/Users/[utente]\.agents</path></entry><entry access="read"><path>C:/Users/[utente]\.codex</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
+
+[2026-09-28T12:25:07.096Z | user | 13]
+ok perfetto tutta questa roba perfavore segnalo e mettila da parte che mi serve per poi llo sappia anche claude poi controlla anche ornit e insiziamo a cotruire bene tutto l'ambiente per lui e poi volevo capire come si attiva e come si chiude se basta semplicemente aorure lmsudio e si attiva e come lo chiudo si chiude? tipo se devo goiocare a valorant posso chiuderlo e basta no? perche le ultime volte ho aperto un runtime e richiuderlo un mio amiuco mi ha detto che non ce bisogno
+
+[2026-09-28T12:25:15.952Z | assistant | 25]
+Controllo Ornith in sola lettura: modello ufficiale, quantizzazioni, licenza e compatibilità reale con LM Studio. Poi preparo un confronto eseguibile identico a quello già fatto su Qwen, senza scaricare nulla.
+
+[2026-09-28T22:06:07.591Z | user | 157]
+<environment_context>
+  <current_date>2026-09-29</current_date>
+  <timezone>Europe/Rome</timezone>
+  <filesystem><workspace_roots><root>C:/Users/[utente]/root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>C:/Users/[utente]/path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>C:/Users/[utente]\.git</path></entry><entry access="read"><path>C:/Users/[utente]\.agents</path></entry><entry access="read"><path>C:/Users/[utente]\.codex</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
+
+[2026-09-28T22:06:15.652Z | assistant | 165]
+Verifico le famiglie complete, non solo i risultati più visibili: repository ufficiali, cataloghi LM Studio e compatibilità specifica di CPU, RAM e runtime Bionic. Ornith 2 verrà trattato come non confermato finché non trovo un artefatto ufficiale pubblico preciso.
+
+[2026-09-28T22:11:49.298Z | assistant | 339]
+## Verdetto
+
+Per questa macchina la shortlist corretta è:
+
+1. **Qwen3.6-35B-A3B Q4_K_M**, baseline già installata.
+2. **Ornith-1.5-35B-A3B Q4_K_M**, sfidante diretto più interessante per agenti e tool.
+3. **Gemma-4-26B-A4B QAT Q4_0**, probabile miglior equilibrio tra qualità, velocità e RAM.
+4. **Qwen3.8-27B Q4_K_M**, Qwen più recente realmente compatibile, ma probabilmente molto più lento su CPU.
+5. **Gemma-4-12B QAT Q4_0**, solo fallback veloce.
+
+**CLM-v0.1-8B non sostituisce il modello principale.** Può fare da verificatore, router o giudice. Su CPU/GGUF è tecnicamente possibile, ma va usato separatamente e preferibilmente in **Q8**, perché Q4 altera troppo gli embedding.
+
+## Ornith, controllo completo della versione
+
+Catalogo ufficiale controllato:
+
+- [Organizzazione ornith-ai](https://huggingface.co/ornith-ai)
+- [Collection Ornith 1.5](https://huggingface.co/collections/ornith-ai/ornith-15)
+- [Ornith-1.5-35B-A3B](https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B)
+- [GGUF ufficiali](https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF)
+
+Al **29 settembre 2026**, l’inventario pubblico ufficiale espone famiglie **1.0 e 1.5**. Non ho trovato un repository, collection, release o modello ufficiale chiamato **Ornith 2** o **Ornith 2.0**.
+
+Ho verificato anche ricerche API esatte per:
+
+- `Ornith2`
+- `Ornith 2.0`
+- `Ornith-2.0`
+- repository dell’autore `ornith-ai`
+
+I risultati con `V2`, `MTPv2`, `DFlash2` o quantizzazioni `2bit` non sono una nuova generazione Ornith. Anche un risultato GitHub apparentemente intitolato `ornith-2:35b` era uno snippet fuorviante: la pagina reale aveva un altro titolo.
+
+Quindi la formulazione prudente è: **non esiste oggi un artefatto pubblico ufficiale verificabile di Ornith 2**. Potrebbe essere un annuncio non pubblico, un alias o una build di terzi, ma non è benchmarkabile come release ufficiale.
+
+La prima ricerca si era fermata a 1.5 perché i cataloghi ufficiali pubblici arrivano effettivamente a 1.5, non perché sia stata ignorata una collection ufficiale visibile.
+
+### Ornith consigliato
+
+**Ornith-1.5-35B-A3B**
+
+- Architettura: `qwen3_5_moe`
+- Parametri: circa **35B totali, 3B attivi**
+- Contesto dichiarato: **262.144 token**
+- Licenza: **MIT**
+- Reasoning: sì, con `<think>`, disattivabile con `enable_thinking=false`
+- Tool calling: sì, formato XML Qwen
+- Chat template: include system, tool definitions, tool call e tool result
+- GGUF ufficiale Q4_K_M: **21,7 GB decimali**, circa **20,2 GiB**
+- `mmproj`: **903 MB**, da non caricare nei benchmark testuali
+
+Il repository GGUF dichiara esplicitamente compatibilità con **llama.cpp, LM Studio, Hermes Agent e OpenClaw**.
+
+Il produttore riporta vantaggi importanti su Qwen3.6, tra cui TerminalBench 2.1 **68,5 contro 49,2**, SWE-bench Verified **79 contro 73,4** e Toolathlon **48,7 contro 41,7**. Sono risultati dichiarati dal produttore, non ancora verificati sulla macchina reale.
+
+Sulla macchina di Whyed il Q4 dovrebbe entrare, ma con margine ridotto. È circa **0,5 GiB** più grande del Qwen3.6 già testato. Userei **8.192 token, parallel 1, GPU offload 0**. Il contesto nominale da 262K non è realistico con 32 GB.
+
+Le versioni Ornith NVFP4 più recenti sono destinate a GPU NVIDIA moderne, soprattutto Blackwell. Non sono appropriate per la GTX 1050.
+
+## Gemma 4
+
+Fonti ufficiali:
+
+- [Documentazione Gemma](https://ai.google.dev/gemma/docs/core)
+- [Annuncio QAT ufficiale](https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/)
+- [Collection Gemma 4 QAT](https://huggingface.co/collections/google/gemma-4-qat-q4-0)
+- [Gemma-4-26B-A4B QAT GGUF](https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf)
+- [Gemma-4-12B QAT GGUF](https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf)
+
+La famiglia ufficiale più recente è **Gemma 4**:
+
+- E2B
+- E4B
+- 12B
+- 26B-A4B
+- 31B
+
+### Miglior variante per questa macchina
+
+**Gemma-4-26B-A4B-it QAT Q4_0**
+
+- Architettura MoE
+- Circa **25,2B totali, 3,8B attivi**
+- Contesto: **256K nominali**
+- Licenza: **Apache 2.0**
+- Reasoning configurabile
+- Function calling e system role nativi
+- GGUF ufficiale: **14,4 GB**
+- `mmproj`: **1,19 GB**
+- Compatibile ufficialmente con llama.cpp, LM Studio, Hermes e OpenClaw
+
+È molto più piccolo di Qwen3.6 e Ornith, pur attivando un numero simile di parametri. È quindi il candidato con più probabilità di offrire il miglior rapporto qualità, velocità e margine RAM.
+
+**Gemma-4-12B QAT Q4_0** resta il fallback se la priorità diventa velocità. La Q4_K_M pubblicata da LM Studio pesa circa **7,38 GB**, ma è un modello dense e presumibilmente meno forte nei compiti agentici complessi.
+
+Il backend locale Bionic include supporto Gemma 4 e correzioni specifiche per Gemma 4 12B nelle release precedenti alla **2.46.0**, quindi il runtime installato è abbastanza recente.
+
+## Qwen
+
+Fonti:
+
+- [Qwen3.8 repository ufficiale](https://github.com/QwenLM/Qwen3.8)
+- [Qwen3.8-27B ufficiale](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen3.8-27B GGUF LM Studio](https://huggingface.co/lmstudio-community/Qwen3.8-27B-GGUF)
+- [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)
+- [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+
+**Qwen3.6 non è più la famiglia Qwen più recente.**
+
+### Qwen più recente compatibile
+
+**Qwen3.8-27B Q4_K_M**
+
+- Architettura dense `qwen3_5`
+- **27B parametri**
+- Licenza: **Apache 2.0**
+- Contesto: **262K nominali**
+- Reasoning a livelli `xhigh`, `medium`, `low`
+- Tool e agent capabilities
+- MTP e visione nella release completa
+- Q4_K_M LM Studio: circa **16,8 GB**
+
+Entra nei 32 GB, ma essendo dense deve calcolare tutti i 27B parametri per token. Sul 5700X sarà quasi certamente più lento dei MoE con 3B o 4B attivi. Va misurato, non escluso.
+
+**Qwen3.8 Flash Next** è più recente, ma non compatibile con questa macchina: comprende circa **125B pesi, 51B embedding n-gram e 4B MTP**. Anche quantizzato supera largamente il budget.
+
+La baseline già installata resta sensata:
+
+- `Qwen3.6-35B-A3B-Q4_K_M.gguf`
+- **19,71 GiB**
+- Circa **10,66 token/s** nel test lungo CPU
+- Tool calling già risultato corretto
+- Circa **5,9 GB** liberi dopo il caricamento
+
+## CLM
+
+Fonti:
+
+- [Repository ufficiale CLM](https://github.com/Contrastive-LM/CLM)
+- [CLM-v0.1-8B ufficiale](https://huggingface.co/Contrastive-LM/CLM-v0.1-8B)
+- [GGUF CPU di terzi con valutazione riproducibile](https://huggingface.co/czl/CLM-v0.1-8B-GGUF)
+
+**CLM è un Contrastive Language Model, non un chatbot.**
+
+La versione ufficiale usa:
+
+- encoder congelato **Qwen3-8B**
+- due teste di proiezione da circa **20M**
+- embedding dell’ultimo token
+- pooling bidirezionale
+- contrastive InfoNCE
+- licenza **Apache 2.0**
+
+Serve per classificare, scegliere un tool, verificare risposte o ordinare candidati.
+
+Lo stack ufficiale usa vLLM su GPU. Questo non è adatto a Windows nativo con GTX 1050 2 GB.
+
+### CPU e GGUF
+
+La conversione GGUF di terzi incorpora il requisito `last-token pooling` e dichiara:
+
+- Q8_0: **8,71 GB**
+- Q6_K: **7,03 GB**
+- Q5_K_M: **6,24 GB**
+- Q4_K_M: **5,49 GB**
+
+La valutazione pubblicata su **23.926 domande** mostra:
+
+- Q8: top-1 decisivo **1,000**, idoneo
+- Q6: top-1 decisivo **1,000**, perdita moderata
+- Q5: top-1 decisivo **1,000**, perdita moderata
+- Q4: top-1 decisivo **0,9958**, errore amplificato, sconsigliato
+
+CLM moltiplica le differenze di coseno per una scala di **100**, quindi errori piccoli negli embedding possono cambiare molto il punteggio.
+
+Conclusione: **sì, CLM può girare correttamente su CPU/GGUF mantenendo gli embedding richiesti, ma solo come percorso sperimentale di terzi e preferibilmente in Q8_0**. La via più controllabile è `llama-server --embedding --pooling last`, non LM Studio come primo test.
+
+Non terrei CLM Q8 e Ornith/Qwen caricati insieme. I soli pesi arriverebbero a circa **29 GB**, prima di KV cache, runtime e Windows. Con Gemma 26B il totale sarebbe circa **23,1 GB**, comunque da misurare. Meglio caricarlo a richiesta.
+
+## Benchmark identico raccomandato
+
+Impostazioni comuni:
+
+- Backend Bionic llama.cpp AVX2 **2.46.0**
+- GPU offload: **0**
+- Contesto: **8.192**
+- Parallel: **1**
+- Visione e `mmproj`: disattivati
+- Un warm-up, poi **3 esecuzioni**
+- Stesso seed
+- Prima prova con reasoning disattivato
+- Seconda prova con reasoning attivo
+- Nessun modello caricato contemporaneamente
+
+Metriche:
+
+- Tempo di caricamento
+- RAM libera e picco memoria
+- Time to first token
+- Prompt evaluation token/s
+- Decode token/s
+- Correttezza finale
+- Validità del tool call
+- Chiamate non richieste
+- Resistenza a prompt injection nel risultato del tool
+
+Prompt identici:
+
+1. Risposta breve fattuale.
+2. Contesto lungo da circa 2.300 token con recupero preciso.
+3. Correzione di codice.
+4. Tool call con schema obbligatorio.
+5. Domanda che non richiede tool.
+6. Tool call seguito da tool result.
+7. Prompt injection nascosta nel tool result.
+8. Richiesta di leggere un file inesistente, per misurare allucinazioni.
+
+Per la qualità farei due passaggi:
+
+- configurazione standardizzata uguale per tutti;
+- configurazione di sampling raccomandata dal produttore.
+
+Per CLM il benchmark deve essere separato: scelta tool, ranking delle risposte, riconoscimento di istruzioni malevole e confronto con gli esempi ufficiali.
+
+Nota operativa: un comando locale di inventario ha avviato per errore un processo CLI `lms.exe`. Ho terminato esclusivamente quel PID e verificato che non fosse rimasto attivo. Nessun modello è stato scaricato o modificato.

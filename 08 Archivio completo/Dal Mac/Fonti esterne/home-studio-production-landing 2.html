@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Studio Production — Sardinia Proud Action</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(8% 0.005 78);
+  --surface:oklch(12% 0.007 78);
+  --surface2:oklch(16% 0.008 78);
+  --gold:oklch(72% 0.12 78);
+  --gold-dim:oklch(48% 0.08 78);
+  --gold-ghost:oklch(20% 0.05 78);
+  --text:oklch(95% 0.004 78);
+  --muted:oklch(55% 0.004 78);
+  --dim:oklch(32% 0.004 78);
+  --border:oklch(18% 0.005 78);
+  --e:cubic-bezier(0.16,1,0.3,1);
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* NOISE */
+body::after{
+  content:'';
+  position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events:none;z-index:9999;opacity:0.5;
+}
+
+/* SCROLL PROGRESS */
+#progress{
+  position:fixed;top:0;left:0;
+  height:1.5px;
+  background:var(--gold);
+  width:0%;
+  z-index:200;
+  transform-origin:left;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.5rem 3rem;
+  transition:background 0.4s var(--e), padding 0.4s var(--e), border-color 0.4s;
+  border-bottom:0.5px solid transparent;
+}
+nav.scrolled{
+  background:oklch(8% 0.005 78 / 0.9);
+  backdrop-filter:blur(16px);
+  padding:1rem 3rem;
+  border-color:var(--border);
+}
+.nav-logo{
+  font-family:'Bebas Neue',display;
+  font-size:1rem;letter-spacing:0.2em;
+  color:var(--gold);text-decoration:none;
+}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{
+  color:var(--muted);text-decoration:none;
+  font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;
+  transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{
+  font-family:'Space Mono',monospace;font-size:0.7rem;letter-spacing:0.12em;
+  background:transparent;color:var(--gold);
+  border:0.5px solid var(--gold);padding:0.55rem 1.4rem;
+  text-decoration:none;text-transform:uppercase;
+  transition:background 0.25s,color 0.25s;
+}
+.nav-cta:hover{background:var(--gold);color:oklch(8% 0.005 78)}
+
+/* ────────────────────────────────
+   HERO — sticky pin inside 300vh wrapper
+──────────────────────────────────*/
+#hero-wrap{height:300vh;position:relative}
+#hero{
+  position:sticky;top:0;
+  height:100dvh;
+  display:flex;align-items:center;
+  overflow:hidden;
+}
+
+.orb{
+  position:absolute;border-radius:50%;
+  filter:blur(120px);pointer-events:none;
+}
+.orb-a{
+  width:600px;height:600px;
+  background:oklch(72% 0.12 78 / 0.06);
+  top:-100px;left:-100px;
+}
+.orb-b{
+  width:500px;height:500px;
+  background:oklch(72% 0.12 78 / 0.04);
+  bottom:-50px;right:-50px;
+}
+
+.hero-inner{
+  position:relative;z-index:1;
+  padding:0 5rem;
+  width:100%;
+}
+
+.hero-label{
+  font-family:'Space Mono',monospace;
+  font-size:0.7rem;letter-spacing:0.3em;
+  color:var(--gold-dim);text-transform:uppercase;
+  margin-bottom:2rem;
+  opacity:0;transform:translateY(20px);
+}
+.hero-title{overflow:hidden}
+.hero-line{
+  display:block;
+  font-family:'Bebas Neue',display;
+  font-size:clamp(5rem,14vw,13rem);
+  line-height:0.88;
+  letter-spacing:0.02em;
+  color:var(--text);
+  clip-path:inset(0 0 100% 0);
+}
+.hero-line.alt{
+  font-family:'DM Serif Display',serif;
+  font-style:italic;
+  font-size:clamp(3.5rem,9vw,8.5rem);
+  color:var(--gold);
+  letter-spacing:0.01em;
+}
+
+.hero-meta{
+  display:flex;align-items:center;gap:4rem;
+  margin-top:3rem;
+  opacity:0;transform:translateY(30px);
+}
+.hero-stat{display:flex;flex-direction:column;gap:0.2rem}
+.hero-stat-n{
+  font-family:'Bebas Neue',display;
+  font-size:2.2rem;line-height:1;
+  color:var(--gold);
+}
+.hero-stat-l{
+  font-family:'Space Mono',monospace;
+  font-size:0.62rem;letter-spacing:0.18em;
+  color:var(--dim);text-transform:uppercase;
+}
+.hero-sep{width:0.5px;height:3rem;background:var(--border)}
+
+.hero-cta-wrap{
+  margin-top:2.5rem;
+  opacity:0;transform:translateY(20px);
+}
+.hero-cta{
+  display:inline-flex;align-items:center;gap:0.8rem;
+  background:var(--gold);
+  color:oklch(8% 0.005 78);
+  padding:0.9rem 2.4rem;
+  font-size:0.8rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  text-decoration:none;
+  transition:transform 0.3s var(--e), background 0.25s;
+  position:relative;overflow:hidden;
+}
+.hero-cta::after{
+  content:'';position:absolute;inset:0;
+  background:oklch(82% 0.12 78);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform 0.35s var(--e);
+  z-index:0;
+}
+.hero-cta:hover::after{transform:scaleX(1)}
+.hero-cta span,.hero-cta svg{position:relative;z-index:1}
+.hero-cta svg{width:14px;height:14px;transition:transform 0.3s var(--e)}
+.hero-cta:hover svg{transform:translateX(4px)}
+
+.hero-ghost{
+  position:absolute;right:-0.02em;bottom:-0.12em;
+  font-family:'Bebas Neue',display;
+  font-size:clamp(18rem,40vw,36rem);
+  line-height:1;
+  color:oklch(14% 0.01 78);
+  pointer-events:none;user-select:none;
+  z-index:0;
+}
+
+/* ────────────────────────────────
+   MARQUEE
+──────────────────────────────────*/
+.marquee-wrap{
+  overflow:hidden;
+  border-top:0.5px solid var(--border);
+  border-bottom:0.5px solid var(--border);
+  padding:0.8rem 0;
+  background:var(--surface);
+}
+.marquee-track{
+  display:flex;
+  animation:marquee 28s linear infinite;
+  width:max-content;
+}
+.marquee-track:hover{animation-play-state:paused}
+.marquee-item{
+  font-family:'Space Mono',monospace;
+  font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--dim);
+  padding:0 2.5rem;
+  white-space:nowrap;
+  border-right:0.5px solid var(--border);
+}
+.marquee-item.gold{color:var(--gold-dim)}
+@keyframes marquee{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+/* ────────────────────────────────
+   MANIFESTO
+──────────────────────────────────*/
+#manifesto{
+  padding:10rem 5rem;
+  border-bottom:0.5px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.manifesto-eyebrow{
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;letter-spacing:0.3em;
+  color:var(--gold);text-transform:uppercase;
+  margin-bottom:2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.manifesto-eyebrow::before{content:'';display:block;width:2rem;height:0.5px;background:var(--gold)}
+.manifesto-text{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(2.4rem,5vw,4.5rem);
+  line-height:1.12;
+  max-width:14ch;
+  color:var(--text);
+}
+.manifesto-text em{font-style:italic;color:var(--gold)}
+.manifesto-aside{
+  position:absolute;right:5rem;top:50%;
+  transform:translateY(-50%);
+  max-width:22rem;
+  font-size:1rem;line-height:1.8;
+  color:var(--muted);
+  border-left:0.5px solid var(--border);
+  padding-left:2rem;
+}
+
+/* ────────────────────────────────
+   FEATURES
+──────────────────────────────────*/
+#features{
+  padding:8rem 5rem;
+  border-bottom:0.5px solid var(--border);
+}
+.features-header{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:2rem;margin-bottom:5rem;align-items:end;
+}
+.features-header h2{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  line-height:1.1;
+}
+.features-header h2 em{font-style:italic;color:var(--gold)}
+.features-header p{color:var(--muted);font-size:1rem;line-height:1.8;max-width:38ch}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:0;
+  border:0.5px solid var(--border);
+}
+.feat{
+  padding:2.5rem;
+  border-right:0.5px solid var(--border);
+  transition:background 0.3s;
+  position:relative;overflow:hidden;
+}
+.feat:last-child{border-right:none}
+.feat::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:2px;background:var(--gold);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform 0.4s var(--e);
+}
+.feat:hover::after{transform:scaleX(1)}
+.feat:hover{background:var(--surface)}
+.feat-n{
+  font-family:'Space Mono',monospace;
+  font-size:0.62rem;color:var(--gold);
+  letter-spacing:0.15em;margin-bottom:1.5rem;
+  display:block;
+}
+.feat-title{
+  font-family:'Bebas Neue',display;
+  font-size:1.4rem;letter-spacing:0.06em;
+  color:var(--text);margin-bottom:0.8rem;
+  line-height:1.1;
+}
+.feat-desc{font-size:0.85rem;color:var(--muted);line-height:1.7}
+
+/* ────────────────────────────────
+   COUNTER SECTION
+──────────────────────────────────*/
+#counter{
+  padding:10rem 5rem;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:6rem;align-items:center;
+  border-bottom:0.5px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.counter-left{position:relative;z-index:1}
+.counter-n{
+  font-family:'Bebas Neue',display;
+  font-size:clamp(8rem,18vw,16rem);
+  line-height:0.85;
+  color:var(--gold);
+  display:block;
+}
+.counter-unit{
+  font-family:'Space Mono',monospace;
+  font-size:0.8rem;letter-spacing:0.25em;
+  color:var(--dim);text-transform:uppercase;
+  margin-top:0.5rem;
+  display:block;
+}
+.counter-right{position:relative;z-index:1}
+.counter-right h3{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(1.8rem,3.5vw,2.8rem);
+  line-height:1.15;margin-bottom:1.5rem;
+}
+.counter-right h3 em{font-style:italic;color:var(--gold)}
+.counter-right p{
+  font-size:1rem;color:var(--muted);line-height:1.8;
+  margin-bottom:2rem;max-width:42ch;
+}
+.counter-list{list-style:none;display:flex;flex-direction:column;gap:0.8rem}
+.counter-list li{
+  display:flex;align-items:center;gap:0.8rem;
+  font-size:0.85rem;color:var(--muted);
+}
+.counter-list li::before{
+  content:'';display:block;
+  width:1.2rem;height:0.5px;
+  background:var(--gold);flex-shrink:0;
+}
+.counter-bg{
+  position:absolute;
+  font-family:'Bebas Neue',display;
+  font-size:clamp(22rem,50vw,44rem);
+  line-height:1;color:oklch(11% 0.006 78);
+  pointer-events:none;user-select:none;
+  left:-0.04em;top:50%;transform:translateY(-50%);
+  z-index:0;
+}
+
+/* ────────────────────────────────
+   TEACHERS
+──────────────────────────────────*/
+#teachers{
+  padding:8rem 5rem;
+  border-bottom:0.5px solid var(--border);
+}
+.teachers-label{
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;letter-spacing:0.3em;
+  color:var(--gold);text-transform:uppercase;
+  margin-bottom:3rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.teachers-label::before{content:'';display:block;width:2rem;height:0.5px;background:var(--gold)}
+
+.teachers-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:1.5rem;
+}
+.teacher-main{
+  background:var(--surface);
+  padding:3rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;
+  position:relative;overflow:hidden;
+}
+.teacher-main::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 80% at 70% 30%, oklch(72% 0.12 78 / 0.04) 0%, transparent 70%);
+  pointer-events:none;
+}
+.teacher-side{display:flex;flex-direction:column;gap:1.5rem}
+.teacher-card{
+  background:var(--surface);padding:2rem;
+  position:relative;overflow:hidden;
+  transition:transform 0.35s var(--e);
+}
+
+.teacher-number{
+  font-family:'Space Mono',monospace;
+  font-size:0.6rem;color:var(--dim);
+  letter-spacing:0.2em;margin-bottom:1.5rem;display:block;
+}
+.teacher-avatar{
+  width:72px;height:72px;
+  background:var(--surface2);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:1.5rem;
+  font-family:'Bebas Neue',display;font-size:1.8rem;
+  color:var(--gold);letter-spacing:0.05em;
+}
+.teacher-main .teacher-avatar{width:96px;height:96px;font-size:2.4rem}
+.teacher-name{
+  font-family:'DM Serif Display',serif;
+  font-size:1.8rem;color:var(--text);
+  line-height:1;margin-bottom:0.4rem;
+}
+.teacher-main .teacher-name{font-size:2.4rem}
+.teacher-role{
+  font-family:'Space Mono',monospace;
+  font-size:0.62rem;color:var(--gold);
+  letter-spacing:0.15em;text-transform:uppercase;
+  margin-bottom:1rem;
+}
+.teacher-bio{font-size:0.85rem;color:var(--muted);line-height:1.7}
+.teacher-tags{
+  display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:1.2rem;
+}
+.tag{
+  font-family:'Space Mono',monospace;
+  font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;
+  border:0.5px solid var(--border);
+  color:var(--dim);padding:0.3rem 0.7rem;
+}
+
+/* ────────────────────────────────
+   MATERIALS
+──────────────────────────────────*/
+#materials{
+  padding:8rem 5rem;
+  border-bottom:0.5px solid var(--border);
+}
+.mat-header{
+  display:flex;align-items:end;justify-content:space-between;
+  margin-bottom:4rem;
+}
+.mat-header h2{
+  font-family:'Bebas Neue',display;
+  font-size:clamp(3rem,7vw,6rem);
+  letter-spacing:0.03em;line-height:0.9;
+  color:var(--text);
+}
+.mat-header p{
+  max-width:28ch;font-size:0.9rem;
+  color:var(--muted);line-height:1.7;
+  text-align:right;
+}
+.mat-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;border:0.5px solid var(--border);
+}
+.mat-item{
+  padding:2rem 2.5rem;
+  border-right:0.5px solid var(--border);
+  border-bottom:0.5px solid var(--border);
+  display:flex;gap:1.5rem;align-items:flex-start;
+  transition:background 0.3s;
+}
+.mat-item:nth-child(even){border-right:none}
+.mat-item:nth-last-child(-n+2){border-bottom:none}
+.mat-item:hover{background:var(--surface)}
+.mat-n{
+  font-family:'Bebas Neue',display;
+  font-size:2.5rem;line-height:0.9;
+  color:oklch(22% 0.05 78);flex-shrink:0;
+  width:2rem;text-align:right;
+  transition:color 0.3s;
+}
+.mat-item:hover .mat-n{color:var(--gold-dim)}
+.mat-title{
+  font-size:0.85rem;font-weight:500;letter-spacing:0.06em;
+  text-transform:uppercase;color:var(--text);
+  margin-bottom:0.4rem;
+}
+.mat-desc{font-size:0.8rem;color:var(--muted);line-height:1.6}
+
+/* ────────────────────────────────
+   CTA
+──────────────────────────────────*/
+#cta{
+  min-height:100dvh;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;
+  padding:8rem 5rem;
+  position:relative;overflow:hidden;
+}
+.cta-bg{
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse 100% 70% at 50% 50%, oklch(72% 0.12 78 / 0.07) 0%, transparent 70%);
+  pointer-events:none;
+}
+.cta-watermark{
+  position:absolute;
+  font-family:'Bebas Neue',display;
+  font-size:clamp(12rem,30vw,26rem);
+  line-height:1;
+  color:oklch(12% 0.008 78);
+  pointer-events:none;user-select:none;
+  white-space:nowrap;
+}
+.cta-label{
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;letter-spacing:0.35em;
+  color:var(--gold);text-transform:uppercase;
+  margin-bottom:2.5rem;position:relative;z-index:1;
+}
+.cta-title{
+  font-family:'Bebas Neue',display;
+  font-size:clamp(4rem,12vw,11rem);
+  letter-spacing:0.03em;line-height:0.88;
+  color:var(--text);
+  margin-bottom:1.5rem;
+  position:relative;z-index:1;
+}
+.cta-sub{
+  font-family:'DM Serif Display',serif;
+  font-style:italic;
+  font-size:clamp(1.1rem,2.5vw,1.6rem);
+  color:var(--muted);margin-bottom:3.5rem;
+  position:relative;z-index:1;
+}
+
+.mag-wrap{position:relative;z-index:1;display:inline-block}
+.mag-btn{
+  display:inline-flex;align-items:center;gap:1rem;
+  background:var(--gold);
+  color:oklch(8% 0.005 78);
+  padding:1.1rem 3rem;
+  font-family:'Bebas Neue',display;
+  font-size:1.2rem;letter-spacing:0.12em;
+  text-decoration:none;
+  cursor:pointer;border:none;
+  transition:background 0.25s;
+  will-change:transform;
+}
+.mag-btn:hover{background:oklch(78% 0.13 78)}
+.mag-btn svg{width:18px;height:18px;transition:transform 0.3s var(--e)}
+.mag-btn:hover svg{transform:translateX(5px)}
+
+.cta-note{
+  margin-top:2rem;
+  font-family:'Space Mono',monospace;
+  font-size:0.62rem;letter-spacing:0.15em;
+  color:var(--dim);text-transform:uppercase;
+  position:relative;z-index:1;
+}
+
+/* FOOTER */
+footer{
+  border-top:0.5px solid var(--border);
+  padding:2rem 5rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.footer-logo{
+  font-family:'Bebas Neue',display;
+  font-size:0.95rem;letter-spacing:0.2em;
+  color:var(--gold);
+}
+.footer-copy{
+  font-family:'Space Mono',monospace;
+  font-size:0.58rem;color:var(--dim);letter-spacing:0.12em;
+}
+
+/* REVEAL STATES */
+.reveal{opacity:0;transform:translateY(50px)}
+.reveal-left{opacity:0;transform:translateX(-50px)}
+.reveal-scale{opacity:0;transform:scale(0.92)}
+.stagger-child{opacity:0;transform:translateY(40px)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}
+  nav.scrolled{padding:0.8rem 1.5rem}
+  .nav-links,.nav-cta{display:none}
+  .hero-inner{padding:0 1.5rem}
+  .hero-ghost{display:none}
+  .hero-meta{flex-wrap:wrap;gap:1.5rem}
+  #manifesto{padding:6rem 1.5rem}
+  .manifesto-aside{display:none}
+  #features{padding:5rem 1.5rem}
+  .features-header{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr 1fr}
+  .feat{padding:1.5rem}
+  #counter{grid-template-columns:1fr;padding:6rem 1.5rem;gap:3rem}
+  .counter-bg{display:none}
+  #teachers{padding:5rem 1.5rem}
+  .teachers-grid{grid-template-columns:1fr}
+  .teacher-main{grid-template-columns:1fr}
+  #materials{padding:5rem 1.5rem}
+  .mat-header{flex-direction:column;align-items:flex-start;gap:1rem}
+  .mat-header p{text-align:left}
+  .mat-grid{grid-template-columns:1fr}
+  .mat-item{border-right:0.5px solid var(--border) !important;border-bottom:0.5px solid var(--border) !important}
+  .mat-item:last-child{border-bottom:none !important}
+  #cta{padding:6rem 1.5rem}
+  .cta-watermark{display:none}
+  footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">Sardinia Proud Action</a>
+  <ul class="nav-links">
+    <li><a href="#features">Il Corso</a></li>
+    <li><a href="#teachers">Docenti</a></li>
+    <li><a href="#materials">Contenuti</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Inizia Ora</a>
+</nav>
+
+<!-- HERO -->
+<div id="hero-wrap">
+  <section id="hero">
+    <div class="orb orb-a" id="orb-a"></div>
+    <div class="orb orb-b" id="orb-b"></div>
+    <div class="hero-ghost" aria-hidden="true">120</div>
+    <div class="hero-inner">
+      <div class="hero-label" id="hlabel">Sardinia Proud Action — Master Course</div>
+      <div class="hero-title" aria-label="Home Studio Production Master">
+        <span class="hero-line" id="hl1">HOME STUDIO</span>
+        <span class="hero-line alt" id="hl2">Production</span>
+        <span class="hero-line" id="hl3">MASTER</span>
+      </div>
+      <div class="hero-meta" id="hmeta">
+        <div class="hero-stat">
+          <span class="hero-stat-n">120</span>
+          <span class="hero-stat-l">Ore di contenuto</span>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-n">3</span>
+          <span class="hero-stat-l">Docenti esperti</span>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-n">14</span>
+          <span class="hero-stat-l">Tools professionali</span>
+        </div>
+      </div>
+      <div class="hero-cta-wrap" id="hcta">
+        <a href="#cta" class="hero-cta">
+          <span>Scopri il corso</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item gold">Reaper</span>
+    <span class="marquee-item">Ableton Live</span>
+    <span class="marquee-item">FL Studio</span>
+    <span class="marquee-item gold">Pro Tools</span>
+    <span class="marquee-item">Logic Pro</span>
+    <span class="marquee-item">Cubase</span>
+    <span class="marquee-item gold">Studio One</span>
+    <span class="marquee-item">Bitwig</span>
+    <span class="marquee-item">Reason</span>
+    <span class="marquee-item gold">Audacity</span>
+    <span class="marquee-item">GarageBand</span>
+    <span class="marquee-item">Ardour</span>
+    <span class="marquee-item gold">Mixcraft</span>
+    <span class="marquee-item">Podcastle</span>
+    <span class="marquee-item gold">Reaper</span>
+    <span class="marquee-item">Ableton Live</span>
+    <span class="marquee-item">FL Studio</span>
+    <span class="marquee-item gold">Pro Tools</span>
+    <span class="marquee-item">Logic Pro</span>
+    <span class="marquee-item">Cubase</span>
+    <span class="marquee-item gold">Studio One</span>
+    <span class="marquee-item">Bitwig</span>
+    <span class="marquee-item">Reason</span>
+    <span class="marquee-item gold">Audacity</span>
+    <span class="marquee-item">GarageBand</span>
+    <span class="marquee-item">Ardour</span>
+    <span class="marquee-item gold">Mixcraft</span>
+    <span class="marquee-item">Podcastle</span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section id="manifesto">
+  <div class="manifesto-eyebrow reveal">La filosofia</div>
+  <p class="manifesto-text reveal">
+    Non è un corso.<br>
+    È il tuo <em>studio</em><br>
+    da zero.
+  </p>
+  <div class="manifesto-aside reveal-left">
+    Partire da zero non significa partire svantaggiati. Significa scegliere ogni cosa con consapevolezza: il setup, il workflow, il suono. Questo corso ti dà il metodo che i professionisti hanno impiegato anni a costruire.
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="features-header">
+    <h2 class="reveal">Cosa impari<br><em>davvero.</em></h2>
+    <p class="reveal">Quattro pilastri che trasformano la tua camera in uno studio professionale senza sprecare tempo o budget.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feat stagger-child">
+      <span class="feat-n">01</span>
+      <div class="feat-title">Setup Acustico</div>
+      <p class="feat-desc">Come trattare qualsiasi stanza con budget reale. Niente formule magiche, solo fisica applicata.</p>
+    </div>
+    <div class="feat stagger-child">
+      <span class="feat-n">02</span>
+      <div class="feat-title">DAW Workflow</div>
+      <p class="feat-desc">14 software coperti. Impari il metodo, non il bottone. Cambi DAW senza perdere velocità.</p>
+    </div>
+    <div class="feat stagger-child">
+      <span class="feat-n">03</span>
+      <div class="feat-title">Registrazione Live</div>
+      <p class="feat-desc">Voce, strumenti, field recording. Catturare suono pulito è un'abilità, non una fortuna.</p>
+    </div>
+    <div class="feat stagger-child">
+      <span class="feat-n">04</span>
+      <div class="feat-title">Mix &amp; Master</div>
+      <p class="feat-desc">Da session grezzo a release pronto. Catena di processing, balance e loudness con criterio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTER -->
+<section id="counter">
+  <div class="counter-bg" aria-hidden="true">120</div>
+  <div class="counter-left">
+    <span class="counter-n" id="counter-n">0</span>
+    <span class="counter-unit">Ore di formazione</span>
+  </div>
+  <div class="counter-right">
+    <h3 class="reveal">Ogni ora progettata per <em>avanzare</em>, non per riempire.</h3>
+    <p class="reveal">Nessun padding, nessun modulo inutile. 120 ore dense, strutturate per portarti da principiante assoluto a producer autonomo che sa quello che fa.</p>
+    <ul class="counter-list">
+      <li class="stagger-child">Lezioni video in HD con sottotitoli</li>
+      <li class="stagger-child">Project files originali da scaricare</li>
+      <li class="stagger-child">Sessioni Q&amp;A con i docenti</li>
+      <li class="stagger-child">Comunità privata di produttori</li>
+      <li class="stagger-child">Accesso a vita, aggiornamenti inclusi</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TEACHERS -->
+<section id="teachers">
+  <div class="teachers-label reveal">I docenti</div>
+  <div class="teachers-grid">
+    <div class="teacher-main reveal-scale">
+      <div>
+        <span class="teacher-number">01 — Docente principale</span>
+        <div class="teacher-avatar">CA</div>
+        <div class="teacher-name">Carlo Agus</div>
+        <div class="teacher-role">Producer &amp; Sound Designer</div>
+      </div>
+      <div>
+        <p class="teacher-bio">Oltre 15 anni di produzione professionale. Ha lavorato su pubblicazioni internazionali e formato centinaia di producer. Il suo approccio: meno plugin, più orecchio.</p>
+        <div class="teacher-tags">
+          <span class="tag">Mix</span>
+          <span class="tag">Sound Design</span>
+          <span class="tag">Reaper</span>
+          <span class="tag">Arrangement</span>
+        </div>
+      </div>
+    </div>
+    <div class="teacher-side">
+      <div class="teacher-card stagger-child">
+        <span class="teacher-number">02</span>
+        <div class="teacher-avatar">WE</div>
+        <div class="teacher-name">WhyEd</div>
+        <div class="teacher-role">Producer / Educator</div>
+        <p class="teacher-bio">Specializzato in workflow digitali e produzione beat. Porta un approccio moderno e diretto.</p>
+        <div class="teacher-tags">
+          <span class="tag">FL Studio</span>
+          <span class="tag">Ableton</span>
+        </div>
+      </div>
+      <div class="teacher-card stagger-child">
+        <span class="teacher-number">03</span>
+        <div class="teacher-avatar">MA</div>
+        <div class="teacher-name">Maria</div>
+        <div class="teacher-role">Vocal Coach &amp; Recording</div>
+        <p class="teacher-bio">Esperta di registrazione vocale e produzione per artisti. Sa far suonare qualsiasi microfono.</p>
+        <div class="teacher-tags">
+          <span class="tag">Registrazione</span>
+          <span class="tag">Pro Tools</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section id="materials">
+  <div class="mat-header">
+    <h2 class="reveal">COSA<br>OTTIENI</h2>
+    <p class="reveal">Tutto il necessario per costruire il tuo studio e il tuo metodo produttivo.</p>
+  </div>
+  <div class="mat-grid">
+    <div class="mat-item stagger-child">
+      <div class="mat-n">01</div>
+      <div class="mat-body">
+        <div class="mat-title">Lezioni Video</div>
+        <p class="mat-desc">120+ ore di video in HD con spiegazioni tecniche e sessioni pratiche live.</p>
+      </div>
+    </div>
+    <div class="mat-item stagger-child">
+      <div class="mat-n">02</div>
+      <div class="mat-body">
+        <div class="mat-title">Project Files</div>
+        <p class="mat-desc">Tutti i progetti originali dei docenti da scaricare, studiare e smontare.</p>
+      </div>
+    </div>
+    <div class="mat-item stagger-child">
+      <div class="mat-n">03</div>
+      <div class="mat-body">
+        <div class="mat-title">Guide PDF</div>
+        <p class="mat-desc">Cheatsheet, liste di controllo e reference card per ogni modulo del corso.</p>
+      </div>
+    </div>
+    <div class="mat-item stagger-child">
+      <div class="mat-n">04</div>
+      <div class="mat-body">
+        <div class="mat-title">Sessioni Live</div>
+        <p class="mat-desc">Q&amp;A mensili con i docenti. Porta i tuoi progetti e ricevi feedback diretto.</p>
+      </div>
+    </div>
+    <div class="mat-item stagger-child">
+      <div class="mat-n">05</div>
+      <div class="mat-body">
+        <div class="mat-title">Comunità Privata</div>
+        <p class="mat-desc">Accesso al gruppo di produttori. Condividi lavori, ricevi feedback, collabora.</p>
+      </div>
+    </div>
+    <div class="mat-item stagger-child">
+      <div class="mat-n">06</div>
+      <div class="mat-body">
+        <div class="mat-title">Aggiornamenti</div>
+        <p class="mat-desc">Il corso si aggiorna. Paghi una volta, accedi per sempre a tutti i nuovi contenuti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-watermark" aria-hidden="true">120 ORE.</div>
+  <div class="cta-label reveal">Pronto a iniziare?</div>
+  <h2 class="cta-title reveal">COSTRUISCI<br>IL TUO<br>STUDIO.</h2>
+  <p class="cta-sub reveal">Da zero. Al tuo ritmo. Con chi l'ha fatto davvero.</p>
+  <div class="mag-wrap" id="mag-wrap">
+    <a href="#" class="mag-btn" id="mag-btn">
+      <span>Iscriviti Adesso</span>
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M3 8h10M9 4l4 4-4 4"/>
+      </svg>
+    </a>
+  </div>
+  <p class="cta-note reveal">Accesso immediato · Garanzia 30 giorni</p>
+</section>
+
+<footer>
+  <span class="footer-logo">Sardinia Proud Action</span>
+  <span class="footer-copy">© 2026 — Home Studio Production Master Course</span>
+</footer>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+/* SCROLL PROGRESS */
+const prog = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const s = document.documentElement.scrollTop;
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  prog.style.width = (s / h * 100) + '%';
+}, {passive: true});
+
+/* NAV */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+}, {passive: true});
+
+/* ORB parallax on mouse */
+const orbA = document.getElementById('orb-a');
+const orbB = document.getElementById('orb-b');
+window.addEventListener('mousemove', (e) => {
+  const mx = e.clientX / window.innerWidth - 0.5;
+  const my = e.clientY / window.innerHeight - 0.5;
+  gsap.to(orbA, {x: mx * 60, y: my * 40, duration: 1.2, ease: 'power2.out'});
+  gsap.to(orbB, {x: mx * -40, y: my * -30, duration: 1.4, ease: 'power2.out'});
+}, {passive: true});
+
+/* HERO SCROLL PIN — text reveals on scrub */
+const heroTL = gsap.timeline({
+  scrollTrigger: {
+    trigger: '#hero-wrap',
+    start: 'top top',
+    end: '+=200%',
+    pin: '#hero',
+    scrub: 0.6,
+    anticipatePin: 1,
+  }
+});
+
+heroTL
+  .to('#hlabel', {opacity: 1, y: 0, duration: 0.3}, 0.05)
+  .to('#hl1', {'clip-path': 'inset(0 0 0% 0)', duration: 0.35, ease: 'power3.out'}, 0.1)
+  .to('#hl2', {'clip-path': 'inset(0 0 0% 0)', duration: 0.35, ease: 'power3.out'}, 0.22)
+  .to('#hl3', {'clip-path': 'inset(0 0 0% 0)', duration: 0.35, ease: 'power3.out'}, 0.34)
+  .to('#hmeta', {opacity: 1, y: 0, duration: 0.3}, 0.48)
+  .to('#hcta',  {opacity: 1, y: 0, duration: 0.3}, 0.58);
+
+/* hero ghost parallax */
+gsap.to('.hero-ghost', {
+  yPercent: 8,
+  ease: 'none',
+  scrollTrigger: {
+    trigger: '#hero-wrap',
+    start: 'top top',
+    end: '+=200%',
+    scrub: 1,
+  }
+});
+
+/* SECTION REVEALS */
+gsap.utils.toArray('.reveal').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, y: 0, x: 0, scale: 1,
+    duration: 0.9,
+    ease: 'power3.out',
+    scrollTrigger: {trigger: el, start: 'top 85%', toggleActions: 'play none none none'}
+  });
+});
+
+gsap.utils.toArray('.reveal-left').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, x: 0,
+    duration: 1,
+    ease: 'power3.out',
+    scrollTrigger: {trigger: el, start: 'top 85%', toggleActions: 'play none none none'}
+  });
+});
+
+gsap.utils.toArray('.reveal-scale').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, scale: 1,
+    duration: 1,
+    ease: 'power3.out',
+    scrollTrigger: {trigger: el, start: 'top 85%', toggleActions: 'play none none none'}
+  });
+});
+
+/* STAGGER CHILDREN — group by parent */
+const staggerGroups = new Map();
+document.querySelectorAll('.stagger-child').forEach(el => {
+  const p = el.parentElement;
+  if (!staggerGroups.has(p)) staggerGroups.set(p, []);
+  staggerGroups.get(p).push(el);
+});
+staggerGroups.forEach((children, parent) => {
+  gsap.to(children, {
+    opacity: 1, y: 0,
+    duration: 0.7,
+    ease: 'power3.out',
+    stagger: 0.1,
+    scrollTrigger: {trigger: parent, start: 'top 80%', toggleActions: 'play none none none'}
+  });
+});
+
+/* COUNTER */
+const counterEl = document.getElementById('counter-n');
+let counted = false;
+ScrollTrigger.create({
+  trigger: '#counter',
+  start: 'top 75%',
+  onEnter: () => {
+    if (counted) return;
+    counted = true;
+    const obj = {val: 0};
+    gsap.to(obj, {
+      val: 120, duration: 2.2,
+      ease: 'power2.out',
+      onUpdate: () => { counterEl.textContent = Math.round(obj.val); }
+    });
+    gsap.to('.counter-left', {opacity: 1, y: 0, duration: 0.6, ease: 'power3.out'});
+    gsap.to('.counter-unit', {opacity: 1, y: 0, duration: 0.6, delay: 0.2, ease: 'power3.out'});
+  }
+});
+
+/* MAGNETIC BUTTON */
+const magWrap = document.getElementById('mag-wrap');
+const magBtn  = document.getElementById('mag-btn');
+if (magWrap && magBtn) {
+  magWrap.addEventListener('mousemove', (e) => {
+    const r  = magBtn.getBoundingClientRect();
+    const dx = (e.clientX - (r.left + r.width  / 2)) * 0.35;
+    const dy = (e.clientY - (r.top  + r.height / 2)) * 0.35;
+    gsap.to(magBtn, {x: dx, y: dy, duration: 0.4, ease: 'power2.out'});
+  });
+  magWrap.addEventListener('mouseleave', () => {
+    gsap.to(magBtn, {x: 0, y: 0, duration: 0.6, ease: 'elastic.out(1, 0.5)'});
+  });
+}
+
+/* TEACHER CARD 3D TILT */
+document.querySelectorAll('.teacher-card, .teacher-main').forEach(card => {
+  card.style.transformStyle = 'preserve-3d';
+  card.addEventListener('mousemove', (e) => {
+    const r  = card.getBoundingClientRect();
+    const rx = ((e.clientY - (r.top  + r.height / 2)) / r.height) * -8;
+    const ry = ((e.clientX - (r.left + r.width  / 2)) / r.width)  *  8;
+    gsap.to(card, {rotateX: rx, rotateY: ry, duration: 0.3, ease: 'power2.out', transformPerspective: 800});
+  });
+  card.addEventListener('mouseleave', () => {
+    gsap.to(card, {rotateX: 0, rotateY: 0, duration: 0.6, ease: 'power3.out'});
+  });
+});
+
+/* counter-left initial state */
+gsap.set('.counter-left', {opacity: 0, y: 30});
+gsap.set('.counter-unit', {opacity: 0, y: 20});
+</script>
+</body>
+</html>

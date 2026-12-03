@@ -1,0 +1,3313 @@
+Fonte: E:/Cervello/1 DAL MAC/BACKUP-CRITICO-2026-07-25.zip!Personale.zip!≡ƒôä Personale/DOCUMENTAZIONI CV/why-universe-paper.backup.html
+
+[ | archive_document | 1]
+
+
+
+
+
+The Why Ecosystem — Technical Portfolio Paper · Edoardo @whyed
+
+
+
+
+
+
+
+  ↓ Esporta PDF
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+
+  
+Technical Portfolio Paper · Confidential · Edoardo @whyed
+
+  
+The Why
+Ecosystem
+
+  
+
+    Architettura, strategia e visione di un ecosistema software AI-native costruito su macOS.
+    Sound engineer, produttore musicale e builder: dal controllo DAW AI al motion graphics,
+    dall'album da 25 tracce ai 783 milioni di token Claude in 30 giorni.
+  
+
+  
+
+    
+
+      
+Autore
+      
+Edoardo · @whyed
+    
+    
+
+      
+Data
+      
+29 Maggio 2026
+    
+    
+
+      
+Progetti documentati
+      
+15 progetti
+    
+    
+
+      
+Stack
+      
+macOS · React · Python · C++ · Rust
+    
+    
+
+      
+Piattaforma
+      
+macOS 12 Monterey · Intel x86_64
+    
+  
+
+
+
+
+
+
+
+
+
+  
+Indice
+  
+    
+—Profilo AutoreEdoardo Porcu · London School of Sound · Studio Setup
+    
+—WhyEd — Artista & DiscografiaSAY I'M DIFFERENT · RAGEWINGS · Studio Cagliari · Singoli 2018–2025New
+    
+1.Abstract & Visione StrategicaPrincipi architetturali
+    
+2.Cronologia & Roadmap4 ere evolutive
+    
+3.WhyCremisi — Origini & BetaCollaborazione Carlo/Aura · primissima faseOrigine
+    
+4.WhyCremisiPlugin VST3+AU · AI DAW ControllerActive
+    
+5.WhyCavalryMCP Server · Motion Graphics via AIComplete
+    
+6.WhyPostContent Automation · 15 Agenti · IG + TikTok + YouTubeActive
+    
+7.WhyCalendarmacOS App · Biomeccanica · WhySpideyWIP
+    
+8.WhyEmuGBAAI Game Control · MCP + mGBA WASMWIP
+    
+9.WhySpideyMascotte pixel-art · GSAP · Brand Identity
+    
+10.Remotion Video WorkflowVideo programmabili · Karaoke · ElevenLabsInfra
+    
+11.CLACKAgente editor autonomo · Analisi viraleActive
+    
+12.RaincastAI App Generator · Tauri da testoInstalled
+    
+13.ScreenpipeScreen AI · MCP · Contesto visivo passivoInstalled
+    
+15.DesignoDesign Agent · 5 skill UI in paralleloAgent
+    
+—La Squadra — Tutti gli Agenti AIDev agents · 15 WhyPost · WhyEmuGBA · Designo · AuraNew
+    
+16.Strategie Prioritarie & AnalisiRaccomandazioni, architettura comune
+    
+17.Miracoli Tecnici — 10 BreakthroughSoluzioni impossibili rese reali
+    
+18.Progetti Correlati & Side-ProjectsRacing ADAS · RuView · Sardinia · PeoplePodcast
+    
+19.Tech Profile — Stack per Dominio10 domini tecnici, tecnologie dimostrate
+    
+20.Scheda Tecnica — Toolbox per OSMac · Windows · Ubuntu · Cross-platform · 80+ toolNew
+  
+
+
+
+
+
+  
+§ 1
+  
+Abstract & Visione Strategica
+  
+
+    Questo documento è un portfolio tecnico ad alta densità che censisce, analizza e contestualizza
+    l'intero ecosistema software costruito sotto l'identità whyed.
+  
+
+
+
+
+  
+
+    Il presente documento cataloga quindici sistemi software distinti, tutti progettati e implementati
+    da Edoardo (@whyed). L'ecosistema spazia dal controllo DAW via plugin VST3/AU al motion graphics programmabile
+    in React/TypeScript, dall'automazione completa del content marketing per social media (IG, TikTok, YouTube)
+    al controllo AI di emulatori Game Boy Advance.
+    La filosofia architetturale unificante è macOS-native (Tauri, JUCE, Electron)
+    e AI-first by design — l'intelligenza artificiale non è un layer opzionale ma
+    il sistema nervoso centrale di ogni applicazione.
+    Ogni progetto risolve un problema concreto e immediato nel flusso di lavoro creativo/tecnico dell'autore,
+    con architetture che privilegiano la velocità di iterazione, la modularità e l'estensibilità.
+  
+
+
+
+
+  
+
+    
+15
+    
+Progetti totali
+  
+  
+
+    
+5
+    
+App macOS native
+  
+  
+
+    
+100%
+    
+Open source
+  
+  
+
+    
+15
+    
+Agenti AI autonomi
+  
+  
+
+    
+783M
+    
+Token AI / 30 giorni
+  
+
+
+
+
+  
+
+    Principio fondamentale: ogni progetto Why è concepito per girare interamente
+    sul Mac locale dell'autore, sfruttando l'abbonamento Claude Pro già attivo tramite
+    claude -p headless. Nessuna API key separata, nessun costo cloud ricorrente.
+    Questo vincolo ha generato architetture più efficienti e resilienti rispetto a soluzioni SaaS equivalenti.
+  
+
+
+
+
+
+  
+Autore
+  
+Edoardo Porcu — @whyed
+  
+
+    Music producer, sound engineer, software developer. Cagliari, Italia.
+  
+
+
+
+
+
+  
+
+    
+Timeline
+    
+      
+2012–13Inizia a produrre musica, età 12–13 anni
+      
+2016–19Attività live come DJ/producer — eventi privati, club, feste
+      
+2017–18Formazione alla London School of Sound · Certificate of Completion
+      
+2019European Bartender School London · Don Quijote Spanish School
+      
+2019–20Bartender — Lucky Voice Soho, Londra
+      
+2019–22Social Media Manager & Producer — ITALY Properties, Milano
+      
+2022–23Digital Project Manager — Rare Game, Milano (e-commerce + AI integration)
+      
+2023Dealer — Vodafone, Bologna (telecomunicazioni B2B)
+      
+2023 →Freelance studio: mixing, mastering, produzione
+      
+2024Mixing & mastering album indie 3 tracce · EP pop-rock 5 tracce
+      
+2025Front-of-House Specialist — 051 Osteria, Bologna (Quadrilatero)
+      
+2024 →Sviluppo ecosistema software Why su macOS
+      
+2026783M token consumati in 30 giorni su Claude Pro — top 0.1% usage globale
+    
+  
+  
+
+    
+Competenze musicali
+    
+
+      Mixing
+      Mastering
+      Produzione
+      Sound Design
+      Beat Making
+      Remixing
+      Game Audio
+    
+    
+Generi
+    
+
+      DubstepElectronicHouseTechnoTrapEDMElectronic Pop
+    
+    
+Reference artistiche
+    
+
+      Skrillex
+      Fred again..
+      Four Tet
+    
+    
+Lingue
+    
+
+      Italiano — madrelingua
+      Inglese — C1 Avanzato
+      Spagnolo — base
+    
+  
+
+
+
+
+  
+Studio Setup — Hardware
+  
+
+    Audient Interface
+    Yamaha HS Monitors
+    Neumann U-87
+    Slate Microphone System
+    AKG Overhead Microphones
+    MIDI Keyboard
+    MacBook Pro Intel
+  
+
+
+
+
+
+  
+WhyEd
+  
+Produttore · Sound Engineer · Artista
+  
+
+    Oltre al software, Edoardo è attivo come produttore musicale, sound engineer e cantante
+    con studio fisico a Cagliari. Lo pseudonimo WhyEd accompagna una discografia
+    che spazia dall'elettronica lo-fi al metal, con collaborazioni nazionali e internazionali.
+  
+
+
+
+
+  
+
+    
+Studio & Workflow
+    
+      
+DAWLogic Pro X · Pro Tools · Ableton Live
+      
+InterfaceAudient — conversione A/D + preamp microfonico
+      
+MonitorYamaha HS — bilanciamento frequenze neutro
+      
+MicroNeumann U-87 · Slate Mic System · AKG Overhead
+      
+FilosofiaIn-the-box per recall rapido; tracking analogico per calore voci/acusti
+      
+QCConfronto costante con riferimenti commerciali · 10 revisioni · 2-4 settimane consegna
+      
+StudioInaugurato novembre 2023, Cagliari
+    
+  
+  
+
+    
+Expertise Musicale
+    
+
+      Mixing
+      Mastering
+      Produzione
+      Sound Design
+      Tracking
+      Beat Making
+      Remixing
+      Game Audio
+      Didattica
+    
+    
+Generi
+    
+
+      DubstepElectronicHouseTechnoTrapEDMLo-FiPop-RockMetal
+    
+    
+Riferimenti Artistici
+    
+
+      Skrillex
+      Fred again..
+      Four Tet
+    
+    
+Piattaforme
+    
+
+      SpotifyApple MusicSoundCloudSoundBetterAudiusMixcloud
+    
+  
+
+
+
+
+  
+Discografia — Opere Principali
+  
+    
+      
+
+        Anno
+        Opera
+        Formato
+        Collaboratori
+        Ruolo WhyEd
+      
+    
+    
+      
+
+        2018
+        "All Over"
+        Singolo
+        Semiprendebene, Drem, Hybrid
+        Co-produttore, feat.
+      
+      
+
+        2019
+        "My Loosing Dreams"
+        Singolo
+        FIFexclamation, Rekoj — Artwork: I. Kuvshinov
+        Artista principale, produttore
+      
+      
+
+        2020
+        "Liar"
+        Singolo
+        Solo release
+        Artista principale, produttore
+      
+      
+
+        2020
+        "ESPERA"
+        Singolo
+        Solo release
+        Artista principale, produttore
+      
+      
+
+        2022
+        "Drowning"
+        Singolo
+        Solo release
+        Artista principale, sound designer
+      
+      
+
+        2022
+        SAY I'M DIFFERENT Album · 25 tracce · 53 min
+        LP
+        Solo release
+        Autore, compositore, produttore unico
+      
+      
+
+        2022
+        "Back In the Train"
+        Singolo
+        Da SAY I'M DIFFERENT
+        Artista principale
+      
+      
+
+        2022
+        "Try On Me"
+        Singolo
+        Da SAY I'M DIFFERENT
+        Autore unico — musica e testi
+      
+      
+
+        2024
+        "Stars (feat. WhyEd)"
+        Singolo
+        RAGEWINGS — prod. Carlo Figus, video: Aramald Productions
+        Cantante solista e corista
+      
+      
+
+        2024/25
+        "Waiting for next Friday"
+        Singolo
+        RAGEWINGS — prod. Carlo Figus
+        Cantante solista e corista
+      
+    
+  
+
+
+
+
+  
+
+    Nota sulla dualità dei ruoli: nella collaborazione RAGEWINGS, Edoardo separa consapevolmente
+    l'identità di ingegnere del suono da quella di interprete vocale. Produzione, mixing e mastering
+    vengono delegati a Carlo Figus (Sardinia Proud-Action), mentre lui si concentra esclusivamente
+    sulla performance. Questo dimostra maturità professionale rara: sa quando cedere il controllo tecnico.
+  
+
+
+
+
+  
+  
+RAGEWINGS — Stars (feat. WhyEd) · 28 ottobre 2024 · Videoclip ufficiale
+
+
+
+
+
+  
+§ 2
+  
+Cronologia & Roadmap
+  
+
+    L'ecosistema si è evoluto in quattro ere distinte, ciascuna caratterizzata da un salto qualitativo
+    nell'ambizione tecnica e nella sofisticazione architettuale.
+  
+
+
+
+
+  
+
+    
+Era 1 · Origini
+    
+
+      WhyCremisi fase beta — primissima versione VST3 con AI multi-provider su JUCE 7. Collaborazione con Carlo/Aura (Linux backend).
+      Proof-of-concept del bridge OSC↔WebSocket↔React. Definisce il paradigma "plugin = layer intelligente sul DAW".
+      Il Remotion Video Workflow nasce come infrastruttura base per tutti i video futuri.
+    
+  
+  
+
+    
+Era 2 · Ecosistema Why — Fine 2025
+    
+
+      Nasce il brand Why. WhyCavalry porta l'AI nel motion graphics via MCP file-bridge.
+      WhyCremisi evolve dalla fase beta: JUCE 8, 6 provider AI, flight recorder JSONL,
+      BotFace con 9 stati, AU format per Logic/GarageBand.
+      WhyPost diventa il progetto più complesso: 15 agenti Python, 10 cron jobs,
+      Mission Control React full-stack, pipeline EXEL→SCRIPT→ASSET→CLACK→SAFETY→PUBLISHER.
+    
+  
+  
+
+    
+Era 3 · Espansione macOS — 2026
+    
+
+      WhyCalendar porta l'AI nella gestione del tempo con stile biomeccanico e mascotte WhySpidey.
+      WhyEmuGBA sperimenta il controllo AI di videogiochi via MCP/WebSocket + mGBA WASM.
+      cornettino-facts (2026-05-19) — primo video verticale completato con karaoke sincronizzato.
+    
+  
+  
+
+    
+Era 4 · Tool & Agent Layer — 2026
+    
+
+      HyperFrames, Raincast, Screenpipe installati come tool di sistema.
+      Designo emerge come agente design specializzato con 5 skill UI in parallelo.
+      CLACK evolve da semplice renderer a agente editor autonomo con memoria editoriale.
+      WhySpidey si consolida come mascotte modulare del brand con pipeline Remotion dedicata.
+    
+  
+
+
+
+
+
+  
+§ 3
+  
+WhyCremisi — Fase Beta & Origini
+  
+
+    Il punto di partenza: WhyCremisi nella sua primissima forma, costruito in collaborazione
+    con Carlo (agente Aura, Linux) su JUCE 7. Non un progetto separato — è il capitolo 1 di WhyCremisi.
+  
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCremisi — Fase Beta
+      
+JUCE 7 · Prima collaborazione Carlo/Aura (Linux backend) · Bridge OSC↔WebSocket↔React · Repo GitHub pubblico
+    
+    
+
+      Beta / Origine
+      VST3
+    
+  
+  
+
+    
+
+      Il capitolo 1 di WhyCremisi — chiamato inizialmente con un nome diverso preso come spunto
+      ma sempre identico nella visione. Primo plugin VST3 con AI multi-provider costruito su JUCE 7 + CMake,
+      in collaborazione con Carlo (agente Aura, macchina Linux) che si occupava del backend C++
+      mentre Edoardo curava frontend React e UI. Introduce tutti i paradigmi che definiscono WhyCremisi:
+      bridge OSC per il DAW, WebSocket interno per collegare C++ a React, AI multi-provider
+      (Anthropic + Ollama), toolbox modulare OSC→React widget dinamici. Il branch heartbroken
+      (commit prefix HEARTBROKEN:) custodisce tutto il lavoro evolutivo.
+      Con JUCE 8 e il rename definitivo a WhyCremisi inizia la versione che conosciamo oggi.
+    
+    
+
+      
+
+Repo GitHub
+OfficialWhyEd/VST-PlugIn-Ai
+      
+
+Cartella beta
+~/Documents/Dev/VST-Projects/ (JUCE 7 era)
+      
+
+Collaborazione
+Edoardo (Frontend/UI) + Carlo/Aura (C++ backend, Linux)
+      
+
+Evoluzione
+JUCE 7 → JUCE 8 + AU + flight recorder + 6 AI providers
+    
+    
+
+      JUCE [IDENTIFICATIVO OMESSO]/jsonOSC UDP
+    
+    
+
+      
+Prima implementazione bridge OSC → C++ → React
+      
+AI multi-provider: Anthropic + Ollama come priorità
+      
+Toolbox modulare: ogni OSC event → widget React
+      
+WebView JUCE con frontend React interno
+      
+Collaborazione remota: Edoardo (Mac) + Carlo (Linux)
+      
+→ Evoluto in WhyCremisi con JUCE 8 + AU + flight recorder
+    
+  
+
+
+
+
+
+  
+§ 4
+  
+WhyCremisi
+  
+
+    L'evoluzione della fase beta. Non è un effetto audio —
+    è un layer di controllo e intelligenza sopra il DAW.
+  
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCremisi
+      
+Plugin VST3+AU+Standalone · JUCE 8 · 6 Provider AI · Flight Recorder JSONL · BotFace mascotte
+    
+    
+
+      Attivo
+      VST3/AU
+    
+  
+  
+
+    
+
+      WhyCremisi è il plugin definitivo per il master channel — non è un effetto, non è un utility plugin.
+      È un sistema cognitivo che osserva ogni azione del producer, la registra in un flight recorder
+      JSONL append-only (O(1) per evento), parla con 6 provider AI contemporaneamente e controlla il DAW
+      via OSC (Ableton Live, REAPER, Bitwig). Il frontend React 19 è costruito attorno alla mascotte
+      BotFace — una faccia SVG animata con 9 stati emotivi che deve essere "sempre viva"
+      (glow pulsante, pupil drift, scan-line su transizioni di stato, reactive rings al ricevere risposte AI).
+      AU format aggiunto il 09/05/2026 per compatibilità Logic Pro / GarageBand.
+      14/14 test automatizzati pass sul plugin reale.
+    
+    
+
+      
+
+Cartella
+~/Documents/Dev/VST-Projects/WhyCremisi
+      
+
+Branch
+heartbroken-claude
+      
+
+JUCE
+8.0.12 · ~/Documents/Dev/SDKs/JUCE
+      
+
+AI Providers
+Ollama · Anthropic · OpenAI · OpenRouter · Groq · Gemini
+      
+
+WebSocket
+RFC 6455 · porta 8080 · SHA1 inline
+      
+
+OSC
+UDP 9000/9001 · 33ms timer broadcast
+      
+
+Sessions path
+~/Library/Application Support/WhyCremisi/
+      
+
+Test suite
+14/14 pass · mock_websocket_server.py
+    
+    
+
+      JUCE 8.0.12CMake 4.3.2AppleClang 14React 19Vite 8Tailwind v4framer-motion 12WebSocket RFC6455OSC UDPJSONLlibcurlnlohmann/json
+    
+    
+
+      
+Flight Recorder JSONL append-only (O(1) per evento)
+      
+getPlayHead() universale per ogni DAW (zero config)
+      
+BotFace — mascotte SVG con 9 stati animati
+      
+SessionPanel — timeline eventi filtrabile per 12 tipi
+      
+OscBridge dual-send (AbletonOSC + REAPER)
+      
+Optimistic transport update @33ms
+      
+session.get / session.data / session.event protocol
+      
+Tab: COMMAND · MASTER · TELEMETRY · SESSIONS
+      
+Rate limiting OSC: meter ogni 500ms, pos ogni 1000ms
+      
+mock_ableton_osc.py per test senza DAW fisico
+    
+    
+
+      
+
+
+
+WhyCremisi · COMMAND tab · BotFace: thinking
+      
+
+● Transport: PLAYING  Bar 4.2  BPM 128.0  Key C min
+
+session.get → loading last 200 events from JSONL…
+
+✓ context: 47 transport events · 12 ai_prompts · 3 daw_commands
+
+
+
+USER: analizza la sessione e dimmi cosa migliorare nel mix
+
+[BotFace → thinking] ···
+
+AI: La kick ha troppa presenza a 80Hz rispetto al bass. Suggerisco un high-pass…
+      
+    
+  
+
+
+
+
+
+  
+§ 5
+  
+WhyCavalry
+  
+MCP Server per Cavalry — il file bridge che porta Claude nel motion graphics.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCavalry
+      
+MCP Server TypeScript · File Bridge · 17 tools · App Electron standalone · 7 motion templates
+    
+    
+
+      Completato
+      MCP
+    
+  
+  
+
+    
+
+      WhyCavalry risolve un problema fondamentale: Cavalry (app professional motion graphics macOS)
+      non espone né HTTP API né AppleScript avanzato. La soluzione è un file bridge elegante:
+      il server MCP scrive comandi JSON in ~/.whycavalry/cmd/; uno script JS incollato nel
+      Script Editor di Cavalry polling quella cartella, esegue i comandi e scrive i risultati in
+      ~/.whycavalry/res/. Claude legge i risultati come tool output.
+      Include anche /Applications/WhyCavalry.app — un'app Electron standalone con chatbot
+      integrato che invia comandi a Cavalry senza passare da Claude, con icona personalizzata dal logo di Edoardo.
+    
+    
+
+      
+
+Cartella
+~/Documents/WhyCavalry/
+      
+
+MCP config
+~/.claude/mcp.json
+      
+
+MCP tools
+17 tools
+      
+
+App standalone
+/Applications/WhyCavalry.app (Electron)
+      
+
+Bridge poll
+~/.whycavalry/cmd/ → res/
+      
+
+Templates
+7 motion graphics templates
+    
+    
+
+      TypeScriptMCP JSON-RPCElectronNode.jsFile I/O bridge
+    
+    
+
+      
+kinetic_text · logo_animation · lower_third
+      
+particles · text_reveal · shape_morph · data_viz_bars
+      
+scene.ts · layers.ts · animation.ts (tool modules)
+      
+motionTemplates.ts — 7 template predefiniti
+      
+Electron chatbot standalone con icona custom
+      
+Script bridge da incollare nel Script Editor Cavalry
+    
+  
+
+
+
+
+
+  
+§ 6
+  
+WhyPost
+  
+
+    Il sistema più complesso dell'ecosistema: content automation completa
+    a costo zero con 15 agenti AI autonomi.
+  
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyPost
+      
+15 agenti Python · 5–7 video/giorno · IG + TikTok + YouTube Shorts · Roadmap 100%
+    
+    
+
+      Attivo
+      100% Roadmap
+    
+  
+  
+
+    
+
+      WhyPost è l'architettura più ambiziosa dell'ecosistema: un sistema completo di content automation
+      che produce e pubblica 5–7 video short-form al giorno su Instagram Reels, TikTok e YouTube Shorts,
+      a costo operativo zero (usa esclusivamente claude -p headless con
+      l'abbonamento Pro già attivo). L'intera pipeline — dall'ideazione alla pubblicazione — è gestita
+      da 15 agenti Python specializzati coordinati da 10 cron job. Il frontend Mission Control è una
+      React app full-stack con 7 pagine complete. Il buffer strategico mantiene sempre 7 giorni di video
+      pronti per assorbire eventuali rate limit di Claude Pro. Roadmap di 7 settimane completata al 100%.
+    
+    
+
+      
+
+Cartella
+~/Documents/WhyPost/
+      
+
+Produzione
+5–7 video/giorno
+      
+
+UI
+React · localhost:5173
+      
+
+API backend
+Flask · localhost:5174
+      
+
+Claude calls
+<10/giorno
+      
+
+Buffer target
+7 giorni sempre pieni
+      
+
+Cron jobs
+10 attivi
+      
+
+DB
+SQLite (ideas.db · metrics.db)
+    
+    
+
+      Python 3.[IDENTIFICATIVO OMESSO] -p headlessedge-ttsPexels APIPixabaywhisper.cppRemotionReact + ViteFlaskMeta Graph APITikTok API v2YouTube Data API v3
+    
+
+    
+
+      
+Pipeline giornaliera (cron)
+      
+
+        06:00 → EXEL (scrape Reddit+RSS+HN+YT)  
+        07:00 → SCRIPT (claude -p hook+body+CTA)
+
+        07:30 → ASSET (TTS+Pexels+whisper)  
+        08:00 → CLACK (Remotion render)
+
+        08:30 → SAFETY → ogni 15min → PUBLISHER (IG→TikTok→YT)
+
+        22:00 → TELEMETRY  
+        Dom 09:00 → OPUS weekly review  
+        Dom 09:30 → CLACK_RESEARCH
+      
+    
+
+    
+
+      
+EXEL — scraping Reddit, RSS, HN, YT trending → ideas.db
+      
+SCRIPT — Claude Sonnet headless: hook + body + CTA
+      
+ASSET — edge-tts + Pexels B-roll + whisper.cpp captions
+      
+CLACK — Remotion renderer (Multi, Tutorial, BestOf)
+      
+SAFETY — content moderation (regole hard + Sonnet edge case)
+      
+PUBLISHER — cascade IG → TikTok → YouTube Shorts
+      
+TELEMETRY — metriche post >24h via Graph API
+      
+OPUS — weekly review con Claude Opus ogni domenica
+      
+MEMORY — memoria editoriale cross-sessione
+      
+VIDEO_ANALYST — analisi video con claude -p
+      
+CalendarPage — drag & drop tipi video per giorno
+      
+7 pagine React: Dashboard · Queue · Calendar · Agents · Memory · Settings · ClackDirector
+    
+    
+
+
+      
+
+
+
+Mission Control · localhost:5173 · Dashboard
+      
+
+WhyPost  Buffer: ████████ 7/7 giorni ✓  Queue: 3 in render  Published today: 2
+
+08:00 CLACK rendering "5 AI tools sottovalutati"… ▓▓▓▓▓░░░ 62%
+
+08:30 SAFETY check → OK → PUBLISHER pronto
+
+ogni 15min  PUBLISHER: IG ✓  TikTok ✓  YouTube disabled
+
+22:00 TELEMETRY: ultimo video → 2.4k views · 340 likes · 89 saves
+      
+    
+  
+
+
+
+
+
+  
+§ 7
+  
+WhyCalendar
+  
+App macOS nativa con stile biomeccanico, AI integrata e mascotte vivente.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCalendar
+      
+Tauri v2 + React 19 · Stile biomeccanico Marathon-inspired · WhySpidey · Google Calendar OAuth2
+    
+    
+
+      In sviluppo
+      macOS App
+    
+  
+  
+
+    
+
+      WhyCalendar è un'app macOS nativa (Tauri v2 + React 19 + Rust) per organizzare la giornata
+      con intelligenza artificiale. L'estetica è biomeccanica ispirata a Marathon the Game:
+      font NeuePower-Ultra per i display, QZ Teletype per i numeri da terminale, effetto slot machine
+      su ogni numero prima di mostrarne il valore reale. La Timeline è il cuore visivo — mostra la
+      durata della giornata in modo "biologicamente affascinante" e rimane sempre visibile in basso.
+      Integrazione reale Google Calendar OAuth2. Morning Brief con cards espandibili all'apertura.
+      La mascotte WhySpidey si muove autonomamente tra 7 zone UI con fisica reale.
+    
+    
+
+      
+
+Cartella
+~/Documents/WhyCalendar/
+      
+
+App installata
+/Applications/WhyCalendar.app
+      
+
+Font display
+NeuePower-Ultra + QZ Teletype
+      
+
+Google OAuth2
+Client ID: 364209167064-ag3u2k28…
+      
+
+AI engine
+Claude CLI (nessuna API key extra)
+      
+
+Window style
+titleBarStyle: Overlay (traffic light nativi)
+    
+    
+
+      Tauri v2React 19TypeScriptFramer MotionVite 8RustGoogle Calendar APINeuePower-UltraQZ Teletype
+    
+    
+
+      
+Timeline biomeccanica — sempre visibile, multi-giorno (-2 … +2)
+      
+Morning Brief — cards espandibili all'apertura app
+      
+Modalità Standby — orologio grande + notifiche
+      
+SlotDigit — effetto slot machine su tutti i numeri
+      
+WhySpidey mascotte — fisica reale, zampe animate su movimento
+      
+Icona squircle Apple HIG 22.37% mask
+      
+Build Intel x86_64 da source (mai arm64)
+      
+Claude CLI per AI (nessuna API key separata)
+    
+  
+
+
+
+
+
+  
+§ 8
+  
+WhyEmuGBA
+  
+Bridge real-time tra intelligenza artificiale e Game Boy Advance.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyEmuGBA
+      
+Node.js + TypeScript + MCP JSON-RPC · mGBA WASM in browser · 20 tools · 6 sub-agents AI
+    
+    
+
+      In sviluppo
+      MCP
+    
+  
+  
+
+    
+
+      WhyEmuGBA è un esperimento radicale: far giocare Claude a giochi Game Boy Advance.
+      Un server Node.js sulla porta 9876 serve mGBA WASM in browser ed espone 20 MCP tools
+      (get_screen, press_button, skip_frames, read_memory, ecc.)
+      che permettono a Claude di vedere lo schermo GBA e premere tasti.
+      6 sub-agents specializzati: Vision (analisi schermata), Battle (combattimento), Explorer (navigazione mappa),
+      Text (lettura dialoghi), Controller (input fisici), Memory (lettura RAM GBA per stato di gioco reale).
+      Progetto preso in mano da Claude Code dopo che opencode aveva fallito per context overflow.
+    
+    
+
+      
+
+Cartella
+~/whyemugba/
+      
+
+Server
+localhost:9876
+      
+
+MCP tools
+20 tools
+      
+
+Sub-agents
+Vision · Battle · Explorer · Text · Controller · Memory
+    
+    
+
+      Node.jsTypeScriptWebSocketMCP JSON-RPCmGBA WASMVanilla JS
+    
+    
+
+      
+get_screen — screenshot base64 dello schermo GBA
+      
+press_button — A/B/Start/Select/D-pad simulati
+      
+skip_frames — avanza N frame senza input
+      
+read_memory — lettura RAM GBA (HP, posizione, stato battaglia)
+      
+6 sub-agents con ruoli specializzati
+      
+Fix path: ~/whyemugba/ (non ~/.whyemugba/)
+    
+  
+
+
+
+
+
+  
+§ 9
+  
+WhySpidey
+  
+Mascotte pixel-art del brand Why — struttura modulare, pipeline Remotion, GSAP physics.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhySpidey
+      
+Ragno pixel-art SVG · GSAP animate · Remotion pipeline · Brand mascot · "W" sul dorso
+    
+    
+
+      Completato
+      Brand
+    
+  
+  
+
+    
+
+      WhySpidey è la mascotte del brand Why — un ragno pixel-art bianco/crema (#f4f4f0)
+      con la "W" di WhyCalendar incisa in negativo sul dorso. Struttura modulare in 4 stadi:
+      SVG statico → animazioni GSAP → ambienti/ragnatele → pipeline Remotion per render finale.
+      8 zampe (4 sinistra + 4 destra) con teste e 4 occhi ciascuna, gait alternato realistico,
+      respiro organico, blink periodico. Usato come mascotte in WhyCalendar (si muove autonomamente
+      nella UI con gravità e ease in/out) e come soggetto di una pipeline Remotion separata.
+    
+    
+
+      
+
+Cartella
+~/Documents/WhySpidey/
+      
+
+ViewBox
+0 0 100 100
+      
+
+Colori
+corpo #f4f4f0 · bg #111111
+      
+
+Baricentro GSAP
+transform-origin: 50px 82px
+    
+    
+
+      SVGGSAPRemotionReactcrispEdges rendering
+    
+    
+
+      
+avviaIdle() — respiro + blink + oscillazione zampe
+      
+loopRespiro() — pulsazione corpo isolata
+      
+loopBlink() — occhi che si chiudono periodicamente
+      
+camminata({ direzione, distanzaTotale }) — gait 8 zampe
+      
+01_forma_base → 02_gsap → 03_ambienti → 04_render
+      
+Render Remotion: Root.tsx + WhySpidey.tsx
+    
+  
+
+
+
+
+
+  
+§ 10
+  
+Remotion Video Workflow
+  
+Infrastruttura base per tutti i video — kinetic typography, karaoke, B-roll cinematografico.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Remotion Video Workflow
+      
+React 19 + TypeScript + Tailwind v4 · ElevenLabs TTS · Whisper word-level · Fix macOS 12
+    
+    
+
+      Ongoing
+      Infrastruttura
+    
+  
+  
+
+    
+
+      Il sistema di render video basato su Remotion 4.0.459 — ogni video è un componente React
+      che compone audio ElevenLabs, trascrizioni Whisper word-level per karaoke sincronizzato al frame,
+      e B-roll cinematografico. Il template base (~/Remotion/_template) ha tutti i pacchetti
+      @remotion pre-installati e il fix macOS 12 Monterey integrato (avcompat_full.dylib).
+      Layout obbligatorio a due zone: animazioni top 680px / testo bottom 360px, mai sovrapposti.
+      Render: ~20 minuti per 3 minuti di video a 30fps su Mac Intel, con --concurrency=1
+      e Chrome come browser engine.
+    
+    
+
+      
+
+Template
+~/Remotion/_template
+      
+
+Video completati
+01-intro-edoardo · il-cornettino · cornettino-facts
+      
+
+Whisper CLI
+~/Library/Python/3.9/bin/whisper
+      
+
+Render time
+~20 min per 3 min · --concurrency=1
+      
+
+Fix macOS 12
+avcompat_full.dylib
+      
+
+Zona animazioni
+top 680px · AZ_CY ≈ 340px
+    
+    
+
+      Remotion 4.0.459React [IDENTIFICATIVO OMESSO] v4ElevenLabs ITWhisper mediumffmpeg@remotion/transitions@remotion/google-fonts@remotion/lottie@remotion/preload
+    
+    
+
+      
+Kinetic typography con spring fisico (damping:12, stiffness:120)
+      
+Karaoke word-level sincronizzato al millisecondo
+      
+Layout due zone obbligatorio (animazioni top / testo bottom)
+      
+Font: Georgia/Charter per parole emotive, Inter per normale
+      
+ACCENT dict: parola → colore per highlight chiave
+      
+B-roll con fade-in/out helper fi(), dark cinematografico
+      
+TransitionSeries con fade, slide, wipe, clockWipe, zoomBlur
+      
+preloadAudio/preloadVideo in index.ts anti-frame-bianco
+    
+  
+
+
+
+
+
+  
+§ 11
+  
+CLACK
+  
+Agente editor video autonomo — analisi virale, karaoke, memoria editoriale.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+CLACK
+      
+Agente editor autonomo · Karaoke word-level · Analisi TikTok/IG viral · clack_memory.json
+    
+    
+
+      Parte di WhyPost
+    
+  
+  
+
+    
+
+      CLACK non è un semplice renderer — è un agente editor con autonomia totale
+      e memoria propria. Studia i video più virali di TikTok/Instagram scaricandoli con yt-dlp,
+      analizza hook timing, motion graphics, cut rhythm e audio energy tramite claude -p,
+      e salva ogni insight in data/clack_memory.json per usarli nei render futuri.
+      Le karaoke captions sono generate parola per parola, sincronizzate al millisecondo usando
+      i timestamp di edge-tts SubMaker. L'obiettivo dichiarato: video indistinguibili da creators
+      con 1M+ follower. Integra 3 template Remotion (WhyMultiTemplate, WhyTutorialTemplate, WhyBestOfTemplate).
+    
+    
+
+      Remotionedge-tts SubMakeryt-dlpclaude -pclack_memory.json
+    
+    
+
+      
+Karaoke captions word-level sincronizzate al ms
+      
+Download + analisi video virali con yt-dlp
+      
+Template library dinamica (GitHub + npm + custom)
+      
+Memoria editoriale persistente cross-sessione
+      
+CLACK_RESEARCH ogni domenica (trova nuovi viral)
+      
+CLACK_DIRECTOR — supervisione qualità produzione
+    
+  
+
+
+
+
+
+  
+§ 12 – 14
+  
+Tool Layer: Raincast, Screenpipe
+  
+Strumenti installati come infrastruttura di sistema, non come prodotti finali.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+§12 · HyperFrames
+      
+HeyGen open source · Monorepo Bun · GPU shader transitions · Rendering Lambda · Studio UI
+    
+    
+Installato
+  
+  
+
+    
+Monorepo open source HeyGen per video programmabili in React. Package manager: Bun. Include @hyperframes/studio (UI analoga a Remotion Studio), @hyperframes/shader-transitions (GPU), @hyperframes/aws-lambda (render cloud). Installato come alternativa/complemento a Remotion.
+    
+
+      
+
+Cartella
+~/Documents/HyperFrame/
+      
+
+Package manager
+Bun (bun.lock — non npm)
+    
+    
+
+BunReactGPU ShadersAWS Lambda render
+  
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+§13 · Raincast
+      
+AI App Generator · Tauri+React+Rust da descrizione testuale · Intel x86_64 compilato da source
+    
+    
+Installato
+  
+  
+
+    
+Generatore di app desktop native: descrivi cosa vuoi in italiano o inglese e Raincast scaffolda e costruisce un'app Tauri (React + Rust) pronta. Installato in /Applications/Raincast.app, compilato da source Intel x86_64. Repo: github.com/tihiera/raincast.
+    
+TauriReactRustIntel x86_64
+  
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+§14 · Screenpipe
+      
+v2.4.228 · Screen recorder AI · MCP integration · Contesto visivo passivo per Claude
+    
+    
+v2.4.228
+  
+  
+
+    
+Screenpipe registra continuamente schermo e audio, li rende ricercabili e li espone a Claude via MCP (claude mcp add screenpipe -- npx -y screenpipe-mcp@latest). Claude può analizzare lo schermo senza screenshot manuali — utile per monitorare opencode e altri agenti. Su macOS Monterey Intel richiedeva permessi screen recording + accessibilità garantiti manualmente.
+    
+MCPnpx screenpipe-mcpmacOS MontereyScreen recording
+  
+
+
+
+
+
+  
+§ 15
+  
+Designo
+  
+Agente design AI con identità precisa — 5 skill UI obbligatorie in parallelo, zero slop.
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Designo
+      
+Agente Claude specializzato · 5 skill UI in parallelo · Output ~/Documents/Designo Design/ · "Non accetta slop. Mai."
+    
+    
+Agente
+  
+  
+
+    
+
+      Designo è un'identità agente con una regola assoluta: usa sempre le 5 skill UI in parallelo,
+      senza eccezioni. Identità dichiarata: "Sei Designo. Sei un designer senior ossessionato dalla
+      perfezione visiva. Non accetti slop. Mai." Ogni output viene salvato in
+      ~/Documents/Designo Design/<progetto>/ (mai sul Desktop, mai altrove).
+      Il brainstorming skill viene invocato prima di qualsiasi lavoro creativo.
+    
+    
+
+      
+
+Output folder
+~/Documents/Designo Design/
+      
+
+Skill obbligatorie
+5 in parallelo sempre
+    
+    
+
+      
+Impeccable — UI audit + polish
+      
+Taste Skill — metric-based design rules
+      
+Awesome DESIGN.md — 73 brand reference files
+      
+SkillUI — design system extraction
+      
+UI UX Pro Max — 50+ stili, 161 palette, 57 font pairing
+      
+Brainstorming skill obbligatorio pre-implementazione
+    
+  
+
+
+
+
+
+  
+Squadra
+  
+La Squadra — Tutti gli Agenti AI
+  
+
+    Ogni progetto Why non è stato costruito da uno sviluppatore solo: è stato costruito da un team distribuito su tre sistemi operativi,
+    composto da agenti specializzati con ruoli precisi. Questo è il roster completo.
+  
+
+
+
+
+Dev Agents — Ambiente di sviluppo
+
+
+  
+
+    
+macOSClaude Code
+    
+Orchestratore principale. CLI + Desktop App. Scrive, debugga, refactora, esegue comandi, gestisce git. Ha costruito l'intero ecosistema Why.
+    
+claude-sonnet-4-6 · 783M token/30gg
+  
+  
+
+    
+macOSopencode
+    
+LLM coding agent alternativo. Usato in parallelo su sessioni lunghe, context overflow management. Primo agente su WhyEmuGBA prima del passaggio a Claude Code.
+    
+DeepSeek v3/v4 · sessioni autonome
+  
+  
+
+    
+macOSScreenpipe MCP
+    
+Agente visivo passivo. Registra schermo e audio continuamente, li espone via MCP. Permette a Claude di "vedere" senza screenshot manuali.
+    
+v2.4.228 · npx screenpipe-mcp
+  
+  
+
+    
+macOSGraphify
+    
+Knowledge graph CLI. Analizza il codebase AST e costruisce grafi di dipendenze. Usato per navigare progetti complessi senza leggere ogni file.
+    
+graphify query · path · explain
+  
+  
+
+    
+CloudClaude claude.ai/code
+    
+Sessioni web per review architetturale, brainstorming, analisi di documenti lunghi quando il contesto CLI è esaurito.
+    
+claude.ai/code · web interface
+  
+  
+
+    
+UbuntuAura (Carlo)
+    
+Agente su macchina Linux esterna. Prima collaborazione remota su WhyCremisi v1 beta: gestiva il backend C++ JUCE mentre Claude Code lavorava sul bridge OSC/React.
+    
+macchina Linux di Carlo · WhyCremisi v1
+  
+
+
+
+WhyPost Agents — 15 agenti Python autonomi (macOS)
+
+
+  
+
+    
+WhyPostEXEL
+    
+Trend hunter. Trova argomenti virali su TikTok/IG tech & AI tramite web search. Alimenta il pipeline con topic ad alto potenziale.
+  
+  
+
+    
+WhyPostSCRIPT
+    
+Script writer. Ricerca informazioni aggiornate sull'argomento scelto e scrive script ottimizzati per video brevi (60–90 secondi).
+  
+  
+
+    
+WhyPostVOICE
+    
+Generatore TTS. Converte lo script in voiceover con edge-tts (Microsoft offline) o ElevenLabs per voice clone personalizzato.
+  
+  
+
+    
+WhyPostCLACK
+    
+Editor video autonomo. Sceglie il template Remotion, sincronizza karaoke word-by-word, gestisce SFX e transizioni. Cuore creativo del pipeline.
+  
+  
+
+    
+WhyPostCLACK Director
+    
+Supervisore di CLACK. Coordina la selezione template, analizza lo stile virale, ottimizza il ritmo visivo del video.
+  
+  
+
+    
+WhyPostCLACK Research
+    
+Ricercatore editoriale di CLACK. Cerca nuove tecniche editing virali, template Remotion open source, trend visivi della settimana.
+  
+  
+
+    
+WhyPostVIDEO_ANALYST
+    
+Analista video con claude -p. Valuta il video prodotto prima della pubblicazione: hook, pacing, qualità testo, conformità piattaforma.
+  
+  
+
+    
+WhyPostPUBLISHER
+    
+Publisher multi-piattaforma. Gestisce l'upload e la pubblicazione su Instagram, TikTok e YouTube Shorts con metadata ottimizzati.
+  
+  
+
+    
+WhyPostASSET
+    
+Asset manager. Scarica e gestisce immagini stock da Pexels/Pixabay, prepara le risorse visive per il video producer.
+  
+  
+
+    
+WhyPostCALENDAR
+    
+Pianificatore editoriale. Gestisce il calendario contenuti, sceglie i topic in base a stagionalità e frequenza ottimale per ogni piattaforma.
+  
+  
+
+    
+WhyPostMEMORY
+    
+Memoria persistente. Accumula lezioni da ogni ciclo di produzione: cosa ha funzionato, cosa no. Alimenta tutti gli altri agenti con contesto storico.
+  
+  
+
+    
+WhyPostSAFETY
+    
+Guardrail. Valida i contenuti prima della pubblicazione — policy check per Instagram, TikTok e YouTube. Blocca contenuti a rischio ban.
+  
+  
+
+    
+WhyPostTELEMETRY
+    
+Analytics tracker. Raccoglie metriche post-pubblicazione (views, engagement, reach) e le restituisce al loop per ottimizzare i topic futuri.
+  
+  
+
+    
+WhyPostWEB_SEARCH
+    
+Motore di ricerca condiviso (DuckDuckGo). Usato da EXEL, SCRIPT, CLACK e PUBLISHER come fonte di dati freschi in tempo reale.
+  
+  
+
+    
+WhyPostOPUS
+    
+Weekly review con Claude Opus. Ogni domenica analizza l'intera settimana di produzione, identifica pattern, suggerisce aggiustamenti strategici.
+    
+claude opus · domenica ore 09:00 cron
+  
+
+
+
+WhyEmuGBA Sub-Agents — opencode + DeepSeek v4 (macOS/Ubuntu)
+
+
+  
+
+    
+opencodeMain Game Agent — opencode + DeepSeek v4
+    
+L'agente principale che "gioca" ai GBA. Legge lo schermo del Game Boy Advance via mGBA WASM, decide le mosse, preme i tasti tramite MCP tools, salva lo stato di gioco. Spawna sub-agenti specializzati per decisioni complesse (battle strategy, map navigation, item management). Eseguito in browser via WebSocket bridge Node.js ↔ mGBA WASM.
+    
+20 MCP tools · JSON-RPC · WebSocket · mGBA WASM · self-improving memory
+  
+
+
+
+Designo — Design Agent (macOS)
+
+
+  
+
+    
+macOSDesigno
+    
+Senior designer AI. Usa 5 skill UI in parallelo (Impeccable, Taste Skill, Awesome DESIGN.md, SkillUI, UI UX Pro Max). Produce landing page, sistemi di design, componenti. Output in ~/Documents/Designo Design/. Primo output reale: Sardinia Proud Action landing page.
+    
+claude-sonnet-4-6 · 5 skill parallele · subagent specializzato
+  
+
+
+
+
+  
+
+    Architettura della squadra: ogni agente ha un ruolo, una fonte dati e un output definiti.
+    Nessuno sa tutto — ma insieme coprono il ciclo completo: ricerca → produzione → editing → pubblicazione → analisi → memoria.
+    Claude Code è il coach, opencode il secondo, gli agenti Python la squadra operativa.
+    Su tre sistemi operativi, un ecosistema coerente.
+  
+
+
+
+
+
+  
+§ 16
+  
+Strategie Prioritarie & Analisi Architettuale
+  
+
+    Analisi trasversale dell'ecosistema — pattern comuni, punti di forza, priorità di sviluppo
+    e raccomandazioni strategiche per massimizzare l'impatto tecnico e creativo.
+  
+
+
+
+
+  
+Zero-cost AI Architecture
+  
+Il vincolo più intelligente dell'intero ecosistema: tutti i 15 progetti usano Claude Pro esistente
+  tramite claude -p headless invece di API key separate. WhyPost genera 5–7 video/giorno
+  con meno di 10 call Claude. Questo ha forzato ottimizzazioni architetturali reali: batch processing,
+  buffer strategico da 7 giorni, Claude Opus solo 1 volta/settimana (domenica), Sonnet per tutto il resto.
+  Raccomandazione: estendere questo pattern anche a WhyCalendar e WhyEmuGBA per mantenerli
+  cost-free a lungo termine.
+
+
+
+
+  
+File Bridge come Primitiva di Integrazione
+  
+WhyCavalry introduce il file bridge pattern — una primitiva universale per integrare
+  applicazioni che non espongono API. Il pattern (cmd/ in, res/ out, polling ogni N ms)
+  è applicabile a qualsiasi app macOS. WhyCremisi usa invece WebSocket RFC 6455 per comunicazione
+  bidirezionale in tempo reale. Raccomandazione: codificare queste due primitive
+  (file bridge + WebSocket bridge) in una libreria TypeScript riutilizzabile per futuri progetti Why.
+
+
+
+
+  
+Flight Recorder come Memoria Persistente
+  
+Il sistema JSONL append-only di WhyCremisi (sessions/YYYYMMDD_HHMMSS/events.jsonl)
+  risolve elegantemente il problema della memoria AI: ogni prompt inviato al DAW AI include
+  automaticamente gli ultimi 200 eventi di sessione come contesto. Il formato JSONL è O(1) per
+  scrittura, non richiede lock file, è leggibile da tool Unix standard.
+  Raccomandazione: adottare questo pattern di "memoria contestuale automatica" anche in
+  WhyPost (ultime N pubblicazioni come contesto per SCRIPT) e WhyCalendar (log eventi giornata).
+
+
+
+
+  
+Agenti Specializzati vs Agente Generalista
+  
+WhyPost dimostra la superiorità degli agenti specializzati: 15 agenti con responsabilità singola
+  (EXEL fa solo scraping, SCRIPT fa solo script writing, ecc.) vs un singolo agente generalista.
+  Ogni agente è testabile in isolamento, sostituibile senza impatto sugli altri, monitorabile
+  indipendentemente. Il costo: orchestrazione più complessa (MAIN + crontab + state.json).
+  Raccomandazione: applicare la stessa filosofia di decomposizione a WhyCremisi
+  (separare AiEngine, SessionManager, OscBridge in processi distinti) e WhyEmuGBA
+  (i 6 sub-agents sono già sul percorso giusto).
+
+
+
+
+  
+Native macOS come Vantaggio Competitivo
+  
+Tutti i progetti con interfaccia utente sono app macOS native: Tauri v2 (WhyCalendar, Raincast),
+  Electron (WhyCavalry), JUCE Standalone (WhyCremisi). Nessuno è una web app in un wrapper.
+  Questo porta: performance nativa, accesso a API di sistema (audio, permessi, file system),
+  integrazione con l'ecosistema macOS (traffic light, AppleScript, NSFileManager).
+  Raccomandazione prioritaria: WhyPost Mission Control (React su localhost)
+  è l'unico progetto non nativo. Wrapper Tauri su localhost:5173 porterebbe notifiche native
+  macOS per eventi critici (buffer < min_days, publish failure).
+
+
+
+
+  
+Mascotte come Sistema di Design Vivente
+  
+WhySpidey e BotFace non sono decorazioni — sono interfacce emotive.
+  BotFace comunica lo stato AI in modo istantaneo e comprensibile senza leggere testo.
+  WhySpidey porta personalità in un'app di calendario altrimenti asettica.
+  La regola "BotFace appare SOLO accanto all'ultimo messaggio bot" evita confusione
+  e mantiene il focus visivo. Raccomandazione: estendere WhySpidey come mascotte
+  del brand Why completo — ogni app della famiglia potrebbe avere WhySpidey in un angolo
+  con comportamenti contestuali diversi per app.
+
+
+
+
+
+  
+Matrice tecnologica — Stack per dominio
+  
+    
+      
+
+        Progetto
+        Runtime
+        UI Framework
+        AI Integration
+        Persistenza
+      
+    
+    
+      
+WhyCremisiC++ · JUCE 8React 19 · framer-motion6 provider · libcurlJSONL append-only
+      
+WhyPostPython 3.12React + Vite · Flaskclaude -p headlessSQLite · JSON · YAML
+      
+WhyCalendarTauri v2 · RustReact 19 · Framer MotionClaude CLITauri store · Google Cal
+      
+WhyEmuGBANode.js · TSVanilla JS · WASMMCP JSON-RPCsessions/ dir
+      
+WhyCavalryNode.js · TSElectron · ReactMCP toolsFile bridge JSON
+      
+RemotionNode.js · TSReact 19ElevenLabs + Whisperpublic/ assets
+    
+  
+
+
+
+
+
+  
+Prossime priorità consigliate (ordine strategico)
+  
+
+    P0  WhyPost: SettingsPage token-paste + cleanup OAuth IG/TikTok da app.py
+
+    P0  WhyPost: Collegare credenziali reali → test end-to-end publish
+
+    P1  WhyCremisi: AI context injection (ultimi N eventi come contesto prompt)
+
+    P1  WhyCremisi: BotFace enhancement (glow corona, pupils/gaze, reactive rings)
+
+    P1  WhyCalendar: Timeline biomeccanica connessa a Google Calendar reale
+
+    P2  WhyPost: Wrapper Tauri per notifiche native macOS
+
+    P2  WhyCremisi: SessionPanel history — sessioni precedenti da memory.json
+
+    P3  WhyEmuGBA: Lettura RAM GBA per contesto di gioco reale
+
+    P3  WhyCremisi: MIDI CC output — livello 3 universale (tutti i DAW)
+
+    P4  Ecosistema: File bridge + WebSocket bridge → libreria TypeScript condivisa Why
+  
+
+
+
+
+
+  
+§ 17
+  
+Breakthrough Tecnici — I Miracoli
+  
+
+    I risultati più sorprendenti dell'ecosistema — soluzioni eleganti a problemi difficili,
+    architetture non ovvie, e imprese tecniche realizzate con risorse minime.
+  
+
+
+
+
+
+
+
+  
+⚡
+  
+WebSocket RFC 6455 da zero in C++
+  
+SHA1 implementato inline senza dipendenze esterne. Handshake, masking, frame parsing — tutto custom in WebSocketServer.cpp. Nessuna libreria. Funziona con ogni browser moderno.
+
+
+
+
+  
+🎵
+  
+JSONL Flight Recorder O(1) sull'audio thread
+  
+Ogni evento del DAW — transport, parametri, prompt AI — viene loggato in append-only JSONL senza mai bloccare il processBlock. Lock-free. Nessun read-modify-write. 500 sessioni in memory.json.
+
+
+
+
+  
+🎮
+  
+Claude gioca al GBA via MCP
+  
+20 MCP tools bridgiano Claude a mGBA WASM. get_screen → press_button → skip_frames in loop. 6 sub-agents specializzati. Claude che preme A ripetutamente nei dialoghi con Vision agent attivo.
+
+
+
+
+  
+📺
+  
+macOS 12 Remotion fix — avcompat_full.dylib
+  
+Remotion non girava su Monterey Intel per un bug di libavdevice. Patch con dylib custom che wrappa i simboli mancanti. Copiata in ogni progetto Remotion. Render funzionante al 100%.
+
+
+
+
+  
+🤖
+  
+WhyPost: 5–7 video/giorno, completamente automatizzato
+  
+15 agenti Python, 10 cron jobs, roadmap 7 settimane completata al 100%. Nessuna API a pagamento — solo claude -p headless con abbonamento Pro esistente. Buffer 7 giorni sempre pieno.
+
+
+
+
+  
+🎙️
+  
+Karaoke word-level al millisecondo
+  
+edge-tts SubMaker genera timestamp parola per parola. Remotion usa frame-perfect interpolation per sincronizzare ogni parola all'audio. Indistinguibile da caption tools professionali da $300/mese.
+
+
+
+
+  
+🔌
+  
+getPlayHead() — transport universale
+  
+Una sola implementazione VST3/AU API che funziona con Logic, Ableton, REAPER, FL Studio, Cubase, Studio One senza configurazione. Change detection + broadcast solo on change — zero overhead.
+
+
+
+
+  
+🕸️
+  
+File Bridge per Cavalry — zero API
+  
+Cavalry non ha API. Soluzione: MCP scrive JSON in cmd/, uno script JS fa polling e scrive risultati in res/. Primitiva riutilizzabile per qualsiasi app macOS senza API.
+
+
+
+
+  
+👁️
+  
+BotFace — 9 stati emotivi in SVG
+  
+Una faccia animata in framer-motion con spring physics, morph di path SVG, 7 layer di animazione simultanei: bob biologico, pupil drift, glow reattivo, pulse rings, burst, tears, glitch CRT.
+
+
+
+
+  
+🦋
+  
+AU format in una sessione sola
+  
+Il 09/05/2026 in un'unica sessione: aggiunto AU a CMakeLists.txt, risolti conflitti build, verificato in Logic Pro e GarageBand. Zero regressioni su VST3 e Standalone esistenti.
+
+
+
+
+
+
+
+  
+§ 18
+  
+Progetti Addizionali & Esperimenti
+  
+
+    Progetti collaterali, esperimenti tecnici e tool installati che completano il quadro
+    dell'ecosistema — meno centrali ma parte integrante della storia tecnica.
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+OpenClaw Monitor · WhyGrommit
+      
+Dashboard operativa · Proxy health · Token quota · Conversazioni recenti · Terminal-native aesthetic
+    
+    
+Completato
+  
+  
+
+    
+
+      Dashboard di monitoraggio operativo per il setup AI (proxy, gateway, conversazioni Grommit recenti,
+      stime token quota). Estetica esplicitamente terminal-native — monospace, numeri
+      sopra descrizioni, leggibile da 1 metro in ambiente dimly lit. Anti-pattern dichiarati:
+      nessun gradient SaaS, nessun glassmorphism, nessun blue glow. Solo utilità.
+      Identità brand: "Trust the user to understand technical info."
+    
+    
+
+      
+
+Cartella
+~/Documents/openclaw-dashboard/
+      
+
+App
+~/Documents/WhyGrommit - OpenClaw Monitor.app
+    
+    
+Node.jsHTML/CSS terminal-styleElectron
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCremisi V2 — Visione AI Mixing Engineer
+      
+Controlla TUTTI i plugin via MIDI CC · MIDI Learn universale · Plugin Chain Manager · DSP Engine
+    
+    
+Roadmap futura
+  
+  
+
+    
+
+      La visione a lungo termine di WhyCremisi V2: non solo rispondere a domande sul mix,
+      ma agire su tutto — Waves, FabFilter, SoundToys, UAD, Valhalla, qualsiasi plugin
+      con MIDI Learn. Il metodo scelto è MIDI CC Out — l'unico standard che funziona con tutti i DAW
+      e tutti i plugin degni di nota. L'utente fa MIDI Learn una volta per parametro,
+      poi l'AI controlla tutto via CC. Già implementati nella sessione 11/05/2026:
+      MidiHandler, ParameterMapper, PluginChain, DSPEngine (Analyzer, Compressor, Limiter, EQBand),
+      8 parametri gain, MIDI Learn UI, Plugin Chain panel, AI Action log con undo/redo.
+    
+    
+
+WhyCremisi V2 — Architettura a Strati
+
+┌────────────────────────────────────────────────┐
+│            REACT UI (WebView)                  │
+│  BotFace │ Chat AI │ MIDI Learn │ Plugin Chain │
+│  Toolbox │ Telemetry │ Action Log │ Preset      │
+└─────────────────────┬──────────────────────────┘
+                      │ WebSocket JSON
+┌─────────────────────▼──────────────────────────┐
+│            OscBridge (C++)                     │
+│  AiEngine │ MidiHandler │ ParameterMapper       │
+│  PluginChain │ DSPEngine │ SessionManager       │
+└────────┬─────────┬────────────────────────────┘
+        ↓ OSC      ↓ MIDI CC
+Ableton/REAPER  Waves/FabFilter/UAD/Valhalla/…
+    
+    
+
+      MIDI CC OutMidiHandler.cppParameterMapperPluginChainDSPEngineAction Log + Undo/Redo
+    
+    
+
+      
+MIDI Learn su ogni widget della UI
+      
+ParameterMapper: widget → CC number routing
+      
+Plugin Chain manager in UI (add/remove/reorder)
+      
+DSPEngine: Analyzer + Compressor + Limiter + EQBand
+      
+AI Action log con undo/redo azioni AI
+      
+Toolbox modulare: Knob, Slider, Button, Vectorscope, Stereoscope, Loudness, Clipping, EQ, Spectral
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCremisi Toolbox — Widget System
+      
+9 widget modulari · Knob · Slider · Button · Vectorscope · Stereoscope · Loudness · EQ · Spectral
+    
+    
+Implementato
+  
+  
+
+    
+
+      Il Toolbox di WhyCremisi è un sistema di widget modulari per l'analisi e il controllo audio.
+      Ogni widget è un componente React isolato con CSS dedicato e MIDI Learn integrato.
+      BoxChat (la chat AI) è stata modularizzata in componenti per tipo: ogni box ha il suo file JSX,
+      props tipizzate, e nessun coupling con gli altri. Setup screen per configurazione iniziale provider AI.
+    
+    
+
+      WidgetKnob.jsx + .cssWidgetSlider.jsxWidgetButton.jsxToolbox.jsx + .cssBotFace.jsxSessionPanel.jsxSetupScreen.jsxMaskLogo.jsx
+    
+    
+
+      
+VectorscopeBox — analisi correlazione L/R fase mid-side
+      
+StereoscopeBox — campo stereo con toggle mid-side
+      
+LoudnessBox — LUFS + peak metering
+      
+ClippingBox — rilevamento clipping con threshold custom
+      
+EqBox — analisi frequenze con avgBands helper
+      
+SpectralBox — analisi spettrale con requestAnimationFrame
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Racing ADAS Simulator
+      
+Simulazione AI racing con ADAS · ACC · LKA · AEB · DRS · ERS · Dynamic weather · Python
+    
+    
+Esperimento
+  
+  
+
+    
+
+      Simulatore di gara avanzato con sistema ADAS (Advanced Driver Assistance Systems) completo.
+      Fisica racing realistica con comportamenti multipli per auto, sistema meteo dinamico (dry/wet/dynamic),
+      DRS zones, ERS (Energy Recovery System), Safety Car, 4 viste camera (follow, chase, top, cinematic).
+      Implementato come test AI in ~/Documents/Test Ai/racing-adas-simulator/.
+      Prima della regola ferrea di organizzazione: ogni test nella sua cartella dedicata.
+    
+    
+
+      
+
+Cartella
+~/Documents/Test Ai/racing-adas-simulator/
+    
+    
+
+      PythonMatplotlib / HTML visualizationPhysics engineADAS algorithms
+    
+    
+
+      
+ACC — Adaptive Cruise Control
+      
+LKA — Lane Keeping Assist
+      
+AEB — Automatic Emergency Brake
+      
+BSD — Blind Spot Detection
+      
+TC + ABS — Traction Control + Anti-lock Braking
+      
+FCW — Forward Collision Warning
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Sardinia Proud Action — Designo Output #1
+      
+Landing page HTML · Primo output dell'agente Designo · 5 skill UI in parallelo · ~/Documents/Designo Design/
+    
+    
+Consegnato
+  
+  
+
+    
+
+      Primo progetto completato dall'agente Designo. Partendo da un file HTML sorgente,
+      Designo ha applicato tutte e 5 le skill UI in parallelo (Impeccable, Taste Skill, Awesome DESIGN.md,
+      SkillUI, UI UX Pro Max) per ridisegnare la landing page di "Sardinia Proud Action".
+      Output salvato in ~/Documents/Designo Design/sardinia-proud-action/.
+      Ha dimostrato la fattibilità dell'approccio a 5 skill simultanee e stabilito il workflow Designo.
+    
+    
+
+      
+
+Cartella
+~/Documents/Designo Design/sardinia-proud-action/
+    
+    
+HTML/CSS5 skill UI paralleleAgente Designo
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+WhyCremisi Design System — Obsidian Doc
+      
+Sistema di design documentato in Obsidian · Filosofia visiva · Palette · Tipografia · BotFace states
+    
+    
+Documentato
+  
+  
+
+    
+
+      Il design system di WhyCremisi è documentato in Obsidian (SecondBrain/20 - Projects/WhyCremisi/Design System.md).
+      Filosofia: "sistema di controllo industriale per la musica — come una console di controllo di una centrale nucleare".
+      Ogni elemento visivo comunica Precisione, Potenza latente, Calore industriale, AI come entità.
+      La sessione del 09/05/2026 è documentata come diario tecnico dettagliato (Sessione 09-05-2026 — Heartbroken Claude.md).
+      Include anche architettura sessione/memoria, compatibilità DAW, pipeline Remotion.
+    
+    
+
+      Obsidian vaultSecondBrain/20 - Projects/WhyCremisi/SecondBrain/20 - Projects/Remotion/
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+RuView — WiFi DensePose (Studio)
+      
+Rilevamento pose umana tramite WiFi · ESP32 CSI · Pose estimation senza telecamere · Installato e studiato
+    
+    
+Studiato
+  
+  
+
+    
+
+      Sistema open source (by rUv) installato in ~/Documents/RuView/ e studiato per ricerca.
+      Trasforma segnali WiFi ordinari in intelligenza spaziale: rileva presenza, misura respiro e battito
+      cardiaco, traccia movimento — attraverso i muri, al buio, senza telecamere.
+      Usa Channel State Information (CSI) da sensori ESP32 low-cost ($9/node) con reti neurali spiking
+      che si adattano in 30 secondi. Dual codebase: Python v1 + Rust port v2 completo.
+      Architettura: Claude Code plugin, WASM bindings, CLI tool, WiFi scan multi-BSSID, vitals ESP32.
+    
+    
+
+      
+
+Cartella
+~/Documents/RuView/
+      
+
+Hardware
+ESP32 mesh ($9/node) + Cognitum Seed
+    
+    
+
+      RustPythonESP32 CSIWASMPyTorch/ONNXFastAPIReact
+    
+    
+
+      
+DensePose: 17 COCO keypoints senza telecamere
+      
+Vital signs: respiro + battito da segnale WiFi
+      
+Presenza + occupancy attraverso i muri
+      
+Sleep stage classification overnight
+      
+Ed25519 cryptographic witness chain per ogni misura
+      
+Claude Code plugin integrato (rvcsi)
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Session Log — Sessioni di sviluppo documentate
+      
+Diari tecnici in Obsidian · Sessione 14/04 · 11/05 · 09/05/2026 Heartbroken Claude
+    
+    
+Archivio
+  
+  
+
+    
+
+      Le sessioni di sviluppo più intense sono documentate come diari tecnici in Obsidian.
+      La sessione 09/05/2026 — Heartbroken Claude documenta 9 completamenti major:
+      rename ufficiale + migrazione JUCE 8, flight recorder v2, async AI dispatch, AbletonOSC completo,
+      optimistic transport, juce::Timer @30fps, getPlayHead() universale, AU format, test suite 14/14.
+      La sessione 11/05/2026 aggiunge: fix OSC parsing double null, nuovi moduli C++ (MidiHandler, ParameterMapper, PluginChain, DSPEngine), 8 parametri gain, MIDI Learn UI, AI action log.
+    
+    
+
+      Obsidian sessions/JSONL eventsDiario tecnico
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Prompt Engineering · Research
+      
+Cartella dedicata alla sperimentazione con prompt · ~/Documents/Promt Eng. · Foundation del workflow AI
+    
+    
+Ricerca
+  
+  
+
+    
+
+      Cartella ~/Documents/Promt Eng. dedicata alla sperimentazione con prompt per modelli AI.
+      Parte della fase iniziale di costruzione del workflow AI — la comprensione dei meccanismi
+      di prompting che ha poi alimentato l'architettura di tutti i sistemi claude -p headless
+      di WhyPost, CLACK, OPUS e gli altri agenti.
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+People Podcast — "Il Fallimento Come Elogio"
+      
+Intervista come ospite · 23 min · DaVinci Resolve Studio · Metadata & titoli prodotti con Claude · ~/Documents/Analisi Video Claude/
+    
+    
+Completato
+  
+  
+
+    
+
+      Edoardo come ospite su People Podcast — conversazione sul tema "il fallimento come elogio":
+      il percorso da artista e sviluppatore, la costruzione dell'ecosistema Why, musica e AI come progetto unico.
+      L'episodio (23 min 35 sec, 1920×1080, 24fps, AAC Stereo 48kHz) è stato montato con DaVinci Resolve Studio.
+      Titolo YouTube, descrizione, minutaggi e note tecniche sono stati prodotti tramite Claude nella cartella
+      ~/Documents/Analisi Video Claude/.
+    
+    
+
+      
+
+Durata
+23 min 35 sec
+      
+
+Formato
+1920×1080 · 24fps
+      
+
+Montaggio
+DaVinci Resolve Studio
+      
+
+Post-prod AI
+Claude · Analisi Video Claude
+    
+  
+
+
+
+
+
+  
+
+    
+
+      
+    
+    
+
+      
+Soundream Studio Sessions — Electronics Course
+      
+Corso hardware audio · Potenziometri · Fader · Resistori · Componenti analogici · ~/Documents/Soundream Studio Sessions Course/
+    
+    
+Formazione
+  
+  
+
+    
+
+      Corso tecnico sull'elettronica applicata all'audio studio: componenti analogici (potenziometri lineari vs. audio taper,
+      fader vs. potenziometri, resistori), costruzione e manutenzione hardware. Appunti tecnici strutturati in Markdown
+      con confronti tra componenti e analisi del comportamento in contesti di studio. Complementa la formazione
+      London School of Sound con la comprensione hardware profonda degli strumenti usati quotidianamente.
+    
+  
+
+
+
+
+
+  
+§ 19
+  
+Tech Profile — Profilo Tecnico Completo
+  
+
+    Stack tecnologico padroneggiato attraverso la costruzione dell'ecosistema Why.
+  
+
+
+
+  
+    
+DominioTecnologie padronegiateProgetto dimostrativo
+  
+  
+    
+C++ Audio / DSPJUCE 8, CMake, AppleClang, VST3/AU/Standalone, processBlock, OSC UDP, WebSocket RFC6455, libcurl, nlohmann/json, MIDI CCWhyCremisi
+    
+React / TypeScriptReact 19, Vite 8, Tailwind v4, framer-motion 12, Zustand, SVG animation, Spring physicsWhyCremisi UI · WhyPost UI · WhyCalendar
+    
+Python / AgentsPython 3.12, SQLite, subprocess, crontab, Claude headless, edge-tts, whisper.cpp, Pexels/Pixabay API, Meta Graph API, TikTok API v2, YouTube Data API v3, FlaskWhyPost
+    
+macOS NativeTauri v2, Rust, Electron, app bundle, icns, squircle HIG mask, titleBarStyle Overlay, AppleScript, file bridgeWhyCalendar · WhyCavalry · Raincast
+    
+Video / MotionRemotion 4, ffmpeg, Whisper, ElevenLabs TTS, GSAP, karaoke sync, kinetic typography, spring physics, @remotion/transitionsRemotion WF · WhySpidey · cornettino-facts
+    
+MCP / AI ToolsMCP JSON-RPC, MCP server TypeScript, tool schemas, Claude Code headless, file bridge pattern, WebSocket bridgeWhyCavalry · WhyEmuGBA · Screenpipe
+    
+WASM / BrowsermGBA WASM, WebAssembly bindings, vanilla JS state machine, DOM manipulation senza frameworkWhyEmuGBA
+    
+AI/ML ResearchWiFi CSI sensing, DensePose, spiking neural networks, ONNX, PyTorch, pose estimation, vital signs detectionRuView study
+    
+Design Systems5 skill UI parallele (Impeccable, Taste, Awesome DESIGN.md, SkillUI, UI UX Pro Max), Obsidian documentation, brand identityDesigno · WhyCremisi Design System
+    
+DevOps / Infracrontab orchestration, SQLite, YAML config, JSON state, graphify knowledge graphs, Claude Code hooksWhyPost · SecondBrain
+  
+
+
+
+
+  
+
+    Filosofia tecnica ricorrente: ogni progetto risolve un problema reale e immediato
+    con la soluzione più semplice che funziona. Mai over-engineering, mai layer architetturali inutili.
+    La complessità emerge dalla composizione di primitive semplici: file bridge, WebSocket, JSONL,
+    crontab, subprocess — non da framework sofisticati. L'AI è sempre il sistema nervoso,
+    mai il trucco.
+  
+
+
+
+
+
+  
+§ 20
+  
+Scheda Tecnica — Toolbox Completo per OS
+  
+
+    Inventario completo del software utilizzato quotidianamente e professionalmente, organizzato per sistema operativo.
+    Ogni tool è classificato per dominio d'uso e frequenza d'impiego nello sviluppo dell'ecosistema Why e dei progetti correlati.
+  
+
+
+
+
+
+  
+
+3
+Sistemi Operativi
+  
+
+80+
+Tool attivi
+  
+
+15+
+Linguaggi usati
+  
+
+6
+AI Providers integrati
+  
+
+783M
+Token Claude / 30gg
+
+
+
+
+
+  
+  
+
+    
+
+      macOS 12 Monterey
+      
+Mac Intel — ambiente primario di sviluppo
+    
+    
+
+      
+
+        
+AI Agents & IDE
+        
+
+          Claude Code (CLI + Desktop) · Cursor (AI-first VS Code fork) · VS Code · opencode · Antigravity IDE · Sublime Text · Xcode 14 · vim/neovim · Screenpipe (visual MCP) · Graphify · Wispr Flow (voice dictation AI) · Kimi (Moonshot AI)
+        
+      
+      
+
+        
+Terminale & Shell
+        
+
+          iTerm2 · zsh + oh-my-zsh · tmux · Homebrew · nvm / pyenv / rustup / bun · git + gh CLI
+        
+      
+      
+
+        
+DAW — tutti
+        
+
+          Logic Pro X (primaria, avanzato) · Ableton Live 12 Suite · Max 9 (patching audio/visual) · Pro Tools · Cubase Pro · Studio One · FL Studio · Reaper · GarageBand · Reason · Adobe Audition
+        
+      
+      
+
+        
+FabFilter Suite
+        
+
+          Pro-Q 2/3/4 (EQ) · Pro-C 2/3 (compressore) · Pro-L/2 (limiter) · Pro-MB (multiband) · Pro-DS (de-esser) · Pro-G (gate) · Pro-R/2 (reverb) · Saturn/2 (saturazione) · Timeless 2/3 (delay) · Twin 2/3 (synth) · Volcano 2/3 (filter) · Micro · One · Simplon
+        
+      
+      
+
+        
+Altri Plugin
+        
+
+          iZotope RX (restauro audio) · Slate Digital · MAGDA · Splice (sample library) · Nikko Hunt Sound Packs (Cinematic, Sound Design Essentials)
+        
+      
+      
+
+        
+Plugin Dev
+        
+
+          JUCE 8 · CMake 3.28 · AppleClang 14 · Projucer · AU Lab · Reaper (test host VST3)
+        
+      
+      
+
+        
+Studio Hardware
+        
+
+          Audient Interface · Yamaha HS Monitors · Neumann U-87 · Slate Microphone System · AKG Overhead Microphones · MIDI Keyboard
+        
+      
+      
+
+        
+Video Editing
+        
+
+          DaVinci Resolve (color + Fairlight audio) · Adobe Premiere Pro 2024 · Final Cut Pro · Remotion 4 (video programmabili React) · Cavalry (motion graphics MCP) · iMovie · Camtasia · Blackmagic Proxy Generator · Blackmagic RAW · ffmpeg 6
+        
+      
+      
+
+        
+3D & Animazione
+        
+
+          Blender (modellazione, rendering, animazione) · Cinema 4D (modellazione 3D e animazioni) · GSAP (animazioni web) · framer-motion
+        
+      
+      
+
+        
+Adobe Suite
+        
+
+          Premiere Pro 2024 · After Effects · Photoshop · Illustrator · InDesign · Audition · XD · Dreamweaver · Adobe Creative Cloud
+        
+      
+      
+
+        
+Design & UI
+        
+
+          Figma · Sketch · SF Symbols 5 · Pixelmator Pro · Capture One (photo editing pro) · Corel PaintShop Pro · iconutil · svgr / svgo
+        
+      
+      
+
+        
+Pack Editing
+        
+
+          Nikko Hunt Film Overlays · VHS/MiniDV Glitches + Overlays · Punch Holes + Film Burns
+        
+      
+      
+
+        
+Web & CMS
+        
+
+          WordPress · Shopify (e-commerce) · Webflow · Visual Studio Code · Arc Browser · Google Chrome · Safari · Postman · Proxyman
+        
+      
+      
+
+        
+Data & Analytics
+        
+
+          Tableau · Power BI · Google Analytics · Microsoft Excel (avanzato) · Microsoft Access (database)
+        
+      
+      
+
+        
+Office & Productivity
+        
+
+          Microsoft Word, Excel, PowerPoint, Outlook, Publisher · Obsidian (SecondBrain PKM) · ClickUp · Notion · Apple Notes / Pages / Keynote
+        
+      
+      
+
+        
+CAD & Ingegneria
+        
+
+          AutoCAD · SolidWorks · Rhino (modellazione NURBS)
+        
+      
+      
+
+        
+Runtime & Build
+        
+
+          Node.js 22 / pnpm / Bun · Python 3.12 · Rust 1.78 · Tauri v2 · Electron · Vite 8 · esbuild
+        
+      
+      
+
+        
+Emulazione & Gaming
+        
+
+          mGBA (standalone + WhyEmuGBA bridge) · OpenEmu · Dolphin · Steam (Mac)
+        
+      
+      
+
+        
+Utility & Sistema
+        
+
+          Raycast (launcher/automation) · Keka (archiver) · iMazing (iOS backup) · Upscayl · QLMarkdown · IINA (media player) · Transmit 5 (SFTP) · TablePlus (DB GUI) · ImageOptim · BitTorrent Web
+        
+      
+      
+
+        
+Comunicazione
+        
+
+          Discord · Slack · Telegram · WhatsApp · Mail / Gmail
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      Windows 11
+      
+PC Windows — gaming & AI heavy
+    
+    
+
+      
+
+        
+AI & Dev
+        
+
+          Claude Code · VS Code · PyCharm · Git Bash / WSL2 · Windows Terminal
+        
+      
+      
+
+        
+AI & Dev
+        
+
+          Claude Code · Cursor · VS Code · PyCharm · Git Bash / WSL2 · Windows Terminal · PowerShell 7
+        
+      
+      
+
+        
+Machine Learning
+        
+
+          PyTorch 2.x + CUDA 12 · Jupyter Lab · ONNX Runtime · ComfyUI (Stable Diffusion) · Ollama (LLM locale) · TensorFlow
+        
+      
+      
+
+        
+DAW / Audio
+        
+
+          FL Studio 21 (nativo Windows) · Reaper · Pro Tools · Cubase · Studio One · Ableton Live · VB-Cable · EarTrumpet
+        
+      
+      
+
+        
+Adobe & Video
+        
+
+          Adobe Premiere Pro · After Effects · Photoshop · Illustrator · DaVinci Resolve · Cinema 4D (3D nativo Windows)
+        
+      
+      
+
+        
+Office & Data
+        
+
+          Microsoft Office 365 (Word, Excel, PowerPoint, Outlook, Access) · Power BI · Tableau · Google Analytics
+        
+      
+      
+
+        
+CAD & 3D
+        
+
+          AutoCAD · SolidWorks · Rhino · Blender
+        
+      
+      
+
+        
+Gaming
+        
+
+          Steam · Epic Games · mGBA Win · VisualBoyAdvance · RPCS3 · Yuzu/Ryujinx
+        
+      
+      
+
+        
+Utility
+        
+
+          Scoop · 7-Zip · ShareX (screen capture) · HWiNFO64 · MSI Afterburner · WinDirStat
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      Ubuntu 22.04 LTS
+      
+Linux — server, ricerca, ML training
+    
+    
+
+      
+
+        
+Shell & Env
+        
+
+          bash / zsh · tmux · screen · htop / btop · neofetch · apt / snap
+        
+      
+      
+
+        
+ML / AI
+        
+
+          PyTorch 2.x + CUDA · TensorFlow · Jupyter Lab · ONNX · OpenCV · MediaPipe · Whisper (trascrizione locale) · Llama.cpp
+        
+      
+      
+
+        
+Research Tools
+        
+
+          RuView / NVSim (WiFi DensePose dashboard) · GNU Radio · Wireshark · tcpdump
+        
+      
+      
+
+        
+Server / Infra
+        
+
+          Docker / docker-compose · nginx · PM2 · systemd · crontab · ufw / iptables · ssh / rsync / scp
+        
+      
+      
+
+        
+Dev
+        
+
+          VS Code Server (remote) · git · Python venv / conda · Node.js / pnpm · Rust
+        
+      
+    
+  
+
+
+
+
+
+
+  
+
+    
+
+      Cross-Platform
+      
+Ovunque — tool indipendenti dall'OS
+    
+    
+
+      
+
+        
+Version Control
+        
+
+          git · GitHub (repository hosting) · gh CLI · SourceTree
+        
+      
+      
+
+        
+AI APIs
+        
+
+          Anthropic API (Claude 3.5/4) · OpenAI API (GPT-4o, Whisper) · Google Gemini API · ElevenLabs (TTS/voice clone) · edge-tts (offline TTS Microsoft) · Pexels / Pixabay API (stock media)
+        
+      
+      
+
+        
+Social & Content
+        
+
+          Meta Graph API (Instagram, Facebook) · TikTok API v2 · YouTube Data API v3 · Google Calendar API · Gmail API
+        
+      
+      
+
+        
+Frameworks
+        
+
+          React 19 · TypeScript 5 · Tailwind v4 · Vite · framer-motion · Flask · Express.js · SQLite
+        
+      
+      
+
+        
+Fonts & Assets
+        
+
+          JetBrains Mono · Inter · Playfair Display · NeuePower-Ultra (WhyCalendar) · SF Pro · Google Fonts
+        
+      
+    
+  
+
+
+
+
+
+  
+Filosofia di adozione tool:
+  
+
+    Ogni tool nel toolbox risponde a una domanda reale, non a tendenze. La regola: se Claude Code può bridgiarlo, entra nell'ecosistema.
+    Il risultato è un ambiente dove tutto comunica — Obsidian via MCP, Cavalry via file bridge, Gmail via MCP, Calendar via OAuth —
+    con Claude Code come hub centrale di orchestrazione.
+  
+  
+
+    Il Mac è il cervello creativo (audio, video, plugin, app native). Windows è il muscolo computazionale (GPU, ML training, gaming research).
+    Ubuntu è l'infrastruttura silenziosa (server, daemons, deployment). Tre ambienti, un solo flusso di lavoro coerente.
+  
+
+
+
+
+
+  
+
+    The Why Ecosystem — Technical Portfolio Paper · Edoardo @whyed · 2026-05-29
+  
+  
+
+    ~/Documents/DOCUMENTAZIONI CV/why-universe-paper.html · v2.0
+  
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+    
+
+    
+
+    
+    
+
+      
+
+        
+
+      
+      
+
+        
+
+          
+Bodyshake
+          
+2022
+        
+        
+WhyEd
+        
+
+          0:00
+          
+
+            
+
+          
+          3:24
+        
+      
+      
+
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+        
+      
+    
+  
+
+
+
+
+
+

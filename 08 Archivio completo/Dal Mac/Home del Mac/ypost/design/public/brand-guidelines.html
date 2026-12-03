@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhyPost — Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{
+  --o:#FF6F20; --o2:#C44E11; --o3:#FF884D; --o4:#E85D14;
+  --g:#22C55E; --r:#EF4444; --a:#F59E0B;
+  --n0:#F8FAFC; --n1:#E2E8F0; --n2:#CBD5E1; --n3:#94A3B8;
+  --n4:#64748B; --n5:#475569; --n6:#334155; --n7:#272F42;
+  --n8:#1B2336; --n85:#151D2B; --n9:#0F172A; --n95:#0A0F1E;
+  --bk:#05080F;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s6:24px; --s8:32px; --s10:40px;
+  --r1:2px; --r2:4px; --r3:6px; --r4:8px;
+  font-family:Inter,system-ui,-apple-system,sans-serif;
+  background:var(--bk); color:var(--n0);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--n9);min-height:100vh}
+.side{position:fixed;top:0;left:0;bottom:0;width:220px;background:var(--n95);border-right:1px solid var(--n7);padding:var(--s8) var(--s4);overflow-y:auto;z-index:10}
+.side h2{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--o);margin-bottom:var(--s4)}
+.side nav{display:flex;flex-direction:column;gap:2px}
+.side a{color:var(--n4);text-decoration:none;font-size:.8rem;padding:5px var(--s2);border-radius:var(--r2);transition:all .15s}
+.side a:hover{color:var(--n1);background:var(--n7)}
+.main{margin-left:220px;padding:var(--s10) var(--s10) var(--s20)}
+section{margin-bottom:var(--s20)}
+section h1{font-size:2rem;font-weight:700;letter-spacing:-.03em;margin-bottom:var(--s2)}
+section h1 span{color:var(--o)}
+section > p{color:var(--n4);font-size:.9rem;max-width:640px;margin-bottom:var(--s8)}
+h2{font-size:1.1rem;font-weight:600;letter-spacing:-.01em;margin-bottom:var(--s4);color:var(--n0)}
+h3{font-size:.85rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--n3);margin-bottom:var(--s2)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s4)}
+.card{background:var(--n8);border:1px solid var(--n7);border-radius:var(--r3);padding:var(--s4)}
+.card h4{font-size:.85rem;font-weight:600;margin-bottom:var(--s2)}
+.card p{font-size:.8rem;color:var(--n4);line-height:1.5}
+.swatch{height:40px;border-radius:var(--r2);margin-bottom:var(--s1)}
+.swatch-label{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--n3)}
+.token{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--n4);background:var(--n95);padding:2px 6px;border-radius:3px}
+.pixel{image-rendering:pixelated;image-rendering:-moz-crisp-edges;shape-rendering:crispEdges}
+.demo-svg{background:var(--n9);border-radius:var(--r3);padding:var(--s4);display:inline-flex;border:1px solid var(--n7)}
+.state-row{display:flex;gap:var(--s6);flex-wrap:wrap;align-items:center}
+.state-item{display:flex;flex-direction:column;align-items:center;gap:var(--s1)}
+.state-item .label{font-size:.7rem;color:var(--n4);font-family:'JetBrains Mono',monospace}
+.cli-demo{font-family:'JetBrains Mono',monospace;background:var(--bk);border:1px solid var(--n6);border-radius:var(--r2);padding:var(--s3) var(--s4);font-size:.85rem;line-height:1.6;overflow-x:auto}
+.cli-demo .o{color:var(--o)}.cli-demo .g{color:var(--g)}.cli-demo .r{color:var(--r)}.cli-demo .dim{color:var(--n4)}
+pre code{font-family:'JetBrains Mono',monospace;font-size:.75rem;line-height:1.5;color:var(--n2)}
+.tag{display:inline-block;background:rgba(255,111,32,.12);color:var(--o);font-size:.65rem;font-weight:600;padding:2px 8px;border-radius:4px;text-transform:uppercase;letter-spacing:.05em;margin-right:var(--s1)}
+.tag.g{background:rgba(34,197,94,.12);color:var(--g)}
+.tag.r{background:rgba(239,68,68,.12);color:var(--r)}
+.tag.a{background:rgba(245,158,11,.12);color:var(--a)}
+.hero{display:flex;align-items:center;gap:var(--s8);margin-bottom:var(--s6);flex-wrap:wrap}
+.hero-text{flex:1;min-width:280px}
+.hero-text .sub{color:var(--n4);font-size:.85rem;margin-top:var(--s2);line-height:1.6}
+.app-icon-frame{width:128px;height:128px;border-radius:22.37%;background:var(--n9);border:1px solid var(--n6);display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+hr{border:0;border-top:1px solid var(--n7);margin:var(--s10) 0}
+.footer{text-align:center;padding:var(--s8);color:var(--n5);font-size:.75rem;border-top:1px solid var(--n7)}
+.design-dir{font-family:'JetBrains Mono',monospace;font-size:.75rem;line-height:1.7;color:var(--n3);background:var(--n95);padding:var(--s4);border-radius:var(--r2);border:1px solid var(--n7)}
+.design-dir .highlight{color:var(--o)}
+</style>
+</head>
+<body>
+
+<div class="side">
+  <h2>WhyPost</h2>
+  <nav>
+    <a href="#intro">Introduction</a>
+    <a href="#logo">Logo & Wordmark</a>
+    <a href="#mascot">Mascot</a>
+    <a href="#colors">Color System</a>
+    <a href="#typography">Typography</a>
+    <a href="#components">Components</a>
+    <a href="#states">Mascot States</a>
+    <a href="#terminal">Terminal</a>
+    <a href="#platform">Platform Assets</a>
+    <a href="#tokens">Token Reference</a>
+  </nav>
+</div>
+
+<div class="main">
+
+<section id="intro">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>WhyPost <span>Brand</span></h1>
+      <p style="font-size:1.05rem;color:var(--n2);margin-bottom:var(--s2)">8-bit developer tool identity</p>
+      <div class="sub">
+        WhyPost is a developer tool with a pixel-art jumping spider (Salticidae) mascot.
+        The brand fuses retro 8-bit aesthetics with modern terminal UI — orange core,
+        dark surfaces, pixel-perfect rendering, and spring-physics animation.
+        Every asset is built from pure <code>&lt;rect&gt;</code> elements.
+      </div>
+    </div>
+    <div class="app-icon-frame">
+      <svg viewBox="0 0 32 32" width="96" height="96" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="8" y="4" width="2" height="2" fill="#C44E11"/><rect x="22" y="4" width="2" height="2" fill="#C44E11"/>
+        <rect x="8" y="6" width="2" height="2" fill="#C44E11"/><rect x="22" y="6" width="2" height="2" fill="#C44E11"/>
+        <rect x="6" y="8" width="4" height="2" fill="#C44E11"/><rect x="20" y="8" width="4" height="2" fill="#C44E11"/>
+        <rect x="4" y="10" width="4" height="2" fill="#C44E11"/><rect x="24" y="10" width="4" height="2" fill="#C44E11"/>
+        <rect x="4" y="12" width="2" height="2" fill="#C44E11"/><rect x="26" y="12" width="2" height="2" fill="#C44E11"/>
+        <rect x="4" y="14" width="2" height="2" fill="#C44E11"/><rect x="24" y="14" width="2" height="2" fill="#C44E11"/>
+        <rect x="10" y="12" width="8" height="2" fill="#FF6F20"/>
+        <rect x="8" y="14" width="12" height="2" fill="#FF6F20"/>
+        <rect x="6" y="16" width="16" height="2" fill="#FF6F20"/>
+        <rect x="6" y="18" width="16" height="2" fill="#FF6F20"/>
+        <rect x="6" y="20" width="16" height="2" fill="#FF6F20"/>
+        <rect x="8" y="22" width="12" height="2" fill="#FF6F20"/>
+        <rect x="8" y="24" width="12" height="2" fill="#FF6F20"/>
+        <rect x="8" y="26" width="4" height="2" fill="#FFFFFF"/><rect x="14" y="26" width="4" height="2" fill="#FFFFFF"/>
+        <rect x="8" y="28" width="2" height="2" fill="#FFFFFF"/><rect x="16" y="28" width="2" height="2" fill="#FFFFFF"/>
+        <rect x="10" y="28" width="2" height="2" fill="#000000"/><rect x="14" y="28" width="2" height="2" fill="#000000"/>
+        <rect x="10" y="30" width="8" height="2" fill="#FF6F20"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="logo">
+  <h2>Logo & Wordmark</h2>
+  <p>The logo is the 8-bit spider mascot itself — no separate abstract mark. The spider's cephalothorax forms a subtle "W" / "Y" shape with its eye pattern acting as the brand signature.</p>
+  <div class="grid2">
+    <div class="card">
+      <h4>Favicon (16×16)</h4>
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges;background:var(--n9);border-radius:4px;margin-bottom:var(--s2)">
+        <rect x="4" y="2" width="1" height="1" fill="#C44E11"/><rect x="11" y="2" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="3" width="1" height="1" fill="#C44E11"/><rect x="11" y="3" width="1" height="1" fill="#C44E11"/>
+        <rect x="3" y="4" width="2" height="1" fill="#C44E11"/><rect x="10" y="4" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="5" width="2" height="1" fill="#C44E11"/><rect x="12" y="5" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="6" width="1" height="1" fill="#C44E11"/><rect x="13" y="6" width="1" height="1" fill="#C44E11"/>
+        <rect x="2" y="7" width="1" height="1" fill="#C44E11"/><rect x="12" y="7" width="1" height="1" fill="#C44E11"/>
+        <rect x="5" y="6" width="5" height="1" fill="#FF6F20"/>
+        <rect x="4" y="7" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="9" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="10" width="9" height="1" fill="#FF6F20"/>
+        <rect x="4" y="11" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="12" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="13" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="13" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="14" width="1" height="1" fill="#000000"/><rect x="8" y="14" width="1" height="1" fill="#000000"/>
+        <rect x="5" y="15" width="4" height="1" fill="#FF6F20"/>
+      </svg>
+      <p><span class="token">favicon.svg</span> with dark-mode media query fallback to <span class="token">#FF884D</span></p>
+    </div>
+    <div class="card">
+      <h4>Wordmark — "WhyPost"</h4>
+      <p style="font-family:'Press Start 2P',monospace;font-size:.7rem;color:var(--o);margin:var(--s2) 0">WHYPOST</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--o)">ypost</p>
+      <p style="margin-top:var(--s2);font-size:.8rem;color:var(--n4)">Uses Press Start 2P for pixel hero text, JetBrains Mono for terminal/CLI wordmark.</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="mascot">
+  <h2>Mascot — 8-Bit Jumping Spider</h2>
+  <p>Salticidae (jumping spider) rendered as pure <code>&lt;rect&gt;</code> elements on a 16×16 logical grid. Legs (8 total) use a <code>&lt;clipPath&gt;</code> mask to prevent joint overlap during squash/stretch animation.</p>
+  <div class="grid2">
+    <div class="card">
+      <h4>Construction</h4>
+      <p><strong>Grid:</strong> 16×16 logical pixels</p>
+      <p><strong>Rendering:</strong> <span class="token">image-rendering: pixelated</span> + <span class="token">shape-rendering: crispEdges</span></p>
+      <p><strong>Elements:</strong> <code>&lt;rect&gt;</code> only — no paths, no circles</p>
+      <p><strong>Legs:</strong> 8 rear + 4 front (12 rect segments)</p>
+      <p><strong>Eyes:</strong> 2 large (3×2) + 2 small (1×1) — 4 total</p>
+      <p><strong>Pedipalps:</strong> 2×1 rect</p>
+    </div>
+    <div class="card">
+      <h4>Animation</h4>
+      <p><strong>Spring:</strong> <span class="token">stiffness: 140, damping: 11, mass: 1.2</span></p>
+      <p><strong>Breathing:</strong> 2000ms idle cycle</p>
+      <p><strong>Jump:</strong> squash (0-15%) → flight (15-80%) → splat (80-100%)</p>
+      <p><strong>Twitch:</strong> 4-frame alternating pedipalps</p>
+      <p><strong>Confetti:</strong> ≤7 particles, 7 colors</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="colors">
+  <h2>Color System</h2>
+  <p>Single-committed-orange strategy — <span class="token">#FF6F20</span> carries 30-60% of surface area. Dark backgrounds anchor the terminal-native identity. Accent colors for semantic states.</p>
+  <div class="grid2">
+    <div class="card">
+      <h4>Primary</h4>
+      <div class="swatch" style="background:#FF6F20"></div><div class="swatch-label">500 / Core <span class="token">#FF6F20</span></div>
+      <div class="swatch" style="background:#FF884D;margin-top:var(--s2)"></div><div class="swatch-label">400 / Light <span class="token">#FF884D</span></div>
+      <div class="swatch" style="background:#C44E11;margin-top:var(--s2)"></div><div class="swatch-label">700 / Dark <span class="token">#C44E11</span></div>
+      <div class="swatch" style="background:#E85D14;margin-top:var(--s2)"></div><div class="swatch-label">600 / Hover <span class="token">#E85D14</span></div>
+    </div>
+    <div class="card">
+      <h4>Semantic</h4>
+      <div class="swatch" style="background:#22C55E"></div><div class="swatch-label">Success <span class="token">#22C55E</span></div>
+      <div class="swatch" style="background:#EF4444;margin-top:var(--s2)"></div><div class="swatch-label">Error <span class="token">#EF4444</span></div>
+      <div class="swatch" style="background:#F59E0B;margin-top:var(--s2)"></div><div class="swatch-label">Warning <span class="token">#F59E0B</span></div>
+    </div>
+    <div class="card">
+      <h4>Surfaces</h4>
+      <div class="swatch" style="background:#0F172A"></div><div class="swatch-label">Base <span class="token">#0F172A</span></div>
+      <div class="swatch" style="background:#1B2336;margin-top:var(--s2)"></div><div class="swatch-label">Elevated <span class="token">#1B2336</span></div>
+      <div class="swatch" style="background:#0A0F1E;margin-top:var(--s2)"></div><div class="swatch-label">Terminal <span class="token">#0A0F1E</span></div>
+      <div class="swatch" style="background:#05080F;margin-top:var(--s2)"></div><div class="swatch-label">Absolute black <span class="token">#05080F</span></div>
+    </div>
+    <div class="card">
+      <h4>Text</h4>
+      <div style="color:#F8FAFC;font-size:.9rem;font-weight:600">Primary</div><div class="swatch-label"><span class="token">#F8FAFC</span></div>
+      <div style="color:#94A3B8;font-size:.9rem;margin-top:var(--s2)">Secondary</div><div class="swatch-label"><span class="token">#94A3B8</span></div>
+      <div style="color:#64748B;font-size:.9rem;margin-top:var(--s2)">Tertiary</div><div class="swatch-label"><span class="token">#64748B</span></div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="typography">
+  <h2>Typography</h2>
+  <p>Three-font system: Inter for UI, JetBrains Mono for code/terminal, Press Start 2P for pixel hero text.</p>
+  <div class="grid2">
+    <div class="card">
+      <h4>Inter (UI)</h4>
+      <p style="font-family:Inter;font-size:1.5rem;font-weight:700;color:var(--n0)">WhyPost</p>
+      <p style="font-family:Inter;font-size:1rem;font-weight:400;color:var(--n2)">The quick brown fox jumps over the lazy dog</p>
+      <p style="margin-top:var(--s2)"><span class="tag">H1</span> 32px / 700 / 1.1</p>
+      <p><span class="tag">H2</span> 24px / 600 / 1.2</p>
+      <p><span class="tag">Body</span> 14px / 400 / 1.5</p>
+    </div>
+    <div class="card">
+      <h4>JetBrains Mono (Mono)</h4>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:500;color:var(--o)">ypost deploy --prod</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--n2);margin-top:var(--s2)">14px / 400 / 1.4 — terminal default</p>
+    </div>
+    <div class="card">
+      <h4>Press Start 2P (Pixel)</h4>
+      <p style="font-family:'Press Start 2P',monospace;font-size:.6rem;color:var(--o3)">8-BIT SPIDER</p>
+      <p style="margin-top:var(--s2);color:var(--n4);font-size:.8rem">Display use only — hero titles, badges. Not for body text.</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="components">
+  <h2>Components</h2>
+  <p>Dark surfaces, 4px grid, crisp borders via <span class="token">box-shadow</span> pixel strokes, subtle glow for orange accent elements.</p>
+  <div class="grid2">
+    <div class="card">
+      <h4>Card</h4>
+      <div style="background:var(--n8);border:1px solid var(--n7);border-radius:4px;padding:var(--s3);margin:var(--s2) 0">
+        <div style="font-size:.8rem;font-weight:600;margin-bottom:var(--s1)">Spider State</div>
+        <div style="font-size:.7rem;color:var(--n4)">Currently: <span style="color:var(--o)">idle</span></div>
+      </div>
+      <p style="margin-top:var(--s2);font-size:.75rem;color:var(--n4)">
+        Radius: 4px · Shadow: <span class="token">0 1px 3px rgba(0,0,0,.3)</span><br>
+        Hover: <span class="token">0 4px 12px rgba(0,0,0,.3)</span>
+      </p>
+    </div>
+    <div class="card">
+      <h4>Button</h4>
+      <div style="display:flex;gap:var(--s2);flex-wrap:wrap;margin:var(--s2) 0">
+        <div style="background:var(--o);color:#fff;padding:6px 14px;border-radius:4px;font-size:.75rem;font-weight:500">Deploy</div>
+        <div style="background:transparent;color:var(--n2);padding:6px 14px;border-radius:4px;font-size:.75rem;font-weight:500;border:1px solid var(--n6)">Cancel</div>
+      </div>
+      <p style="font-size:.75rem;color:var(--n4)">4px radius · 8px 16px padding · 4px grid snap</p>
+    </div>
+    <div class="card">
+      <h4>Input</h4>
+      <div style="background:var(--n85);border:1px solid var(--n6);border-radius:4px;padding:7px 10px;font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--n2);margin:var(--s2) 0">
+        ypost publish my-post.md <span style="color:var(--o);animation:blink 1s step-end infinite">|</span>
+      </div>
+      <style>@keyframes blink{50%{opacity:0}}</style>
+    </div>
+    <div class="card">
+      <h4>Badge</h4>
+      <div style="display:flex;gap:var(--s2);margin:var(--s2) 0">
+        <span class="tag">idle</span><span class="tag g">success</span><span class="tag r">error</span><span class="tag a">warning</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="states">
+  <h2>Mascot States</h2>
+  <p>Seven states with distinct visual behavior. Each maps to a system event and has a CLI text representation.</p>
+
+  <div class="state-row">
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="4" y="2" width="1" height="1" fill="#C44E11"/><rect x="11" y="2" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="3" width="1" height="1" fill="#C44E11"/><rect x="11" y="3" width="1" height="1" fill="#C44E11"/>
+        <rect x="3" y="4" width="2" height="1" fill="#C44E11"/><rect x="10" y="4" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="5" width="2" height="1" fill="#C44E11"/><rect x="12" y="5" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="6" width="1" height="1" fill="#C44E11"/><rect x="13" y="6" width="1" height="1" fill="#C44E11"/>
+        <rect x="2" y="7" width="1" height="1" fill="#C44E11"/><rect x="12" y="7" width="1" height="1" fill="#C44E11"/>
+        <rect x="5" y="6" width="5" height="1" fill="#FF6F20"/>
+        <rect x="4" y="7" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="9" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="10" width="9" height="1" fill="#FF6F20"/>
+        <rect x="4" y="11" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="12" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="13" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="13" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="4" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="8" y="14" width="1" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="14" width="1" height="1" fill="#000000"/><rect x="8" y="14" width="1" height="1" fill="#000000"/>
+        <rect x="5" y="15" width="4" height="1" fill="#FF6F20"/>
+      </svg>
+      <span class="label">Idle</span>
+      <span class="label" style="font-size:.6rem;color:var(--o)">[OO]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="4" y="2" width="1" height="1" fill="#C44E11"/><rect x="11" y="2" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="3" width="1" height="1" fill="#C44E11"/><rect x="11" y="3" width="1" height="1" fill="#C44E11"/>
+        <rect x="3" y="4" width="2" height="1" fill="#C44E11"/><rect x="10" y="4" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="5" width="2" height="1" fill="#C44E11"/><rect x="12" y="5" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="6" width="1" height="1" fill="#C44E11"/><rect x="13" y="6" width="1" height="1" fill="#C44E11"/>
+        <rect x="2" y="7" width="1" height="1" fill="#C44E11"/><rect x="12" y="7" width="1" height="1" fill="#C44E11"/>
+        <rect x="5" y="6" width="5" height="1" fill="#FF6F20"/>
+        <rect x="4" y="7" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="9" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="10" width="9" height="1" fill="#FF6F20"/>
+        <rect x="4" y="11" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="12" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="13" width="3" height="2" fill="#000000"/><rect x="7" y="13" width="3" height="2" fill="#000000"/>
+        <rect x="4" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="8" y="14" width="1" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="15" width="4" height="1" fill="#FF6F20"/>
+      </svg>
+      <span class="label">Thinking</span>
+      <span class="label" style="font-size:.6rem;color:var(--o)">[**]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="5" y="2" width="1" height="1" fill="#C44E11"/><rect x="11" y="2" width="1" height="1" fill="#C44E11"/>
+        <rect x="5" y="3" width="1" height="1" fill="#C44E11"/><rect x="11" y="3" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="4" width="2" height="1" fill="#C44E11"/><rect x="10" y="4" width="2" height="1" fill="#C44E11"/>
+        <rect x="3" y="5" width="2" height="1" fill="#C44E11"/><rect x="12" y="5" width="2" height="1" fill="#C44E11"/>
+        <rect x="3" y="6" width="1" height="1" fill="#C44E11"/><rect x="13" y="6" width="1" height="1" fill="#C44E11"/>
+        <rect x="5" y="6" width="5" height="1" fill="#FF6F20"/>
+        <rect x="4" y="7" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="9" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="10" width="9" height="1" fill="#FF6F20"/>
+        <rect x="4" y="11" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="12" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="13" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="13" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="4" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="8" y="14" width="1" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="14" width="1" height="1" fill="#000000"/><rect x="8" y="14" width="1" height="1" fill="#000000"/>
+        <rect x="5" y="15" width="4" height="1" fill="#FF6F20"/>
+      </svg>
+      <span class="label">Working</span>
+      <span class="label" style="font-size:.6rem;color:var(--o)">[^^]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="3" y="0" width="1" height="1" fill="#C44E11"/><rect x="10" y="0" width="1" height="1" fill="#C44E11"/>
+        <rect x="3" y="1" width="1" height="1" fill="#C44E11"/><rect x="10" y="1" width="1" height="1" fill="#C44E11"/>
+        <rect x="2" y="2" width="2" height="1" fill="#C44E11"/><rect x="9" y="2" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="3" width="2" height="1" fill="#C44E11"/><rect x="10" y="3" width="2" height="1" fill="#C44E11"/>
+        <rect x="2" y="4" width="1" height="1" fill="#C44E11"/><rect x="11" y="4" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="4" width="5" height="1" fill="#FF6F20"/>
+        <rect x="3" y="5" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="6" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="7" width="5" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="4" height="1" fill="#FF6F20"/>
+        <rect x="4" y="9" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="9" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="10" width="1" height="1" fill="#000000"/><rect x="7" y="10" width="1" height="1" fill="#000000"/>
+      </svg>
+      <span class="label">Celebrating</span>
+      <span class="label" style="font-size:.6rem;color:var(--o)">[ \-/ ]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="4" y="2" width="1" height="1" fill="#B71C1C"/><rect x="11" y="2" width="1" height="1" fill="#B71C1C"/>
+        <rect x="4" y="3" width="1" height="1" fill="#B71C1C"/><rect x="11" y="3" width="1" height="1" fill="#B71C1C"/>
+        <rect x="3" y="4" width="2" height="1" fill="#B71C1C"/><rect x="10" y="4" width="2" height="1" fill="#B71C1C"/>
+        <rect x="2" y="5" width="2" height="1" fill="#B71C1C"/><rect x="12" y="5" width="2" height="1" fill="#B71C1C"/>
+        <rect x="2" y="6" width="1" height="1" fill="#B71C1C"/><rect x="13" y="6" width="1" height="1" fill="#B71C1C"/>
+        <rect x="2" y="7" width="1" height="1" fill="#B71C1C"/><rect x="12" y="7" width="1" height="1" fill="#B71C1C"/>
+        <rect x="5" y="6" width="5" height="1" fill="#EF4444"/>
+        <rect x="4" y="7" width="7" height="1" fill="#EF4444"/>
+        <rect x="3" y="8" width="9" height="1" fill="#EF4444"/>
+        <rect x="3" y="9" width="9" height="1" fill="#EF4444"/>
+        <rect x="3" y="10" width="9" height="1" fill="#EF4444"/>
+        <rect x="4" y="11" width="7" height="1" fill="#EF4444"/>
+        <rect x="4" y="12" width="7" height="1" fill="#EF4444"/>
+        <rect x="4" y="13" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="13" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="4" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="8" y="14" width="1" height="1" fill="#FFFFFF"/>
+        <rect x="5" y="14" width="1" height="1" fill="#000000"/><rect x="8" y="14" width="1" height="1" fill="#000000"/>
+        <rect x="5" y="15" width="4" height="1" fill="#EF4444"/>
+      </svg>
+      <span class="label">Alert</span>
+      <span class="label" style="font-size:.6rem;color:var(--r)">[!!]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="4" y="3" width="1" height="1" fill="#B71C1C"/><rect x="11" y="3" width="1" height="1" fill="#B71C1C"/>
+        <rect x="3" y="5" width="2" height="1" fill="#B71C1C"/><rect x="10" y="5" width="2" height="1" fill="#B71C1C"/>
+        <rect x="5" y="5" width="5" height="1" fill="#D32F2F"/>
+        <rect x="4" y="6" width="7" height="1" fill="#D32F2F"/>
+        <rect x="3" y="7" width="9" height="1" fill="#D32F2F"/>
+        <rect x="3" y="8" width="9" height="1" fill="#D32F2F"/>
+        <rect x="3" y="9" width="9" height="1" fill="#D32F2F"/>
+        <rect x="4" y="10" width="7" height="1" fill="#D32F2F"/>
+        <rect x="4" y="11" width="7" height="1" fill="#D32F2F"/>
+        <rect x="4" y="12" width="2" height="1" fill="#FFFFFF"/><rect x="7" y="12" width="2" height="1" fill="#FFFFFF"/>
+        <rect x="7" y="12" width="1" height="1" fill="#000000"/><rect x="5" y="12" width="1" height="1" fill="#000000"/>
+        <rect x="5" y="13" width="4" height="1" fill="#D32F2F"/>
+      </svg>
+      <span class="label">Failed</span>
+      <span class="label" style="font-size:.6rem;color:var(--r)">[XX]</span>
+    </div>
+    <div class="state-item">
+      <svg viewBox="0 0 16 16" width="64" height="64" style="image-rendering:pixelated;shape-rendering:crispEdges">
+        <rect x="5" y="3" width="1" height="1" fill="#C44E11"/><rect x="11" y="3" width="1" height="1" fill="#C44E11"/>
+        <rect x="4" y="5" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="6" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="7" width="9" height="1" fill="#FF6F20"/>
+        <rect x="3" y="8" width="9" height="1" fill="#FF6F20"/>
+        <rect x="4" y="9" width="7" height="1" fill="#FF6F20"/>
+        <rect x="4" y="10" width="7" height="1" fill="#FF6F20"/>
+        <rect x="3" y="11" width="2" height="1" fill="#000000"/><rect x="7" y="11" width="2" height="1" fill="#000000"/>
+        <rect x="5" y="12" width="4" height="1" fill="#FF6F20"/>
+        <rect x="11" y="4" width="1" height="1" fill="#FF6F20" opacity=".5"/>
+        <rect x="12" y="3" width="1" height="1" fill="#FF6F20" opacity=".4"/>
+        <rect x="11" y="1" width="1" height="1" fill="#FF6F20" opacity=".3"/>
+      </svg>
+      <span class="label">Sleeping</span>
+      <span class="label" style="font-size:.6rem;color:var(--n4)">[ - - ] zZ</span>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="terminal">
+  <h2>Terminal Rendering</h2>
+  <p>ANSI terminal output uses half-block character <span class="token">▄</span> (U+2584) for 2:1 pixel ratio, 24-bit color escapes, and adaptive width below 50 columns.</p>
+  <div class="cli-demo" style="margin-bottom:var(--s4)">
+    <span>$</span> ypost status<br>
+    <span class="o">  ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄</span><br>
+    <span class="o">  ██▄▄▄▄▄▄▄▄▄▄▄▄██</span><br>
+    <span class="o">  ██▀▀▀▀▀▀▀▀▀▀▀▀██</span><br>
+    <span>$</span> <span class="dim">System idle · [OO]</span>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h4>ANSI Color Map</h4>
+      <p><span class="token">\e[38;2;255;111;32m</span> — orange (core)</p>
+      <p><span class="token">\e[38;2;34;197;94m</span> — green (success)</p>
+      <p><span class="token">\e[38;2;239;68;68m</span> — red (alert/fail)</p>
+      <p><span class="token">\e[38;2;148;163;184m</span> — gray (secondary)</p>
+    </div>
+    <div class="card">
+      <h4>CLI State Indicators</h4>
+      <p><span class="token">[OO]</span> — idle</p>
+      <p><span class="token">[**]</span> — thinking</p>
+      <p><span class="token">[^^]</span> — working</p>
+      <p><span class="token">[ \-/ ]</span> — celebrating</p>
+      <p><span class="token">[!!]</span> — alert</p>
+      <p><span class="token">[XX]</span> — failed</p>
+      <p><span class="token">[ - - ] zZ</span> — sleeping</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="platform">
+  <h2>Platform Assets</h2>
+  <p>Design directory structure at <span class="token">ypost/design/</span> with organized branches for public, logo, mascot, and animation assets.</p>
+  <div class="design-dir">
+ypost/<span class="highlight">design/</span>
+├── <span class="highlight">public/</span>
+│   ├── ideas/
+│   ├── moodboard/
+│   └── brand-guidelines.html
+├── <span class="highlight">logo/</span>
+│   ├── <span class="highlight">macos/</span>
+│   │   ├── appicon.png
+│   │   └── appicon.svg
+│   └── <span class="highlight">web/</span>
+│       ├── favicon.ico
+│       ├── favicon-16x16.png
+│       ├── favicon-32x32.png
+│       ├── favicon.svg
+│       └── apple-touch-icon.png
+├── <span class="highlight">mascot/</span>
+│   ├── <span class="highlight">reference/</span>
+│   ├── <span class="highlight">grid_sheets/</span>
+│   └── mascot-spec.svg
+└── <span class="highlight">animations/</span>
+    ├── <span class="highlight">remotion/</span>
+    └── <span class="highlight">terminal/</span>
+  </div>
+  <div class="grid2" style="margin-top:var(--s6)">
+    <div class="card">
+      <h4>macOS App Icon</h4>
+      <p><strong>Squircle:</strong> 22.37% corner radius + 60% Figma smoothing</p>
+      <p><strong>Safe margin:</strong> 10-15% around mascot</p>
+      <p><strong>Shadow:</strong> 10px Gaussian blur drop shadow</p>
+      <p><strong>Stroke:</strong> Double-stroke masking for crisp borders</p>
+    </div>
+    <div class="card">
+      <h4>Web Favicon Suite</h4>
+      <p><span class="token">favicon.ico</span> — 16×16 + 32×32 multi-frame</p>
+      <p><span class="token">favicon.svg</span> — dark mode via <span class="token">@media (prefers-color-scheme: dark)</span></p>
+      <p><span class="token">apple-touch-icon.png</span> — 180×180, opaque</p>
+      <p><span class="token">favicon-32x32.png</span> — standard size</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="tokens">
+  <h2>Token Reference</h2>
+  <p>Complete design token system: ~155 tokens across 9 categories, all prefixed with <span class="token">--wp-*</span>.</p>
+  <div class="grid2">
+    <div class="card"><h4>Colors</h4><p>55+ tokens<br><span class="token">--wp-color-*</span> <span class="token">--wp-surface-*</span> <span class="token">--wp-border-*</span> <span class="token">--wp-text-*</span> <span class="token">--wp-mascot-*</span></p></div>
+    <div class="card"><h4>Typography</h4><p>25+ tokens<br><span class="token">--wp-font-*</span> <span class="token">--wp-font-size-*</span> <span class="token">--wp-line-height-*</span> <span class="token">--wp-letter-spacing-*</span> <span class="token">--wp-type-*</span></p></div>
+    <div class="card"><h4>Spacing</h4><p>15 tokens<br><span class="token">--wp-space-*</span> — 4px quartile grid</p></div>
+    <div class="card"><h4>Layout</h4><p>7 tokens<br><span class="token">--wp-content-*</span> <span class="token">--wp-bp-*</span></p></div>
+    <div class="card"><h4>Shadows</h4><p>10 tokens<br><span class="token">--wp-shadow-*</span> — card, terminal, glow variants</p></div>
+    <div class="card"><h4>Animation</h4><p>10+ tokens<br><span class="token">--wp-duration-*</span> <span class="token">--wp-ease-*</span></p></div>
+    <div class="card"><h4>Icons</h4><p>8 tokens<br><span class="token">--wp-icon-*</span> — 12px to 64px</p></div>
+    <div class="card"><h4>App Icon</h4><p>3 tokens<br><span class="token">--wp-app-icon-*</span> — squircle, margin, shadow</p></div>
+  </div>
+</section>
+
+<div class="footer">
+  WhyPost Brand Guidelines · 8-Bit Jumping Spider (Salticidae) · <span style="color:var(--o)">#FF6F20</span>
+</div>
+
+</div>
+</body>
+</html>

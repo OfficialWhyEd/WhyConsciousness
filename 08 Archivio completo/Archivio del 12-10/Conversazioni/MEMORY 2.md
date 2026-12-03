@@ -1,0 +1,81 @@
+# Claude Memory Index
+
+- Gioco newover (Capybara) — newover, RPG sandbox multiplayer AI-native di Edo. Strategia motore v2.0 (2026-07-24, IN RICOGNIZIONE): fork Capybara MIT + layer cognitivo su WhyChat (3 Groq+2 Gemini), il valore è il "bridge" gioco+NPC-vivi. Estetica kawaii pixel-2.5D con UN anchor pack (Tiny Swords). Agente **Giocher** creato = cervello del progetto, addestrato su playlist 8 video → paper-dottrina. Codice DeepSeek (ECS da zero) da rifare. Mac Intel
+- Paper dottrina Giocher — URL Artifact del paper "Style and Systems by Necessity" (addestramento agente Giocher/newover, stile Apple/Anthropic); sorgente in newover/giocher/, ri-pubblicare paper.html per aggiornarlo
+- Bike Green Reimagined — redesign d'autore di bikegreen.eu, sito completo React+GSAP+R3F verde con bici 3D exploded-view, possibile pitch a soldi. App in ~/Documents/💻 Progetti/bikegreen-reimagined/, REQUISITI.md = fonte di verità, CONTINUATION.md = stato sessione. 2026-07-25: chiusi doppia discesa hero (era il fallback Suspense) ed esploso illeggibile su telefono (numeri sul pezzo + legenda sotto) — attesa conferma di Edo dal telefono e il suo voto
+- Taste, mai la strada facile — il gusto è tutto: mai i font di default di sempre né la scelta comoda, ogni progetto merita art direction distintiva + sfruttare gli asset/animazioni/librerie gratis del web invece di rifare a mano. Rif. Kimi K2 per gusto landing page. No layout che si sminchia allo scroll, no icone sciatte
+- Deploy entro il 90% — ogni modifica va pushata su Vercel PRIMA che la finestra tocchi il 90%: il lavoro solo-locale per Edo è invisibile; dopo il deploy sempre riagganciare alias e rimuovere doppioni
+- URL Bike Green — link UFFICIALE UNICO = bikegreen-reimagined.vercel.app, dal 2026-07-20 è il dominio di produzione del progetto: si aggiorna DA SOLO a ogni `vercel --prod`, niente più riaggancio manuale; doppione app-five-gold-58 estirpato alla radice via API (404)
+- Immagini vere, non AI — immagini reali sempre; AI solo per astratti/bg/loghi/evocativi, MAI per fingere prodotti/luoghi/persone reali che esistono già
+- Usa Fable per il complesso — per taste/design e parti tecniche difficili (es. 3D) spawnare agente con model:"fable", non a caso; il facile resta su modelli standard
+- Frutti Brainrot SaaS — direzione scelta 2026-07-13: video telenovele di frutti-personaggio (stile @clipfruit1) + SaaS crediti per crearli. Prima pipeline da terminale (personaggi li dà Edo), poi il sito. Tutto cloud, animazioni con modelli video open-source. Crux = qualità/costo animazione
+
+- Prompt browser self-contained — ogni prompt per agente-nel-browser deve pre-riempire OGNI campo con UN solo STOP; niente domande astratte, dai un blocco copia-incolla. Referenze = blocco ricorrente
+- Candidatura Anthropic Fellows — kit completo form Airtable: 2 mine (location NON remoto-Italia, referenze=STOP), stream Red Team, testi liberi pronti, prompt browser self-contained. CV EN verificato ok
+- 10 regole neurodivergenza — collaborare con Edo (ADHD+dislessia, WM 85 vs verbale 142): mai negare input, aggiungi non sostituire, mostra non dire "fatto", niente tunnel vision
+- Pattern Haiku in loop — validato da Edo: Haiku in loop con spec chiusa + guardia usage = esecutore forte/economico per contenuto ripetibile; il modello grande fa spec e review. ATTENZIONE (2026-07-20): designo su Sonnet NON è economico (10 skill + verifiche pesanti = 38 punti finestra in 25 min), i subagent consumano la stessa quota
+
+- Progetto WhyCasinò — social casino dollari finti a tema crew, slot+live stile Evolution/Stake, monorepo pnpm + Cloudflare DO, asset Nano Banana (chiavi in .env verificate), lore/giochi in docs/lore/. LIVE su whycasino.pages.dev, repo OfficialWhyEd/whycasino. Fase 2 = social + economia
+- Mai ricominciare da zero — regola assoluta: costruire sempre incrementale sopra il lavoro esistente, mai reset, deployare su ciò che già funziona. Esteso 2026-07-19: NON eliminare niente (script, WIP, tentativi), versionare o archiviare sempre
+- Loop miglioramento onesto — voto/critica sincera da taste-skill → azione con impeccable, iterando; filosofia di deploy e creazione
+- 21st.dev come primo — 21st.dev è il "migliore amico" per componenti/design/interazioni: usarlo di default prima di costruire da zero
+- Image gen gratis — API immagini AI gratuite: Pollinations (no key) + Cloudflare Workers AI FLUX.2 (klein=editing/img2img per volti). Da usare in parallelo, riusabile ogni progetto
+- Generazione video AI — clip AI (Veo 3.1 default, LTX backup) → montaggio in HyperFrames. Solo cloud/browser, no locale su Intel
+
+- Mac si spegne da solo — batteria morta — MacBookPro11,4: Permanent Battery Failure (fuse blown), 13 spegnimenti `-128` in 7 giorni, CPU bloccata al 50%. Finché non cambia la batteria: niente agenti pesanti in parallelo, deploy frequenti
+
+- Profilo utente — Edoardo, italiano, Mac Intel, usa Claude Code + Obsidian + Remotion
+- Feedback collaborazione — comandi shell sempre approvati, italiano, stile diretto
+- Riusa codice esistente — prima di fare UI/effetti da zero, cerca e adatta repo open source (21st.dev, GitHub). Se Edo manda codice, usalo com'è
+- Workflow video Remotion base — cartella progetti in ~/Documents/Remotion/, struttura e workflow
+- Layout video Remotion — due zone obbligatorie: animazioni top 680px, testo bottom 360px, mai sovrapposti, testo sempre dinamico/sinuoso
+- Fix macOS 12 Remotion — patch libavdevice.dylib + avcompat_full.dylib per girare su Monterey
+- WhyPost spec completa — architettura dettagliata agenti, stack, flusso giornaliero, UI componenti
+- Progetto WhyCremisi VST — VST3+React+AI plugin, branch heartbroken-claude, BotFace solo accanto all'ULTIMO messaggio bot
+- BotFace WhyCremisi — Mascot animato SVG+framer-motion, 9 stati, deve essere "vivo" — piano di enhancement
+- WhyCavalry MCP Server — MCP connector per Cavalry, file-bridge, app Electron in /Applications/WhyCavalry.app
+- Progetto HyperFrames — HeyGen monorepo video programmabili, ~/Documents/HyperFrame, usa Bun
+- cornettino-facts video — TikTok coleottero, audio+karaoke+SFX completati al 2026-05-19
+- 10 skill UI in parallelo — Usare SEMPRE tutte e 10 le skill UI in parallelo: le 5 storiche (Impeccable, Taste Skill, Awesome DESIGN.md, SkillUI, UI UX Pro Max) + le 5 nuove 2026-07-18 (GSAP ufficiale, Three.js, design-dna, motion-design LottieFiles, Genjutsu cast/paint)
+- Agente Designo — Designer AI senior, output in ~/Documents/Designo Design/, usa 10 skill obbligatorie cablate nelle fasi (designo.md aggiornato 2026-07-18)
+- Progetto WhyPost — Content automation open source: Python agents + SwiftUI Mission Control + Claude headless, ~/Documents/WhyPost/
+- WhyPost task finale — Alla fine di tutto: opencode analizza il progetto e genera presentazione approfondita
+- WhyPost Settings todo — SettingsPage da riscrivere (token paste semplice + guide steps), cleanup OAuth IG/TikTok da app.py
+- CLACK visione editor — Karaoke captions, ricerca viral TikTok/IG, template library, memoria editoriale autonoma
+- Progetto WhyCalendar — App macOS Tauri+React, AI personal assistant, Google Calendar OAuth, WhySpidey mascotte
+- Screenpipe su Monterey — Screenpipe v2.4.228 installato, MCP per dare contesto visivo a Claude senza screenshot
+- Raincast App Generator — Genera app Tauri+React da descrizione testuale, installato in /Applications/Raincast.app
+- Video virali formula — Ricerca formula prima, sempre inglese, immagini reali + camera shutter, curiosità non promo, stile sempre diverso
+- Analisi video workflow — Trascrivi video, titoli/descrizioni/tag YouTube/TikTok, cartella ~/Documents/Analisi Video Claude/
+- ElevenLabs API — API key + voce Charlie (IKne3meq5aSn9XLyUdCD), Deep/Energetic, multilingual_v2
+- Push Vercel portfolio — Sempre git push dopo ogni modifica al portfolio, Vercel si aggiorna automaticamente
+- AirDrop per file al telefono — Per mandare file dal Mac al telefono usare sempre AirDrop, mai Drive/link esterni
+- Limiti memoria Claude — Claude NON ricorda conversazioni passate, solo i file salvati. Leggere all'inizio di sessioni su progetti lunghi.
+- Designo output folder — Output agente Designo va in ~/Documents/Designo Design/<progetto>/
+- OpenClaw VST Bridge AI — Plugin VST3 AI multi-provider con bridge OSC/React, repo GitHub
+- Progetto WhyemuGBA — GBA emulator + AI control MCP, server Node.js :9876, Claude controlla al posto di opencode, fix path già fatto
+- Stanza Zero — visione espansa — agenti autonomi con sogni, ricerche spontanee, workspace condivisi, creazione autonoma — potenziale mastodontico
+- Bibbia Design Skills — Piano 5 fasi OBBLIGATORIO: SkillUI→DESIGN.md→UIUXProMax→TasteSkill→Impeccable. Anti-pattern, dials (8/6/4), comandi completi
+- WhyEd Portfolio — Next.js portfolio su Vercel, mobile IN CORSO, riprendere con /impeccable adapt o audit
+- Piano Claude Pro (no API key) — Claude Code CLI come brain, NO API key — `claude --print` subprocess
+- WhyJarv — App funzionante su :8340, venv in ~/.whyjarv-venv, problema aperto: icona Python nel Dock invece di WJ (fix = py2app)
+- iconutil su Monterey — Usare SEMPRE iconutil (built-in) per .icns, mai Icon Composer (non gira su Monterey)
+- SFX azisjs Free Vol 1 — 10 SFX TikTok in ~/Documents/Pack Editing/azisjs - Free SFX Vol 1/ (riser, whoosh, keyboard, click, notification…)
+- Riser Metallic sempre all'inizio — OGNI video HyperFrames deve iniziare con sfx-riser-metallic.wav a data-start="0" prima dell'hook
+- Stile safehaven_hq — void nero assoluto, dithering, ASCII glitch, cymatics wireframe — SOLO per video astratti/esistenziali
+- NO Remotion — mai più — Remotion bannato per sempre, usare SEMPRE HyperFrames per video
+- Qualità video HyperFrames — Mai cream/light bg, mai emoji illustrative, mai web UI patterns — dark cinematic sempre
+- After Effects su Monterey — AE 2025 NON va su Monterey, scaricare AE 2024 (v24.x). AE 2025 dmg eliminato il 2026-06-14
+- Riorganizzazione Documents — dal 2026-06-14 i progetti sono in ~/Documents/💻 Progetti/, 5 categorie. Path progetto cambiati, venv WhyPost/RuView/WhyJarv da ricreare
+- Progetto WavesCheck — reference 233 plugin Waves V14, ricerca semantica, LIVE su GitHub Pages (officialwhyed.github.io/wavescheck). Vuole semplice, no cinematic
+- Token deploy Cloudflare — API token riusabile nel Portachiavi (servizio cloudflare-workers-deploy-token) per deployare Worker da CLI su altri siti
+- Progetto WhyChat — Anima digitale di WhyEd: chatbot personalità su Pages + Cloudflare Worker, v0.1 buildato local, da deployare (key Groq da rigenerare)
+- Come entrare nel KV WhyChat — dashboard Cloudflare → Storage & Databases → KV (non dentro il Worker), o `wrangler kv key list`. Account+namespace ID dentro
+- Come lavorare UI: ricerca+proporzioni+vivo — Edo: fai più ricerca web sui trend, compensa il limite proporzioni con screenshot, tutto deve essere vivo/bouncy
+- 21st.dev API — API key per cercare componenti/icone/agent templates su 21st.dev (ispirazione)
+- Git & deploy WhyChat — niente git add -A, build completa npm run build, verifica deploy verde con gh run prima di dire "fatto"
+- Dossier WhyEd consolidato — PROFILO_WHYED.md + INDICE_FILE.md in 📄 Personale (2026-07-03); gap: CV inglese solo in chat claude.ai, certificato Petretto dalla madre, relazione clinica in Downloads da mettere al sicuro
+- WhyMail Mission Control — dashboard candidature autonome, :8425. 🎉 2026-07-11: PRIMO INVIO REALE partito (PostSilo), INVIO VERO attivo, motore 3-versioni-parallele (Sonnet/Groq/Gemini, 18s). Aperti: visual sezione INVIO/Posta, app Reddit, follow-up dal 18/07
+- [Login sempre [utente] via Google](feedback_login_[utente]_google.md) — su ogni sito che chiede accesso (candidature, ATS, automazioni browser): «Accedi con Google» con [EMAIL], mai account nuovi
+- Passaggio di consegne Fable → successore — LEGGERE PER PRIMO dal 2026-07-07: dottrina operativa completa tramandata da Fable (onestà brutale, plan/review non build, Token Guardian, bias shipping, gate PEC/LinkedIn)
+- Progetti in preview, non testati — molti progetti di Edo sono ancora in sviluppo/non testati: non dare per scontato che funzionino, verifica prima di costruirci sopra

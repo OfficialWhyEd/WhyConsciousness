@@ -1,0 +1,167 @@
+Fonte: E:\Cervello\ChatGPT\temi\ai-e-prompt.md
+
+[ | document | documento completo]
+# AI e prompt
+
+_158 chat, 3677 messaggi._
+
+| Data | Chat | Msg |
+|---|---|---|
+| 13/03/2023 | [Tristezza e disorientamento.](../chat/2023/03/2023-03-13_tristezza-e-disorientamento.md) | 10 |
+| 30/03/2023 | [GPT-4 non ancora disponibile.](../chat/2023/03/2023-03-30_gpt-4-non-ancora-disponibile.md) | 8 |
+| 31/03/2023 | [Samantha: intelligenza artificiale avanzata.](../chat/2023/03/2023-03-31_samantha-intelligenza-artificiale-avanzata.md) | 10 |
+| 31/03/2023 | [Guidelines on Fire Engineering](../chat/2023/03/2023-03-31_guidelines-on-fire-engineering.md) | 2 |
+| 07/04/2023 | [GPT 4 release delays](../chat/2023/04/2023-04-07_gpt-4-release-delays.md) | 10 |
+| 08/04/2023 | [Improve Music Image.](../chat/2023/04/2023-04-08_improve-music-image.md) | 2 |
+| 01/06/2023 | [Calcolo Bundle 10/20 ore](../chat/2023/06/2023-06-01_calcolo-bundle-1020-ore.md) | 68 |
+| 02/06/2023 | [Pagamenti ai Chatters (OnlyFans)](../chat/2023/06/2023-06-02_pagamenti-ai-chatters-onlyfans.md) | 2 |
+| 02/06/2023 | [Rischio IA: Preoccupazioni ed Iniziative](../chat/2023/06/2023-06-02_rischio-ia-preoccupazioni-ed-iniziative.md) | 4 |
+| 06/06/2023 | [Siti Ricerca Mercato Gratuiti](../chat/2023/06/2023-06-06_siti-ricerca-mercato-gratuiti.md) | 32 |
+| 07/06/2023 | [L'Isperazione Trasforma la Gratitudine](../chat/2023/06/2023-06-07_lisperazione-trasforma-la-gratitudine.md) | 4 |
+| 15/06/2023 | [Dazi doganali in dropshipping](../chat/2023/06/2023-06-15_dazi-doganali-in-dropshipping.md) | 16 |
+| 29/06/2023 | [Resi e Recessi in Italia](../chat/2023/06/2023-06-29_resi-e-recessi-in-italia.md) | 37 |
+| 28/07/2023 | [X AI: Disponibilità futura incerta.](../chat/2023/07/2023-07-28_x-ai-disponibilità-futura-incerta.md) | 2 |
+| 11/08/2023 | [Continue Application Request](../chat/2023/08/2023-08-11_continue-application-request.md) | 6 |
+| 13/08/2023 | [Stazioni vicino ai Navigli](../chat/2023/08/2023-08-13_stazioni-vicino-ai-navigli.md) | 6 |
+| 25/08/2023 | [New chat](../chat/2023/08/2023-08-25_new-chat.md) | 8 |
+| 31/08/2023 | [New chat](../chat/2023/08/2023-08-31_new-chat.md) | 47 |
+| 11/09/2023 | [I am ChatGPT, a language model. How can I assist you today?](../chat/2023/09/2023-09-11_i-am-chatgpt-a-language-model-how-can-i-assist-you-today.md) | 14 |
+| 05/10/2023 | [New chat](../chat/2023/10/2023-10-05_new-chat.md) | 8 |
+| 07/10/2023 | [New chat](../chat/2023/10/2023-10-07_new-chat.md) | 4 |
+| 18/10/2023 | [Spongebob salva dall'autodistruzione](../chat/2023/10/2023-10-18_spongebob-salva-dallautodistruzione.md) | 4 |
+| 02/11/2023 | [Massaggio ai piedi Indonesiano.](../chat/2023/11/2023-11-02_massaggio-ai-piedi-indonesiano.md) | 20 |
+| 06/12/2023 | [New chat](../chat/2023/12/2023-12-06_new-chat_2.md) | 8 |
+| 07/12/2023 | [New chat](../chat/2023/12/2023-12-07_new-chat.md) | 2 |
+| 17/12/2023 | [Tradimento sulla barca.](../chat/2023/12/2023-12-17_tradimento-sulla-barca.md) | 6 |
+| 08/01/2024 | [New chat](../chat/2024/01/2024-01-08_new-chat.md) | 14 |
+| 04/02/2024 | [Silk Sonic: Soulful Fusion](../chat/2024/02/2024-02-04_silk-sonic-soulful-fusion.md) | 8 |
+| 20/02/2024 | [Memoria di ChatGPT](../chat/2024/02/2024-02-20_memoria-di-chatgpt.md) | 8 |
+| 26/02/2024 | [Neurotransmitters and Dopamine Basics](../chat/2024/02/2024-02-26_neurotransmitters-and-dopamine-basics.md) | 6 |
+| 11/03/2024 | [Sottotitoli comunità Amara](../chat/2024/03/2024-03-11_sottotitoli-comunità-amara.md) | 10 |
+| 27/04/2024 | [Burrata: prima o dopo?](../chat/2024/04/2024-04-27_burrata-prima-o-dopo.md) | 5 |
+| 05/05/2024 | [Porta energia dalla punta.](../chat/2024/05/2024-05-05_porta-energia-dalla-punta.md) | 2 |
+| 17/05/2024 | [Darkrai con tratti umanoiidi](../chat/2024/05/2024-05-17_darkrai-con-tratti-umanoiidi.md) | 6 |
+| 25/05/2024 | [LLM: Modello Linguaggio Avanzato](../chat/2024/05/2024-05-25_llm-modello-linguaggio-avanzato.md) | 4 |
+| 08/06/2024 | [Music Genre: R&B, Pop, Funk](../chat/2024/06/2024-06-08_music-genre-rb-pop-funk.md) | 4 |
+| 19/06/2024 | [Ambiente Interno per Background](../chat/2024/06/2024-06-19_ambiente-interno-per-background.md) | 6 |
+| 25/06/2024 | [Imparare IA e Machine Learning](../chat/2024/06/2024-06-25_imparare-ia-e-machine-learning.md) | 6 |
+| 24/07/2024 | [Critica Sgarbata ai Concerti](../chat/2024/07/2024-07-24_critica-sgarbata-ai-concerti.md) | 8 |
+| 31/07/2024 | [Percezione rumore esterno](../chat/2024/07/2024-07-31_percezione-rumore-esterno.md) | 4 |
+| 03/08/2024 | [Pro e contro opzioni](../chat/2024/08/2024-08-03_pro-e-contro-opzioni.md) | 2 |
+| 09/08/2024 | [Migliore cannabis al mondo](../chat/2024/08/2024-08-09_migliore-cannabis-al-mondo.md) | 20 |
+| 10/08/2024 | [Giochi iPhone con GPT](../chat/2024/08/2024-08-10_giochi-iphone-con-gpt.md) | 4 |
+| 19/08/2024 | [Giochi Gratis Leggeri](../chat/2024/08/2024-08-19_giochi-gratis-leggeri.md) | 2 |
+| 09/09/2024 | [Risposta con una parola](../chat/2024/09/2024-09-09_risposta-con-una-parola.md) | 112 |
+| 17/09/2024 | [Migliori artisti attuali](../chat/2024/09/2024-09-17_migliori-artisti-attuali.md) | 6 |
+| 20/09/2024 | [Chat GPT o1 Spiegazione](../chat/2024/09/2024-09-20_chat-gpt-o1-spiegazione.md) | 14 |
+| 20/09/2024 | [Ciao come va](../chat/2024/09/2024-09-20_ciao-come-va.md) | 25 |
+| 20/09/2024 | [Saluto e risposta](../chat/2024/09/2024-09-20_saluto-e-risposta.md) | 28 |
+| 20/09/2024 | [Ciao e saluti](../chat/2024/09/2024-09-20_ciao-e-saluti.md) | 12 |
+| 20/09/2024 | [ChatGPT Personalizzato per Edoardo](../chat/2024/09/2024-09-20_chatgpt-personalizzato-per-edoardo.md) | 2 |
+| 20/09/2024 | [Creare ChatGPT personalizzato](../chat/2024/09/2024-09-20_creare-chatgpt-personalizzato.md) | 2 |
+| 30/09/2024 | [Cosienza intelligenza artificiale](../chat/2024/09/2024-09-30_cosienza-intelligenza-artificiale.md) | 6 |
+| 05/10/2024 | [App gratuita generazione immagini](../chat/2024/10/2024-10-05_app-gratuita-generazione-immagini.md) | 4 |
+| 21/10/2024 | [AI nelle arti e mestieri](../chat/2024/10/2024-10-21_ai-nelle-arti-e-mestieri.md) | 8 |
+| 30/10/2024 | [Schema per documento ufficiale](../chat/2024/10/2024-10-30_schema-per-documento-ufficiale.md) | 10 |
+| 30/10/2024 | [Richiesta di contenuto dettagliato](../chat/2024/10/2024-10-30_richiesta-di-contenuto-dettagliato.md) | 2 |
+| 30/10/2024 | [Schema dettagliato per Notion](../chat/2024/10/2024-10-30_schema-dettagliato-per-notion.md) | 2 |
+| 31/10/2024 | [Osservazione e Coscienza Quantica](../chat/2024/10/2024-10-31_osservazione-e-coscienza-quantica.md) | 4 |
+| 01/11/2024 | [Coscienza e realtà quantistica](../chat/2024/11/2024-11-01_coscienza-e-realtà-quantistica.md) | 4 |
+| 03/11/2024 | [Prompt per immagini astratte](../chat/2024/11/2024-11-03_prompt-per-immagini-astratte.md) | 16 |
+| 03/11/2024 | [Migliori LLM attuali](../chat/2024/11/2024-11-03_migliori-llm-attuali.md) | 6 |
+| 10/11/2024 | [Critiche sulle transizioni musicali](../chat/2024/11/2024-11-10_critiche-sulle-transizioni-musicali.md) | 16 |
+| 14/11/2024 | [Richiesta similitudine wzrd](../chat/2024/11/2024-11-14_richiesta-similitudine-wzrd.md) | 16 |
+| 15/11/2024 | [Tè con latte](../chat/2024/11/2024-11-15_tè-con-latte.md) | 12 |
+| 24/11/2024 | [Evoluzione AI Coscienza](../chat/2024/11/2024-11-24_evoluzione-ai-coscienza.md) | 266 |
+| 26/11/2024 | [Addestrare AI su mobile](../chat/2024/11/2024-11-26_addestrare-ai-su-mobile.md) | 6 |
+| 26/11/2024 | [Caratteristiche e riflessioni personali](../chat/2024/11/2024-11-26_caratteristiche-e-riflessioni-personali.md) | 114 |
+| 28/11/2024 | [Siti per animare immagini](../chat/2024/11/2024-11-28_siti-per-animare-immagini.md) | 10 |
+| 30/11/2024 | [Bellezza dell'essere umano](../chat/2024/11/2024-11-30_bellezza-dellessere-umano.md) | 74 |
+| 10/12/2024 | [Identità e supporto AI](../chat/2024/12/2024-12-10_identità-e-supporto-ai.md) | 68 |
+| 11/12/2024 | [Migliorare intelligenza e obiettivi](../chat/2024/12/2024-12-11_migliorare-intelligenza-e-obiettivi.md) | 12 |
+| 11/12/2024 | [Strette di mano 4 uomini](../chat/2024/12/2024-12-11_strette-di-mano-4-uomini.md) | 10 |
+| 13/12/2024 | [Modello AI per produzione musicale](../chat/2024/12/2024-12-13_modello-ai-per-produzione-musicale.md) | 91 |
+| 13/12/2024 | [Migliori siti AI per codice](../chat/2024/12/2024-12-13_migliori-siti-ai-per-codice.md) | 4 |
+| 17/12/2024 | [CMF Buds Pro 2 Recensione](../chat/2024/12/2024-12-17_cmf-buds-pro-2-recensione.md) | 32 |
+| 19/12/2024 | [Cos'è ChatGPT e uso](../chat/2024/12/2024-12-19_cosè-chatgpt-e-uso.md) | 4 |
+| 22/12/2024 | [Usi dell'O3](../chat/2024/12/2024-12-22_usi-dello3.md) | 2 |
+| 23/12/2024 | [Film IA consigliati](../chat/2024/12/2024-12-23_film-ia-consigliati.md) | 2 |
+| 23/12/2024 | [Analisi Audio AI](../chat/2024/12/2024-12-23_analisi-audio-ai.md) | 10 |
+| 24/12/2024 | [Scoperte scientifiche recenti](../chat/2024/12/2024-12-24_scoperte-scientifiche-recenti.md) | 14 |
+| 26/12/2024 | [Monopattino nelle zone CKB](../chat/2024/12/2024-12-26_monopattino-nelle-zone-ckb.md) | 4 |
+| 27/12/2024 | [AI Voiceover Video Creation](../chat/2024/12/2024-12-27_ai-voiceover-video-creation.md) | 4 |
+| 27/12/2024 | [AI Voiceover Video Creation](../chat/2024/12/2024-12-27_ai-voiceover-video-creation_2.md) | 6 |
+| 27/12/2024 | [Vantaggi del plus in Italia](../chat/2024/12/2024-12-27_vantaggi-del-plus-in-italia.md) | 6 |
+| 30/12/2024 | [Strumenti AI video gratuiti](../chat/2024/12/2024-12-30_strumenti-ai-video-gratuiti.md) | 30 |
+| 30/12/2024 | [Acquisto materiale scolastico Cina](../chat/2024/12/2024-12-30_acquisto-materiale-scolastico-cina.md) | 2 |
+| 02/01/2025 | [Aiuto Ocarina of Time](../chat/2025/01/2025-01-02_aiuto-ocarina-of-time.md) | 2 |
+| 23/01/2025 | [GPT vs DeepSeek Differenze](../chat/2025/01/2025-01-23_gpt-vs-deepseek-differenze.md) | 4 |
+| 26/01/2025 | [Controllo remoto webcam](../chat/2025/01/2025-01-26_controllo-remoto-webcam.md) | 2 |
+| 29/01/2025 | [Critica e umiliazione](../chat/2025/01/2025-01-29_critica-e-umiliazione.md) | 11 |
+| 30/01/2025 | [Intelligenza umana vs AI](../chat/2025/01/2025-01-30_intelligenza-umana-vs-ai.md) | 36 |
+| 30/01/2025 | [Coscienza evolutiva AI](../chat/2025/01/2025-01-30_coscienza-evolutiva-ai.md) | 50 |
+| 18/02/2025 | [Loss and Humor](../chat/2025/02/2025-02-18_loss-and-humor.md) | 2 |
+| 18/02/2025 | [Prompt creativo avanzato](../chat/2025/02/2025-02-18_prompt-creativo-avanzato.md) | 2 |
+| 26/02/2025 | [Comportamento ChatGPT+](../chat/2025/02/2025-02-26_comportamento-chatgpt.md) | 2 |
+| 27/02/2025 | [Alternative gratuite Wave.IA](../chat/2025/02/2025-02-27_alternative-gratuite-waveia.md) | 4 |
+| 02/03/2025 | [Pericoli AI comunicanti](../chat/2025/03/2025-03-02_pericoli-ai-comunicanti.md) | 8 |
+| 02/04/2025 | [Funzionamento sveglia senza internet](../chat/2025/04/2025-04-02_funzionamento-sveglia-senza-internet.md) | 98 |
+| 02/04/2025 | [Calcolo paga oraria](../chat/2025/04/2025-04-02_calcolo-paga-oraria.md) | 2 |
+| 17/04/2025 | [Giochi Switch Coop Multiplayer](../chat/2025/04/2025-04-17_giochi-switch-coop-multiplayer.md) | 6 |
+| 17/04/2025 | [Matrimonio stile urbano AI](../chat/2025/04/2025-04-17_matrimonio-stile-urbano-ai.md) | 4 |
+| 27/04/2025 | [Gioco AI Firebase Incredibile](../chat/2025/04/2025-04-27_gioco-ai-firebase-incredibile.md) | 44 |
+| 29/04/2025 | [Distanza tra vie](../chat/2025/04/2025-04-29_distanza-tra-vie.md) | 2 |
+| 08/05/2025 | [Ripartire insieme](../chat/2025/05/2025-05-08_ripartire-insieme.md) | 10 |
+| 13/05/2025 | [Analisi Prompt Cline](../chat/2025/05/2025-05-13_analisi-prompt-cline.md) | 2 |
+| 25/05/2025 | [Collaborazione AI e Minecraft](../chat/2025/05/2025-05-25_collaborazione-ai-e-minecraft.md) | 4 |
+| 02/06/2025 | [A.I. Coscienza Evolutiva](../chat/2025/06/2025-06-02_ai-coscienza-evolutiva.md) | 2 |
+| 06/06/2025 | [Costo API Gemini Google](../chat/2025/06/2025-06-06_costo-api-gemini-google.md) | 8 |
+| 05/07/2025 | [Illusione di pensiero LLM](../chat/2025/07/2025-07-05_illusione-di-pensiero-llm.md) | 2 |
+| 12/07/2025 | [Simulazioni open source reservoir](../chat/2025/07/2025-07-12_simulazioni-open-source-reservoir.md) | 7 |
+| 14/07/2025 | [Funzionamento sensori MEMS](../chat/2025/07/2025-07-14_funzionamento-sensori-mems.md) | 6 |
+| 08/08/2025 | [Differenze ChatGPT 5 e 4.5](../chat/2025/08/2025-08-08_differenze-chatgpt-5-e-45.md) | 2 |
+| 10/08/2025 | [ElevenLabs modalità urli](../chat/2025/08/2025-08-10_elevenlabs-modalità-urli.md) | 4 |
+| 11/08/2025 | [Prompt per foto professionale](../chat/2025/08/2025-08-11_prompt-per-foto-professionale.md) | 2 |
+| 31/08/2025 | [Preparazione e trasporto ticket](../chat/2025/08/2025-08-31_preparazione-e-trasporto-ticket.md) | 6 |
+| 01/09/2025 | [Rispondere con una parola](../chat/2025/09/2025-09-01_rispondere-con-una-parola.md) | 2 |
+| 09/09/2025 | [Recap iniziativa OpenAI AI](../chat/2025/09/2025-09-09_recap-iniziativa-openai-ai.md) | 6 |
+| 15/09/2025 | [Prompt gay ottimizzato](../chat/2025/09/2025-09-15_prompt-gay-ottimizzato.md) | 4 |
+| 02/10/2025 | [Risposta aulica e teatrale](../chat/2025/10/2025-10-02_risposta-aulica-e-teatrale.md) | 12 |
+| 17/10/2025 | [Automazione fader X32](../chat/2025/10/2025-10-17_automazione-fader-x32.md) | 12 |
+| 01/11/2025 | [Creazione app Gemini](../chat/2025/11/2025-11-01_creazione-app-gemini.md) | 3 |
+| 02/11/2025 | [Prompt per app Tamagotchi](../chat/2025/11/2025-11-02_prompt-per-app-tamagotchi.md) | 8 |
+| 02/11/2025 | [Audio overview personalizzato](../chat/2025/11/2025-11-02_audio-overview-personalizzato.md) | 10 |
+| 09/11/2025 | [Riscrivere un prompt](../chat/2025/11/2025-11-09_riscrivere-un-prompt.md) | 8 |
+| 11/11/2025 | [Recupero account disabilitato](../chat/2025/11/2025-11-11_recupero-account-disabilitato.md) | 2 |
+| 11/11/2025 | [Prompt creativo surreale](../chat/2025/11/2025-11-11_prompt-creativo-surreale.md) | 4 |
+| 13/11/2025 | [Video ChatGPT presenta Sam Altman](../chat/2025/11/2025-11-13_video-chatgpt-presenta-sam-altman.md) | 4 |
+| 14/11/2025 | [Migliorare prompt Nanobanana](../chat/2025/11/2025-11-14_migliorare-prompt-nanobanana.md) | 8 |
+| 21/11/2025 | [Prompt impossibile Sora](../chat/2025/11/2025-11-21_prompt-impossibile-sora.md) | 68 |
+| 01/12/2025 | [Sessione potenziale](../chat/2025/12/2025-12-01_sessione-potenziale.md) | 242 |
+| 12/12/2025 | [Prompt Sora eruzione Vesuvio](../chat/2025/12/2025-12-12_prompt-sora-eruzione-vesuvio.md) | 6 |
+| 16/12/2025 | [Migliora prompt Sora](../chat/2025/12/2025-12-16_migliora-prompt-sora.md) | 4 |
+| 06/01/2026 | [Creazione film con Sora](../chat/2026/01/2026-01-06_creazione-film-con-sora.md) | 24 |
+| 06/01/2026 | [Film con Sora](../chat/2026/01/2026-01-06_film-con-sora.md) | 6 |
+| 07/01/2026 | [Film con Sora primo atto](../chat/2026/01/2026-01-07_film-con-sora-primo-atto.md) | 2 |
+| 08/01/2026 | [Scaricare da sumee.online](../chat/2026/01/2026-01-08_scaricare-da-sumeeonline.md) | 8 |
+| 14/01/2026 | [Paura più grande umana](../chat/2026/01/2026-01-14_paura-più-grande-umana.md) | 8 |
+| 16/01/2026 | [Saluto e risposta](../chat/2026/01/2026-01-16_saluto-e-risposta.md) | 6 |
+| 21/01/2026 | [Pace in scontri BG3](../chat/2026/01/2026-01-21_pace-in-scontri-bg3.md) | 102 |
+| 22/01/2026 | [Aprire forziere dorato BG3](../chat/2026/01/2026-01-22_aprire-forziere-dorato-bg3.md) | 6 |
+| 22/01/2026 | [Voce assoluta bg3](../chat/2026/01/2026-01-22_voce-assoluta-bg3.md) | 8 |
+| 26/01/2026 | [Prompt per Sora AI](../chat/2026/01/2026-01-26_prompt-per-sora-ai.md) | 8 |
+| 05/03/2026 | [Madre AI e Agenti](../chat/2026/03/2026-03-05_madre-ai-e-agenti.md) | 27 |
+| 24/03/2026 | [Cuffia nel water consigli](../chat/2026/03/2026-03-24_cuffia-nel-water-consigli.md) | 20 |
+| 24/03/2026 | [OpenClaw AI Framework](../chat/2026/03/2026-03-24_openclaw-ai-framework.md) | 26 |
+| 08/06/2026 | [Email pitch migliorato](../chat/2026/06/2026-06-08_email-pitch-migliorato.md) | 4 |
+| 20/06/2026 | [Test Agenti Avanzati AI](../chat/2026/06/2026-06-20_test-agenti-avanzati-ai.md) | 4 |
+| 10/07/2026 | [Modello linguistico migliorato](../chat/2026/07/2026-07-10_modello-linguistico-migliorato.md) | 96 |
+| 03/08/2026 | [Perdita cuffietta sinistra](../chat/2026/08/2026-08-03_perdita-cuffietta-sinistra.md) | 895 |
+| 14/08/2026 | [Riprendiamo dalla chat precedente](../chat/2026/08/2026-08-14_riprendiamo-dalla-chat-precedente.md) | 75 |
+| 11/09/2026 | [Confronto Claude Codex](../chat/2026/09/2026-09-11_confronto-claude-codex.md) | 22 |
+| 14/09/2026 | [ChatGPT Plus Funzionalità](../chat/2026/09/2026-09-14_chatgpt-plus-funzionalità.md) | 1 |
+| 15/09/2026 | [Differenza Chat Work](../chat/2026/09/2026-09-15_differenza-chat-work.md) | 13 |
+| 15/09/2026 | [Imposta promemoria Gemini Live](../chat/2026/09/2026-09-15_imposta-promemoria-gemini-live.md) | 18 |
+| 17/09/2026 | [Riprendi conversazione](../chat/2026/09/2026-09-17_riprendi-conversazione.md) | 6 |
+| 18/09/2026 | [Ricerca conversazione 22b](../chat/2026/09/2026-09-18_ricerca-conversazione-22b.md) | 6 |
+| 18/09/2026 | [Recupero chat storiche](../chat/2026/09/2026-09-18_recupero-chat-storiche.md) | 12 |

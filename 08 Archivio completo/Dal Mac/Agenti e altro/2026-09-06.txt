@@ -1,0 +1,7 @@
+[main/sessions/main/5474ed8e-cb7b-4f65-a2eb-cc7629bd0d26.jsonl#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/5474ed8e-cb7b-4f65-a2eb-cc7629bd0d26.jsonl#L8] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/5474ed8e-cb7b-4f65-a2eb-cc7629bd0d26.jsonl#L10] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/9b53a826-6f59-41b1-b5dc-7f1fc76cb87a.jsonl#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/a6b18e6a-682f-43bc-a7fc-0aa3b602c45d.jsonl#L5] User: Write a dream diary entry from these memory fragments: - Possible Lasting Truths: No strong candidate truths surfaced. - Possible Lasting Truths: Possible Lasting Truths: Assistant: A quiet warmth settles over the room as the server hums its steady, low-frequency lullaby
+[main/sessions/main/a6b18e6a-682f-43bc-a7fc-0aa3b602c45d.jsonl#L5] User: truths surfaced. - Possible Lasting Truths: No strong candidate truths surfaced. - Possible Lasting Truths: No strong candidate truths surfaced. - Possible Lasting Truths: Possible Lasting Truths: No strong candidate truths surfaced. [confidence=0.58 evidence=memory/2026
+[main/sessions/main/a6b18e6a-682f-43bc-a7fc-0aa3b602c45d.jsonl#L5] User: `kept` kept surfacing across 13 memories.; confidence: 0.36; evidence: memory/.dreams/session-corpus/2026-07-07.txt:148-148, memory/.dreams/session-corpus/2026-07-07.txt:153-153, memory/.dreams/session-corpus/2026-07-07.txt:175-175; note: reflection - Possible Lasting Tr

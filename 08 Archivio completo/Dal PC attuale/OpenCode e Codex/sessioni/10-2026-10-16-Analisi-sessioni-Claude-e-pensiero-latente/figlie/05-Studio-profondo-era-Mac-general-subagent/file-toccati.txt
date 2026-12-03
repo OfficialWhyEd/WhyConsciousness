@@ -1,0 +1,5 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\leggi-campione-mac.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\leggi-campione-mac2.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STRUMENTI\analisi-mac-profondo.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\STUDIO-MAC-PROFONDO.md
+edit	E:\Dev\WhyConsciousness\MATERIALE\STUDI\STUDIO-MAC-PROFONDO.md

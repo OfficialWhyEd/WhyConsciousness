@@ -1,0 +1,17 @@
+TITOLO: CONFIGURAZIONE OLLAMA (MOTORE LOCALE)
+DATA E ORA: 23/03/2026 - 13:38
+
+CONTENUTO DETTAGLIATO:
+
+1. Setup Tecnico
+   - Modello installato: qwen3:4b (Scelto per equilibrio logica/risorse CPU i3-3220).
+   - Endpoint: http://localhost:11434.
+   - Stato: Attivo (processo in background in esecuzione costante).
+
+2. Direttive di Esecuzione
+   - Caricamento: Il modello deve rimanere caricato in RAM (keep_alive attivo) per eliminare i tempi di caricamento a freddo (evitare il lag di 140s).
+   - Utilizzo: Motore primario per automazioni, logica, riassunti e analisi, riducendo la dipendenza dalle API esterne (rate limit).
+
+3. Manutenzione
+   - Verifica operativa: Controllo icona tray (esecuzione costante).
+   - Comandi: `ollama run qwen3:4b`.

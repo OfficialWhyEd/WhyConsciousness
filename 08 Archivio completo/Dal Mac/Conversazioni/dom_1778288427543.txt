@@ -1,0 +1,127 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Closed
+[0] (169,21)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='#top' />
+	[1] (169,21)<bdi >Render error for ffmpeg />
+#7027
+[2] (126,46)<a class='LinkedPullRequest-module__pullRequestLink__WBgCH [CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/pull/7028' role='link' />
+	[3] (134,46)<span >#7028 />
+[4] (967,33)<button class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA]' />
+Activity
+JonnyBurger
+added a commit that references this issue
+[5] (323,92)<a aria-label='`docs`: Document macOS 13 (Ventura) as minimum supported version
+
+Closes #7027
+
+Made-with: Cursor' class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/commit/[CHIAVE RIMOSSA]' />
+	[6] (323,92)<div  />
+		[7] (323,92)<p >`docs`: Document macOS 13 (Ventura) as minimum supported version />
+[8] (532,92)<button aria-label='Show commit message body' class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA]' />
+	[9] (532,90)<span  />
+		[10] (532,90)<span >... />
+[11] (631,92)<a class='prc-Link-Link-9ZwDx' href='https://docs.github.com/articles/closing-issues-via-commit-messages' />
+[12] (666,92)<a class='ReferencedEventInner-module__repoNameLink___OCjK prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/commit/[CHIAVE RIMOSSA]'>434cb2b />
+[13] (155,142)<a class='row-module__eventActorLink___IZHE prc-Link-Link-9ZwDx' href='/JonnyBurger' role='link' />
+	[14] (118,142)<img  />
+	[15] (164,142)<span >JonnyBurger />
+mentioned this
+[16] (314,142)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#event-5879267948' />
+	[17] (314,142)<relative-time  />
+[18] (333,176)<a class='IssueLink-module__issueLinkAnchor__TksoW prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/pull/7028' />
+	[19] (314,176)<bdi >: Document macOS 13 (Ventura) as minimum supported version />
+		[20] (143,178)<code >docs />
+	[21] (520,176)<span >#7028 />
+[22] (37,232)<a aria-label='@JonnyBurger's profile' class='[CHIAVE RIMOSSA] Avatar-module__avatarOuter__oECIk prc-Link-Link-9ZwDx' href='https://github.com/JonnyBurger' />
+	[23] (37,241)<img  />
+JonnyBurger
+commented
+[24] (116,239)<a class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA] color-fg-default prc-Link-Link-9ZwDx' href='/JonnyBurger'>JonnyBurger />
+[25] (183,239)<a class='ActivityHeader-module__HeaderLink__WnxQu prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#issuecomment-4211917555' />
+	[26] (183,239)<relative-time  />
+Member
+[27] (698,240)<button aria-label='Actions for JonnyBurger's comment, 8:25 AM on April 9' class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA] [CHIAVE RIMOSSA]' id='_r_b_' />
+Sorry about this, this was not documented.
+Unfortunately we cannot support any older versions than macOS Ventura (macOS 13), due to not being able to compile binaries for older versions of macOS.
+I'm adding this to the Get Started Docs to clarify.
+Hope you are able to update somehow!
+Otherwise, check out docs for client-side rendering or render in the cloud, that should work 😊
+[28] (155,550)<a class='row-module__eventActorLink___IZHE prc-Link-Link-9ZwDx' href='/JonnyBurger' role='link' />
+	[29] (118,550)<img  />
+	[30] (164,550)<span >JonnyBurger />
+closed this
+as
+[31] (309,550)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='/remotion-dev/remotion/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted'>completed />
+in
+[32] (378,550)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/commit/[CHIAVE RIMOSSA]'>434cb2b />
+[33] (434,550)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#event-24324512824' />
+	[34] (434,550)<relative-time  />
+[35] (153,607)<a class='row-module__eventActorLink___IZHE prc-Link-Link-9ZwDx' href='/samohovets' role='link' />
+	[36] (118,607)<img  />
+	[37] (162,607)<span >samohovets />
+mentioned this
+[38] (310,607)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#event-5983978753' />
+	[39] (310,607)<relative-time  />
+[40] (305,642)<a class='IssueLink-module__issueLinkAnchor__TksoW prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7066' />
+	[41] (286,642)<bdi >Docs: update the minimum supported MacOS version to 15 />
+	[42] (463,642)<span >#7066 />
+[43] (141,692)<a class='row-module__eventActorLink___IZHE prc-Link-Link-9ZwDx' href='/apps/copilot-swe-agent' role='link' />
+	[44] (119,692)<span aria-label='Copilot avatar' class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA] CopilotAvatar-module__defaultStyle__sAD_w [CHIAVE RIMOSSA]' role='img' />
+	[45] (151,692)<span >Copilot />
+mentioned this
+[46] (286,692)<a class='[CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#event-5983983785' />
+	[47] (286,692)<relative-time  />
+[48] (326,726)<a class='IssueLink-module__issueLinkAnchor__TksoW prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/pull/7067' />
+	[49] (307,726)<bdi >: Update minimum macOS requirement to 15 />
+		[50] (188,727)<code >@remotion/renderer />
+	[51] (505,726)<span >#7067 />
+[52] (87,806)<a class='[CHIAVE RIMOSSA]' href='/signup?return_to=https://github.com/remotion-dev/remotion/issues/7027' id='signed-out-banner-sign-up' />
+	[53] (87,806)<span  />
+		[54] (87,806)<span >Sign up for free />
+to join this conversation on GitHub.
+Already have an account?
+[55] (537,806)<a class='prc-Link-Link-9ZwDx' href='/login?return_to=https://github.com/remotion-dev/remotion/issues/7027'>Sign in to comment />
+Assignees
+No one assigned
+Labels
+No labels
+Type
+No type
+Projects
+No projects
+Milestone
+No milestone
+Relationships
+None yet
+Development
+[56] (857,671)<a class='[CHIAVE RIMOSSA]' href='https://github.com/remotion-dev/remotion/pull/7028' />
+	[57] (747,650)<span  />
+	[58] (867,671)<span  />
+		[59] (867,660)<span >`docs`: Document macOS 13 (Ventura) as minimum supported version />
+		[60] (867,692)<span >remotion-dev/remotion />
+[61] (857,719)<a class='LinkedPullRequests-module__ReleaseLink__hJJey' href='https://github.com/remotion-dev/remotion/releases/tag/v4.0.448'>Release />
+	Release
+	[62] (799,719)<span >v4.0.448 />
+Participants
+[63] (748,811)<a class='prc-Link-Link-9ZwDx' href='/JonnyBurger' />
+	[64] (748,813)<img  />
+[65] (768,811)<a class='prc-Link-Link-9ZwDx' href='/RanZiXuan' />
+	[66] (768,813)<img  />
+Issue actions
+Footer
+[67] (139,937)<a aria-label='GitHub Homepage' class='footer-octicon mr-2' href='https://github.com' />
+© 2026 GitHub, Inc.
+Footer navigation
+[68] (278,936)<a class='Link--secondary Link' href='https://docs.github.com/site-policy/github-terms/github-terms-of-service'>Terms />
+[69] (323,936)<a class='Link--secondary Link' href='https://docs.github.com/site-policy/privacy-policies/github-privacy-statement'>Privacy />
+[70] (373,936)<a class='Link--secondary Link' href='https://github.com/security'>Security />
+[71] (421,936)<a class='Link--secondary Link' href='https://www.githubstatus.com/'>Status />
+[72] (476,936)<a class='Link--secondary Link' href='https://github.community/'>Community />
+[73] (529,936)<a class='Link--secondary Link' href='https://docs.github.com/'>Docs />
+[74] (573,936)<a class='Link--secondary Link' href='https://support.github.com?tags=dotcom-footer'>Contact />
+[75] (643,937)<button class='Link--secondary underline-on-hover border-0 p-0 color-bg-transparent'>Manage cookies />
+[76] (783,937)<button class='Link--secondary underline-on-hover border-0 p-0 color-bg-transparent text-left'>Do not share my personal information />
+
+</current_dom>

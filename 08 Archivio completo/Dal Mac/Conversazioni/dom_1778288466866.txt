@@ -1,0 +1,116 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Vai ai contenuti principali
+Guida per l'accessibilità
+Feedback accessibilità
+[0] (500,500)<div class='jw8mI' scrollable='true' />
+	[1] (683,57)<button aria-label='Lingua: ‪Italiano‬' class='neDYw tHlp8d' id='vc3jof' />
+		[2] (687,57)<div class='QS5gu ud1jmf' role='none' />
+			[3] (687,57)<div  />
+				[4] (699,57)<div >it />
+	[5] (761,57)<button class='neDYw tHlp8d' id='gksS1d' role='link' />
+		[6] (765,57)<div class='QS5gu ud1jmf' role='none'>Accedi />
+	Prima di continuare su Google
+	Ricordiamo che i nostri servizi sono finanziati principalmente tramite la pubblicazione di annunci. Scopri di più su come utilizziamo i
+	[7] (348,214)<a class='F4a1l' href='https://howwemakemoney.withgoogle.com/en?utm_source=ucbs'>dati per la pubblicità />
+	.
+	Usiamo
+	[8] (248,278)<a class='F4a1l' href='https://policies.google.com/technologies/cookies?utm_source=ucbs&hl=it'>cookie />
+	e dati per:
+	Fornire e gestire i servizi Google
+	Monitorare le interruzioni dei servizi e proteggere da spam, attività fraudolente e abusi
+	Misurare il coinvolgimento del pubblico e le statistiche dei siti per capire come vengono usati i nostri servizi e per migliorarne la qualità
+	Se scegli "Accetta tutto", useremo cookie e dati anche per
+	Sviluppare nuovi servizi migliori
+	Pubblicare annunci e valutarne l'efficacia
+	Mostrare contenuti personalizzati, in base alle tue impostazioni
+	Mostrare annunci personalizzati, in base alle tue impostazioni
+	Se scegli "Rifiuta tutto", non useremo i cookie per le finalità aggiuntive indicate.
+	I contenuti non personalizzati sono basati, ad esempio, sui contenuti che stai guardando, sull'attività nella sessione di ricerca attiva e sulla tua posizione. Gli annunci non personalizzati sono basati sui contenuti che stai guardando e sulla tua posizione generica. I contenuti e gli annunci personalizzati possono includere anche risultati, consigli e annunci mirati più pertinenti basati sull'attività svolta in passato sul browser in uso, ad esempio ricerche precedenti eseguite su Google. Usiamo cookie e dati anche per adattare l'esperienza in base all'età, se pertinente.
+	Seleziona "Altre opzioni" per avere ulteriori informazioni, inclusi dettagli sulla gestione delle impostazioni della privacy. Puoi anche visitare
+	g.co/privacytools
+	in qualsiasi momento.
+	[9] (400,933)<button class='tHlp8d' id='W0wltc' />
+		[10] (400,933)<div class='QS5gu sy4vM' role='none'>Rifiuta tutto />
+	[11] (584,933)<button class='tHlp8d' id='L2AGLb' />
+		[12] (584,933)<div class='QS5gu sy4vM' role='none'>Accetta tutto />
+	Altre opzioni
+Accedi
+AI Mode
+Tutti
+Video
+Immagini
+Video brevi
+Notizie
+Libri
+Altro
+Risultati di ricerca
+Web results
+npx remotion render | Remotion | Make videos ...
+Remotion
+https://www.remotion.dev
+› cli
+·
+Traduci questa pagina
+Flags
+​. Besides choosing a video and output location with the command line arguments, the following
+flags
+are supported: --props ​. Input Props ...
+Configuration file | Remotion | Make videos programmatically
+Remotion
+https://www.remotion.dev
+› docs
+·
+Traduci questa pagina
+setFfprobeExecutable('/path/to/custom/ffprobe'); Copy. The command line
+flag
+--
+ffprobe
+-
+executable
+will take precedence over this option. setPort ...
+renderFrames() | Remotion | Make videos programmatically
+Remotion
+https://www.remotion.dev
+› docs
+·
+Traduci questa pagina
+Removes the --single-process
+flag
+that gets passed to Chromium on Linux by default. This will make the
+render
+faster because multiple processes can be used, but ...
+v4.0 Migration | Remotion | Make videos programmatically
+Remotion
+https://www.remotion.dev
+› docs
+·
+Traduci questa pagina
+Remove the --
+ffprobe
+-
+executable flag
+from npx
+remotion render
+, npx
+remotion
+still and npx
+remotion
+benchmark; Don't use the npx
+remotion
+install command ...
+Command line reference
+Remotion
+https://www.remotion.dev
+› cli
+·
+Traduci questa pagina
+By default, the npx
+remotion
+command is being executed using Node. Even bunx
+remotion
+is using Node, unless you add the --bun
+
+</current_dom>

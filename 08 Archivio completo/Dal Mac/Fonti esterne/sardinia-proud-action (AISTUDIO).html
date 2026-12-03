@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Studio Production Course — Sardinia Proud Action</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#C9A84C;
+  --gold-light:#E8C96A;
+  --gold-dark:#8B6E2A;
+  --bg:#0A0A0A;
+  --bg2:#111111;
+  --bg3:#181818;
+  --surface:#1E1E1E;
+  --surface2:#252525;
+  --text:#F5F0E8;
+  --text-muted:#9A9080;
+  --text-dim:#5A5450;
+  --border:#2A2520;
+  --border-gold:rgba(201,168,76,0.25);
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+  line-height:1.7;
+  font-size:16px;
+  overflow-x:hidden;
+}
+
+/* ── NOISE TEXTURE ── */
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events:none;
+  z-index:0;
+  opacity:0.4;
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:100;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:1.25rem 3rem;
+  background:rgba(10,10,10,0.85);
+  backdrop-filter:blur(12px);
+  border-bottom:0.5px solid var(--border);
+}
+.nav-logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.1rem;
+  letter-spacing:0.15em;
+  color:var(--gold);
+  text-decoration:none;
+}
+.nav-links{
+  display:flex;gap:2.5rem;list-style:none;
+}
+.nav-links a{
+  color:var(--text-muted);
+  text-decoration:none;
+  font-size:0.8rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{
+  background:var(--gold);
+  color:#000;
+  border:none;
+  padding:0.55rem 1.5rem;
+  font-family:'DM Sans',sans-serif;
+  font-size:0.8rem;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:background 0.2s;
+  text-decoration:none;
+}
+.nav-cta:hover{background:var(--gold-light)}
+
+/* ── HERO ── */
+#hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:8rem 2rem 4rem;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 20%, rgba(201,168,76,0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(201,168,76,0.03) 0%, transparent 60%);
+}
+.hero-line{
+  position:absolute;
+  top:0;left:50%;
+  width:0.5px;
+  height:100%;
+  background:linear-gradient(to bottom, transparent, rgba(201,168,76,0.2) 30%, rgba(201,168,76,0.1) 70%, transparent);
+  transform:translateX(-50%);
+}
+.hero-content{position:relative;z-index:1;max-width:900px}
+.hero-badge{
+  display:inline-block;
+  border:0.5px solid var(--border-gold);
+  color:var(--gold);
+  font-size:0.72rem;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  padding:0.4rem 1.2rem;
+  margin-bottom:2.5rem;
+}
+.hero-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(4rem,11vw,10rem);
+  letter-spacing:0.04em;
+  line-height:0.92;
+  color:var(--text);
+  margin-bottom:0.5rem;
+}
+.hero-title span{color:var(--gold)}
+.hero-subtitle{
+  font-family:'DM Serif Display',serif;
+  font-style:italic;
+  font-size:clamp(1.1rem,2.5vw,1.6rem);
+  color:var(--text-muted);
+  margin-bottom:3rem;
+}
+.hero-stats{
+  display:flex;
+  justify-content:center;
+  gap:0;
+  margin-bottom:3.5rem;
+  border:0.5px solid var(--border);
+}
+.hero-stat{
+  padding:1.2rem 3rem;
+  border-right:0.5px solid var(--border);
+  text-align:center;
+}
+.hero-stat:last-child{border-right:none}
+.hero-stat-number{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:2.5rem;
+  color:var(--gold);
+  line-height:1;
+  display:block;
+}
+.hero-stat-label{
+  font-size:0.7rem;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  color:var(--text-dim);
+  display:block;
+  margin-top:0.3rem;
+}
+.hero-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:0.8rem;
+  background:var(--gold);
+  color:#000;
+  text-decoration:none;
+  padding:1rem 2.5rem;
+  font-size:0.85rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  transition:background 0.2s,transform 0.2s;
+}
+.hero-cta:hover{background:var(--gold-light);transform:translateY(-2px)}
+.hero-cta svg{width:16px;height:16px}
+
+/* ── SECTIONS ── */
+section{position:relative;z-index:1}
+.section-inner{max-width:1100px;margin:0 auto;padding:6rem 3rem}
+.section-label{
+  font-size:0.7rem;
+  letter-spacing:0.25em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:1rem;
+  display:flex;
+  align-items:center;
+  gap:1rem;
+}
+.section-label::before{
+  content:'';
+  display:block;
+  width:2rem;
+  height:0.5px;
+  background:var(--gold);
+}
+.section-title{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(2rem,5vw,3.5rem);
+  line-height:1.1;
+  margin-bottom:1.5rem;
+  color:var(--text);
+}
+.section-title em{
+  font-style:italic;
+  color:var(--gold);
+}
+.divider{
+  height:0.5px;
+  background:var(--border);
+  margin:0;
+}
+
+/* ── INTRO ── */
+#intro .section-inner{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5rem;
+  align-items:center;
+}
+.intro-desc{
+  font-size:1.1rem;
+  color:var(--text-muted);
+  line-height:1.9;
+}
+.intro-desc strong{color:var(--text);font-weight:500}
+.intro-features{
+  display:flex;
+  flex-direction:column;
+  gap:1.2rem;
+}
+.intro-feature{
+  display:flex;
+  gap:1rem;
+  align-items:flex-start;
+  padding:1.2rem;
+  border:0.5px solid var(--border);
+  background:var(--bg3);
+  transition:border-color 0.2s;
+}
+.intro-feature:hover{border-color:var(--border-gold)}
+.intro-feature-icon{
+  color:var(--gold);
+  font-size:1.2rem;
+  margin-top:0.15rem;
+  flex-shrink:0;
+}
+.intro-feature-title{
+  font-size:0.85rem;
+  font-weight:500;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--text);
+  margin-bottom:0.25rem;
+}
+.intro-feature-desc{
+  font-size:0.85rem;
+  color:var(--text-muted);
+}
+
+/* ── TEACHERS ── */
+#teachers{background:var(--bg2)}
+.teachers-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+  margin-top:3rem;
+  border:0.5px solid var(--border);
+}
+.teacher-card{
+  padding:2.5rem;
+  border-right:0.5px solid var(--border);
+  position:relative;
+  overflow:hidden;
+  transition:background 0.3s;
+}
+.teacher-card:last-child{border-right:none}
+.teacher-card:hover{background:var(--surface)}
+.teacher-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;
+  height:2px;
+  background:var(--gold);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform 0.3s;
+}
+.teacher-card:hover::before{transform:scaleX(1)}
+.teacher-hours{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:3.5rem;
+  color:var(--border-gold);
+  line-height:1;
+  margin-bottom:1rem;
+}
+.teacher-name{
+  font-family:'DM Serif Display',serif;
+  font-size:1.5rem;
+  color:var(--text);
+  margin-bottom:0.25rem;
+}
+.teacher-role{
+  font-size:0.7rem;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:1.5rem;
+}
+.teacher-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.4rem;
+}
+.teacher-tag{
+  font-size:0.72rem;
+  letter-spacing:0.05em;
+  color:var(--text-muted);
+  border:0.5px solid var(--border);
+  padding:0.2rem 0.6rem;
+}
+
+/* ── CURRICULUM ── */
+#curriculum .section-inner{padding-bottom:4rem}
+.areas-nav{
+  display:flex;
+  gap:0;
+  margin-top:2.5rem;
+  margin-bottom:0;
+  border:0.5px solid var(--border);
+  overflow-x:auto;
+}
+.area-tab{
+  flex:1;
+  min-width:max-content;
+  padding:0.8rem 1.2rem;
+  background:none;
+  border:none;
+  border-right:0.5px solid var(--border);
+  color:var(--text-muted);
+  font-family:'DM Sans',sans-serif;
+  font-size:0.72rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:all 0.2s;
+  text-align:center;
+}
+.area-tab:last-child{border-right:none}
+.area-tab:hover{color:var(--text);background:var(--surface)}
+.area-tab.active{
+  background:var(--gold);
+  color:#000;
+  font-weight:700;
+}
+.area-content{
+  display:none;
+  border:0.5px solid var(--border);
+  border-top:none;
+}
+.area-content.active{display:grid;grid-template-columns:1fr 1fr}
+.area-info{
+  padding:2.5rem;
+  border-right:0.5px solid var(--border);
+}
+.area-number{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:6rem;
+  color:var(--border);
+  line-height:1;
+  margin-bottom:0.5rem;
+}
+.area-title{
+  font-family:'DM Serif Display',serif;
+  font-size:1.8rem;
+  color:var(--text);
+  margin-bottom:0.5rem;
+}
+.area-meta{
+  font-size:0.8rem;
+  color:var(--text-dim);
+  margin-bottom:1.5rem;
+}
+.area-meta span{color:var(--gold)}
+.area-modules{padding:2.5rem}
+.module-item{
+  padding:1rem 0;
+  border-bottom:0.5px solid var(--border);
+}
+.module-item:last-child{border-bottom:none}
+.module-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-bottom:0.5rem;
+}
+.module-name{
+  font-size:0.85rem;
+  font-weight:500;
+  color:var(--text);
+  letter-spacing:0.03em;
+}
+.module-hours{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1rem;
+  color:var(--gold);
+  letter-spacing:0.05em;
+}
+.module-lessons{
+  font-size:0.75rem;
+  color:var(--text-dim);
+}
+
+/* ── MATERIALS ── */
+#materials{background:var(--bg2)}
+.materials-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:0;
+  margin-top:3rem;
+  border:0.5px solid var(--border);
+}
+.material-item{
+  padding:2rem 1.5rem;
+  border-right:0.5px solid var(--border);
+  text-align:center;
+  transition:background 0.2s;
+}
+.material-item:last-child{border-right:none}
+.material-item:hover{background:var(--surface)}
+.material-icon{
+  font-size:1.8rem;
+  color:var(--gold);
+  margin-bottom:0.75rem;
+}
+.material-name{
+  font-size:0.8rem;
+  font-weight:500;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--text);
+}
+
+/* ── CERTIFICATE ── */
+#certificate{
+  position:relative;
+  overflow:hidden;
+}
+#certificate .section-inner{
+  max-width:800px;
+  text-align:center;
+}
+#certificate::before{
+  content:'';
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 70% at 50% 50%, rgba(201,168,76,0.05) 0%, transparent 70%);
+}
+.cert-box{
+  border:0.5px solid var(--border-gold);
+  padding:3rem;
+  position:relative;
+  z-index:1;
+}
+.cert-box::before,.cert-box::after{
+  content:'';
+  position:absolute;
+  width:20px;height:20px;
+  border-color:var(--gold);
+  border-style:solid;
+}
+.cert-box::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+.cert-box::after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}
+.cert-title{
+  font-family:'DM Serif Display',serif;
+  font-size:1.4rem;
+  font-style:italic;
+  color:var(--gold);
+  margin-bottom:0.75rem;
+}
+.cert-name{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:2.8rem;
+  letter-spacing:0.1em;
+  color:var(--text);
+  margin-bottom:1.5rem;
+}
+.cert-desc{
+  font-size:0.95rem;
+  color:var(--text-muted);
+  max-width:500px;
+  margin:0 auto 2rem;
+}
+.cert-signers{
+  display:flex;
+  justify-content:center;
+  gap:4rem;
+  margin-top:2.5rem;
+  padding-top:2rem;
+  border-top:0.5px solid var(--border);
+}
+.cert-signer{
+  text-align:center;
+}
+.cert-signer-line{
+  width:100px;
+  height:0.5px;
+  background:var(--border);
+  margin:0 auto 0.5rem;
+}
+.cert-signer-name{
+  font-size:0.8rem;
+  font-weight:500;
+  color:var(--text);
+}
+.cert-signer-role{
+  font-size:0.7rem;
+  color:var(--text-dim);
+  letter-spacing:0.1em;
+}
+
+/* ── CTA FINAL ── */
+#cta{
+  background:var(--gold);
+  color:#000;
+}
+#cta .section-inner{
+  text-align:center;
+  padding:5rem 3rem;
+}
+#cta .section-title{color:#000}
+.cta-sub{
+  font-size:1rem;
+  color:rgba(0,0,0,0.6);
+  margin-bottom:2rem;
+}
+.cta-btn{
+  display:inline-block;
+  background:#000;
+  color:var(--gold);
+  text-decoration:none;
+  padding:1rem 3rem;
+  font-size:0.85rem;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  transition:opacity 0.2s;
+}
+.cta-btn:hover{opacity:0.85}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--bg);
+  border-top:0.5px solid var(--border);
+  padding:2rem 3rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.footer-logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.1rem;
+  letter-spacing:0.15em;
+  color:var(--gold);
+}
+.footer-copy{
+  font-size:0.75rem;
+  color:var(--text-dim);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.hero-badge{animation:fadeUp 0.6s ease both}
+.hero-title{animation:fadeUp 0.6s 0.1s ease both}
+.hero-subtitle{animation:fadeUp 0.6s 0.2s ease both}
+.hero-stats{animation:fadeUp 0.6s 0.3s ease both}
+.hero-cta{animation:fadeUp 0.6s 0.4s ease both}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  #intro .section-inner{grid-template-columns:1fr;gap:3rem}
+  .teachers-grid{grid-template-columns:1fr;border:0.5px solid var(--border)}
+  .teacher-card{border-right:none;border-bottom:0.5px solid var(--border)}
+  .teacher-card:last-child{border-bottom:none}
+  .area-content.active{grid-template-columns:1fr}
+  .area-info{border-right:none;border-bottom:0.5px solid var(--border)}
+  .materials-grid{grid-template-columns:repeat(2,1fr)}
+  .material-item:nth-child(2){border-right:none}
+  .material-item:nth-child(3){border-right:0.5px solid var(--border)}
+  .cert-signers{gap:2rem}
+  footer{flex-direction:column;gap:1rem;text-align:center}
+  .hero-stats{flex-direction:column;gap:0}
+  .hero-stat{border-right:none;border-bottom:0.5px solid var(--border)}
+  .hero-stat:last-child{border-bottom:none}
+  .section-inner{padding:4rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Sardinia Proud Action</a>
+  <ul class="nav-links">
+    <li><a href="#intro">Il Corso</a></li>
+    <li><a href="#teachers">Docenti</a></li>
+    <li><a href="#curriculum">Programma</a></li>
+    <li><a href="#materials">Materiali</a></li>
+    <li><a href="#certificate">Attestato</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Iscriviti ora</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Sardinia Proud Action Studio</div>
+    <h1 class="hero-title">Home Studio<br><span>Production</span><br>Course</h1>
+    <p class="hero-subtitle">Dalla teoria alla produzione professionale — un percorso completo</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-number">120</span>
+        <span class="hero-stat-label">Ore di formazione</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">3</span>
+        <span class="hero-stat-label">Docenti professionisti</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">16</span>
+        <span class="hero-stat-label">Moduli</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">7</span>
+        <span class="hero-stat-label">Aree tematiche</span>
+      </div>
+    </div>
+    <a href="#curriculum" class="hero-cta">
+      Scopri il programma
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="section-inner">
+    <div>
+      <div class="section-label">Il Corso</div>
+      <h2 class="section-title">Il percorso <em>completo</em><br>per produttori moderni</h2>
+      <p class="intro-desc">
+        Un programma da <strong>120 ore</strong> progettato per formare produttori musicali a tutto tondo.
+        Dall'acustica del home studio alla distribuzione su Spotify, dal sound design elettronico
+        alla teoria musicale moderna — tutto ciò che ti serve per lavorare <strong>con standard professionali</strong>.
+      </p>
+      <p class="intro-desc" style="margin-top:1rem">
+        Il corso combina <strong>presenza, online e modalità ibrida</strong>, con lezioni pratiche,
+        laboratori, project work ed esercitazioni su materiale reale. Ogni studente produrrà,
+        arrangerà, mixerà e masterizzerà un brano completo sotto la supervisione dei docenti.
+      </p>
+    </div>
+    <div class="intro-features">
+      <div class="intro-feature">
+        <div class="intro-feature-icon">◈</div>
+        <div>
+          <div class="intro-feature-title">Recording &amp; Mixing Professionale</div>
+          <div class="intro-feature-desc">REAPER, Superior Drummer, plugin processing, mastering per lo streaming</div>
+        </div>
+      </div>
+      <div class="intro-feature">
+        <div class="intro-feature-icon">◈</div>
+        <div>
+          <div class="intro-feature-title">Electronic Production</div>
+          <div class="intro-feature-desc">Ableton, FL Studio, Serum, Vital, sound design EDM / Trap / Pop</div>
+        </div>
+      </div>
+      <div class="intro-feature">
+        <div class="intro-feature-icon">◈</div>
+        <div>
+          <div class="intro-feature-title">Teoria &amp; Arrangiamento</div>
+          <div class="intro-feature-desc">Armonia moderna, ear training, pianoforte per producer, songwriting</div>
+        </div>
+      </div>
+      <div class="intro-feature">
+        <div class="intro-feature-icon">◈</div>
+        <div>
+          <div class="intro-feature-title">Music Business</div>
+          <div class="intro-feature-desc">Distribuzione, branding artista, release strategy su Spotify e DSP</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TEACHERS -->
+<section id="teachers">
+  <div class="section-inner">
+    <div class="section-label">I Docenti</div>
+    <h2 class="section-title">Tre voci,<br><em>un'unica visione</em></h2>
+    <div class="teachers-grid">
+      <div class="teacher-card">
+        <div class="teacher-hours">62h</div>
+        <div class="teacher-name">Carlo Figus</div>
+        <div class="teacher-role">Home Studio · Recording · Mixing</div>
+        <div class="teacher-tags">
+          <span class="teacher-tag">REAPER</span>
+          <span class="teacher-tag">Mixing</span>
+          <span class="teacher-tag">Mastering</span>
+          <span class="teacher-tag">Recording</span>
+          <span class="teacher-tag">MIDI</span>
+          <span class="teacher-tag">Music Business</span>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-hours">28h</div>
+        <div class="teacher-name">WhyEd</div>
+        <div class="teacher-role">Electronic Production · Sound Design</div>
+        <div class="teacher-tags">
+          <span class="teacher-tag">Ableton</span>
+          <span class="teacher-tag">FL Studio</span>
+          <span class="teacher-tag">Serum</span>
+          <span class="teacher-tag">Vital</span>
+          <span class="teacher-tag">EDM</span>
+          <span class="teacher-tag">Trap</span>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-hours">30h</div>
+        <div class="teacher-name">Maria Michela Mura</div>
+        <div class="teacher-role">Teoria Moderna · Pianoforte</div>
+        <div class="teacher-tags">
+          <span class="teacher-tag">Armonia</span>
+          <span class="teacher-tag">Ear Training</span>
+          <span class="teacher-tag">Pianoforte</span>
+          <span class="teacher-tag">Arrangiamento</span>
+          <span class="teacher-tag">Songwriting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CURRICULUM -->
+<section id="curriculum">
+  <div class="section-inner">
+    <div class="section-label">Programma Completo</div>
+    <h2 class="section-title">7 aree, <em>16 moduli</em></h2>
+    <div class="areas-nav">
+      <button class="area-tab active" onclick="showArea(0)">Foundations</button>
+      <button class="area-tab" onclick="showArea(1)">MIDI &amp; Produzione</button>
+      <button class="area-tab" onclick="showArea(2)">Recording</button>
+      <button class="area-tab" onclick="showArea(3)">Mix &amp; Master</button>
+      <button class="area-tab" onclick="showArea(4)">Electronic</button>
+      <button class="area-tab" onclick="showArea(5)">Teoria</button>
+      <button class="area-tab" onclick="showArea(6)">Business</button>
+    </div>
+
+    <div class="area-content active" id="area-0">
+      <div class="area-info">
+        <div class="area-number">01</div>
+        <div class="area-title">Home Studio Foundations</div>
+        <div class="area-meta">Docente: <span>Carlo Figus</span> · <span>14 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Basi solide su audio digitale, gain staging, acustica e workflow professionale in REAPER. Il punto di partenza per chiunque voglia lavorare con standard elevati.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 1 — Fondamenti Audio &amp; Home Studio</span><span class="module-hours">6h</span></div>
+          <div class="module-lessons">Analogico vs digitale · Sample rate · Gain staging · Setup studio</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 2 — Workflow in REAPER</span><span class="module-hours">8h</span></div>
+          <div class="module-lessons">Interfaccia · Routing &amp; Bus · MIDI &amp; Automazioni · Template professionali</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-1">
+      <div class="area-info">
+        <div class="area-number">02</div>
+        <div class="area-title">MIDI &amp; Music Production</div>
+        <div class="area-meta">Docente: <span>Carlo Figus</span> · <span>18 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Drum programming avanzato, groove e humanization, beatmaking moderno, layering e arrangiamento con Superior Drummer, Kontakt e drum machines.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 3 — MIDI &amp; Drum Programming</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">MIDI base · Drum programming · Groove &amp; humanization · Beatmaking · Layering</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 4 — Produzione Musicale Moderna</span><span class="module-hours">8h</span></div>
+          <div class="module-lessons">Arrangiamento · Sound selection · Layering &amp; texture · Workflow pro</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-2">
+      <div class="area-info">
+        <div class="area-number">03</div>
+        <div class="area-title">Recording &amp; Editing</div>
+        <div class="area-meta">Docente: <span>Carlo Figus</span> · <span>14 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Tecniche di registrazione per voce, chitarra e basso. Editing professionale, comping, correzione timing e preparazione del mix.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 5 — Recording Home Studio</span><span class="module-hours">6h</span></div>
+          <div class="module-lessons">Recording voce · Chitarra &amp; basso · Editing take &amp; comping</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 6 — Editing Professionale</span><span class="module-hours">8h</span></div>
+          <div class="module-lessons">Audio editing · Vocal editing · Timing correction · Prep mix</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-3">
+      <div class="area-info">
+        <div class="area-number">04</div>
+        <div class="area-title">Mixing &amp; Mastering</div>
+        <div class="area-meta">Docente: <span>Carlo Figus</span> · <span>16 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">EQ, compressione, riverberi, stereo image, vocal processing e mix bus. Mastering per lo streaming: loudness, limiting ed export per tutte le piattaforme.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 7 — Mixing Professionale</span><span class="module-hours">12h</span></div>
+          <div class="module-lessons">EQ · Compressione · Riverberi &amp; delay · Stereo image · Vocal processing · Mix bus</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 8 — Mastering Base</span><span class="module-hours">4h</span></div>
+          <div class="module-lessons">Loudness &amp; limiting · Export per lo streaming</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-4">
+      <div class="area-info">
+        <div class="area-number">05</div>
+        <div class="area-title">Electronic Music Production</div>
+        <div class="area-meta">Docente: <span>WhyEd</span> · <span>28 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Workflow in Ableton e FL Studio, sound design con Serum e Vital, produzione EDM, Trap e Modern Pop. Sampling, vocal FX e transizioni creative.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 9 — Ableton &amp; FL Studio</span><span class="module-hours">8h</span></div>
+          <div class="module-lessons">Workflow Ableton · FL Studio · Arrangement · Automation creative</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 10 — Sound Design</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">Sintesi base · Serum · Vital · Bass design · FX &amp; transizioni</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 11 — Electronic Production</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">EDM · Trap · Pop · Sampling &amp; vocal FX · Final workflow</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-5">
+      <div class="area-info">
+        <div class="area-number">06</div>
+        <div class="area-title">Music Theory for Producers</div>
+        <div class="area-meta">Docente: <span>Maria Michela Mura</span> · <span>30 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Teoria applicata alla produzione moderna: scale, accordi, progressioni, ear training, arrangiamento e pianoforte con MIDI keyboard workflow.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 12 — Teoria Musicale Moderna</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">Scale · Accordi · Progressioni · Ritmica &amp; groove · Analisi produzioni</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 13 — Ear Training &amp; Arrangiamento</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">Intervalli · Riconoscimento accordi · Ascolto critico · Layering armonico</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 14 — Pianoforte per Producer</span><span class="module-hours">10h</span></div>
+          <div class="module-lessons">Triadi &amp; voicing · Settime · MIDI keyboard workflow · Songwriting</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="area-content" id="area-6">
+      <div class="area-info">
+        <div class="area-number">07</div>
+        <div class="area-title">Music Business</div>
+        <div class="area-meta">Docente: <span>Carlo Figus</span> · <span>10 ore</span></div>
+        <p style="font-size:.9rem;color:var(--text-muted);line-height:1.8">Distribuzione su Spotify e DSP, branding dell'artista, release strategy. Il modulo si conclude con il project work finale supervisionato dai docenti.</p>
+      </div>
+      <div class="area-modules">
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 15 — Distribuzione &amp; Branding</span><span class="module-hours">6h</span></div>
+          <div class="module-lessons">Spotify &amp; distribuzione · Branding artista · Release strategy</div>
+        </div>
+        <div class="module-item">
+          <div class="module-header"><span class="module-name">Modulo 16 — Project Work Finale</span><span class="module-hours">4h</span></div>
+          <div class="module-lessons">Produrre · arrangiare · mixare · masterizzare · presentare un brano completo</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MATERIALS -->
+<section id="materials">
+  <div class="section-inner">
+    <div class="section-label">Materiali Inclusi</div>
+    <h2 class="section-title">Tutto il necessario,<br><em>incluso nel corso</em></h2>
+    <div class="materials-grid">
+      <div class="material-item">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Dispense PDF</div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Template REAPER</div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Sessioni Esempio</div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon">◉</div>
+        <div class="material-name">MIDI Pack</div>
+      </div>
+      <div class="material-item" style="border-top:0.5px solid var(--border)">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Reference Tracks</div>
+      </div>
+      <div class="material-item" style="border-top:0.5px solid var(--border)">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Project Files</div>
+      </div>
+      <div class="material-item" style="border-top:0.5px solid var(--border)">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Esercitazioni</div>
+      </div>
+      <div class="material-item" style="border-top:0.5px solid var(--border)">
+        <div class="material-icon">◉</div>
+        <div class="material-name">Feedback Personali</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CERTIFICATE -->
+<section id="certificate">
+  <div class="section-inner">
+    <div class="section-label">Attestato</div>
+    <h2 class="section-title" style="margin-bottom:2.5rem">Al termine del percorso,<br><em>un riconoscimento ufficiale</em></h2>
+    <div class="cert-box">
+      <div class="cert-title">certifica il completamento del</div>
+      <div class="cert-name">Home Studio Production Course</div>
+      <div class="cert-desc">Attestato di partecipazione professionale rilasciato da Sardinia Proud Action Studio, con firme dei docenti.</div>
+      <div class="cert-signers">
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">Carlo Figus</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">WhyEd</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+        <div class="cert-signer">
+          <div class="cert-signer-line"></div>
+          <div class="cert-signer-name">Maria Michela Mura</div>
+          <div class="cert-signer-role">Docente</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="section-inner">
+    <h2 class="section-title">Pronto a iniziare?</h2>
+    <p class="cta-sub">120 ore. 3 docenti. Il tuo percorso nella produzione musicale professionale.</p>
+    <a href="mailto:[EMAIL]" class="cta-btn">Contattaci per iscriverti</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Sardinia Proud Action</div>
+  <div class="footer-copy">Home Studio Production Course · 120 ore · 3 Docenti · 16 Moduli</div>
+</footer>
+
+<script>
+function showArea(index) {
+  document.querySelectorAll('.area-tab').forEach((t,i) => {
+    t.classList.toggle('active', i === index);
+  });
+  document.querySelectorAll('.area-content').forEach((c,i) => {
+    c.classList.toggle('active', i === index);
+  });
+}
+</script>
+</body>
+</html>

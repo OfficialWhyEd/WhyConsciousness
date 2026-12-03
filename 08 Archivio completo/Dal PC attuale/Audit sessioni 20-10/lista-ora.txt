@@ -1,0 +1,701 @@
+
+DA FARE ORA
+  579  Audit trasparenza consumi Anthropic
+  631  WhyCode: linguaggio che si adatta a ogni linguaggio
+  664  Mac: completare la copia (7.600 file mancanti)
+
+PIU' AVANTI
+  163  Fruit Fly Lab: risolvere avvio server
+       > Quesfo con calma alla fine faremo un po di roba con quello ma ninnoggu nin adesso
+  222  Recuperare TUTTE le sue canzoni: Audius alta qualita, Spotify, SoundCloud, cartella storica sul PC
+       > Auesto é abbastanza impoerante ma sarà una delle ultime cose che faremo
+  136  Fruit Fly Lab: continuare da dove ha lasciato Codex   (Codex ha fatto meta, riprendo io da fase 3)
+       > Sì figo però più avanti
+  119  Aphi desktop pet in Godot: rig vero e cammina sul desktop   (logica mappata, manca costruirla in Godot)
+  110  Aphi grafica: corpo scontornato male e coda del video   (da rifare pulito)
+  153  Cervello ChatGPT: leggere TUTTO per intero e conservare ogni intuizione   (in corso in un altra sessione)
+       > Si bello da fare seriamente
+  157  Cervello GPT: il grande paper stile Apple   (mai iniziato, dopo il cronologico)
+  159  Personalizzazione Windows: scegliere dal piano   (TOCCA A TE: tocca Voglio nel piano)
+   53  WhyWidget: exe vero e design rifinito   (script che gira, manca l exe vero)
+       > Lo stavamo facendo ma in parte fatto ma per ora va bene così
+  111  After Effects e Premiere: installer, MCP gratuiti, imparare   (da cercare gli MCP giusti)
+       > Importsnte si af era installato e questo anche importante giuste jndirmazionj
+    2  Goya NGDO: il secondo del flautino
+    5  Podcast: test tecnico con Simo
+    6  Autostep: registrare il video
+    7  LaunchFamily: recuperare il link
+    8  Candidatura RAI
+   10  Memoria Mac + Windows su GitHub
+   13  Goya: gli altri 11 beat
+   14  Telecamera AI: sonno e sorveglianza
+   15  Mascotte: altre pose e animazione
+   17  Sito del corso di Alessandro
+   19  Luci: finirle come le hai chieste
+   20  WhyCremisi: i tool AI che mentono
+   21  Drem: la risposta sul prossimo lavoro
+   22  Catalogo delle tue produzioni
+   23  Discord Live Time: finire il riordino
+   24  Ponte Discord verso il gruppo WhatsApp
+   25  Orologio: metterci un firmware tuo
+   26  Minecraft: Assemini e Cagliari
+   27  Certificazione Anthropic
+   28  WhyWidget su GitHub, pubblico
+   42  Kraken: capire perche' il PC non lo vede
+   43  Mouse nuovo: questo e' fermo a 125 Hz
+   59  Aphi: cervello AI con Groq o Gemini
+   62  Aphi: memoria e reinforcement learning
+   63  Aphi: versione femmina
+   73  Fruit fly e Aphi
+   75  Aphi: modello 3D, rig e animazioni
+   77  Aphi 3D: animazioni dettagliate per tutto
+   78  Aphi 3D: animazione stile Brawl Stars
+   79  Aphi: il suo tratto unico
+   85  Giochi fermi su E: da decidere
+   89  Micro scatto nei giochi ogni tanto
+   92  Aphi: rig vero in Rive via MCP
+  108  After Effects comandato da Claude: MCP di Higgsfield
+  170  Discord: streammare la scheda di acquisizione
+       > Funziona ma audio da controllare
+  194  Quadro anche fuori casa: Tailscale
+  201  WhyCasino: conti sicuri e meccaniche server
+  217  Aggiungere BeatCut nella Slot
+  247  Repo GitHub per ogni progetto e cantiere con sessioni cloud
+  251  SSD: Windows sul Samsung, Kingston come backup
+  255  GitHub: repo PERSONALE PRIVATO con tutti i paper
+  256  Trasferire regole UI/UX di WhyChat a tutte le sessioni Claude Code
+  262  PC: analisi profonda, pulizia sicura e file corrotti
+       > Anche questo ds fare certo
+  270  Europa Factor: preparare MP di CG32
+  277  Rivedere Smiling Friends
+       > Sì ok panche questo
+  353  Controllo del contesto delle sessioni
+  279  Mix con open source di altri (Simone Irizzo)
+  280  Laboratorio mosca: link da telefono ed esperimenti salvati
+  287  Europa Factor: ponte MCP su CG32
+  288  Podcast con Leo: stesura puntata
+  289  Landing Beats and Talk con link pubblico
+  290  Editor musicali gratis per iPad
+  291  Lista acquisti
+  292  Regalo per Franco
+  294  Offerte di lavoro dal monitor email
+  309  Mac: recuperare tutto il codice rimasto (WhyChat e mesi di lavoro)
+  375  Video Claude: applicare audit di regia, asset e causalita
+  361  Video 13 sogno neve: rifarlo da capo (v2 brutto di base)
+  368  Video 14 ricordo dalla fine: renderlo profondo, non autoconclusivo
+  381  Video su Dog Blood a tempo perfetto, momento assurdo a 0:53
+  376  Video completo stile Vox da lavoro di Codex
+  363  Video non visibile
+  312  Video: eliminare ultimi video brutti
+  367  Clonare la mia voce col sistema migliore che esiste adesso
+  286  Europa Factor: mandare moduli firmati
+  311  Immagini: risolvere problema server
+  331  Vetrina: tasto elimina referenze non allineate
+  359  Slot: ridurre arancione UI
+  305  Fornire link WhyOcto iPad iPhone
+  343  WhyOcto: animazioni scorrimento Apple-like
+  308  WhyOcto: design di livello, non base
+  295  Octo: WhatsApp tra Claude, Codex e me
+  266  Reference motion graphics per Claude: archivio video, analisi e Deep Research
+       > Importantissimo per i primi progetti dei video che faremo oggi
+  345  Prompt e risultati skillry per i video
+  373  Test video corti 5-10 s, stili e concept diversi
+  342  Video 3: il piu' interessante, da vetrina e stile
+  335  Primo test video: piu' modi e piu' stili
+  332  Pipeline visiva: WhyMotion + Designo sempre insieme
+  271  Workflow video: Opus 5.5 orchestra, Sonnet 5.5 amplifica, Opus finalizza
+       > IMPORTANTISSIMO QUESTO DA TENERE IN COSIDERAZIONE SUBITO | [da #167 HyperFrames open source: installarlo sul PC Windows] Dobrebbe esserci gia o aggiornarlo se necessrio
+  166  Opus 5.5: corto animato con musica + schizzo interattivo, su cose nostre
+       > Anche quesri cin cwkma ma importante da colegare ai video perche saranno le prime cose che faremo oggi martedi 29
+  273  Opus 5.5: i 6 compiti del documento Google del 23/09
+       > Darò un link molto importante di skillry o qualcosa così dove ci sono tutti i promt e referenze di video fatti da altri utenti assurdi Motion graphics generazione di cose assurde giochi video e tanto altro assurdo davvero. ORA ABBAIMO IL MODELLO CHE FA QUELLO CHE STAVAMO CERCSNDO E ASPETTANDO DA TEMPO!!!
+  226  Opus 5.5: lavori con Aphi che raccontano la sua storia e il WhyEcosystem
+       > Si anche questo ,o abbiamo gia detto
+  104  Protesi mentale: quello che manca   (TOCCA A TE: attivare l hook in /hooks)
+       > Qyesto e da sistemare perche ha preso o sta orendrndo molti token
+  371  WhyMixy: agente mix personale per la voce e le produzioni di Whyed
+  372  Clone della mia voce anche per cantare
+  344  Allenare WhyMotion sulla vita di Whyed
+  355  Video G: ricordati di me
+  339  Vetrina da 4 a 9 su 10
+  338  Vetrina: aggiungere gesto firma e uniformare font
+  385  Lista: aggiungere task segnati
+   54  Sicurezza: API key, dati sensibili, IP nei paper   (da iniziare)
+       > Qui dentro ci deve essere tutto se no come facciamo ma su GitHub e in giro vanno coperte | [da #263 Repo: audit completo vulnerabilita e dati sensibili per Claude] Questo abbastanza importante si per controllare dati sensibili nelle repo o cose da nascondere un po’ insomma ma senza perdere niente solo metterle nella parte che GitHub ignora da nascondere alcune cose
+  216  Paper: repo GitHub completa
+       > Si sj lo abbiamo gia detto | [da #81 WhyEd Ecosystem 2026: paper, repo, sito e la storia completa] Ci siamo quasi | [da #213 GitHub: inventario completo di tutti i sistemi fatti nei mesi, nomi Why, agenti WhyXAgent, ordine] Si anche questo ma con calma sempre pou avamti nella settimana | [da #225 GitHub: rileggere tutte le sessioni degli ultimi 4 mesi e rifare ogni repo perfetta] Wuesti abbaimo iniziato a farlo con WhyEcosistem quindi é fua inizuaro ma manca ancora fare tanta roba cin calma nei prossimi
+  276  Blender caricato da Claude per le animazioni di Aphelios
+       > Blender sara molto utile ci servirà molto motlo molto
+  274  Schede personaggio di Edo, Sonny e Skriplex
+       > Prova fatta con higgsfiel e non é venuta bene
+  118  Google Flow: 50 crediti al giorno per i video di Aphi   (5 video gratis al giorno, non usati)
+       > Quelli ci sono ogni giorno suggerisco fi usarlo ogni giorno da 2 accounti fatti con il modello omni se non sbagkui quelloche con un video di 10 secondi a qualita 360p mi sembra prende curca 6 token e se ne possono fare molti
+  144  iPhone: backup completo sul PC, poi liberare spazio   (da iniziare, prima del telefono pieno)
+       > Abbastanza importante lo metterei piu lontank nelka settimana
+    1  WhatsApp senza Chrome   (riaperta: si resetta e non funziona bene)
+       > in teoria fatto am si resetta e manco funziona bene
+  197  Design: rimuovere scritte giapponesi
+       > Si esattao quandk tu dico stile minimale giapponese non intendo di metterci roba giapponese porca toroia o scritte giapoonesi nin va benepoi lo stile questo é importante prima ancora di fare video i qualcune cosa lo stile che mi oiace ma vabbe prjma faremo delle prove e loi se vedo che nin capisci lo stile ma comincia va fatto prima o poi ti mando del,e referenze ru scwrichi video li fai vedere a codex lui te li analizza esattamente o fate insieme vedu tu e capite lo sfile
+  102  iWhy: allenarlo e farlo funzionare come hashtag goal   (profilo pronto, va allenato)
+       > Questo ci sta ma deve funzionare solo se attivato
+   99  Video del processo con OpenScreen   (da provare)
+       > Anche questo é molto interessante si da fare per presentazioni e focose così ma secondo me Claude trova un modo per farlo anche più intelligente senza open screen che openscreen conuqnue l,’editing lo fa bene ma forse claude fa qualcosa di meglio ancora
+   80  Aphi: vita continua e cervello via API   (da portare in Godot)
+       > Questo e figo ma andrebbe messo su uno spazio che e espandibile anche da lui dove puo cotruire espanddere da solo autonomamente anche quando nessuno lo sta guardando e vedere quanta gente c’è online e tutti possono entrare chiedetgli cose fargli fare cose e lui jel frattempo vive come se fosse un agente di openclaw con tutta la sua struttura con soul identity che faccia i sogni tutto perfettamente mi raccomando e si crea la casa un ambiente dove può esplorare le animazioni non deterministiche ma che appunto perfetto per quando deve camminare e con renforcment learning e tutte le tecniche oer farlo vivere migliorare crescere avere una sua personalità e ricavare informazioni da dalla versione 22b che abbiamo creato in chat con chat got e tutti i suoi metodi per avere un essere stocastico, non deterministico, con una chat ovviamente globale ecc…
+  162  Libro: io che parlo a me stesso, come uno specchio
+       > Anche questo ê figo ma sarebbe più interessante un video a questo punto
+  139  Test Gemini Live con TFT in tempo reale   (da provare mentre giochi)
+       > Da fare ma fatto in parte non regge molto non é paragonabile minimamente a giocare realmente ci vorrebbe l’alternativa a Jeb più  potente
+   31  Aphi come logo: Discord, GitHub, progetti   (da fare)
+       > Con calma
+   65  Codex in parallelo fino al 14 ottobre   (promemoria, non un lavoro: attivo fino al 14/10)
+       > Ok da ricordare fino a quando eh
+  281  Landing page del LabSandbox
+  282  Spot Nightpunk v2: correzioni perse
+  283  Commenti nel lavoro di Claude
+  284  Promemoria su Google Calendar
+  285  Controllare in ascolto la ricostruzione info di Claude
+  299  Gruppo: immagine automatica da titolo
+  300  Octo: Codex regista delle immagini
+  302  Lista: riferimento rapido e tasto fai ora in sessione
+  306  DaVinci Resolve: installarlo per il finishing dei video
+  313  Modelli nuovi: trascrizione in tempo reale, Gemini Live, agenti tipo Jarvis, agenti veloci su Chrome
+  314  WhyOcto: coinvolgere davvero Gemini e Groq
+  315  Testare nuovo approccio WhyOcto con video
+  316  Documentare tutto
+  317  WhyOcto: reset etichette immagini
+  318  Claude/Codex: creare chat autonome
+  320  WhyOcto: deterministico + artistico e confronto AI
+  325  Claude: ricerca risorse e processo intelligente
+  382  Trailer e gioco dei Polterguys (Marco Merrino, Sdrumox, Ciccio Merrino)
+  388  WhyMotion: immagini con Gemini in Chrome
+  390  Valeria: download video in alta qualità
+  391  WhyMotion: alleggerire focus AI nella narrativa
+  392  Claude: reset al 98% token settimanali
+  393  Video 18: prima persona, motion design piu' forte, immagini personali
+  395  Paper WhyMotion: tutto quello che Whyed vuole
+  396  WhyMotion: migliorare l'accento di Omni
+  398  Usage: rifare lo script usage.sh che manca
+  403  gittrend.io: analizzare ogni repo e video, scegliere i piu utili
+  404  Video: opener teoria del tempo
+  406  Mod di Claude Code: barra con credito, token e lista lavori
+  407  Controllo: spesa promozionale
+  408  WhyOffice: fermare script python3 bh5f3xp2z
+  409  Attivare cose dai link
+  412  Planning: ricostruire tutto
+  413  WhyMotion: tre repo (privata, segreti, pubblica) e video per promuoverla
+  414  WhyMotion: studi mancanti dal paper
+  416  WhyOffice: ultrareview automatica a fine parte
+  417  WhyOffice: visualizzazione sessioni e subagenti
+  419  Video: spiegare teorie in generale
+  420  Progetto: trasformare in gioco completo
+  423  Video: perché dormiamo poco
+  431  WhyMotion: voti di Whyed sui 399 componenti
+  432  Vetrina: WhyMotion e Designo insieme
+  433  WhyOcto: caricamenti, vuoti e 404 tutti con la W
+  434  Voto slot anche a schermo intero
+  436  Risolvere una delle due task prioritarie su Google Tasks
+  437  Claude: azione Déjà-vu per recuperare cose già fatte
+  438  Design: allineamento app in home
+  439  Vetrina: lag e movimento su iPad
+  440  WhyMotion/Designo: filosofia Apple
+  441  WhyOffice: ufficio con vetrata sulla sala + telecamere
+  442  WhyOffice: icona sul desktop per PC
+  443  WhyOffice: suggerimenti controlli dinamici
+  444  WhyOffice come app vera (TestFlight)
+  447  WhyOffice: logo animato, pareti che si staccano
+  448  WhyOffice: scritte e comandi su iPhone troppo grandi, design slop
+  449  WhyOffice: personaggi diversi e di qualita
+  450  WhyOffice: cercare repo e modelli da usare
+  464  WhyOffice: token, sessioni e contesto per lavoro
+  465  WhyOffice: guardiani leggeri e piano API gratuite
+  466  WhyOffice: schermi interagibili su TV, iPhone, iPad
+  467  WhyOffice: piano Codex immagini e brand identity
+  468  WhyOffice: costruire davvero (GPT ha solo registrato)
+  475  WhyOffice: collegare WhyOcto (chat agenti) e social
+  476  WhyOffice: WhyOerai costruttori e stanza MiroFish
+  477  WhyOffice: guardiano quote e mai limite esaurito
+  478  Pulizia nella stanza segreta
+  480  WhyOffice: TTS e modalita vocale
+  481  WhyOffice: orario 7-23:30, sessioni riprendibili e pagina Come funziona
+  482  WhyOffice: mappa 3D olografica e ascensorista vero
+  483  WhyOffice: ora e meteo reali di Elmas
+  484  WhyOffice: dev server e web server come quadri da iPhone e iPad
+  485  WhyOffice: video e storie social con la voce di ognuno
+  486  WhyOffice: guardiani e modelli piccoli dall'aspetto robotico
+  487  WhyOffice: tutto mio
+  488  Server di prova: avvio fallito
+  493  Claude: ricordare permessi comandi
+  496  WhyOffice: assegnazione prima lettura
+  497  WhyOffice: pulire file di prova
+  500  WhyOffice: mini mappa attivabile
+  501  WhyOffice: agenti tutti in locale, non su GitHub
+  502  WhyOffice: mini mappa attivabile e mappa grande
+  503  WhyOffice: staccare ogni contatto con la repo originale
+  504  WhyOffice: allungare tutto il palazzo
+  506  WhyOffice: agenti OpenCode fissi, nomi WhyOCode+ruolo
+  507  WhyOffice: stato degli agenti affidabile
+  508  WhyOffice: agenti 24/7 e catena del mattino
+  509  WhyOffice: sessioni come agenti alle desk
+  510  WhyOffice: come mi cercano gli agenti
+  515  Video promo WhyNotch
+  517  WhyNotch: giro di efficienza e cose intelligenti
+  518  Codex: rifare curve grafiche abbozzate
+  519  Mod: installare quota-meter, context-lens, token-ledger + mod handoff
+  527  Prima del video di martedi: raccogliere tutti i componenti votati in Vetrina e salvarli pronti all uso
+  528  Advisor: lavorare con Sonnet che fa e Opus che consiglia
+  530  Mod: albero vivo delle sessioni stile immagine agent-tree
+  531  Ripristinare le icone e i file spariti dal desktop
+  554  Video GitHub recap 60s verticale
+  635  WhyGrooveMax Engine
+  644  WhyGrooveMax: spiegazione intuitiva con WhyMotion e designo
+  541  Vetrina: scegliere piu video e salvarli nel rullino
+  582  Salto professionale AI: massimizzare reddito e autonomia economica
+  585  Allineare portfolio pubblico alle prove reali delle candidature
+  594  Portfolio e CV: recuperare e valorizzare tutti i progetti trascurati
+  598  Redis: candidatura AI Automation e contatto recruiting
+  405  WhyOffice: ambiente dove mi muovo e creo stanze con istruzioni
+  457  WhyOffice: contesto per lavoro e compattazione con ripresa verificabile
+  559  WhyCremisi: upgrade plugin con Claude prima del 14 ottobre
+  571  WhyCremisi: rifinitura completa del design sul plugin reale
+  340  WhyOcto: non si apre
+  583  WhyMotion: video System One, una scelta su tre
+  577  Video System One: scelte e gare
+  569  WhyOcto app: IP fisso .28
+  557  Ti ricordi: consegnare le 3 foto alla sessione Codex attiva
+  538  WhyMotion: video su tutte le repo GitHub di Whyed
+  526  Martedi 06/10: video con WhyMotion
+  380  Lyrics video di Ti ricordi (extended, Audius): test 20 s
+  555  Ti ricordi: lui = modello identico a Whyed
+  550  Ti ricordi: videoclip animato narrativo (brief 08/10)
+  552  Ti ricordi: Codex dirige Claude e verifica la nuova regia
+  553  WhyMotion: raffinamento persistente e riuso delle analisi verificate
+  536  WhyMotion: sessione di test, 3 video che battono l asticella
+  401  Raccolta WhyMotion e siti: top 21st, preferiti, prompt e codice con modello System One
+  400  Paper approfondito motion design, motion graphics, editing da codice e archivio componenti 21st
+  384  Base solida video: libreria di mosse misurate
+  346  Deep research video: archivio, idee, 30 giri
+  394  Video 18 WhyMotion: qualcosa di incredibile
+  445  WhyOffice: guardiani dei token
+  532  WhyOffice: collegare il profilo operativo al motore e alla ripresa
+  451  WhyOffice: tavolo = sessione, agenti con anima
+  410  WhyOffice: agenti con cintura, classifica token, turni e API gratuite
+  490  WhyOffice: OpenCode e altri motori con piani propri
+  534  WhyOcto: creare worker e ritrovarli alla stessa desk in WhyOffice
+  470  WhyOffice e WhyOcto: comunicazione agenti, chat di prossimita e intervento Whyed
+  521  WhyOffice e WhyOcto: integrare OpenDots e chiamate bidirezionali
+  535  WhyOffice: collaudo finale onesto dei requisiti e del funzionamento reale
+  456  WhyOffice: tutte le finestre vive e controllabili, quadri adattivi e stanza Chrome
+  499  WhyOffice: stanza delle sessioni del terminale (10 tavoli)
+  458  WhyOffice: collegare GitHub e Claude Code agli account corretti
+  402  Agent Office: clonare e farlo nostro (design WhyEd)
+  446  WhyOffice: tutto in italiano
+  422  WhyOffice: comprensione per Claude e variante logo Aphelios dalla chat
+  424  WhyOffice: raccolta per categorie e riserva delle idee GPT
+  492  WhyOffice: stato visibile di ogni idea e passaggi Claude/Codex
+  469  WhyOffice: OS centrale e stanza per sviluppo continuo
+  462  WhyOffice: stanza Widget e lavori spostabili con stato persistente
+  461  WhyOffice: percezione visiva degli agenti, POV e stanze Designo/WhyMotion
+  472  WhyOffice: WhyOerai e costruzione visibile in coppia
+  514  WhyOffice: reparto Claude Mods e sviluppo plugin
+  415  WhyOffice: quadri nelle pause, editing interno e spazi per esperimenti
+  471  WhyOffice e WhyOcto: social agenti, foto reali e vita condivisa
+  473  WhyOffice: stanza MiroFish e agente di predizione richiamabile in consiglio
+  463  WhyOffice: piano Codex per ricerca e immagini Gemini con riferimenti Vetrina
+  489  WhyOffice: tavoli esterni e coerenza con quelli davanti all ufficio
+  460  WhyOffice: tutela copyright e verifica per brevetto ufficiale
+  418  WhyOffice: lag grave e distanza dal sistema locale dopo la prova
+  265  Costruire Why: agente locale personale
+       > Questo é importantissimo lo faremo sicuramente tipo domani o nei prossimi giorni | [da #174 Spiegare runtime] Eh importante perché nin si bene ckme funzinano i modelli in locale e la configurazikne che stavamk iniziando a pensare con codex ê molto orecisa e complessa e deve varie
+       > Are nek tempo per permettere aggiornamenti al sistema conttool simili che si aggiornano nel tempo
+  520  Why: Telegram prioritario e Claude orchestratore dei modelli locali
+  522  Why: convivenza con Claude, Codex e Valorant
+  495  Personalizzare Coucou
+  533  Alexa+: routine quotidiana, TV, luci e scrivania
+  539  WhyMotion: meme audio attuali e ricerca video con Claude su Instagram e TikTok
+  540  Lyrics Ti ricordi: 10 prove da 15 s in 10 stili, voto mio e di Codex
+  542  Vetrina: salvare tanti video insieme nel rullino
+  543  Clone voce: pulizia rumore con RX
+  544  Agenti: sfruttare nuovo Haiku per istanze parallele
+  547  Verificare eventuale ricomparsa consumo RAM StorSvc
+  551  PDF: usare nomi normali senza percorsi
+  556  Sviluppo: usare solo risorse open-source
+  558  Pubblicare tutti i video WhyEd.archive su YouTube e X
+  561  WhyLocalLM: agente locale ad allenamento passivo
+  565  Curriculum: correggere cronologia e frase sul codice
+  575  WhyMotion: applicare piano efficienza a fasi
+  576  System One per Why
+  586  WhyEd Archive: audit descrizioni link e impostazioni YouTube
+  587  WhyEd Archive: profilo e lancio WhyLocalLM verso 100k visualizzazioni
+  588  Studio scientifico delle intuizioni di Whyed su coscienza, AI e meccanica quantistica
+  589  System One nuovi: 3 da provare
+  590  Why Qwen: roadmap sistema locale, Fase 1 Locally e LM Studio
+  591  WhyMail: recupero, sicurezza e accesso privato online
+  592  Valutare recupero e demo delle altre repository private simili a WhyMail
+  593  Valutare Flatmates Agency, Cosmico e motion graphics AI
+  595  WhyConsciousness: archivio completo dei paper e delle intuizioni su coscienza e AI
+  596  WhyJapan: insegnante personale di giapponese
+  597  WhyJapan: logo trasparente sul desktop
+  599  Aziende simili a Redis: selezione AI e infrastrutture
+  600  Salvatore Sanfilippo: valutare contatto mirato per Redis
+  602  Replit: valutare Senior AI Builder e accesso dall Italia
+  603  Identita personale di Whyed: stile e design piu marcato, nei video
+  604  WHY evoluzione: prototipo WhyMorph
+  605  WhyLocalLM video: farlo venire ancora meglio
+  606  WHY: direzione artistica Apple e Bentomotion
+  607  WhyMotion: squadra di revisori (Opus regia, Sonnet costruisce, Haiku controlla)
+  608  Stile video: movimento prima della grafica
+  609  Video System One: test sui nuovi modelli
+  610  Video System One: consolidare con tutto
+  611  Font di JEV nello stile Why
+  613  Montaggio dei suoi video stile film Apple
+  614  Mascotte gatto 3D stile Flow
+  615  Font nostro: mix glifi Jev + Inter (al posto di San Francisco, licenza)
+  616  Video System One: riprendere con prompt Sonnet
+  617  Prompt: unico, breve ed efficace per video
+  618  Studio: tecniche video 3D Apple
+  619  omdrop-owl AirDrop per Linux
+  621  Inviare curriculum finale
+  622  Ricerca lavoro per trasferirsi (Giappone/Melbourne)
+  623  Video: mantenere attenzione soglie basse
+  624  WhyLocalLM: Qwen personale, autonomia, memoria e distillazione verificate
+  627  Goya: La mia notte
+  628  Ultrareview per WhyCremisi
+  629  WhyConsciousness: bozze Faggin e colleghi
+  630  WhyConsciousness: esperimento A memoria senza falsi ricordi
+  632  WhyLocalLM: llama.cpp, benchmark, LoRA sui suoi dati, prova di qualita
+  633  WhyLocalLM: modello locale definitivo
+  634  PC: riavvio posticipato
+  636  WhyGrooveMax: melodie + modulatori tipo ShaperBox
+  637  WhyGrooveMax: cervello decisionale (System One)
+  638  WhyGrooveMax: grafica impeccabile, marchio certificato Why
+  639  WhyGrooveMax: preset e memoria che impara
+  640  WhyGrooveMax: cerca repo GitHub e Hugging Face da cui prendere parti
+  641  WhyGrooveMax Engine: consegna 16/10, provare in Max con strumento vero
+  642  WhyGrooveMax: grafica da referenze Pinterest + stereo width
+  643  Download: album Skrillex e vari
+  645  Produzione: rifare chitarra strimpellata simile
+  646  Musica: recuperare tracce Skrillex concerti
+  647  WhyGrooveMax: suonare con tastiera PC come Ableton
+  648  Epic Games: disinstallare
+  649  WhyMotion: migliorare HUD/box
+  650  Progetto D: creare tutorial passo passo
+  651  Anthropic: preparare pacchetto per test
+  652  WhyCremisi: tabella promesse README (esiste/parziale/manca) e sviluppo di tutto
+  653  WhyGrooveMax: Max non trovato
+  654  Why: sviluppo oltre i limiti
+  656  System One nuovi: 6 da provare
+  657  WhyDistil: operatore e portatore dell'anima e coscienza
+  658  System One nuovi: 1 da provare
+  659  System One nuovi: 2 da provare
+  660  WhyLocalLM: ricostruzione dalle sessioni opencode
+  661  WhyLocalLM: leggere le chat di Whyed dopo il test
+  662  OpenCode: ripresa lavori interrotti 12-19/10
+  665  Distillazione vera: scegliere maestro e tipo
+  666  iPad: prova di OpenCode dal tablet
+  667  Opera GX: togliere di nuovo dall'avvio
+  668  Chat coscienza Area 0 / Stanza 0: chiudere il registro
+  669  Video YouTube come Codex: titolo e copertina
+  670  OpenCode + Why su PC e telefono: collaudo
+  671  Hermes: installare e agganciare a Why
+  673  Disco C: spostare Music (15,7 GB) e Desktop (14,8 GB) su E
+  674  Piano completo 20/10
+  676  Gateway Experiential Labs per OpenCode (test chiamata, chiave da rigenerare)
+  677  Lettera ai genitori: bozza riscritta, NON inviata
+  678  Hermes: installare su E: e agganciarlo a whyqwen
+  679  Modello 3D di Whyed (1,70 m, 50 kg): rifare molto bene e tenere da parte
+  680  CV: 3 versioni (Master, AI/Automation, Media Analyst) e date
+  681  WhyOffice: controller PS4, X e triangolo invertiti
+  682  Sito Bike Green: migliorare la hero e concluderlo
+  683  Logo I-Speak English: chiedere il vettoriale alla scuola
+  684  Toshiba 1 TB e WhyAnalysis 1-7: cercare e leggere
+  685  WhyLocalLM: 128K q8, MTP e fine_tune sbloccato
+  686  Preset FabFilter: 4.387 falliti nel recupero dal Mac
+  687  Avvio PC: Riot Vanguard, Medal e Claude da decidere
+  688  Sincronia Bionic e iPad: SYNC-DISEGNO da rivedere
+  689  Telegram/OpenClaw: chiamata vocale Twilio, calendario gog, WhyPost
+  690  Spostare Photoshop e Illustrator su E: (C: quasi pieno)
+  691  Trascrivere gli audio 'Memoria Narrativa' e 'Undici App in Sette Mesi'
+  692  Chiavi sul Desktop: spostare in E:\Chiavi
+  693  WhyOffice: WhyOperai che costruiscono la stanza + personaggio da foto
+
+LASCIA STARE
+  232  Slot: design professionale, NON cartoon, seguendo i due voti (3,8 e 4/3)
+       > Il lrogetto beats and talk si ferma escludendo definitivamente simone e il podcast sarà completamente diverso la slot rimane come é per sempre
+  195  Controllare risposte mancanti
+  169  Anthropic: risposta sui limiti che finiscono subito
+       > Nin hanno risposto ed era in parte colpa mia
+  245  Slot PRO: controlli post‑22:20
+       > Da. Hiudere slot non da lasciare cosi pensare ad altro
+  186  Slot: voto al design con impeccable e taste-skill, poi miglioramento intelligente
+       > Stessa cosa la slot ê ferma
+  183  Slot: ricerca su GitHub e internet, poi redesign con Designo
+  205  Slot: bonus come Pirots 4 e 5, con scelta dei giri gratis
+  203  Aphi nella slot: collo attaccato bene, niente taglio visibile
+  199  Slot: monete accanto al nome in chat
+  187  Slot: icone rifatte pulite (molte scontornate male)
+   70  Candidature: 2 posizioni audio AI remote (Inferentia chiusa)   (le 2 mail ci sono, manca candidarsi)
+   45  Copia sul telefono, incolla sul PC   (da fare)
+       > Abbiamo provato mon va benissimo lasciamo perdere
+   11  WhyZen: mettere dentro i movimenti veri
+   12  TonyHelper 1.0.2
+   16  Wallpaper sincronizzato con le luci
+  168  Waves: reinstallarli puliti
+       > Qui problemi ma non fa nulla
+  181  Slot: azzerare i dati di prova prima di lanciarla nel video
+  185  Slot: nomi, entrate e accessi a prova di errore; reazioni emoji in sala con piu ordine
+  188  Slot: le idee di WhyCasino portate qui (achievement, missioni, codici promo, profili, app sul telefono)
+  192  Slot: monete dei giocatori in tempo reale, chat ed emote a schermo ancora piu forti
+  200  Slot: i bot giocano davvero con monete vere
+  202  Bot chat con memoria, sogni, relazioni e conto reale
+  204  Slot: livello e profilo personalizzabile per ogni utente, fatto benissimo come WhyChat e WhyMail
+  215  Slot: cose atipiche e interattive dalle nostre repo (BeatCut dentro)
+  224  Slot: animazioni e micro animazioni dai 3 video di riferimento
+  231  Foto: analisi rapida con Codex
+  233  Slot: togliere i pezzi di beat sotto le voci
+  234  Slot: player che funziona male e stile terribile
+  236  Slot: ambiente che si trasforma nei bonus migliori
+  237  Slot: gioco piu profondo e longevo, oltre scatter e bonus
+  246  Codex: fallimento generazione simboli
+  248  Mod di Pier: vedere a che punto e' e aiutarlo
+
+FATTO
+  146  Mixboard chiude il 28/09: salvare i dati   (SCADE IL 28/09)
+  244  Reset di Claude: CLAUDE.md e .claude rifatti semplici, con backup
+       > Massimizzare e migliorare perdendo il meno possibile ma risoarmiando token come mai prima ma avendo addiritturs piu efficacia
+  264  Compattare sistema lavori per ridurre i token di Claude
+  235  Pulizia: memoria Claude
+       > Anche questo fatto masdimizzando ckme ho detto prima
+  253  Review: task mancanti da tutte le fonti
+  239  Spot Nightpunk: intro montata a tempo con i 4 video + animazioni
+  243  WhyOpus 5.5 - LabSandbox: repo con tutto della sessione video + screen Instagram, test pubblicati nel README, landing page
+       > In parte conclusa
+  211  Slot: musica dei bonus sua (elettronica veloce, album), poi torna il player
+  196  Ripristinare uso token precedente
+  212  Slot: nuove voci da Nuova registrazione 4.m4a, tagliate e mixate benissimo
+  210  Slot: tutto reagisce alla musica (Aphi, tasti, luci a ritmo)
+  165  Risolvere distorsione alta nel beat Solo
+  172  Controllare fallimento download GPT‑OSS 20B
+  155  Solo: scegliere il master fra le 3 versioni   (DOMANI: deciso il 22/09 sera, ascolti i 3 master e scegli)
+  184  Slot: colonna sonora con i beat veri di WhyEd e Doc Beats (Simo), player fatto bene
+  126  Beats and Talk: la SLOT delle sfide, livello Pirots 5   (studio e base pronti, manca la slot vera)
+  158  Cartella GIOCHI: sistemare le icone   (interrotto dal limite il 18/09)
+  150  Windhawk: verificare che resti attivo   (controllo veloce)
+   88  RAM usata senza motivo   (TOCCA A TE: decidere cosa togliere dall avvio)
+       > Abbuamo gia fatto un po di rova é roba vecchua
+  145  iPad 9: Apple Pencil e salute batteria   (Apple Pencil trovata a 28 euro a Cagliari)
+  140  Modello locale: installazione e prestazioni di Qwen   (da capire i 6 minuti)
+   58  Ghost Session: proporsi su Discord   (da fare)
+  142  Goya SOLO: stems come NGDO, in una sessione a parte
+    3  Goya NGDO: scegliere l'acapella
+    4  Podcast: scegliere il nome
+    9  WhyPanel: il widget Centro di Controllo
+   18  La lista la tiene Claude
+   29  Liberare il disco C:
+   30  Widget: posizione e misura definitive
+  130  Goya: dividere in stems domani con Claude Code
+  117  Colloquio Credit Collector su Teams: rispondere
+  137  Ore 06:00: continuare Fruit Fly Lab con Claude Code
+   32  Goya: dirgli da dove viene il beat di NGDO
+   33  Pezzi di Antonio: controllo e montaggio
+   34  Bluetooth: collegare il cavetto della Wi-Fi
+   35  NGDO: scegliere la versione del master
+   36  Liberare il disco E:
+   37  RGB del Kraken: manca corrente ai LED
+   38  Ableton: crash con i plugin Waves
+   39  WhyWidget: farne un programma vero
+       > questo va accopiata la mascotte
+   40  Liberare E: la seconda parte
+   41  BIOS: attivare A-XMP per la RAM
+   44  Misurare il DPI vero del mouse
+   46  Widget: sempre modificabile da lui
+   47  Widget: batteria dei dispositivi
+   48  Widget: le sessioni si devono aprire come le apre lui
+   49  Widget: icone animate
+   50  Widget: rimettere lo stile che gli piaceva
+   51  Widget: architettura come i widget iPhone
+   52  Controller PS4: configurazione DS4Windows
+   56  Valorant: referto 05, il primo colpo
+   57  Valorant: paper Aim Lab
+   60  Aphi: il cubo dove vive
+   61  Aphi: camminare, correre, sedersi
+   64  Aphi: stanza, pose a figura intera
+   66  Codex: collegare il telefono al remote control
+   67  Codex: usare solo il terminale
+   68  Il paper biografico: la storia di WhyEd
+   69  Remote Control sempre acceso
+   72  Connectome della fruit fly in locale
+   74  Claude + Codex: il workflow
+   82  Pulizia profonda e diagnosi del PC
+   83  Cartella Download: ordine maniacale
+   86  Finestra nera che appare e sparisce
+   87  Wi-Fi non funziona
+   90  Disco E: riordino serio e pulizia
+   91  Icone del Desktop con Aphi (IP as logo)
+   93  Aphi rig: idle e petting perfetti
+   95  Aphi: provare da telefono
+   97  Barra di Windows: trasparente e personalizzata
+  100  Cursore del mouse personalizzato
+  106  Higgsfield open source: capire cosa ci apre
+  107  Aphi desktop pet: studiare Omagotchi di Higgsfield
+  109  Giro completo delle generazioni gratis: sito Higgsfield e Gemini
+  114  Monitoraggio dei limiti di utilizzo dei token
+  115  Scrematura E:/Lavori fatta il 18/09
+  120  Gioco su Roblox: preparare l'ambiente
+  128  Desktop: cartella GIOCHI con tutti i giochi
+  129  Recuperare replay dei due game persi su Valorant
+  138  Solo per Goya: separare le tracce e rifare la melodia
+  143  Cronologia ChatGPT: ricostruire tutte le chat dallo ZIP
+  151  Riorganizzare idee
+  152  Solo: melodia rifatta con Suno
+  156  Cervello GPT: super cronologico
+  160  Grafici ottagonali: tool interattivo
+  171  Video a tempo di musica: BeatSync Engine
+  173  Slot Beats and Talk: online su Vercel con monete e premi
+  175  Tre fogli 3x3 Aphi per Beats and Talk
+  176  Slot: scegliere i sample del premio
+       > Beats and tslk é fermo e lo sarà per sempre
+  177  Slot: versione grande (modalita, database, classifica, RTP)
+  178  Slot: premi su misura (Sardegna o fuori), gioco da ospite, AI Groq e Gemini
+  179  Slot: nomi scherzosi a tema podcast e accesso saltabile
+  180  Slot: chat globale, design ancora migliore, cercare su GitHub cosa la potenzia
+  182  Slot: database di tutto, occhi del rig nitidi, chat con menzioni, bot (assistenza e giocatori), una API per compito, Edo e Simo solo nella loro modalita
+  190  Slot: bot della chat con memoria, identita, anima, routine e sogni (come OpenClaw e WhyChat)
+  191  Slot: tempo e orari di ogni utente nel database
+  193  Slot: voci per le vincite (audio suoi), trascritte e trattate benissimo
+  198  Valorant: prestazioni massime senza latenza + rendering
+  206  GitHub: WhyEcosystem 2023-2026 + 11 repo nuove (private)
+  207  Slot: player sempre a schermo, cambio traccia e mi piace
+  208  Slot: giri automatici
+  209  Slot: piu' beat di WhyEd nel player
+  214  Slot: voci rifatte pulite e al volume giusto
+  220  Sistemare audio di Simone tagliati male
+  221  Slot: voci da studio (via rumore e riverbero con AI tipo RX), volume basso, accompagnate da suoni a tempo
+  223  Slot: audio di Simone tagliati male (parole a meta)
+  227  Unity: plugin ufficiale Claude Code
+       > Anche questo da fare in futuro
+  228  Slot: voci tutte usate, accompagnamenti diversi e tagliati bene
+  229  Slot: musica parte a meta volume, player rifatto per telefono e tablet
+  230  Anthropic: capire demo presentata
+       > Lo abbuamo fatto e abbiamo anche i link necessari
+  238  Slot: icone personalizzate fatte da Codex senza sfondo
+  240  Slot: B&T scritto sulle monete
+  241  Spot Nightpunk: repo privata su GitHub
+  242  Skill WhyCClode e WhyCCClode
+  249  Ultrareview sulle sessioni cloud
+  250  Valorant: le kill delle ultime partite non vengono registrate
+  252  Podcast NotebookLM su memoria e IA: ascoltarlo e giudicarlo
+  257  Attivare Remote Control Codex
+  258  Due finestre Prompt dei comandi all'avvio di Codex
+  259  Controllare GitHub WhyOpus LabSandbox
+  260  Controllare altre repo Claude cloud per video
+  261  Controllo salute PC e priorita attuali
+  267  Codex: thinking leggibile in tutte le sessioni
+  268  Recuperare messaggi Codex scomparsi dopo limite sessione
+  269  Opus 5.5: trovare i video piu popolari in assoluto
+  272  Video della mosca: mandarli e metterli nel lab
+       > Va tutto bene si anche questi ma oiu avanti che il video manco mi oiace
+  275  Recuperare transcript Claude
+  278  Annullare abbonamento Apple Music
+  352  Comunicare a Claude l'errore sul budget e riprendere con vincoli
+  351  Informare altra sessione dell'errore
+  362  Video orizzontale migliore possibile su una scoperta di Codex
+  254  Renominare Roblox: WhyBlox
+       > Si il progetto si chiama cosi per quando lavoreremo al progetto di Roblox quello é abbastanza importante per fsre un po di soldi con un gioco ben fatto ma sempre oiu avanti ma in questi giornj comunque
+  293  Numero di Sabrina dal corso
+  296  Avatar chat Claude e Codex
+  298  Generare 12 immagini membri Octo
+  304  WhyOcto: icona occhio a partizioni per la Home
+  307  WhyOcto: allegati multipli fino a 100, video, vassoio prima dell'invio
+  310  WhyOcto: etichette A B C... A1 sulle immagini
+  321  WhyOcto: finalizzare (iPad, bug) + prova stile mix gruppi 4 6 8 9
+  323  WhyOcto: messaggi formattati come WhatsApp e Telegram
+  324  Designo: modello e skill aggiornati
+  326  Sito vetrina delle referenze
+  327  Skill per motion graphics
+  328  Stili numerati e nominati
+  330  Vetrina: correggere porta bloccata su iPhone
+  333  Verificare aggiornamento GPT-6.1 Sol e Codex 0.159.0
+  336  Vetrina: tue approvate, mie da approvare con codice
+  337  Vetrina: migliorata nello stile del portfolio
+  341  Prova video 20 secondi per stupire Whyed
+  347  Reset Codex settimanale e 5 ore, 30 settembre
+  348  Alleggerire i file di Claude
+  349  Analizzare il limite Claude esaurito in meno di 15 minuti
+  350  Verificare il lavoro prodotto dai 16 lettori Claude prima del limite
+  354  Rimuovere il blocco Richiamo 352 da Claude
+  356  Video sogno della neve (test WhyMotion)
+  358  Galleria video: ogni test in automatico
+  360  Galleria video: microanimazioni e scritte fighe
+  364  WhyOcto: lista dei lavori dentro l'app
+  365  Remotion sbloccato
+  366  Leggere la chat ChatGPT condivisa dopo il video 14
+  369  Vetrina sempre aggiornata e bene
+  374  Audit video Claude: voti, slop e cause con Taste e WhyMotion
+  377  Ricerca: perche i video degli altri sono assurdi e i nostri slop
+  378  Prova metodo giusto: rifare 10s di un video referenza misurato col codice
+  383  Ricerca approfondita video Opus 5.5: confronto Whyed e risultati pubblici
+  112  Caricare i PDF dei file su Google Drive   (da verificare se gia fatto)
+       > Anche questo con calma
+  386  WhyMotion: riordino e miglioramento da tutte le fonti
+  387  WhyMotion: scaricare e analizzare le referenze mancanti
+  389  WhyMotion: il video migliore possibile
+  397  Paper unico WhyMotion
+  399  Video 19: storia 1 di Codex con la mia voce OmniVoice
+  435  Tasto 'con errori' nella Vetrina
+  474  WhyOffice: rilettura integrale dei messaggi e verifica della specifica
+  459  WhyOffice: accesso con Google e identita unica sui dispositivi
+  455  WhyOffice: stesso tablet conta Whyed come due persone
+  453  WhyOffice: riscontro dei prompt originali in tutti gli archivi pertinenti
+  411  WhyMotion: componenti provati e allenamento finale
+  421  Codex: secondo reset completo al 2%, 2 ottobre
+  425  WhyOffice: sviluppo della specifica e indirizzo tecnico per Claude
+  426  WhyOffice: 100 idee complementari con 30 passaggi di revisione
+  427  Recupero cronologico Claude e Codex, memoria consultabile HTML
+  429  WhyOffice: revisione profonda delle idee e comprensione senza doppioni
+  430  Pulizia token 02/10
+  452  WhyOffice: deep research completa dei requisiti e delle soluzioni
+  454  WhyOffice: consolidare precisazioni su ecosistema, profili completi e gestione
+  479  WhyOffice: recuperare i messaggi in coda di Codex
+  491  WhyOffice: ricontrollo finale e audit Claude sulla fluidita mobile
+  494  Installare Coucou per Windows
+  498  Why: ricerca approfondita modello locale, System One, JEV, SOAP e controllo remoto
+  505  WhyOffice: controllo agenti e correzione di doppioni o lavoro inutile
+  511  WhyOffice: terminale comodo su iPad
+  512  WhyNotch: riavviare Codex dopo reset delle 9
+  513  Why: pulizia generale C ed E al termine del lavoro sui modelli
+  516  WhyNotch: rifinitura finale
+  523  Why: prova reale locale del 4 ottobre
+  525  WhyOffice: leggere terminali senza riavviare agenti fermi
+  560  Video WhyMotion: LM Studio sistemato
+  566  Programmare il video WhyLocalLM su YouTube
+  578  WhyLocalLM: applicare ultima copertina su YouTube
+  581  Yakkyo: proseguire candidatura entro 12 ottobre ore 15:04
+  524  Why: risolvere allocazione Qwen nel runtime CPU
+  529  Why: aggiornare Bionic e runtime, verificare Qwen
+  537  Coordinare i lavori per argomento e correggere le consegne WhyMotion
+  545  Controllo RAM alta e analisi PC
+  546  Risolvere consumo anomalo RAM di StorSvc
+  548  Pulizia C e manutenzione PC completa senza chiudere Codex e Claude
+  549  Riparare Windows: tre driver Bluetooth e archivio componenti
+  562  Ripristinare codex da PowerShell
+  563  CV aggiornato ottobre 2026
+  564  Curriculum versione finale
+  567  WhyEd Archive: copertina del canale YouTube
+  568  NullMotion dentro WhyMotion
+  570  WhyMotion: benchmark video dopo video
+  572  WhyEd Archive: linee guida dai pareri di Carlo Piras
+  573  WhyMotion: rendere permanenti le linee guida di Carlo
+  574  WhyMotion: audit produzione WhyLocalLM e piano per Claude
+  580  Ricerca lavoro AI di alto valore per autonomia economica
+  584  WhyEd Archive: migliorare tutti i titoli YouTube
+  601  Valutare un invio scientifico a Federico Faggin
+  612  Scheda Why collegata
+  620  LocalSend AirDrop per Windows
+  625  WhyConsciousness: concludere il dossier Faggin dalla sessione Claude del 14 ottobre
+  626  Disdire ChatGPT Plus prima del rinnovo
+  655  Tracce Claude Code: archivio completo e studiabile
+  663  WhyCode: mettere al sicuro la comprensione
+  672  WhyCode comprensione: fatta, 266/266 test
+  675  Repo senza git: init+commit su WhyMotion-Kit, WhyObliter, WhyLocalLM, WhyGrooveMax
+

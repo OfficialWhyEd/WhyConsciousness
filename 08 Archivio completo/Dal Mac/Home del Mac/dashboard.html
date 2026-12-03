@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WHY//OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:     #060608;
+  --bg2:    #0d0d10;
+  --bg3:    #13131a;
+  --g:      #00ff88;
+  --g2:     rgba(0,255,136,0.15);
+  --g3:     rgba(0,255,136,0.06);
+  --pk:     #ff2d6e;
+  --pk2:    rgba(255,45,110,0.12);
+  --am:     #ffaa00;
+  --am2:    rgba(255,170,0,0.12);
+  --wh:     #f2f2f5;
+  --d1:     #888;
+  --d2:     #333;
+  --d3:     #1a1a22;
+  --mono:   'JetBrains Mono', monospace;
+  --r:      38; /* gauge radius */
+  --circ:   238.76; /* 2πr */
+  --arc:    179.07; /* 75% of circ = 270° */
+}
+
+html { height: 100%; }
+
+body {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--wh);
+  font-family: var(--mono);
+  font-size: 13px;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ─── SCANLINES ─────────────────────────────────── */
+body::after {
+  content: '';
+  position: fixed; inset: 0; z-index: 9999;
+  background: repeating-linear-gradient(
+    0deg, transparent, transparent 2px,
+    rgba(0,0,0,0.09) 2px, rgba(0,0,0,0.09) 4px
+  );
+  pointer-events: none;
+}
+
+/* ─── SHELL ──────────────────────────────────────── */
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 0;
+  gap: 0;
+}
+
+/* ─── HEADER ─────────────────────────────────────── */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--d2);
+  background: var(--bg2);
+  flex-shrink: 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--g);
+  text-shadow: 0 0 20px rgba(0,255,136,.5), 0 0 50px rgba(0,255,136,.2);
+}
+.logo b { color: var(--d2); font-weight: 400; }
+
+.hdr-center {
+  display: flex;
+  gap: 28px;
+  font-size: 11px;
+  color: var(--d1);
+  letter-spacing: 0.12em;
+}
+.hdr-center span { color: var(--wh); }
+
+.pill {
+  display: flex; align-items: center; gap: 6px;
+  border: 1.5px solid var(--g);
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--g);
+  letter-spacing: 0.14em;
+  text-shadow: 0 0 10px rgba(0,255,136,.4);
+}
+.dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--g);
+  box-shadow: 0 0 8px var(--g);
+  animation: dot-pulse 1.4s ease-in-out infinite;
+}
+
+/* ─── CLOCK HERO ─────────────────────────────────── */
+.clock-hero {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 24px 22px;
+  position: relative;
+  border-bottom: 1px solid var(--d2);
+  overflow: hidden;
+}
+
+/* decorative horizontal rules flanking the clock */
+.clock-hero::before,
+.clock-hero::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  height: 1px;
+  width: 28%;
+  background: linear-gradient(90deg, transparent, var(--d2) 40%, var(--d2));
+}
+.clock-hero::before { left: 0; }
+.clock-hero::after  { right: 0; background: linear-gradient(90deg, var(--d2) 60%, transparent); }
+
+.clock-inner { text-align: center; position: relative; z-index: 1; }
+
+.clock-time {
+  font-size: 96px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--g);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 30px rgba(0,255,136,.55), 0 0 70px rgba(0,255,136,.18);
+  animation: breathe 5s ease-in-out infinite;
+}
+.sep { animation: blink-sep 1s step-end infinite; }
+
+.clock-date {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--wh);
+  text-transform: uppercase;
+}
+.clock-tz {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--d1);
+  letter-spacing: 0.16em;
+}
+
+/* tick marks on clock hero sides */
+.ticks {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 25%;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 5px;
+}
+.ticks.left  { left: 0; }
+.ticks.right { right: 0; justify-content: flex-end; }
+.tick {
+  height: 1px;
+  flex: 1;
+  max-width: 18px;
+  background: var(--d2);
+}
+.tick.tall { height: 2px; background: var(--d1); max-width: 8px; }
+
+/* ─── MAIN AREA ──────────────────────────────────── */
+.main {
+  display: grid;
+  grid-template-columns: 240px 1fr 220px;
+  flex: 1;
+  min-height: 0;
+}
+
+.col-left, .col-center, .col-right {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--d2);
+  overflow: hidden;
+}
+.col-right { border-right: none; }
+
+/* ─── SECTION LABEL ──────────────────────────────── */
+.sec-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--d1);
+  text-transform: uppercase;
+  padding: 12px 16px 10px;
+  border-bottom: 1px solid var(--d2);
+  background: var(--bg2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.sec-label .lc { color: var(--g); }
+.sec-label .lc.pk { color: var(--pk); }
+.sec-label .lc.am { color: var(--am); }
+
+/* ─── CLAUDE STATUS ──────────────────────────────── */
+.claude-status { padding: 14px 16px; flex: 1; overflow: hidden; }
+
+.cs-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+.cs-label { font-size: 10px; color: var(--d1); letter-spacing: 0.12em; }
+.cs-val   { font-size: 13px; font-weight: 700; color: var(--g); }
+.cs-val.pk { color: var(--pk); }
+
+.cs-divider { height: 1px; background: var(--d2); margin: 10px 0; }
+
+.cs-log-label {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--d1);
+  margin-bottom: 8px;
+}
+.cs-log { display: flex; flex-direction: column; gap: 5px; }
+.cs-entry {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--d1);
+  border-left: 2px solid var(--d2);
+  padding-left: 8px;
+  animation: entry-in 0.3s ease;
+}
+.cs-entry .ts  { color: var(--am); font-size: 10px; }
+.cs-entry .op  { color: var(--wh); }
+.cs-entry .arg { color: var(--g); font-size: 10px; }
+
+/* ─── CENTER: GAUGES ─────────────────────────────── */
+.gauges-area {
+  padding: 14px 20px 10px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.gauge-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--d2);
+  margin-bottom: 14px;
+}
+
+.gauge-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.gauge-svg {
+  width: 110px; height: 110px;
+  overflow: visible;
+}
+
+/* gauge track (background arc) */
+.g-track {
+  fill: none;
+  stroke: var(--d3);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+/* gauge fill */
+.g-fill {
+  fill: none;
+  stroke-width: 7;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.9s cubic-bezier(.4,0,.2,1);
+}
+.g-fill.green { stroke: var(--g);  filter: drop-shadow(0 0 5px rgba(0,255,136,.5)); }
+.g-fill.pink  { stroke: var(--pk); filter: drop-shadow(0 0 5px rgba(255,45,110,.5)); }
+
+/* tick marks around gauge */
+.g-ticks { fill: none; }
+.g-tick  { stroke: var(--d2); stroke-width: 1.5; }
+.g-tick.major { stroke: var(--d1); stroke-width: 2; }
+
+.gauge-center { position: relative; }
+.gauge-num {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -55%);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+}
+.gauge-num.green { color: var(--g); text-shadow: 0 0 12px rgba(0,255,136,.5); }
+.gauge-num.pink  { color: var(--pk); text-shadow: 0 0 12px rgba(255,45,110,.5); }
+
+.gauge-sub {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--d1);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* DISK bar */
+.disk-section { }
+.disk-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+.disk-lbl { font-size: 10px; color: var(--d1); letter-spacing: 0.18em; }
+.disk-val { font-size: 20px; font-weight: 800; color: var(--am); text-shadow: 0 0 12px rgba(255,170,0,.4); }
+
+.disk-bar-track {
+  height: 10px;
+  background: var(--d3);
+  position: relative;
+}
+.disk-bar-fill {
+  height: 100%;
+  width: 72%;
+  background: var(--am);
+  box-shadow: 0 0 10px rgba(255,170,0,.4);
+  position: relative;
+}
+/* segmented look */
+.disk-bar-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    90deg, transparent, transparent 12px, rgba(0,0,0,0.35) 12px, rgba(0,0,0,0.35) 13px
+  );
+}
+.disk-sub { margin-top: 5px; font-size: 11px; color: var(--d1); }
+
+/* ─── TERMINAL ───────────────────────────────────── */
+.terminal-area {
+  border-top: 1px solid var(--d2);
+  border-right: 1px solid var(--d2);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.term-bar {
+  background: var(--pk);
+  padding: 5px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.term-bar-dots { display: flex; gap: 5px; }
+.term-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.4);
+}
+.term-bar-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: rgba(0,0,0,0.7);
+}
+
+.term-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px 10px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.term-out {
+  flex: 1;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.65;
+  scrollbar-width: thin;
+  scrollbar-color: var(--d2) transparent;
+  padding-right: 4px;
+}
+.term-out::-webkit-scrollbar { width: 3px; }
+.term-out::-webkit-scrollbar-thumb { background: var(--d2); }
+
+.tline { }
+.t-ps  { color: var(--pk); font-weight: 700; }
+.t-cmd { color: var(--g);  font-weight: 700; }
+.t-out { color: var(--wh); opacity: .8; white-space: pre; display: block; }
+.t-err { color: #ff4455; }
+.t-dim { color: var(--d1); }
+.t-am  { color: var(--am); }
+
+.term-sep { height: 1px; background: var(--d2); margin: 10px 0 8px; flex-shrink: 0; }
+
+.term-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.t-ps1 { color: var(--pk); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.t-inp {
+  flex: 1;
+  background: transparent;
+  border: none; outline: none;
+  color: var(--g);
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  caret-color: var(--g);
+}
+.cur {
+  width: 9px; height: 15px;
+  background: var(--g);
+  display: inline-block;
+  vertical-align: middle;
+  animation: blink-cur 1s step-end infinite;
+  box-shadow: 0 0 10px var(--g);
+}
+
+/* ─── PROCESSES (right col, bottom) ─────────────── */
+.proc-area {
+  border-top: 1px solid var(--d2);
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.proc-table {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 16px 14px;
+  scrollbar-width: none;
+}
+.proc-table::-webkit-scrollbar { display: none; }
+
+.proc-row {
+  display: grid;
+  grid-template-columns: 1fr 46px 48px;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--d3);
+}
+.proc-row:last-child { border-bottom: none; }
+
+.proc-name { font-size: 12px; color: var(--wh); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.proc-cpu  { font-size: 13px; font-weight: 700; color: var(--g); text-align: right; }
+.proc-mem  { font-size: 11px; color: var(--d1); text-align: right; }
+
+/* ─── QUICK ACTIONS (right col, top) ────────────── */
+.actions-area {
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.act {
+  background: var(--bg3);
+  border: 1.5px solid var(--d2);
+  padding: 12px 8px 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--d1);
+  transition: all 0.15s;
+  text-transform: uppercase;
+}
+.act svg { transition: all 0.15s; color: var(--d1); }
+.act:hover {
+  border-color: var(--g);
+  color: var(--g);
+  background: var(--g3);
+  box-shadow: inset 0 0 20px rgba(0,255,136,0.04);
+}
+.act:hover svg { color: var(--g); filter: drop-shadow(0 0 4px rgba(0,255,136,.7)); }
+.act:active { transform: scale(0.96); }
+
+/* ─── BOTTOM STRIP ───────────────────────────────── */
+.bottom-strip {
+  display: grid;
+  grid-template-columns: 60% 1fr;
+  border-top: 1px solid var(--d2);
+  flex: 1;
+  min-height: 0;
+}
+
+/* ─── TOAST ──────────────────────────────────────── */
+#tc {
+  position: fixed; top: 12px; right: 12px;
+  z-index: 10000;
+  display: flex; flex-direction: column; gap: 6px;
+  pointer-events: none;
+}
+.toast {
+  background: var(--bg2);
+  border: 1.5px solid var(--g);
+  padding: 9px 16px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--g);
+  text-shadow: 0 0 8px rgba(0,255,136,.4);
+  animation: toast-in 0.2s ease forwards;
+}
+.toast.out { animation: toast-out 0.2s ease forwards; }
+
+/* ─── KEYFRAMES ──────────────────────────────────── */
+@keyframes breathe {
+  0%,100% { text-shadow: 0 0 30px rgba(0,255,136,.55), 0 0 70px rgba(0,255,136,.18); }
+  50%      { text-shadow: 0 0 50px rgba(0,255,136,.75), 0 0 100px rgba(0,255,136,.3), 0 0 150px rgba(0,255,136,.08); }
+}
+@keyframes dot-pulse {
+  0%,100% { box-shadow: 0 0 6px var(--g); }
+  50%      { box-shadow: 0 0 14px var(--g), 0 0 24px rgba(0,255,136,.3); }
+}
+@keyframes blink-sep { 0%,49%{opacity:1} 50%,100%{opacity:.1} }
+@keyframes blink-cur { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+@keyframes entry-in  { from{opacity:0;transform:translateX(-6px)} to{opacity:1;transform:none} }
+@keyframes toast-in  { from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:none} }
+@keyframes toast-out { from{opacity:1;transform:none} to{opacity:0;transform:translateY(-8px)} }
+</style>
+</head>
+<body>
+
+<div id="tc"></div>
+
+<div class="shell">
+
+  <!-- ── HEADER ── -->
+  <header>
+    <div class="logo">WHY<b>//</b>OS</div>
+    <div class="hdr-center">
+      <span style="color:var(--d1)">HOST <span>whyed-mac</span></span>
+      <span style="color:var(--d1)">ARCH <span>x86_64</span></span>
+      <span style="color:var(--d1)">DARWIN <span>21.6.0</span></span>
+      <span style="color:var(--d1)">SHELL <span>zsh</span></span>
+    </div>
+    <div class="pill"><div class="dot"></div> ONLINE</div>
+  </header>
+
+  <!-- ── CLOCK HERO ── -->
+  <div class="clock-hero">
+    <div class="ticks left">
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div>
+    </div>
+    <div class="clock-inner">
+      <div class="clock-time">
+        <span id="ch">00</span><span class="sep">:</span><span id="cm">00</span><span class="sep">:</span><span id="cs">00</span>
+      </div>
+      <div class="clock-date" id="cdate">—</div>
+      <div class="clock-tz"   id="ctz">—</div>
+    </div>
+    <div class="ticks right">
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div><div class="tick tall"></div><div class="tick"></div>
+      <div class="tick"></div>
+    </div>
+  </div>
+
+  <!-- ── MAIN ── -->
+  <div class="main">
+
+    <!-- LEFT COL: Claude Status -->
+    <div class="col-left">
+      <div class="sec-label"><span class="lc pk">◆</span> CLAUDE STATUS</div>
+      <div class="claude-status">
+        <div class="cs-row">
+          <span class="cs-label">SESSION</span>
+          <span class="cs-val">ACTIVE</span>
+        </div>
+        <div class="cs-row">
+          <span class="cs-label">UPTIME</span>
+          <span class="cs-val" id="sess-up">00:00:00</span>
+        </div>
+        <div class="cs-row">
+          <span class="cs-label">MODEL</span>
+          <span class="cs-val pk" style="font-size:10px">SONNET 4.6</span>
+        </div>
+        <div class="cs-row">
+          <span class="cs-label">OPS TOTAL</span>
+          <span class="cs-val" id="ops-count">0</span>
+        </div>
+        <div class="cs-divider"></div>
+        <div class="cs-log-label">RECENT ACTIVITY</div>
+        <div class="cs-log" id="cs-log"></div>
+      </div>
+    </div>
+
+    <!-- CENTER COL: Gauges + Quick Actions top area -->
+    <div class="col-center">
+      <div class="sec-label"><span class="lc">◆</span> SYSTEM RESOURCES</div>
+      <div class="gauges-area">
+
+        <!-- CPU + RAM gauges -->
+        <div class="gauge-row">
+
+          <!-- CPU GAUGE -->
+          <div class="gauge-wrap">
+            <div style="position:relative;display:inline-block">
+              <svg class="gauge-svg" viewBox="0 0 100 100">
+                <!-- track -->
+                <circle class="g-track" cx="50" cy="50" r="38"
+                  stroke-dasharray="179.07 238.76"
+                  transform="rotate(135 50 50)"/>
+                <!-- fill -->
+                <circle class="g-fill green" id="cpu-gauge" cx="50" cy="50" r="38"
+                  stroke-dasharray="0 238.76"
+                  transform="rotate(135 50 50)"/>
+                <!-- center text -->
+                <text x="50" y="50" text-anchor="middle" dominant-baseline="middle"
+                  font-family="JetBrains Mono,monospace" font-weight="800" font-size="18"
+                  fill="#00ff88" id="cpu-txt">0%</text>
+                <text x="50" y="63" text-anchor="middle"
+                  font-family="JetBrains Mono,monospace" font-size="7" letter-spacing="2"
+                  fill="#555">CPU</text>
+              </svg>
+            </div>
+            <div class="gauge-sub" id="cpu-sub">8 cores</div>
+          </div>
+
+          <!-- RAM GAUGE -->
+          <div class="gauge-wrap">
+            <div style="position:relative;display:inline-block">
+              <svg class="gauge-svg" viewBox="0 0 100 100">
+                <circle class="g-track" cx="50" cy="50" r="38"
+                  stroke-dasharray="179.07 238.76"
+                  transform="rotate(135 50 50)"/>
+                <circle class="g-fill pink" id="ram-gauge" cx="50" cy="50" r="38"
+                  stroke-dasharray="0 238.76"
+                  transform="rotate(135 50 50)"/>
+                <text x="50" y="50" text-anchor="middle" dominant-baseline="middle"
+                  font-family="JetBrains Mono,monospace" font-weight="800" font-size="18"
+                  fill="#ff2d6e" id="ram-txt">0%</text>
+                <text x="50" y="63" text-anchor="middle"
+                  font-family="JetBrains Mono,monospace" font-size="7" letter-spacing="2"
+                  fill="#555">RAM</text>
+              </svg>
+            </div>
+            <div class="gauge-sub" id="ram-sub">0.0 / 16 GB</div>
+          </div>
+
+        </div><!-- /gauge-row -->
+
+        <!-- DISK BAR -->
+        <div class="disk-section">
+          <div class="disk-header">
+            <span class="disk-lbl">DISK — Macintosh HD</span>
+            <span class="disk-val">72%</span>
+          </div>
+          <div class="disk-bar-track">
+            <div class="disk-bar-fill"></div>
+          </div>
+          <div class="disk-sub">367 GB used &nbsp;·&nbsp; 145 GB free &nbsp;·&nbsp; 512 GB total</div>
+        </div>
+
+      </div><!-- /gauges-area -->
+    </div><!-- /col-center -->
+
+    <!-- RIGHT COL: Quick Actions -->
+    <div class="col-right">
+      <div class="sec-label"><span class="lc">◆</span> QUICK ACTIONS</div>
+      <div class="actions-area">
+
+        <button class="act" onclick="copyCmd('open /System/Library/CoreServices/Finder.app','FINDER')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg>
+          FINDER
+        </button>
+
+        <button class="act" onclick="copyCmd('screencapture -i ~/Desktop/shot-$(date +%s).png','SCREENSHOT')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          SHOT
+        </button>
+
+        <button class="act" onclick="copyCmd(`osascript -e 'tell application \"Finder\" to empty trash'`,'TRASH')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+          TRASH
+        </button>
+
+        <button class="act" onclick="copyCmd('pmset displaysleepnow','SLEEP')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          SLEEP
+        </button>
+
+        <button class="act" onclick="copyCmd('/System/Library/CoreServices/Menu\\ Extras/User.menu/Contents/Resources/CGSession -suspend','LOCK')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          LOCK
+        </button>
+
+        <button class="act" onclick="copyCmd('open ~/Documents','DOCUMENTS')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          DOCS
+        </button>
+
+      </div>
+    </div>
+
+  </div><!-- /main -->
+
+  <!-- ── BOTTOM STRIP: Terminal + Processes ── -->
+  <div class="bottom-strip">
+
+    <!-- TERMINAL -->
+    <div class="terminal-area">
+      <div class="term-bar">
+        <div class="term-bar-dots">
+          <div class="term-dot"></div>
+          <div class="term-dot"></div>
+          <div class="term-dot"></div>
+        </div>
+        <span class="term-bar-title">TERMINAL — ZSH</span>
+      </div>
+      <div class="term-body">
+        <div class="term-out" id="term-out"></div>
+        <div class="term-sep"></div>
+        <div class="term-input-row">
+          <span class="t-ps1">whyed@mac ~ $</span>
+          <input class="t-inp" id="t-inp" type="text" placeholder="type a command…" autocomplete="off" spellcheck="false">
+          <div class="cur"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESSES -->
+    <div style="display:flex;flex-direction:column;border-left:1px solid var(--d2);">
+      <div class="sec-label" style="border-top:none"><span class="lc am">◆</span> PROCESSES</div>
+      <div class="proc-table" id="proc-table"></div>
+    </div>
+
+  </div>
+
+</div><!-- /shell -->
+
+<script>
+// ─── CLOCK ───────────────────────────────────────────────
+const DAYS=['SUN','MON','TUE','WED','THU','FRI','SAT'];
+const MOS=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const p=n=>String(n).padStart(2,'0');
+
+function tick(){
+  const d=new Date();
+  document.getElementById('ch').textContent=p(d.getHours());
+  document.getElementById('cm').textContent=p(d.getMinutes());
+  document.getElementById('cs').textContent=p(d.getSeconds());
+  document.getElementById('cdate').textContent=`${DAYS[d.getDay()]} ${p(d.getDate())} ${MOS[d.getMonth()]} ${d.getFullYear()}`;
+  document.getElementById('ctz').textContent=`TZ // ${Intl.DateTimeFormat().resolvedOptions().timeZone}`;
+}
+tick(); setInterval(tick,1000);
+
+// ─── STATS REALI DAL SERVER ──────────────────────────────
+const MAX_ARC = 179.07;
+const CIRC    = 238.76;
+const lerp=(a,b,t)=>a+(b-a)*t;
+let cpuC=0, ramC=0;
+let serverOk = false;
+
+// indicatore connessione server nell'header
+const connEl = document.createElement('span');
+connEl.style.cssText='font-size:10px;letter-spacing:.12em;margin-left:8px';
+document.querySelector('.pill').after(connEl);
+function setConn(ok){
+  serverOk=ok;
+  connEl.textContent = ok ? '' : '  NO SERVER';
+  connEl.style.color = ok ? 'var(--g)' : 'var(--pk)';
+}
+
+function setGauge(id, pct){
+  const filled = (pct/100)*MAX_ARC;
+  document.getElementById(id).style.strokeDasharray=`${filled} ${CIRC}`;
+}
+
+function renderProcs(procs){
+  const pt=document.getElementById('proc-table');
+  pt.innerHTML='';
+  procs.slice(0,12).forEach(p=>{
+    const row=document.createElement('div');
+    row.className='proc-row';
+    const cpu=p.cpu.toFixed(1);
+    const col=p.cpu>20?'var(--pk)':p.cpu>8?'var(--am)':'var(--g)';
+    row.innerHTML=`<span class="proc-name">${p.name}</span><span class="proc-cpu" style="color:${col}">${cpu}%</span><span class="proc-mem">${p.mem}</span>`;
+    pt.appendChild(row);
+  });
+}
+
+async function fetchStats(){
+  try {
+    const r = await fetch('http://localhost:9876/stats', {cache:'no-store'});
+    if(!r.ok) throw new Error('bad response');
+    const d = await r.json();
+    setConn(true);
+
+    // CPU
+    const cv = d.cpu;
+    cpuC = lerp(cpuC, cv, 0.4);
+    setGauge('cpu-gauge', cpuC);
+    document.getElementById('cpu-txt').textContent = Math.round(cpuC)+'%';
+
+    // RAM
+    if(d.ram && d.ram.pct !== undefined){
+      const rv = d.ram.pct;
+      ramC = lerp(ramC, rv, 0.4);
+      setGauge('ram-gauge', ramC);
+      document.getElementById('ram-txt').textContent = Math.round(ramC)+'%';
+      document.getElementById('ram-sub').textContent = `${d.ram.used_gb} / ${d.ram.total_gb} GB`;
+    }
+
+    // DISK
+    if(d.disk){
+      document.querySelector('.disk-val').textContent = d.disk.pct+'%';
+      document.querySelector('.disk-bar-fill').style.width = d.disk.pct+'%';
+      document.querySelector('.disk-sub').textContent =
+        `${d.disk.used} used · ${d.disk.avail} free · ${d.disk.total} total`;
+    }
+
+    // HOST
+    if(d.host){
+      document.querySelectorAll('.hdr-center span').forEach(s=>{
+        if(s.previousSibling && s.previousSibling.textContent?.includes('HOST'))
+          s.textContent = d.host;
+      });
+    }
+
+    // UPTIME
+    if(d.uptime) document.getElementById('ctz').textContent = `TZ // ${Intl.DateTimeFormat().resolvedOptions().timeZone}  ·  UP ${d.uptime}`;
+
+    // PROCESSI
+    if(d.procs && d.procs.length) renderProcs(d.procs);
+
+  } catch(e) {
+    setConn(false);
+  }
+}
+
+fetchStats();
+setInterval(fetchStats, 4000);
+
+// ─── CLAUDE STATUS ────────────────────────────────────────
+const SESSION_START=Date.now();
+let opsCount=0;
+
+const ACTIVITIES=[
+  ['shell_exec','ls -la ~/Documents'],
+  ['file_read','dashboard.html'],
+  ['shell_exec','git status'],
+  ['file_edit','MEMORY.md'],
+  ['shell_exec','find . -name "*.html"'],
+  ['file_read','settings.json'],
+  ['shell_exec','ps aux | grep node'],
+  ['file_edit','dashboard.html'],
+  ['shell_exec','df -h'],
+  ['shell_exec','uptime'],
+  ['web_fetch','fonts.googleapis.com'],
+  ['shell_exec','open ~/Documents'],
+];
+let actIdx=0;
+const log=document.getElementById('cs-log');
+const MAX_LOG=5;
+
+function addLogEntry(op,arg){
+  const now=new Date();
+  const ts=`${p(now.getHours())}:${p(now.getMinutes())}:${p(now.getSeconds())}`;
+  const el=document.createElement('div');
+  el.className='cs-entry';
+  el.innerHTML=`<span class="ts">${ts}</span> <span class="op">${op}</span><br><span class="arg">${arg}</span>`;
+  log.insertBefore(el,log.firstChild);
+  if(log.children.length>MAX_LOG) log.removeChild(log.lastChild);
+  opsCount++;
+  document.getElementById('ops-count').textContent=opsCount;
+}
+
+function scheduleActivity(){
+  const delay=8000+Math.random()*12000;
+  setTimeout(()=>{
+    const act=ACTIVITIES[actIdx%ACTIVITIES.length];
+    addLogEntry(act[0],act[1]);
+    actIdx++;
+    scheduleActivity();
+  },delay);
+}
+// seed with a few entries
+addLogEntry('session_start','claude-code remote');
+addLogEntry('file_read','dashboard.html');
+scheduleActivity();
+
+// session uptime
+function updateUptime(){
+  const secs=Math.floor((Date.now()-SESSION_START)/1000);
+  const h=Math.floor(secs/3600), m=Math.floor((secs%3600)/60), s=secs%60;
+  document.getElementById('sess-up').textContent=`${p(h)}:${p(m)}:${p(s)}`;
+}
+updateUptime(); setInterval(updateUptime,1000);
+
+// ─── TERMINAL ─────────────────────────────────────────────
+const tout=document.getElementById('term-out');
+const tinp=document.getElementById('t-inp');
+let cwd='~', hist=[], hidx=-1;
+const UPT=Date.now();
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const FS={
+  '~':['Documents','Downloads','Desktop','Pictures','Music','.zshrc','.claude'],
+  '~/Documents':['SecondBrain','Remotion','WhyCavalry','WhyCremisi'],
+  '~/Downloads':['Vector Graphic Pack - Futur.ai','dashboard.html'],
+};
+
+function ln(html,cls='t-out'){
+  const d=document.createElement('div');
+  d.className='tline';
+  if(cls==='t-out'){
+    const s=document.createElement('span');
+    s.className=cls; s.innerHTML=html;
+    d.appendChild(s);
+  } else {
+    d.innerHTML=`<span class="${cls}">${html}</span>`;
+  }
+  tout.appendChild(d);
+  tout.scrollTop=tout.scrollHeight;
+}
+
+function prompt(cmd){
+  const d=document.createElement('div');
+  d.className='tline';
+  d.innerHTML=`<span class="t-ps">whyed@mac ${esc(cwd)} $</span> <span class="t-cmd">${esc(cmd)}</span>`;
+  tout.appendChild(d);
+  tout.scrollTop=tout.scrollHeight;
+}
+
+function run(raw){
+  const cmd=raw.trim(); if(!cmd) return;
+  prompt(cmd);
+  hist.unshift(cmd); hidx=-1;
+  const a=cmd.split(/\s+/), prog=a[0], args=a.slice(1);
+  // also log to claude status
+  addLogEntry('shell_exec', cmd.length>30?cmd.slice(0,30)+'…':cmd);
+
+  switch(prog){
+    case 'help':
+      ln('available: help ls pwd cd whoami uptime date df ps uname echo neofetch clear','t-dim'); break;
+    case 'ls': {
+      const items=(FS[cwd]||['(empty)']).join('   ');
+      ln(esc(items)); break;
+    }
+    case 'pwd':
+      ln(cwd==='~'?'/Users/[utente]':'/Users/[utente]/'+cwd.replace('~/',''));
+      break;
+    case 'cd': {
+      const d=args[0]||'~';
+      if(d==='~'||d==='/Users/[utente]'){cwd='~';break;}
+      const f=d.startsWith('~')?d:`${cwd}/${d}`;
+      if(FS[f]!==undefined) cwd=f;
+      else ln(`cd: ${esc(d)}: No such file or directory`,'t-err');
+      break;
+    }
+    case 'whoami': ln('whyed'); break;
+    case 'date': ln(new Date().toString().replace(/\(.+\)/,'').trim()); break;
+    case 'uname':
+      ln(args[0]==='-a'
+        ?'Darwin whyed-mac 21.6.0 Darwin Kernel Version 21.6.0 RELEASE_X86_64 x86_64'
+        :'Darwin');
+      break;
+    case 'uptime': {
+      const s=Math.floor((Date.now()-UPT)/1000),m=Math.floor(s/60),ss=s%60;
+      ln(`up ${m}m ${ss}s, 1 user, load: 1.42 1.38 1.21`); break;
+    }
+    case 'df':
+      ln('Filesystem      Used   Avail  Cap  Mounted','t-dim');
+      ln('/dev/disk1s1  367Gi  145Gi  72%  /');
+      ln('devfs          213Ki    0Bi 100%  /dev');
+      break;
+    case 'ps':
+      ln('  PID  CMD                CPU%','t-dim');
+      ln(' 1234  zsh                0.0%');
+      ln(' 5678  node (remotion)    3.4%');
+      ln(' 9101  claude-code        1.2%');
+      break;
+    case 'echo': ln(esc(args.join(' '))); break;
+    case 'neofetch':
+      ln(`<span style="color:var(--g)">            .:'</span>   whyed<span style="color:var(--d1)">@</span>whyed-mac`);
+      ln(`<span style="color:var(--g)">         _ :'_</span>   OS: macOS Monterey 12.6`);
+      ln(`<span style="color:var(--g)">      .'\`_\`-'_\`\`.</span>   CPU: Intel Core i7 3.2GHz`);
+      ln(`<span style="color:var(--g)">     :________.-'</span>  RAM: ${((ramC/100)*16).toFixed(1)} GB / 16 GB`);
+      ln(`<span style="color:var(--g)">     \`-._  __.-'</span>   Disk: 367 / 512 GB`);
+      ln(`<span style="color:var(--pk)">         \`\`</span>          Shell: zsh · WHY//OS`);
+      break;
+    case 'clear': tout.innerHTML=''; break;
+    default:
+      ln(`zsh: command not found: ${esc(prog)}`,'t-err');
+      ln(`type <span style="color:var(--g);font-weight:700">help</span> for commands`,'t-dim');
+  }
+}
+
+// boot
+ln('<span style="color:var(--pk);font-weight:700">WHY//OS</span> shell — type <span style="color:var(--g);font-weight:700">help</span>','t-dim');
+ln('─'.repeat(42),'t-dim');
+
+tinp.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){run(tinp.value);tinp.value='';}
+  else if(e.key==='ArrowUp'){e.preventDefault();hidx=Math.min(hidx+1,hist.length-1);if(hist[hidx])tinp.value=hist[hidx];}
+  else if(e.key==='ArrowDown'){e.preventDefault();hidx=Math.max(hidx-1,-1);tinp.value=hidx<0?'':hist[hidx];}
+});
+document.addEventListener('click',()=>tinp.focus());
+tinp.focus();
+
+// ─── TOAST ───────────────────────────────────────────────
+function showToast(msg){
+  const t=document.createElement('div');
+  t.className='toast'; t.textContent=msg;
+  document.getElementById('tc').appendChild(t);
+  setTimeout(()=>{t.classList.add('out');setTimeout(()=>t.remove(),220);},1900);
+}
+function copyCmd(cmd,label){
+  navigator.clipboard.writeText(cmd)
+    .then(()=>showToast('// '+label+' — copied'))
+    .catch(()=>showToast('// '+label+' — failed'));
+}
+</script>
+</body>
+</html>

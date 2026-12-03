@@ -1,0 +1,506 @@
+Fonte: E:\Cervello\1 DAL MAC\estratto\ESSENZIALE\Documents\SecondBrain\Stato Progetti â€” Giugno 2026.md
+
+[ | document | 1]
+# Stato Progetti — Giugno 2026
+
+Tutti i progetti attivi, organizzati per maturità e priorità. Per ogni progetto: cosa funziona già, cosa manca, quanto è vicino a essere "fatto".
+
+---
+
+## Livello 1 — Quasi pronti
+
+Progetti funzionanti al 90%+. Bastano poche sessioni per chiuderli.
+
+---
+
+### WhyPost
+**Cos'è:** Sistema di content automation per IG, TikTok, YouTube Shorts. Gira in locale sul Mac, usa Claude Pro headless, zero costi extra.
+
+**Stato:** Codice 100% completo. Build pulita. 10 cron job attivi. 7 pagine UI.
+
+**Cosa manca:**
+- `SettingsPage.tsx` va riscritto con approccio semplice (token paste + guida step-by-step, senza OAuth flow per IG/TikTok)
+- `app.py`: rimuovere route OAuth IG/TikTok, aggiungere endpoint `GET /api/credentials/ig-account-id`
+- Credenziali reali da collegare: IG Access Token + TT Access Token + Pexels API key
+- Design audit con le 5 skill UI (ultimo step)
+
+**Quanto è fattibile:** Altissimo. Il sistema è completo — manca solo la configurazione iniziale e un rewrite della pagina Settings.
+
+**Cartella:** `~/Documents/WhyPost/`
+
+---
+
+### WhyJarv
+**Cos'è:** Assistente vocale personale. Wake con doppio clap o wake word, risposta AI in <300ms (Groq + Gemini in race), voce `say -v Alice`.
+
+**Stato:** Funzionante. Server su `:8340`, voice pipeline attiva, frontend Three.js ok.
+
+**Cosa manca:**
+- Icona dock mostra Python invece di WJ → fix con `py2app` (compilazione bundle nativa)
+
+**Quanto è fattibile:** Altissimo. È un bug cosmetic, il prodotto funziona.
+
+**Cartella:** `~/Documents/WhyJarv/`
+
+---
+
+### WhyCremisi
+**Cos'è:** Il progetto più ambizioso del portfolio Why. Non è un semplice plugin — è un layer di intelligenza che si installa sul master channel e da lì controlla l'intera sessione: il DAW, il transport, e soprattutto tutti gli altri plugin caricati. La visione finale è un copilota AI per la produzione musicale che conosce ogni strumento virtuale esistente.
+
+**Stato attuale:** Build completa (VST3 + AU + Standalone). Flight recorder attivo. Bridge OSC funzionante con Ableton e REAPER. 14 test automatizzati passano. UI React con mascotte BotFace (9 stati). SessionPanel live.
+
+**La visione completa — tre fasi:**
+
+*Fase 1 — Universal parameter bridge* (fondamenta già gettate)
+VST3 espone automaticamente tutti i parametri di ogni plugin caricato nel DAW. WhyCremisi può già leggere e scrivere qualsiasi parametro via indice numerico, senza dover conoscere il plugin. Questo layer universale è la base di tutto.
+
+*Fase 2 — Plugin dictionary per i grandi nomi*
+Il lavoro vero è semantico: sapere che il parametro #47 di Serum si chiama "Filter Cutoff" e non "param_47". Si costruisce un dizionario strutturato per i 10 plugin più usati al mondo, che coprono il 90% delle sessioni reali:
+- **Synth:** Serum, Vital, Massive X
+- **EQ/Dynamics:** FabFilter Pro-Q3, Pro-C2, OTT
+- **Reverb/Delay:** Valhalla VintageVerb, Valhalla Delay
+- **Mix:** Waves SSL, API 2500
+
+*Fase 3 — Auto-discovery con AI*
+Quando l'utente carica un plugin sconosciuto, WhyCremisi invia i nomi dei parametri all'AI. L'AI interpreta la semantica e costruisce la mappa automaticamente, espandendo il dizionario nel tempo. Il sistema impara da ogni sessione.
+
+**Cosa manca nel breve termine:**
+- AI context injection: ultimi N eventi del flight recorder come contesto al prompt
+- BotFace enhancement visivo (glow, pupil drift, anelli reattivi)
+- SessionPanel history: sessioni precedenti da `memory.json`
+
+**Quanto è fattibile:** Il progetto è reale e la base tecnica è solida — ma la visione completa richiede il lavoro più lungo di tutto il portfolio. Non è una questione di mesi, è una questione di iterazioni continue. Si costruisce strato per strato, partendo dai plugin più usati.
+
+**Cartella:** `~/Documents/Dev/VST-Projects/WhyCremisi/` — branch `heartbroken-claude`
+
+---
+
+## Livello 2 — In corso
+
+Progetti funzionanti ma con lavoro significativo ancora da fare.
+
+---
+
+### WhyEd Portfolio
+**Cos'è:** Portfolio personale Next.js su Vercel. Comunica la figura rara: tecnico + musicista.
+
+**Stato:** Deploy attivo. Hero, Timeline, Work completati. Mobile parzialmente fixato.
+
+**Cosa manca:**
+- Audit mobile sistematico con `/impeccable` — Ecosystem, Contact, Studio, Lab non ancora testati su mobile
+- Testi grigi poco leggibili su alcuni componenti
+- Conferma visiva dei fix già pushati (Work grid 1 colonna, About foto singola)
+
+**Quanto è fattibile:** Alto. Il sito funziona — è un lavoro di rifinitura responsiveness.
+
+**Cartella:** `~/Documents/WhyEd Portfolio/`
+
+---
+
+### WhyCalendar
+**Cos'è:** App macOS Tauri+React per organizzare la giornata con AI. Morning Brief, Timeline biomeccanica, Google Calendar integrato, mascotte WhySpidey.
+
+**Stato:** App installata e funzionante. Traffic light nativi, font NeuePower, Morning Brief cards, slot machine clock.
+
+**Cosa manca:**
+- WhySpidey: fisica da migliorare (zampe, gravità, spostamento tra zone)
+- Timeline: connessione reale a Google Calendar con eventi live
+- Standby mode: da rifinire
+- Design audit generale
+
+**Quanto è fattibile:** Medio. Le feature core ci sono — la mascotte e il Calendar richiedono lavoro non banale.
+
+**Cartella:** `~/Documents/WhyCalendar/`
+
+---
+
+### WhyemuGBA
+**Cos'è:** Bridge AI ↔ emulatore GBA (mGBA WASM). Claude controlla il gioco via MCP. Server Node.js su `:9876`.
+
+**Stato:** Server avviabile. Fix path già fatto. MCP tools disponibili (20 tools).
+
+**Cosa manca:**
+- Colori OKLCH da implementare (specifica DESIGN.md ignorata)
+- `app.js` da refactoring (1504 righe monolite)
+- Lettura RAM GBA per contesto AI reale
+- Git repo da inizializzare
+
+**Quanto è fattibile:** Medio. Funziona come proof of concept — il polish richiede sessioni dedicate.
+
+**Cartella:** `/Users/[utente]/whyemugba/`
+
+---
+
+## Livello 3 — Strumenti attivi
+
+Progetti-strumento già installati e usabili. Non richiedono sviluppo urgente.
+
+---
+
+### WhyCavalry MCP
+**Cos'è:** MCP server TypeScript per controllare Cavalry (motion graphics) da Claude Code. File bridge architecture.
+
+**Stato:** Installato, configurato in `~/.claude/mcp.json`. 17 tools, 7 template. App Electron companion.
+
+**Uso:** Aprire Cavalry → incollare il bridge script → Claude può controllarlo.
+
+---
+
+### HyperFrames
+**Cos'è:** Monorepo HeyGen per video programmabili con React. Alternativa a Remotion.
+
+**Stato:** Installato in `~/Documents/HyperFrame/`. Non ancora esplorato in profondità.
+
+---
+
+### Raincast
+**Cos'è:** Generatore di app Tauri+React da descrizione testuale.
+
+**Stato:** Installato in `/Applications/Raincast.app`. Funzionante.
+
+---
+
+### Screenpipe
+**Cos'è:** Registra lo schermo in background, dà contesto visivo a Claude senza screenshot manuali.
+
+**Stato:** v2.4.228 installato e attivo.
+
+---
+
+## Livello 4 — Visioni da sviluppare
+
+Idee chiare, non ancora implementate come prodotti standalone.
+
+---
+
+### CLACK — Editor AI autonomo
+**Cos'è:** Agente video editor che studia i creator virali, scarica template Remotion, produce karaoke captions sincronizzate al ms. Vive dentro WhyPost come agente CLACK.
+
+**Visione:** Video indistinguibili dai top creators su TikTok/IG. Karaoke captions + motion graphics non negoziabili.
+
+**Stato attuale:** Esiste come agente in WhyPost — ma la visione completa (analisi video virali, template library, memoria editoriale autonoma) non è ancora implementata.
+
+---
+
+### OpenClaw VST
+**Cos'è:** Variante open source di WhyCremisi — collaborazione con Carlo (Aura, Linux). React + JUCE 7.
+
+**Stato:** Repository GitHub attivo. Progetto in pausa in attesa di riprendere la collaborazione.
+
+**Repo:** `~/Documents/Dev/VST-Projects/OpenClaw/`
+
+---
+
+## Priorità consigliata
+
+Ordinata per impatto immediato vs sforzo richiesto:
+
+| # | Progetto | Perché adesso |
+|---|----------|---------------|
+| 1 | **WhyPost Settings** | Una sessione e il sistema è pronto a girare in produzione |
+| 2 | **WhyJarv icona** | Fix da 1 ora, chiude un progetto funzionante |
+| 3 | **Portfolio mobile** | Audit con `/impeccable` — già tutto il codice pronto |
+| 4 | **WhyCremisi AI context** | Sblocca il caso d'uso principale del plugin |
+| 5 | **WhyCalendar WhySpidey** | Feature di carattere, differenzia l'app |
+| 6 | **CLACK template library** | Alza la qualità dei video WhyPost |
+| 7 | **WhyemuGBA design + RAM** | Proof of concept → prodotto reale |
+
+---
+
+## Cosa non toccare ora
+
+- **HyperFrames** — da esplorare solo se serve un'alternativa a Remotion
+- **OpenClaw** — dipende dalla disponibilità di Carlo
+- **Raincast** — strumento di supporto, non un progetto da sviluppare
+
+---
+
+## Una cosa da fare: repository GitHub per ogni progetto Why
+
+Sono d'accordo, e lo consiglio senza riserve.
+
+Ogni progetto con il prefisso **Why** è un prodotto con un'identità precisa. Tenerli solo in locale è un rischio — un disco che muore, un Mac che non si accende, e anni di lavoro spariscono. Ma la questione non è solo il backup: una repo GitHub per ognuno significa versioning reale, storia del progetto leggibile, possibilità di collaborare o mostrare il lavoro a chi vuoi.
+
+### Progetti che meritano una repo dedicata
+
+| Progetto | Cartella locale | Stato git |
+|----------|----------------|-----------|
+| **WhyPost** | `~/Documents/WhyPost/` | da inizializzare |
+| **WhyJarv** | `~/Documents/WhyJarv/` | repo esistente (`OfficialWhyEd/whyjarv`) |
+| **WhyCremisi** | `~/Documents/Dev/VST-Projects/WhyCremisi/` | branch `heartbroken-claude` su repo esistente |
+| **WhyCalendar** | `~/Documents/WhyCalendar/` | da inizializzare |
+| **WhyemuGBA** | `/Users/[utente]/whyemugba/` | nessun git repo |
+| **WhyCavalry** | `~/Documents/WhyCavalry/` | da verificare |
+| **WhyEd Portfolio** | `~/Documents/WhyEd Portfolio/` | repo esistente (`OfficialWhyEd/whyed-portfolio`) |
+| **WhySpidey** | `~/Documents/WhySpidey/` | da inizializzare |
+
+### Come farlo bene
+
+Non serve farlo tutto in una volta. La strategia giusta è questa:
+
+**Quando chiudi un progetto** (es. finisci WhyPost Settings), in quella stessa sessione: `git init`, primo commit, `gh repo create OfficialWhyEd/whypost --private`, push. Fatto. Richiede 5 minuti.
+
+Tutte le repo Why conviene tenerle **private per ora** — non perché il lavoro non valga, ma perché molti progetti sono ancora in evoluzione e un repo privato ti dà libertà di fare commit brutti, cambiare idea, sperimentare. Quando un progetto è stabile e vorresti mostrarlo, lo rendi pubblico con un click.
+
+**Un `.gitignore` decente** per ognuno è l'unica cosa che richiede attenzione: escludere `node_modules/`, `build/`, `.env`, file credenziali, e su WhyCremisi i binari JUCE compilati (cartella `build/` può pesare GB).
+
+### Ordine consigliato
+
+Seguire l'ordine di priorità già stabilito: si fa la repo mentre si chiude il progetto, non come attività separata. Il primo sarà WhyPost.
+
+---
+
+*Aggiornato: 6 giugno 2026*
+
+
+[ | document | documento completo]
+# Stato Progetti — Giugno 2026
+
+Tutti i progetti attivi, organizzati per maturità e priorità. Per ogni progetto: cosa funziona già, cosa manca, quanto è vicino a essere "fatto".
+
+---
+
+## Livello 1 — Quasi pronti
+
+Progetti funzionanti al 90%+. Bastano poche sessioni per chiuderli.
+
+---
+
+### WhyPost
+**Cos'è:** Sistema di content automation per IG, TikTok, YouTube Shorts. Gira in locale sul Mac, usa Claude Pro headless, zero costi extra.
+
+**Stato:** Codice 100% completo. Build pulita. 10 cron job attivi. 7 pagine UI.
+
+**Cosa manca:**
+- `SettingsPage.tsx` va riscritto con approccio semplice (token paste + guida step-by-step, senza OAuth flow per IG/TikTok)
+- `app.py`: rimuovere route OAuth IG/TikTok, aggiungere endpoint `GET /api/credentials/ig-account-id`
+- Credenziali reali da collegare: IG Access Token + TT Access Token + Pexels API key
+- Design audit con le 5 skill UI (ultimo step)
+
+**Quanto è fattibile:** Altissimo. Il sistema è completo — manca solo la configurazione iniziale e un rewrite della pagina Settings.
+
+**Cartella:** `~/Documents/WhyPost/`
+
+---
+
+### WhyJarv
+**Cos'è:** Assistente vocale personale. Wake con doppio clap o wake word, risposta AI in <300ms (Groq + Gemini in race), voce `say -v Alice`.
+
+**Stato:** Funzionante. Server su `:8340`, voice pipeline attiva, frontend Three.js ok.
+
+**Cosa manca:**
+- Icona dock mostra Python invece di WJ → fix con `py2app` (compilazione bundle nativa)
+
+**Quanto è fattibile:** Altissimo. È un bug cosmetic, il prodotto funziona.
+
+**Cartella:** `~/Documents/WhyJarv/`
+
+---
+
+### WhyCremisi
+**Cos'è:** Il progetto più ambizioso del portfolio Why. Non è un semplice plugin — è un layer di intelligenza che si installa sul master channel e da lì controlla l'intera sessione: il DAW, il transport, e soprattutto tutti gli altri plugin caricati. La visione finale è un copilota AI per la produzione musicale che conosce ogni strumento virtuale esistente.
+
+**Stato attuale:** Build completa (VST3 + AU + Standalone). Flight recorder attivo. Bridge OSC funzionante con Ableton e REAPER. 14 test automatizzati passano. UI React con mascotte BotFace (9 stati). SessionPanel live.
+
+**La visione completa — tre fasi:**
+
+*Fase 1 — Universal parameter bridge* (fondamenta già gettate)
+VST3 espone automaticamente tutti i parametri di ogni plugin caricato nel DAW. WhyCremisi può già leggere e scrivere qualsiasi parametro via indice numerico, senza dover conoscere il plugin. Questo layer universale è la base di tutto.
+
+*Fase 2 — Plugin dictionary per i grandi nomi*
+Il lavoro vero è semantico: sapere che il parametro #47 di Serum si chiama "Filter Cutoff" e non "param_47". Si costruisce un dizionario strutturato per i 10 plugin più usati al mondo, che coprono il 90% delle sessioni reali:
+- **Synth:** Serum, Vital, Massive X
+- **EQ/Dynamics:** FabFilter Pro-Q3, Pro-C2, OTT
+- **Reverb/Delay:** Valhalla VintageVerb, Valhalla Delay
+- **Mix:** Waves SSL, API 2500
+
+*Fase 3 — Auto-discovery con AI*
+Quando l'utente carica un plugin sconosciuto, WhyCremisi invia i nomi dei parametri all'AI. L'AI interpreta la semantica e costruisce la mappa automaticamente, espandendo il dizionario nel tempo. Il sistema impara da ogni sessione.
+
+**Cosa manca nel breve termine:**
+- AI context injection: ultimi N eventi del flight recorder come contesto al prompt
+- BotFace enhancement visivo (glow, pupil drift, anelli reattivi)
+- SessionPanel history: sessioni precedenti da `memory.json`
+
+**Quanto è fattibile:** Il progetto è reale e la base tecnica è solida — ma la visione completa richiede il lavoro più lungo di tutto il portfolio. Non è una questione di mesi, è una questione di iterazioni continue. Si costruisce strato per strato, partendo dai plugin più usati.
+
+**Cartella:** `~/Documents/Dev/VST-Projects/WhyCremisi/` — branch `heartbroken-claude`
+
+---
+
+## Livello 2 — In corso
+
+Progetti funzionanti ma con lavoro significativo ancora da fare.
+
+---
+
+### WhyEd Portfolio
+**Cos'è:** Portfolio personale Next.js su Vercel. Comunica la figura rara: tecnico + musicista.
+
+**Stato:** Deploy attivo. Hero, Timeline, Work completati. Mobile parzialmente fixato.
+
+**Cosa manca:**
+- Audit mobile sistematico con `/impeccable` — Ecosystem, Contact, Studio, Lab non ancora testati su mobile
+- Testi grigi poco leggibili su alcuni componenti
+- Conferma visiva dei fix già pushati (Work grid 1 colonna, About foto singola)
+
+**Quanto è fattibile:** Alto. Il sito funziona — è un lavoro di rifinitura responsiveness.
+
+**Cartella:** `~/Documents/WhyEd Portfolio/`
+
+---
+
+### WhyCalendar
+**Cos'è:** App macOS Tauri+React per organizzare la giornata con AI. Morning Brief, Timeline biomeccanica, Google Calendar integrato, mascotte WhySpidey.
+
+**Stato:** App installata e funzionante. Traffic light nativi, font NeuePower, Morning Brief cards, slot machine clock.
+
+**Cosa manca:**
+- WhySpidey: fisica da migliorare (zampe, gravità, spostamento tra zone)
+- Timeline: connessione reale a Google Calendar con eventi live
+- Standby mode: da rifinire
+- Design audit generale
+
+**Quanto è fattibile:** Medio. Le feature core ci sono — la mascotte e il Calendar richiedono lavoro non banale.
+
+**Cartella:** `~/Documents/WhyCalendar/`
+
+---
+
+### WhyemuGBA
+**Cos'è:** Bridge AI ↔ emulatore GBA (mGBA WASM). Claude controlla il gioco via MCP. Server Node.js su `:9876`.
+
+**Stato:** Server avviabile. Fix path già fatto. MCP tools disponibili (20 tools).
+
+**Cosa manca:**
+- Colori OKLCH da implementare (specifica DESIGN.md ignorata)
+- `app.js` da refactoring (1504 righe monolite)
+- Lettura RAM GBA per contesto AI reale
+- Git repo da inizializzare
+
+**Quanto è fattibile:** Medio. Funziona come proof of concept — il polish richiede sessioni dedicate.
+
+**Cartella:** `/Users/[utente]/whyemugba/`
+
+---
+
+## Livello 3 — Strumenti attivi
+
+Progetti-strumento già installati e usabili. Non richiedono sviluppo urgente.
+
+---
+
+### WhyCavalry MCP
+**Cos'è:** MCP server TypeScript per controllare Cavalry (motion graphics) da Claude Code. File bridge architecture.
+
+**Stato:** Installato, configurato in `~/.claude/mcp.json`. 17 tools, 7 template. App Electron companion.
+
+**Uso:** Aprire Cavalry → incollare il bridge script → Claude può controllarlo.
+
+---
+
+### HyperFrames
+**Cos'è:** Monorepo HeyGen per video programmabili con React. Alternativa a Remotion.
+
+**Stato:** Installato in `~/Documents/HyperFrame/`. Non ancora esplorato in profondità.
+
+---
+
+### Raincast
+**Cos'è:** Generatore di app Tauri+React da descrizione testuale.
+
+**Stato:** Installato in `/Applications/Raincast.app`. Funzionante.
+
+---
+
+### Screenpipe
+**Cos'è:** Registra lo schermo in background, dà contesto visivo a Claude senza screenshot manuali.
+
+**Stato:** v2.4.228 installato e attivo.
+
+---
+
+## Livello 4 — Visioni da sviluppare
+
+Idee chiare, non ancora implementate come prodotti standalone.
+
+---
+
+### CLACK — Editor AI autonomo
+**Cos'è:** Agente video editor che studia i creator virali, scarica template Remotion, produce karaoke captions sincronizzate al ms. Vive dentro WhyPost come agente CLACK.
+
+**Visione:** Video indistinguibili dai top creators su TikTok/IG. Karaoke captions + motion graphics non negoziabili.
+
+**Stato attuale:** Esiste come agente in WhyPost — ma la visione completa (analisi video virali, template library, memoria editoriale autonoma) non è ancora implementata.
+
+---
+
+### OpenClaw VST
+**Cos'è:** Variante open source di WhyCremisi — collaborazione con Carlo (Aura, Linux). React + JUCE 7.
+
+**Stato:** Repository GitHub attivo. Progetto in pausa in attesa di riprendere la collaborazione.
+
+**Repo:** `~/Documents/Dev/VST-Projects/OpenClaw/`
+
+---
+
+## Priorità consigliata
+
+Ordinata per impatto immediato vs sforzo richiesto:
+
+| # | Progetto | Perché adesso |
+|---|----------|---------------|
+| 1 | **WhyPost Settings** | Una sessione e il sistema è pronto a girare in produzione |
+| 2 | **WhyJarv icona** | Fix da 1 ora, chiude un progetto funzionante |
+| 3 | **Portfolio mobile** | Audit con `/impeccable` — già tutto il codice pronto |
+| 4 | **WhyCremisi AI context** | Sblocca il caso d'uso principale del plugin |
+| 5 | **WhyCalendar WhySpidey** | Feature di carattere, differenzia l'app |
+| 6 | **CLACK template library** | Alza la qualità dei video WhyPost |
+| 7 | **WhyemuGBA design + RAM** | Proof of concept → prodotto reale |
+
+---
+
+## Cosa non toccare ora
+
+- **HyperFrames** — da esplorare solo se serve un'alternativa a Remotion
+- **OpenClaw** — dipende dalla disponibilità di Carlo
+- **Raincast** — strumento di supporto, non un progetto da sviluppare
+
+---
+
+## Una cosa da fare: repository GitHub per ogni progetto Why
+
+Sono d'accordo, e lo consiglio senza riserve.
+
+Ogni progetto con il prefisso **Why** è un prodotto con un'identità precisa. Tenerli solo in locale è un rischio — un disco che muore, un Mac che non si accende, e anni di lavoro spariscono. Ma la questione non è solo il backup: una repo GitHub per ognuno significa versioning reale, storia del progetto leggibile, possibilità di collaborare o mostrare il lavoro a chi vuoi.
+
+### Progetti che meritano una repo dedicata
+
+| Progetto | Cartella locale | Stato git |
+|----------|----------------|-----------|
+| **WhyPost** | `~/Documents/WhyPost/` | da inizializzare |
+| **WhyJarv** | `~/Documents/WhyJarv/` | repo esistente (`OfficialWhyEd/whyjarv`) |
+| **WhyCremisi** | `~/Documents/Dev/VST-Projects/WhyCremisi/` | branch `heartbroken-claude` su repo esistente |
+| **WhyCalendar** | `~/Documents/WhyCalendar/` | da inizializzare |
+| **WhyemuGBA** | `/Users/[utente]/whyemugba/` | nessun git repo |
+| **WhyCavalry** | `~/Documents/WhyCavalry/` | da verificare |
+| **WhyEd Portfolio** | `~/Documents/WhyEd Portfolio/` | repo esistente (`OfficialWhyEd/whyed-portfolio`) |
+| **WhySpidey** | `~/Documents/WhySpidey/` | da inizializzare |
+
+### Come farlo bene
+
+Non serve farlo tutto in una volta. La strategia giusta è questa:
+
+**Quando chiudi un progetto** (es. finisci WhyPost Settings), in quella stessa sessione: `git init`, primo commit, `gh repo create OfficialWhyEd/whypost --private`, push. Fatto. Richiede 5 minuti.
+
+Tutte le repo Why conviene tenerle **private per ora** — non perché il lavoro non valga, ma perché molti progetti sono ancora in evoluzione e un repo privato ti dà libertà di fare commit brutti, cambiare idea, sperimentare. Quando un progetto è stabile e vorresti mostrarlo, lo rendi pubblico con un click.
+
+**Un `.gitignore` decente** per ognuno è l'unica cosa che richiede attenzione: escludere `node_modules/`, `build/`, `.env`, file credenziali, e su WhyCremisi i binari JUCE compilati (cartella `build/` può pesare GB).
+
+### Ordine consigliato
+
+Seguire l'ordine di priorità già stabilito: si fa la repo mentre si chiude il progetto, non come attività separata. Il primo sarà WhyPost.
+
+---
+
+*Aggiornato: 6 giugno 2026*

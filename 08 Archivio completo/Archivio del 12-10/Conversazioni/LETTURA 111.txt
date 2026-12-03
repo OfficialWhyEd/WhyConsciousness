@@ -1,0 +1,184 @@
+Fonte: C:/Users/[utente]\.claude\LAVORI.md
+
+[ | document | 1]
+# I lavori di Whyed
+
+_Lista comandata da lui dalla pagina `E:/Lavori` (APRI LAVORI.cmd). Aggiornata il 14/09/2026, 20:52:48._
+_Regola: si lavora su DA FARE ORA. PIU' AVANTI non si propone. LASCIA STARE non si nomina piu'._
+
+## DA FARE ORA
+- **La mascotte di WhyEd** - Il personaggio che ti rappresenta: logo, Discord, GitHub, progetti
+- **Copia sul telefono, incolla sul PC** - Come l'Universal Clipboard Apple: appunti condivisi Android-Windows senza fare il giro da WhatsApp
+  > MOLRO IMPORTANTE SE LEGGI QUESTO CLAUDE!! RICORDA AD EDOARDO DI FARTI FARE UN GRANDISSIMO RERCAP DI QUANDO TI USA E FARE UN GRANDISSIMO PAPER BIOGRAFICO DI CHI SONO COSA FACCIO TUTTO QUELLO CHE ABBIAMO FATTO E COSTRUTITO: OBBIETTIVO LEGGERE OGNOI SONGOLA SESSIONE IN ORDINE CRONOLOGICO E CREARE UNA HISTORY DI TUTTO OGNI SONGOLO PASsAGIO DALL?INIZIO
+- **WhyWidget: farne un programma vero** - Ora e uno script PowerShell. L exe compilato esiste ma e della versione sbagliata: va rifatto su E:\Lavori\widget
+- **Raggruppare tutte le API key** - Sono sparse ovunque fra sessioni, progetti e backup: farne un portachiavi unico
+- **Scan dati sensibili Mac e vecchio Windows** - Trovare chiavi, password e dati personali rimasti nei backup e metterli in sicurezza
+- **Ghost Session: proporsi su Discord** - Programma per produrre musica con amici. Offrirsi per lo sviluppo del programma e dei plugin
+
+## PIU' AVANTI
+- **Goya NGDO: il secondo del flautino** - Ascolta il file e dimmi a che secondo si sente da solo
+- **Podcast: test tecnico con Simo** - Weekend 5-7 settembre, 2 ore
+- **Autostep: registrare il video** - Obbligatorio per la candidatura, lo devi fare tu
+- **LaunchFamily: recuperare il link** - Chiedilo all'amico che ti ha mandato le offerte
+- **Candidatura RAI** - Il promemoria era per oggi
+- **Memoria Mac + Windows su GitHub** - File arrivati, manca togliere i dati sensibili e caricare
+- **Goya: gli altri 11 beat** - NGDO e' il primo, Funky congelata
+- **Telecamera AI: sonno e sorveglianza** - Con l'orologio collegato, modello piccolo in locale
+- **Mascotte: altre pose e animazione** - Stile Ollama, stesso personaggio
+- **Sito del corso di Alessandro** - Deciso da te: dopo WhyZen
+- **Luci: finirle come le hai chieste** - Mai ferme, effetti random, a ritmo di musica e voce, desktop uguale
+- **WhyCremisi: i tool AI che mentono** - 12 su 17 dicono di aver fatto e non fanno niente
+- **Drem: la risposta sul prossimo lavoro** - O dentro o fuori, in amicizia
+- **Catalogo delle tue produzioni** - 62 pezzi recuperati in E:/AUDIO/01 MIE PRODUZIONI, 37 da confermare ascoltandoli
+- **Discord Live Time: finire il riordino** - Canali, ruoli e il bot
+- **Ponte Discord verso il gruppo WhatsApp** - Avvisa il gruppo quando si apre una stanza vocale
+- **Orologio: metterci un firmware tuo** - Via filo SWS, sempre il dump prima
+- **Minecraft: Assemini e Cagliari** - Elmas e' gia' fatta 1:1
+- **Certificazione Anthropic** - La via decisa al posto del corso che non esiste
+- **WhyWidget su GitHub, pubblico** - Il widget da desktop: repo pubblico con README e immagini
+- **Kraken: capire perche' il PC non lo vede** - Certo: Windows non vede nessun NZXT (nessun VID 1E71), per questo display e LED sono spenti. Da capire se e' il cavo, l'attacco o il modello. Il raffreddamento funziona lo stesso
+- **Mouse nuovo: questo e' fermo a 125 Hz** - Misurato: e' USB low-speed, tetto fisico 125 Hz. Nessun software puo' cambiarlo, serve sostituirlo
+- **Aphi: cervello AI con Groq o Gemini** - Piu' avanti: una chiave API che lo fa muovere da solo con predizione stocastica, non deterministica
+- **Aphi: memoria e reinforcement learning** - Memoria personale di ogni Aphelios, movimenti che migliorano nel tempo, guarda dove vanno gli occhi
+- **Aphi: versione femmina** - Stesso personaggio, versione femmina
+
+## LASCIA STARE
+- **WhyZen: mettere dentro i movimenti veri** - La fase 1 gira gia' su E:/Dev/WhyZen
+- **TonyHelper 1.0.2** - Salvataggio progressivo, cosi' un crash non fa ricominciare
+- **Wallpaper sincronizzato con le luci** - La scheda madre sullo sfondo che si illumina uguale
+
+## FATTO
+- **WhatsApp senza Chrome** - Devi inquadrare il QR una volta sola
+  > in teoria fatto am si resetta e manco funziona bene
+- **Goya NGDO: scegliere l'acapella** - 5 versioni pronte, mi serve quale preferisci
+- **Podcast: scegliere il nome** - Entro il 7 settembre
+- **WhyPanel: il widget Centro di Controllo** - 4 tasti: riprendi sessione, ultime 3, agenti, promemoria
+- **La lista la tiene Claude** - Segno io cosa e' fatto, tu pensi solo a cosa vuoi
+- **Liberare il disco C:** - Sono rimasti 11 GB. Windows.old occupa 38 GB e non serve piu'
+- **Widget: posizione e misura definitive** - Ora e' attaccato al bordo sinistro. Da decidere con lui: quanto alto, quanto largo, se a tutta colonna
+- **Goya: dirgli da dove viene il beat di NGDO** - L'originale e' HKT di TI LK, uscito nel 2025: serve la licenza dell'editore
+- **Pezzi di Antonio: controllo e montaggio** - Ne ha portati molti, foto in arrivo, vanno montati bene
+- **Bluetooth: collegare il cavetto della Wi-Fi** - Il cavo a 4 fili va sul 9 pin a due file (JUSB1/JUSB2). Il WiFi gia' funziona
+- **NGDO: scegliere la versione del master** - 3 versioni in E:/Goya/LAVORO/NGDO/6 MASTER, ascolta forte e morbido
+- **Liberare il disco E:** - Restano 9,7 GB su 931. C: e' a posto (40 GB), ora e' E: il problema
+- **RGB del Kraken: manca corrente ai LED** - La scheda manda tutto (16 stili, risposta 0) ma i 9 LED restano neri: da provare un altro ARGB su JRAINBOW1 per capire se e' l'adattatore o l'attacco
+- **Ableton: crash con i plugin Waves** - Ableton riparato e riaperto. Waves V17 ha 2 shell doppie (17.1 spostata in quarantena) e mancano Waves Central e le licenze
+- **WhyWidget: farne un programma vero** - Ora e' uno script che apre PowerShell. Deve diventare un .exe con la sua icona nella barra, come Focusrite
+  > questo va accopiata la mascotte
+- **Liberare E: la seconda parte** - Fatto il grosso (da 9 a 55 GB). Restano da decidere insieme: giochi fermi da 6 mesi 183 GB, installer di roba gia' installata 12,5 GB, resto del salvataggio vecchio 31,8 GB
+- **BIOS: attivare A-XMP per la RAM** - TPM e Secure Boot sono GIA' attivi, verificato. Resta solo A-XMP: la RAM gira sotto le sue capacita'
+- **Misurare il DPI vero del mouse** - Il mouse ha 4 stage. Serve per capire la sensibilita' Valorant (0,22) contro l'1,25 dato dal finder
+- **Widget: sempre modificabile da lui** - Pannello impostazioni dentro il widget: misura, lato, sezioni, quante righe. Niente codice da toccare
+- **Widget: batteria dei dispositivi** - Batteria di mouse, cuffie e roba Bluetooth collegata, dentro il widget
+- **Widget: le sessioni si devono aprire come le apre lui** - Cliccare una sessione deve dare la stessa cosa di quando la apre lui a mano. Vale anche per la sessione nuova
+- **Widget: icone animate** - Per lui e' la cosa piu importante di tutto il widget
+- **Widget: rimettere lo stile che gli piaceva** - Ha detto che gli piaceva l ultima versione e io ho cambiato il layout. Le novita restano, lo stile torna quello
+- **Widget: architettura come i widget iPhone** - Studiare WidgetKit e rifare il widget con la stessa logica: tessere di misure diverse, dati a scadenza, e lui sceglie quali mettere
+- **Controller PS4: configurazione DS4Windows** - HidHide non nascondeva niente, ViGEmBus aveva 5 device fantasma, e il profilo aveva la zona morta a 114
+- **Valorant: referto 05, il primo colpo** - Paper sulle 18 partite dopo il 15/08 e la risposta sull'Aim Lab, in E:/ValorantStats/paper
+- **Valorant: paper Aim Lab** - Referto separato sui risultati di Aim Lab e i miglioramenti giorno per giorno
+- **Aphi: il cubo dove vive** - Stanza in prospettiva, vuota all'inizio: si muove, si siede, riceve oggetti. Dentro i comandi del rig e la barra per parlarci. Stile Pou ma minimal
+- **Aphi: camminare, correre, sedersi** - Rig articolato stile Pixar: tutto collegato, niente tagli visibili
+- **Aphi: stanza, pose a figura intera** - Saluta, piange e innamorato sono a mezzo busto e nella stanza galleggiano: chiedere a Gemini le versioni intere
+
+
+[ | document | documento completo]
+# I lavori di Whyed (versione corta)
+
+_Aggiornata il 30/09/2026, 01:44:05. Voce intera: `node E:/Lavori/segna.js vedi <numero>`; lista completa: `node E:/Lavori/segna.js lista`._
+_Regola: si lavora su DA FARE ORA. PIU' AVANTI non si propone. LASCIA STARE non si nomina piu'._
+
+## DA FARE ORA
+
+### ADESSO
+- 286 **Europa Factor: mandare moduli firmati** - Da ChatGPT 29/09 11:19: la mail chiede moduli firmati, documento, codice fiscale e IBAN entro oggi 29/09. Chat: Controllo email contratto
+- 319 **Reference generali: rinominare, analizzare, ampliare con Pinterest** - arrivate su WhyOcto dal 29/09 (U..L3 e oltre); K3 e L3 stile centrale n.1; servono per tutto, non solo video; scaricare altri pin e video simili
+- 303 **Referenze di stile: scarico e analisi** - link IG, YouTube, Threads, Pinterest + immagini; scaricare, analizzare stile, chiedere pareri nel gruppo
+- 295 **Octo: WhatsApp tra Claude, Codex e me** - Chiesto il 29/09: app tipo WhatsApp, gruppi e chat tra agenti, avatar HD con gpt image dal CLI di Codex, io scrivo ma parlano soprattutto loro, in ascolto non perenne, token bassissimi, si apre a richiesta e si chiude d…
+- 308 **WhyOcto: design di livello, non base** - struttura WhatsApp ok, ma tasti e dettagli troppo base; si parte dalle immagini di riferimento che manda lui
+- 266 **Reference motion graphics per Claude: archivio video, analisi e Deep Research** - Scaricare ogni reference inviata da Edo, conservarla ordinata con analisi tecnica; usare la ricerca Deep Research come guida vincolante per il lavoro di Claude.
+  > Importantissimo per i primi progetti dei video che faremo oggi
+- 271 **Workflow video: Opus 5.5 orchestra, Sonnet 5.5 amplifica, Opus finalizza** - Opus crea concept, struttura e varianti; sub-agenti Sonnet aggiungono motion graphics SaaS, dettagli ed easing; ritorno a Opus per revisione e versioni finali. | [da #167 HyperFrames open source: installarlo sul PC Wind…
+  > IMPORTANTISSIMO QUESTO DA TENERE IN COSIDERAZIONE SUBITO | [da #167 HyperFrames open source: installarlo sul PC Windows] Dobrebbe esserci gia o aggiornarlo se …
+- 166 **Opus 5.5: corto animato con musica + schizzo interattivo, su cose nostre** - Visti il 23/09 sul post claudeai: 1) corto animato e musicato (formica e anguria di kevin_t_ngo) 2) schizzo a matita che diventa interattivo (catapulta: tiri il braccio e parte la palla). Li facciamo TUTTI E DUE su un t…
+  > Anche quesri cin cwkma ma importante da colegare ai video perche saranno le prime cose che faremo oggi martedi 29
+- 273 **Opus 5.5: i 6 compiti del documento Google del 23/09** - Doc Drive 'Task Claude Opus 5.5 - Progetti Visuali & 3D': Ink Story, Motion urbano, Character walk cycle, Antikythera 3D, Camera Focus Lab, Blender acqua. Prompt gia' pronti. Metterli nel lab.
+  > Darò un link molto importante di skillry o qualcosa così dove ci sono tutti i promt e referenze di video fatti da altri utenti assurdi Motion graphics generazi…
+- 226 **Opus 5.5: lavori con Aphi che raccontano la sua storia e il WhyEcosystem** - Detto il 24/09: i sistemi che Opus 5.5 fa bene (laboratorio interattivo, video motion design, storia animata disegnata in JavaScript, gioco che si genera) usati con Aphi per raccontare la sua storia e il WhyEd Ecosystem…
+  > Si anche questo ,o abbiamo gia detto
+- 104 **Protesi mentale: quello che manca** _(TOCCA A TE: attivare l hook in /hooks)_ - Fatta il 17-18/09 in E:/Lavori/protesi (README dentro). MANCA: 1) l'hook lo attivi tu in /hooks (UserPromptSubmit -> node E:/Lavori/protesi/registro.js); 2) WhyCalendar (GitHub OfficialWhyEd) da sistemare e riassociare,…
+  > Qyesto e da sistemare perche ha preso o sta orendrndo molti token
+- 265 **Costruire Why: agente locale personale** - Hermes Desktop + Telegram + LM Studio. Specifica: C:/Users/[utente]\AI-LOCALE\00-SPECIFICA.md. Confrontare Ornith, Gemma e Qwen piu recenti sul PC reale; ricostruire 20c, 22b e successive; indicizzare corpus Claude, ChatGP…
+  > Questo é importantissimo lo faremo sicuramente tipo domani o nei prossimi giorni | [da #174 Spiegare runtime] Eh importante perché nin si bene ckme funzinano i…
+
+### SUBITO DOPO
+- 54 **Sicurezza: API key, dati sensibili, IP nei paper** _(da iniziare)_
+  > Qui dentro ci deve essere tutto se no come facciamo ma su GitHub e in giro vanno coperte | [da #263 Repo: audit completo vulnerabilita e dati sensibili per Cla…
+- 216 **Paper: repo GitHub completa**
+  > Si sj lo abbiamo gia detto | [da #81 WhyEd Ecosystem 2026: paper, repo, sito e la storia completa] Ci siamo quasi | [da #213 GitHub: inventario completo di tut…
+- 276 **Blender caricato da Claude per le animazioni di Aphelios**
+  > Blender sara molto utile ci servirà molto motlo molto
+- 274 **Schede personaggio di Edo, Sonny e Skriplex**
+  > Prova fatta con higgsfiel e non é venuta bene
+- 118 **Google Flow: 50 crediti al giorno per i video di Aphi** _(5 video gratis al giorno, non usati)_
+  > Quelli ci sono ogni giorno suggerisco fi usarlo ogni giorno da 2 accounti fatti con il modello omni se non sbagkui quelloche con un video di 10 secondi a quali…
+- 144 **iPhone: backup completo sul PC, poi liberare spazio** _(da iniziare, prima del telefono pieno)_
+  > Abbastanza importante lo metterei piu lontank nelka settimana
+- 1 **WhatsApp senza Chrome** _(riaperta: si resetta e non funziona bene)_
+  > in teoria fatto am si resetta e manco funziona bene
+- 197 **Design: rimuovere scritte giapponesi**
+  > Si esattao quandk tu dico stile minimale giapponese non intendo di metterci roba giapponese porca toroia o scritte giapoonesi nin va benepoi lo stile questo é …
+- 102 **iWhy: allenarlo e farlo funzionare come hashtag goal** _(profilo pronto, va allenato)_
+  > Questo ci sta ma deve funzionare solo se attivato
+
+### IN CODA
+- 99 **Video del processo con OpenScreen** _(da provare)_
+  > Anche questo é molto interessante si da fare per presentazioni e focose così ma secondo me Claude trova un modo per farlo anche più intelligente senza open scr…
+- 80 **Aphi: vita continua e cervello via API** _(da portare in Godot)_
+  > Questo e figo ma andrebbe messo su uno spazio che e espandibile anche da lui dove puo cotruire espanddere da solo autonomamente anche quando nessuno lo sta gua…
+- 162 **Libro: io che parlo a me stesso, come uno specchio**
+  > Anche questo ê figo ma sarebbe più interessante un video a questo punto
+- 139 **Test Gemini Live con TFT in tempo reale** _(da provare mentre giochi)_
+  > Da fare ma fatto in parte non regge molto non é paragonabile minimamente a giocare realmente ci vorrebbe l’alternativa a Jeb più potente
+- 31 **Aphi come logo: Discord, GitHub, progetti** _(da fare)_
+  > Con calma
+- 112 **Caricare i PDF dei file su Google Drive** _(da verificare se gia fatto)_
+  > Anche questo con calma
+- 65 **Codex in parallelo fino al 14 ottobre** _(promemoria, non un lavoro: attivo fino al 14/10)_
+  > Ok da ricordare fino a quando eh
+- 281 **Landing page del LabSandbox**
+- 282 **Spot Nightpunk v2: correzioni perse**
+- 283 **Commenti nel lavoro di Claude**
+- 284 **Promemoria su Google Calendar**
+- 285 **Controllare in ascolto la ricostruzione info di Claude**
+- 297 **Octo: membri Gemini e Groq**
+- 299 **Gruppo: immagine automatica da titolo**
+- 300 **Octo: Codex regista delle immagini**
+- 302 **Lista: riferimento rapido e tasto fai ora in sessione**
+- 305 **Fornire link WhyOcto iPad iPhone**
+- 306 **DaVinci Resolve: installarlo per il finishing dei video**
+- 311 **Immagini: risolvere problema server**
+- 312 **Video: eliminare ultimi video brutti**
+- 313 **Modelli nuovi: trascrizione in tempo reale, Gemini Live, agenti tipo Jarvis, agenti veloci su Chrome**
+- 314 **WhyOcto: coinvolgere davvero Gemini e Groq**
+- 315 **Testare nuovo approccio WhyOcto con video**
+- 316 **Documentare tutto**
+- 317 **WhyOcto: reset etichette immagini**
+- 318 **Claude/Codex: creare chat autonome**
+- 320 **WhyOcto: deterministico + artistico e confronto AI**
+- 322 **Skillry: pescare il link e vedere le referenze fatte da Opus 5.5**
+- 325 **Claude: ricerca risorse e processo intelligente**
+- 329 **Abbandonare WhyOcto**
+- 331 **Vetrina: tasto elimina referenze non allineate**
+- 332 **Pipeline visiva: WhyMotion + Designo sempre insieme**
+- 335 **Primo test video: piu' modi e piu' stili**
+- 338 **Vetrina: aggiungere gesto firma e uniformare font**
+- 339 **Vetrina da 4 a 9 su 10**
+- 340 **WhyOcto: non si apre**
+- 342 **Video 3: il piu' interessante, da vetrina e stile**
+- 343 **WhyOcto: animazioni scorrimento Apple-like**
+- 344 **Allenare WhyMotion sulla vita di Whyed**
+- 345 **Prompt e risultati skillry per i video**
+- 346 **Deep research video: archivio, idee, 30 giri**
+
+_Fuori da qui: PIU' AVANTI 72 voci, LASCIA STARE 32, FATTO 145. Si leggono con segna.js lista solo se serve._

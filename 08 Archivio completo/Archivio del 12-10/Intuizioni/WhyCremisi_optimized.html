@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>WhyCremisi - Master Intelligence Engine</title>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="theme-color" content="#040406"/>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+    margin:0;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+img,video{max-width:100%;height:auto}
+button{
+    cursor:pointer;
+    border:none;
+}
+</style>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#1bd9f6",
+                        "on-secondary": "#00363e",
+                        "primary": "#ffb3b3",
+                        "surface-container-low": "#281717",
+                        "secondary": "#8bebff",
+                        "on-primary-fixed": "#40000a",
+                        "on-primary": "#680015",
+                        "surface-container-lowest": "#190a0a",
+                        "tertiary-fixed-dim": "#ffba20",
+                        "on-tertiary-container": "#fff2e3",
+                        "on-primary-container": "#fff1f0",
+                        "inverse-on-surface": "#3f2b2b",
+                        "inverse-surface": "#fcdbda",
+                        "surface-container-highest": "#443030",
+                        "primary-fixed": "#ffdad9",
+                        "surface-variant": "#443030",
+                        "on-surface-variant": "#e6bdbc",
+                        "on-primary-fixed-variant": "#920022",
+                        "surface-tint": "#ffb3b3",
+                        "on-secondary-fixed-variant": "#004e5a",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#2d1b1b",
+                        "on-tertiary": "#412d00",
+                        "tertiary-fixed": "#ffdea8",
+                        "tertiary": "#ffba20",
+                        "primary-fixed-dim": "#ffb3b3",
+                        "secondary-fixed": "#a2eeff",
+                        "on-secondary-fixed": "#001f25",
+                        "secondary-container": "#00d4f0",
+                        "outline-variant": "#5c3f3f",
+                        "surface-dim": "#1f0f0f",
+                        "on-surface": "#fcdbda",
+                        "tertiary-container": "#926800",
+                        "on-error": "#690005",
+                        "error-container": "#93000a",
+                        "background": "#1f0f0f",
+                        "inverse-primary": "#bf0030",
+                        "surface": "#1f0f0f",
+                        "surface-bright": "#493434",
+                        "on-tertiary-fixed": "#271900",
+                        "on-background": "#fcdbda",
+                        "error": "#ffb4ab",
+                        "primary-container": "#dc143c",
+                        "on-secondary-container": "#005764",
+                        "surface-container-high": "#382525",
+                        "on-tertiary-fixed-variant": "#5e4200",
+                        "outline": "#ac8888",
+                        "cremisi": "#dc143c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Syne"],
+                        "mono-value": ["JetBrains Mono"],
+                        "ui-data": ["JetBrains Mono"],
+                        "h1": ["Syne"],
+                        "ui-label-sm": ["JetBrains Mono"],
+                        "ui-header": ["JetBrains Mono"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #040406;
+            color: #fcdbda;
+            font-family: 'JetBrains Mono', monospace;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, .syne { font-family: 'Syne', sans-serif; }
+
+        .hex {
+            width: 20px;
+            height: 20px;
+            background: #dc143c;
+            clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+            animation: hspin 10s linear infinite;
+        }
+        @keyframes hspin { to { transform: rotate(360deg); } }
+
+        .scanline {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(220, 20, 60, 0.4), transparent);
+            animation: scanline 8s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes scanline {
+            0% { top: 0%; opacity: 0; }
+            5% { opacity: 1; }
+            95% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        .glow-radial {
+            background: radial-gradient(circle at 50% 0%, rgba(220, 20, 60, 0.15) 0%, transparent 70%);
+        }
+
+        .ai-cur {
+            display: inline-block;
+            width: 6px;
+            height: 12px;
+            background: #ffba20;
+            animation: blink 0.85s step-end infinite;
+            vertical-align: middle;
+            margin-left: 2px;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+        .ticker-track {
+            display: flex;
+            white-space: nowrap;
+            animation: rtick 40s linear infinite;
+        }
+        @keyframes rtick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+        .hstat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .evl {
+            animation: evin 0.3s cubic-bezier(.25,.46,.45,.94) both;
+        }
+        @keyframes evin { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+        /* Custom Scrollbar for dark theme */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #040406; }
+        ::-webkit-scrollbar-thumb { background: #2d1b1b; }
+    </style>
+</head>
+<body class="selection:bg-cremisi selection:text-white">
+<!-- NAVIGATION -->
+<nav class="sticky top-0 z-50 h-14 flex items-center justify-between px-4 bg-[#040406]/90 backdrop-blur-xl border-b border-white/5">
+<div class="flex items-center gap-3">
+<div class="hex"></div>
+<div class="text-[12px] font-extrabold tracking-widest syne uppercase">
+                WHY<span class="text-cremisi">CREMISI</span>
+</div>
+</div>
+<button class="bg-cremisi hover:bg-cremisi/90 text-white text-[10px] font-bold tracking-widest uppercase px-4 py-2 transition-all active:scale-95">
+            Early Access
+        </button>
+</nav>
+<!-- HERO SECTION -->
+<section class="relative overflow-hidden border-b border-white/5 pb-12">
+<div class="absolute inset-0 glow-radial pointer-events-none"></div>
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 40px 40px;"></div>
+<div class="scanline"></div>
+<div class="px-6 pt-12 relative z-10">
+<!-- Eyebrow -->
+<div class="flex items-center gap-3 mb-8">
+<div class="w-8 h-[1px] bg-cremisi"></div>
+<div class="w-1.5 h-1.5 bg-cremisi rounded-full animate-pulse"></div>
+<div class="text-[9px] font-medium text-cremisi tracking-[0.2em] uppercase">VST3 · AU · Neural Engine v0.9.1</div>
+</div>
+<!-- Main Title -->
+<h1 class="text-[52px] leading-[0.85] font-[800] tracking-tighter syne mb-10">
+<span class="block text-white">MASTER</span>
+<span class="block text-transparent stroke-white" style="-webkit-text-stroke: 1px rgba(255,255,255,0.15);">INTELLIGENCE</span>
+<span class="block text-cremisi">ENGINE.</span>
+</h1>
+<p class="text-[13px] leading-relaxed text-on-surface-variant font-light mb-10 max-w-sm">
+                Non è un effetto. È il <b class="text-white font-normal">cervello della tua sessione</b>.<br/>
+                Vive sul master bus. Controlla il DAW.<br/>
+                Parla con <b class="text-white font-normal">6 AI in parallelo</b>.<br/>
+                Registra ogni millisecondo — per sempre.
+            </p>
+<div class="flex flex-col gap-3 mb-12">
+<button class="w-full bg-cremisi text-white text-[11px] font-bold tracking-widest uppercase py-4 flex items-center justify-center gap-2 relative overflow-hidden group">
+<span class="relative z-10">Download Beta →</span>
+<div class="absolute inset-0 bg-white/10 -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+</button>
+<button class="w-full border border-white/10 hover:border-white/30 text-on-surface-variant text-[11px] font-bold tracking-widest uppercase py-4 transition-all">
+                    Watch Demo
+                </button>
+</div>
+<!-- Stats Mobile Grid -->
+<div class="hstat-grid bg-white/[0.02]">
+<div class="p-4 border-r border-b border-white/5">
+<div class="text-xl font-extrabold syne">14<span class="text-cremisi">/14</span></div>
+<div class="text-[8px] text-white/30 tracking-widest uppercase mt-1">Tests passing</div>
+</div>
+<div class="p-4 border-b border-white/5">
+<div class="text-xl font-extrabold syne">6<span class="text-cremisi">×</span></div>
+<div class="text-[8px] text-white/30 tracking-widest uppercase mt-1">AI Providers</div>
+</div>
+<div class="p-4 border-r border-white/5">
+<div class="text-xl font-extrabold syne">&lt;1<span class="text-cremisi text-sm uppercase">ms</span></div>
+<div class="text-[8px] text-white/30 tracking-widest uppercase mt-1">Latency</div>
+</div>
+<div class="p-4">
+<div class="text-xl font-extrabold syne">∞</div>
+<div class="text-[8px] text-white/30 tracking-widest uppercase mt-1">Memory</div>
+</div>
+</div>
+</div>
+<!-- PLUGIN INTERFACE MOCKUP (Compact Mobile) -->
+<div class="px-6 mt-12">
+<div class="bg-[#08080c] border border-white/10 rounded-t-lg overflow-hidden shadow-2xl">
+<!-- Toolbar -->
+<div class="h-9 bg-[#0d0d14] border-b border-white/5 flex items-center px-3 justify-between">
+<div class="flex gap-1.5">
+<div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+</div>
+<div class="text-[8px] text-white/20 uppercase tracking-widest">WhyCremisi.vst3 — Live</div>
+</div>
+<!-- Body -->
+<div class="p-4 space-y-4">
+<div class="flex justify-between items-end pb-3 border-b border-white/5">
+<div class="text-4xl font-extrabold syne text-tertiary tabular-nums" id="bnum">128.0</div>
+<div class="text-right">
+<div class="text-[8px] text-white/20 uppercase tracking-widest mb-1">BPM · 4/4</div>
+<div class="text-[10px] text-secondary tabular-nums font-medium" id="ppos">00:42.5</div>
+</div>
+</div>
+<canvas class="w-full h-10 bg-white/[0.02] border border-white/5" id="wfc"></canvas>
+<!-- Meters -->
+<div class="space-y-2">
+<div class="flex items-center gap-3">
+<span class="text-[7px] text-white/20 w-8 text-right uppercase">RMS</span>
+<div class="flex-1 h-[3px] bg-white/5 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary to-tertiary transition-all" id="m1" style="width: 68%;"></div>
+</div>
+<span class="text-[8px] text-tertiary w-12 text-right" id="v1">−8.4 dB</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-[7px] text-white/20 w-8 text-right uppercase">PEAK</span>
+<div class="flex-1 h-[3px] bg-white/5 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary via-tertiary to-cremisi transition-all" id="m2" style="width: 82%;"></div>
+</div>
+<span class="text-[8px] text-cremisi w-12 text-right" id="v2">−3.1 dB</span>
+</div>
+</div>
+<!-- AI Box -->
+<div class="bg-[#0d0d14] border-l-2 border-cremisi p-3 space-y-2">
+<div class="flex justify-between items-center">
+<span class="text-[7px] text-cremisi tracking-widest uppercase font-bold">Neural AI</span>
+<span class="text-[7px] text-white/20 uppercase" id="ainfo">claude-sonnet · 847ms</span>
+</div>
+<div class="text-[10px] text-on-surface-variant leading-relaxed min-h-[30px]" id="atxt">
+<span class="ai-cur"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TICKER -->
+<div class="h-9 border-b border-white/5 bg-[#08080c] flex items-center overflow-hidden relative">
+<div class="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#08080c] to-transparent z-10"></div>
+<div class="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#08080c] to-transparent z-10"></div>
+<div class="ticker-track" id="tt"></div>
+</div>
+<!-- BENTO FEATURES (Mobile Optimized) -->
+<section class="bg-[#040406]">
+<!-- Feature 1 -->
+<div class="p-6 border-b border-white/5 group">
+<div class="text-6xl font-black syne text-white/[0.03] mb-[-24px] select-none pointer-events-none transition-colors group-hover:text-white/[0.06]">01</div>
+<h3 class="text-2xl font-extrabold syne text-white mb-4">Flight Recorder</h3>
+<p class="text-[12px] text-on-surface-variant leading-relaxed mb-6">
+                Ogni play, stop, prompt AI, comando DAW. Tutto scritto su disco con timestamp al millisecondo. 
+                <span class="text-cremisi font-medium">JSONL append-only</span> — O(1) per evento.
+            </p>
+<div class="bg-[#0d0d14] border border-white/10 p-4 font-mono text-[9px] leading-relaxed overflow-x-auto whitespace-nowrap scrollbar-hide">
+<span class="text-white/20">// ~/Library/Application Support/WhyCremisi/</span><br/>
+                {<span class="text-secondary">"ms"</span>:1778342859534, <span class="text-secondary">"type"</span>:<span class="text-tertiary">"transport"</span>}<br/>
+                {<span class="text-secondary">"ms"</span>:1778342861445, <span class="text-secondary">"type"</span>:<span class="text-tertiary">"ai_prompt"</span>}
+            </div>
+</div>
+<!-- Feature 2 -->
+<div class="p-6 border-b border-white/5">
+<div class="text-6xl font-black syne text-white/[0.03] mb-[-24px] select-none">02</div>
+<h3 class="text-2xl font-extrabold syne text-white mb-4">Async AI</h3>
+<p class="text-[12px] text-on-surface-variant leading-relaxed mb-6">
+                6 provider. Dispatch asincrono su thread dedicato. Il thread audio non si tocca mai.
+            </p>
+<div class="space-y-1 mt-4" id="evl"></div>
+</div>
+<!-- Feature 3 -->
+<div class="p-6 border-b border-white/5">
+<div class="text-6xl font-black syne text-white/[0.03] mb-[-24px] select-none">03</div>
+<h3 class="text-2xl font-extrabold syne text-white mb-4">BotFace</h3>
+<p class="text-[12px] text-on-surface-variant leading-relaxed mb-8">
+                9 stati emotivi. Un interlocutore, non un widget.
+            </p>
+<div class="flex flex-col gap-6 items-center">
+<svg class="w-24 h-24" id="bf" viewbox="0 0 60 60"></svg>
+<div class="grid grid-cols-4 gap-2 w-full">
+<button class="bf-mini border border-white/10 p-3 flex justify-center active:bg-cremisi/20" data-s="idle">
+<svg height="20" viewbox="0 0 30 30" width="20"><path d="M8 12 Q11 8 14 12" fill="none" stroke="#00D4F0" stroke-linecap="round" stroke-width="2"></path><path d="M16 12 Q19 8 22 12" fill="none" stroke="#00D4F0" stroke-linecap="round" stroke-width="2"></path></svg>
+</button>
+<button class="bf-mini border border-white/10 p-3 flex justify-center active:bg-cremisi/20" data-s="think">
+<svg height="20" viewbox="0 0 30 30" width="20"><path d="M7 11 Q11 7 15 12" fill="none" stroke="#FFB800" stroke-linecap="round" stroke-width="2"></path><path d="M15 12 Q19 7 23 11" fill="none" stroke="#FFB800" stroke-linecap="round" stroke-width="2"></path></svg>
+</button>
+<button class="bf-mini border border-white/10 p-3 flex justify-center active:bg-cremisi/20" data-s="ok">
+<svg height="20" viewbox="0 0 30 30" width="20"><circle cx="10" cy="12" fill="#00E8A0" r="2.5"></circle><circle cx="20" cy="12" fill="#00E8A0" r="2.5"></circle></svg>
+</button>
+<button class="bf-mini border border-white/10 p-3 flex justify-center active:bg-cremisi/20" data-s="err">
+<svg height="20" viewbox="0 0 30 30" width="20"><path d="M8 13 Q11 9 14 13" fill="none" stroke="#DC143C" stroke-linecap="round" stroke-width="2"></path><path d="M16 13 Q19 9 22 13" fill="none" stroke="#DC143C" stroke-linecap="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- PROVIDERS -->
+<section class="p-6 border-b border-white/5">
+<div class="mb-8">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-5 h-[1px] bg-cremisi"></div>
+<div class="text-[9px] font-medium text-cremisi tracking-[0.2em] uppercase">AI Providers</div>
+</div>
+<h2 class="text-3xl font-extrabold syne mb-4">6 engine. Zero lock-in.</h2>
+<p class="text-[12px] text-on-surface-variant leading-relaxed">
+                Switch provider in real-time. Local-first con Ollama. Cloud quando serve. Un prompt, sei possibilità.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-[1px] bg-white/5 border border-white/5">
+<div class="bg-[#08080c] p-4 flex flex-col gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-[#ff4500]"></div>
+<span class="text-[12px] font-bold syne">Ollama</span>
+<span class="text-[8px] text-white/20 uppercase tracking-widest">Local</span>
+</div>
+<div class="bg-[#08080c] p-4 flex flex-col gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-[#74aa9c]"></div>
+<span class="text-[12px] font-bold syne">OpenAI</span>
+<span class="text-[8px] text-white/20 uppercase tracking-widest">Cloud</span>
+</div>
+<div class="bg-[#08080c] p-4 flex flex-col gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-cremisi"></div>
+<span class="text-[12px] font-bold syne">Anthropic</span>
+<span class="text-[8px] text-white/20 uppercase tracking-widest">Cloud</span>
+</div>
+<div class="bg-[#08080c] p-4 flex flex-col gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-[#4285f4]"></div>
+<span class="text-[12px] font-bold syne">Gemini</span>
+<span class="text-[8px] text-white/20 uppercase tracking-widest">Cloud</span>
+</div>
+</div>
+</section>
+<!-- DAW COMPATIBILITY -->
+<section class="p-6 border-b border-white/5">
+<div class="mb-8">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-5 h-[1px] bg-cremisi"></div>
+<div class="text-[9px] font-medium text-cremisi tracking-[0.2em] uppercase">Compatibility</div>
+</div>
+<h2 class="text-3xl font-extrabold syne">Ogni DAW.<br/>Tre livelli.</h2>
+</div>
+<div class="space-y-[1px] bg-white/5 border border-white/5">
+<div class="bg-[#08080c] p-4 flex justify-between items-center group">
+<div>
+<div class="text-[13px] font-bold syne text-white group-hover:text-cremisi transition-colors">Ableton Live</div>
+<div class="text-[8px] text-white/20 uppercase mt-1">Livello 2 — completo</div>
+</div>
+<div class="flex gap-1">
+<span class="text-[7px] px-1.5 py-0.5 border border-secondary/30 text-secondary uppercase">VST3</span>
+<span class="text-[7px] px-1.5 py-0.5 border border-tertiary/30 text-tertiary uppercase">OSC</span>
+</div>
+</div>
+<div class="bg-[#08080c] p-4 flex justify-between items-center group">
+<div>
+<div class="text-[13px] font-bold syne text-white group-hover:text-cremisi transition-colors">Logic Pro</div>
+<div class="text-[8px] text-white/20 uppercase mt-1">Livello 1 — transport</div>
+</div>
+<div class="flex gap-1">
+<span class="text-[7px] px-1.5 py-0.5 border border-white/10 text-white/30 uppercase font-bold">AU</span>
+</div>
+</div>
+<div class="bg-[#08080c] p-4 flex justify-between items-center group">
+<div>
+<div class="text-[13px] font-bold syne text-white group-hover:text-cremisi transition-colors">FL Studio</div>
+<div class="text-[8px] text-white/20 uppercase mt-1">Livello 1 — transport</div>
+</div>
+<div class="flex gap-1">
+<span class="text-[7px] px-1.5 py-0.5 border border-secondary/30 text-secondary uppercase">VST3</span>
+</div>
+</div>
+</div>
+</section>
+<!-- PRICING -->
+<section class="p-6 bg-[#08080c]">
+<div class="mb-10">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-5 h-[1px] bg-cremisi"></div>
+<div class="text-[9px] font-medium text-cremisi tracking-[0.2em] uppercase">Pricing</div>
+</div>
+<h2 class="text-3xl font-extrabold syne">Semplice. Onesto.</h2>
+</div>
+<div class="space-y-6">
+<!-- Pro Plan (High Emphasis) -->
+<div class="bg-[#0d0d14] border-t-2 border-cremisi p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-cremisi text-white text-[8px] font-bold uppercase tracking-widest px-3 py-1">Recommended</div>
+<div class="text-[10px] text-cremisi font-bold tracking-widest uppercase mb-4">Pro</div>
+<div class="flex items-baseline gap-2 mb-2">
+<span class="text-5xl font-black syne text-white">€12</span>
+<span class="text-white/30 text-[10px] uppercase">/ mese</span>
+</div>
+<div class="text-[9px] text-white/40 uppercase mb-8">Fatturazione annuale</div>
+<ul class="space-y-3 mb-10">
+<li class="flex items-start gap-3 text-[11px] text-on-surface-variant leading-tight">
+<div class="w-1 h-1 bg-cremisi rounded-full mt-1.5"></div>
+                        Tutti 6 AI provider cloud
+                    </li>
+<li class="flex items-start gap-3 text-[11px] text-on-surface-variant leading-tight">
+<div class="w-1 h-1 bg-cremisi rounded-full mt-1.5"></div>
+                        Flight recorder illimitato
+                    </li>
+<li class="flex items-start gap-3 text-[11px] text-on-surface-variant leading-tight">
+<div class="w-1 h-1 bg-cremisi rounded-full mt-1.5"></div>
+                        AI context injection
+                    </li>
+</ul>
+<button class="w-full bg-cremisi text-white text-[11px] font-bold tracking-widest uppercase py-4">
+                    Get Pro
+                </button>
+</div>
+<!-- Free Plan -->
+<div class="bg-[#040406] border border-white/5 p-6">
+<div class="text-[9px] text-white/40 font-bold tracking-widest uppercase mb-4">Free</div>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-black syne text-white">€0</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start gap-3 text-[10px] text-white/50 leading-tight">
+<div class="w-1 h-1 bg-white/20 rounded-full mt-1.5"></div>
+                        VST3 + AU Beta
+                    </li>
+<li class="flex items-start gap-3 text-[10px] text-white/50 leading-tight">
+<div class="w-1 h-1 bg-white/20 rounded-full mt-1.5"></div>
+                        Ollama local
+                    </li>
+</ul>
+<button class="w-full border border-white/10 text-white/40 text-[10px] font-bold tracking-widest uppercase py-3">
+                    Download Beta
+                </button>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="p-8 bg-[#040406] border-t border-white/5">
+<div class="flex flex-col items-center gap-8 text-center">
+<div class="text-[14px] font-extrabold tracking-widest syne uppercase">
+                WHY<span class="text-cremisi">CREMISI</span>
+</div>
+<div class="flex flex-wrap justify-center gap-x-6 gap-y-3">
+<a class="text-[9px] text-white/30 hover:text-white uppercase tracking-widest" href="#">Privacy</a>
+<a class="text-[9px] text-white/30 hover:text-white uppercase tracking-widest" href="#">GitHub</a>
+<a class="text-[9px] text-white/30 hover:text-white uppercase tracking-widest" href="#">Discord</a>
+<a class="text-[9px] text-white/30 hover:text-white uppercase tracking-widest" href="#">Docs</a>
+</div>
+<div class="text-[8px] text-white/10 leading-relaxed font-mono">
+                branch: heartbroken-claude · 09/05/2026<br/>
+                build: ✓ macOS · ⚠ Win · ⚠ Linux
+            </div>
+</div>
+</footer>
+<script>
+        /* TICKER DATA */
+        const td = ['VST3 · AU · STANDALONE', 'GETPLAYHEAD() — UNIVERSAL', '14/14 TESTS PASSING', '6 AI PROVIDERS ACTIVE', 'FLIGHT RECORDER JSONL', 'ASYNC AI DISPATCH', '30FPS METER BROADCAST', 'JUCE 8 · REACT 19', 'OPEN BETA — FREE'];
+        const tt = document.getElementById('tt');
+        if (tt) {
+            const all = [...td, ...td];
+            tt.innerHTML = all.map(t => `
+                <div class="flex items-center gap-4 px-6 border-r border-white/5">
+                    <div class="w-1 h-1 bg-cremisi rounded-full"></div>
+                    <span class="text-[9px] text-white/30 font-bold tracking-widest uppercase">${t}</span>
+                </div>
+            `).join('');
+        }
+
+        /* WAVEFORM ANIMATION */
+        const wc = document.getElementById('wfc');
+        if (wc) {
+            const cx = wc.getContext('2d');
+            let ph = 0;
+            function dw() {
+                wc.width = wc.offsetWidth;
+                wc.height = wc.offsetHeight;
+                cx.clearRect(0, 0, wc.width, wc.height);
+                cx.strokeStyle = '#00D4F0';
+                cx.lineWidth = 1;
+                cx.beginPath();
+                for (let x = 0; x < wc.width; x++) {
+                    const t = x / wc.width;
+                    const y = (wc.height/2) + Math.sin((t * 6 + ph) * Math.PI * 2) * 6 + Math.sin((t * 2.7 + ph * 0.6) * Math.PI * 2) * 3;
+                    x === 0 ? cx.moveTo(x, y) : cx.lineTo(x, y);
+                }
+                cx.stroke();
+                ph += 0.01;
+                requestAnimationFrame(dw);
+            }
+            dw();
+        }
+
+        /* BPM & METERS UPDATE */
+        let pv = 42.5;
+        setInterval(() => {
+            pv += 0.033;
+            const m = String(Math.floor(pv / 60)).padStart(2, '0'), s = (pv % 60).toFixed(1).padStart(4, '0');
+            const pe = document.getElementById('ppos'); if (pe) pe.textContent = m + ':' + s;
+            const bv = 128 + (Math.sin(Date.now() / 3000) * 0.05);
+            const be = document.getElementById('bnum'); if (be) be.textContent = bv.toFixed(1);
+            
+            const r1 = 60 + Math.random() * 20, r2 = 70 + Math.random() * 20;
+            const m1 = document.getElementById('m1'), m2 = document.getElementById('m2');
+            if(m1) m1.style.width = r1 + '%';
+            if(m2) m2.style.width = r2 + '%';
+            
+            const v1 = document.getElementById('v1'), v2 = document.getElementById('v2');
+            if(v1) v1.textContent = '−' + (30 - r1 * 0.23).toFixed(1) + ' dB';
+            if(v2) v2.textContent = '−' + (28 - r2 * 0.25).toFixed(1) + ' dB';
+        }, 120);
+
+        /* AI TYPEWRITER */
+        const msgs = [
+            { p: 'claude-sonnet · 847ms', t: 'Kick manca di punch sotto i 60Hz. +3dB shelving basso. Sidechain reverb.' },
+            { p: 'ollama/llama3.2 · 1.2s', t: 'BPM ottimale: 128. La struttura armonica supporta un cambio in bridge.' },
+            { p: 'gpt-4o · 634ms', t: 'Compressore master: ratio 2:1, attack 10ms. LUFS target −14 per streaming.' }
+        ];
+        let mi = 0;
+        function nxtMsg() {
+            const m = msgs[mi % msgs.length]; mi++;
+            const ai = document.getElementById('ainfo'), at = document.getElementById('atxt');
+            if (!ai || !at) return;
+            ai.textContent = m.p; at.innerHTML = ''; let ci = 0;
+            function tk() {
+                if (ci < m.t.length) {
+                    at.innerHTML = m.t.slice(0, ++ci) + '<span class="ai-cur"></span>';
+                    setTimeout(tk, 25);
+                } else setTimeout(nxtMsg, 3000);
+            }
+            setTimeout(tk, 500);
+        }
+        nxtMsg();
+
+        /* EVENT LOG */
+        const evs = [
+            { ts: '14:23:07', l: 'TRANS', d: 'PLAY bpm=128.0', c: 'text-secondary' },
+            { ts: '14:23:09', l: 'OSC', d: '/live/song/tempo → 128', c: 'text-tertiary' },
+            { ts: '14:23:11', l: 'AI_P', d: 'anthropic · 52ch', c: 'text-cremisi' },
+            { ts: '14:23:13', l: 'AI_R', d: 'OK · 847ms', c: 'text-cremisi' },
+            { ts: '14:23:16', l: 'ERR', d: 'OSC timeout :9001', c: 'text-error' }
+        ];
+        let ei = 0; const evl = document.getElementById('evl');
+        function addEv() {
+            if (!evl) return;
+            const e = evs[ei % evs.length]; ei++;
+            const d = document.createElement('div');
+            d.className = 'evl flex gap-3 text-[8px] font-mono border-b border-white/[0.02] py-2';
+            d.innerHTML = `
+                <span class="text-white/20">${e.ts}</span>
+                <span class="${e.c} font-bold w-12">${e.l}</span>
+                <span class="text-on-surface-variant flex-1">${e.d}</span>
+            `;
+            evl.insertBefore(d, evl.firstChild);
+            if (evl.children.length > 5) evl.removeChild(evl.lastChild);
+            setTimeout(addEv, 1500 + Math.random() * 1000);
+        }
+        addEv();
+
+        /* BOTFACE DRAW */
+        const bfStates = {
+            idle: { color: '#1bd9f6', eyes: 'arc', mouth: 'smile' },
+            think: { color: '#ffba20', eyes: 'brow', mouth: 'flat' },
+            ok: { color: '#00E8A0', eyes: 'dot', mouth: 'big' },
+            err: { color: '#dc143c', eyes: 'arc-inv', mouth: 'frown' }
+        };
+        let bfCur = 'idle';
+        function drawBF(state) {
+            const svg = document.getElementById('bf'); if (!svg) return;
+            const s = bfStates[state] || bfStates.idle; const c = s.color;
+            let eyes = '', mouth = '';
+            if (s.eyes === 'arc') eyes = `<path d="M14 22 Q20 14 26 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 22 Q40 14 46 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            else if (s.eyes === 'brow') eyes = `<path d="M12 19 Q20 13 28 20" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/><path d="M32 20 Q40 13 48 19" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            else if (s.eyes === 'dot') eyes = `<circle cx="20" cy="20" r="4" fill="${c}"/><circle cx="40" cy="20" r="4" fill="${c}"/>`;
+            else if (s.eyes === 'arc-inv') eyes = `<path d="M14 25 Q20 17 26 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 25 Q40 17 46 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            if (s.mouth === 'smile') mouth = `<path d="M18 38 Q30 46 42 38" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            else if (s.mouth === 'flat') mouth = `<path d="M20 38 Q30 36 40 38" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`;
+            else if (s.mouth === 'big') mouth = `<path d="M15 36 Q30 50 45 36" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
+            else if (s.mouth === 'frown') mouth = `<path d="M18 42 Q30 34 42 42" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+            svg.innerHTML = `<circle cx="30" cy="30" r="26" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/><circle cx="30" cy="30" r="23" fill="none" stroke="${c}" stroke-width="0.5" stroke-dasharray="2 4"/>${eyes}${mouth}`;
+        }
+        drawBF('idle');
+        document.querySelectorAll('.bf-mini').forEach(el => {
+            el.addEventListener('click', () => {
+                bfCur = el.dataset.s;
+                drawBF(bfCur);
+                document.querySelectorAll('.bf-mini').forEach(b => b.style.borderColor = 'rgba(255,255,255,0.1)');
+                el.style.borderColor = '#dc143c';
+            });
+        });
+        setInterval(() => drawBF(bfCur), 100);
+    </script>
+</body></html>

@@ -1,0 +1,17 @@
+Fonte: C:/Users/[utente]\.claude\projects\C--Users-Whyed\memory\feedback-skillry-prompt-e-codex.md
+
+[ | document | documento completo]
+---
+name: feedback-skillry-prompt-e-codex
+description: "REGOLA dal 30/09 (detto piu' volte, e' stanco di ripeterlo): per video usare DAVVERO i prompt di skillry e i loro risultati, allenare WhyMotion con la sua vita e i suoi no, far valutare a Codex (GPT-6), test su test"
+metadata:
+  type: feedback
+---
+30/09/2026, dopo il video a particelle bocciato: "usa i prompt di skillry e i loro risultati, sono stanco di dirtelo". Vuole anche:
+- scavare nella sua vita e nei suoi discorsi (E:/Cervello/ChatGPT, discorsi filosofici e quantistici, le versioni di tutto) per alimentare WhyMotion: cosa gli piace, cosa no, errori da non ripetere;
+- chiedere a Codex (ora GPT-6) di valutare prove e immagini, perche' aiuta molto;
+- test su test, deterministico ma con variazioni a seme, investigando le cose piu' interessanti;
+- meno token possibili.
+
+**Why:** gli errori si ripetono se WhyMotion non ha memoria di lui; skillry mostra cosa riesce davvero a Opus 5.5.
+**How to apply:** prima di ogni video: aprire i prompt skillry salvati e il dossier di WhyMotion, far fare le prove, farle votare a Codex, mandargli solo le migliori. Il lavoro pesante va agli agenti (Sonnet), io tengo la regia. Vedi [[feedback-niente-particelle-3d-generiche]], [[whymotion-agente]], [[cervello-chatgpt]].

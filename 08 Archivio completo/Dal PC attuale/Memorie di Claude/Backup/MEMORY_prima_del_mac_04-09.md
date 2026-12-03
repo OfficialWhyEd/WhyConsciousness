@@ -1,0 +1,82 @@
+- Formazione AI inverno 2026 — LEGGERE PRIMA DI CERCARE CORSI: il corso che cerca non esiste (serve la laurea), si va su certificazione Anthropic; azione datata 20/08/2026
+- Piano completo riordino PC — la richiesta vera di Whyed non è solo Valorant: desktop, duplicati, OpenClaw, 63 GB fantasma; stato punto per punto
+- Ripristino 12/08: programmi mancanti — sono tornate le icone ma non i programmi: 33 collegamenti morti, WinRAR reinstallato, Ableton con la cartella rinominata (aperto)
+- Standby e blocco schermo — standby disattivato del tutto (lavora in controllo remoto); screensaver/blocco schermo li configura lui, non toccarli
+- UAC senza prompt ed Edge rimosso — dal 15/08/2026 posso elevare in silenzio; Edge tolto via AppX (setup.exe non funziona più), WebView2 conservato
+- Riparazione NTFS PC — S& RISOLTA: Windows reinstallato il 12/08/2026, C: sano e 102 GB liberi; dentro solo lo storico
+- Specifica dei paper Valorant — LEGGERE PRIMA DI FARE UN REPORT: prima l'analisi insieme, poi il paper solo se lo chiede; design minimale, esagoni, tutto simmetrico
+- Archivio Valorant locale — E:\ValorantStats, chiave HenrikDev, 36 partite dal 09/03/2026; niente replay, ability_casts vuote
+- Account Valorant di Whyed — Riot ID `Nonnina#pollo`, EU, PUUID; non richiederglielo, l'ha già dato più volte
+- League of Legends che cade — non è l'installazione (integra, verificata dal patcher): è la RAM, l'ecosistema Riot da solo prende ~2,1 GB su 8
+- Prestazioni Valorant misurate — cache shader che satura a 256 MiB ogni ~13 ore è la causa del crollo; sotto, limite CPU/RAM/VRAM misurato
+- GeForce NOW e Apex — l'input delay non è la rete (42 ms, 0% loss) né la GPU (11%): è la CPU a 2 core nel compositing del client
+- Hardware PC Whyed — HP p6-2300el; i3-3220 collo di bottiglia Valorant; niente BLE; le 2 USB3 davanti sono un guasto fisico, non software
+- Banco di prova completo — paper del 21/08 per Alessandro; lo Xeon consigliato da fuori va smontato, e la trappola che falsa ogni benchmark multi-thread
+- L'ultimo metro: la consegna — LEGGERE PRIMA DI PROPORGLI UN PROGETTO NUOVO: 20 costruiti e 1 spedito, 3 trattative aperte, la regola "uno esce uno entra"
+- GitHub OfficialWhyEd — LEGGERE PRIMA DI DIRE CHE NON HA CONCLUSO NULLA: 11 repository pubblici e seri, ma 1 follower; il lavoro del Mac sta lì
+- Preferenze di lavoro — italiano, eseguire tutto io, file auto-elevanti invece di liste di comandi
+- Niente trattini lunghi — REGOLA DI SCRITTURA SEMPRE ATTIVA: mai "—" negli incisi, in nessun testo; si riconosce che non l'ha scritto un umano
+- Come scrivergli (dislessia) — REGOLA SEMPRE ATTIVA: legge a 3,7 DS, memoria di lavoro bassa, comprensione verbale rara; i miei muri di testo sono un errore mio
+- Non legge le email — LEGGERE PRIMA DI MANDARGLI QUALCOSA: 23.242 non lette, usare calendario o Discord; dentro c'è la procedura per programmare un invio Gmail dal browser
+- Toolchain audio AcapellaLab — separazione stem + mastering su E:\AcapellaLab; come lanciare job lunghi via WMI senza che muoiano
+- Quadro reale di WhyCremisi — LEGGERE PRIMA DI TOCCARE IL PROGETTO: divario fra specifica e codice, 12 tool AI su 17 non fanno nulla
+- Plugin VST WhyCremisi — copia di lavoro E:\Dev\WhyCremisi, stato dei rami, cosa serve per compilarlo su Windows
+- Obiettivi di WhyCremisi — la visione: controllo totale del DAW, qualità da plugin di punta, sezione Claude con login Pro e scelta modello
+- Agente Mixy — agente permanente per mix/mastering in .claude/agents/mixy.md; da aggiornare a ogni nuova misura
+- Agente WhyRig — agente hardware in .claude/agents/whyrig.md; firma "By WhyEd with WhyRig", contiene l'analisi del PC di Pieer
+- Drem (Andre / Sgocciolo) — f4u è già uscita, ora serve la risposta sul prossimo lavoro: o dentro o fuori; dentro anche le misure e la causa del true peak
+- Catalogo produzioni Whyed — progetto futuro importante: ritrovare e catalogare tutti i suoi brani sparsi fra Desktop, E: e Downloads
+- Registrazione partite — F8 registra Valorant in E:\Partite; OBS dà schermo nero su questo PC, la catena ddagrab NVENC costa il 4% di CPU
+- TikTok LIVE Studio — installato su E: il 06/08/2026; l'installer ufficiale è uno stub che fallisce, encoder software da verificare, la RAM è il limite vero
+- Minecraft: bot AI e mappa reale — Clove/Gerry/Grack entrano senza mod; Elmas 1:1 gia generata con Arnis, mancano Assemini e Cagliari
+- Portal Gun: Bedrock su Java — LEGGERE PRIMA DI TOCCARE MOD MINECRAFT: le 5 trappole di GeckoLib, e la repo di Pieer dove il nostro lavoro è già dentro
+- Claude CLI come cervello di un'app — far ragionare un programma con l'abbonamento Pro invece di una API key; i flag e le due trappole
+- Spotify + Spicetify — installati il 17/08/2026; la patch salta a ogni aggiornamento di Spotify, e gli script ufficiali sono interattivi quindi vanno replicati a mano
+- Gusti musicali di Whyed — LEGGERE PRIMA DI CONSIGLIARE MUSICA: stanno nella cartella dei suoi set su E:, non su Spotify (dove i dati sono vuoti o non suoi)
+- Discord mai chiudere — LEGGERE PRIMA DI CHIUDERE PROCESSI: Discord sta in vocale mentre gioca, va negli intoccabili di ogni script
+- Server Discord Live Time — Whyed è owner; riordino canali/ruoli + bot in corso dal 04/08/2026
+- Regole degli annunci Discord — LEGGERE PRIMA DI SCRIVERE QUALSIASI ANNUNCIO: si pubblica solo a cose finite, sempre a nome di WhyEd, mai firmato da me
+- Visione AI e chi vuole diventare — LEGGERE PRIMA DI RISPONDERE CON UN PIANO: cosa lo muove davvero, e perché "punta in alto senza obiettivo" spiega i 20 progetti fermi
+- Mascotte e loghi: IP as logo — LEGGERE PRIMA DI PROPORRE SILUETTE O MASCOTTE: il personaggio è il logo, non un disegno affiancato al marchio
+- Orologio fitness FitPro — clone D20/Y68 con Telink TLSR8232; firmware custom SI via filo SWS (pad gia sul PCB), NO via BLE; sempre il dump prima; dati sanitari finti
+- Bot vocale manager Discord — idea parcheggiata da lui il 23/08/2026, NON riproporgliela: bot che entra in vocale e parla; dentro c'è perché la via Chrome non regge
+- Skill per design e mascotte — catalogo delle Agent Skill per loghi, icone e grafica; serve una API key per generare immagini
+- Stile giapponese minimale — REGOLA SEMPRE ATTIVA PER OGNI GRAFICA: vettoriale piatto, 2 colori sul pieno saturo; i riferimenti sono i suoi sfondi wallhaven
+- Generare immagini con Gemini — METODO FISSO: sempre Gemini dal browser sul suo account, mai a mano; e mai watermark
+- Riferimento Katya ktnr.23 — la designer di icone app a cui ispirarsi: Threads e Dribbble, e cosa fa nelle sue icone
+- Pose e animazione della mascotte — progetto personale parcheggiato: altre pose dello stesso personaggio e animazione come ha fatto Ollama
+- Profilo Indeed e CV — LEGGERE PRIMA DI USARE IL CV DI WHYMAIL: dice che gestisce uno studio di registrazione e non è vero; dentro c'è lo stato del profilo Indeed riscritto il 26/08/2026
+- TonyHelper — report forense per il ban di Antho; 1.0.1 consegnata il 27/08/2026, manca il salvataggio progressivo
+- Invio file su WhatsApp — LEGGERE PRIMA DI PROMETTERE UN INVIO: gli allegati dal browser non partono, e le vie alternative sono bloccate finché non mette i permessi
+- Whyed non scrive codice — LEGGERE PRIMA DI UN CV O DI CANDIDARLO A RUOLI TECNICI: dirige agenti AI, non scrive codice a mano; dentro c'è la formula corretta da usare
+- Goya: i 12 beat da ricostruire — LEGGERE PRIMA DI TOCCARE IL LAVORO PER GOYA: dal 28/08/2026 sono 12 pezzi non 6, Funky congelata fino a martedì, il tetto di 600 non vale più
+- Dati anagrafici — NON CHIEDERGLIELI MAI: 25 anni, Elmas, telefono ed email; la data di nascita su Google è falsa
+- Cowork scartato — NON RIPROPORLO: deciso il 28/08/2026, gira in VM e gli 8 GB non bastano; dentro anche il trucco della app desktop che resta indietro
+- WhyZen, le finanze su browser — RIPRESA: fase 1 fatta, ora e' su SQLite con cervello AI e mascotte; dentro le 2 sessioni da collegare e cosa manca (i movimenti veri)
+- WhatsEd — LEGGERE PRIMA DI SCRIVERGLI UNA BOZZA DI MESSAGGIO: skill `whatsed` misurata su 806 suoi messaggi veri; il 3% va a capo, mediana 95 caratteri
+- Principio operativo — LEGGERE PRIMA DI VALUTARE UNA SUA PROPOSTA: autosufficienza prima di tutto, le relazioni si gestiscono per guadagnarci senza bruciarle
+- Corso beatmaking per Alessandro — progetto e sito, ma DOPO WhyZen: dentro l'ordine dei lavori deciso il 28/08 e la credibilità vera da usare
+- LIBERA RAM aggiustato — LEGGERE PRIMA DI TOCCARE I .cmd: `net session` mandava tutto in loop infinito, e il sorvegliante SYSTEM che ora gira da solo ogni 5 min
+- Candidatura RAI — promemoria su Calendar il 04/09/2026: NON chiederglielo a ogni sessione, ci pensa la notifica
+- Regola 1 del PC nuovo: sicurezza — ogni file scaricato si controlla PRIMA di aprirlo: firma, VirusTotal, hash; Defender da solo non basta
+- Memoria unificata Mac e Windows — PRIORITARIO: repo GitHub privato per unire le due memorie; dentro la struttura e le credenziali da togliere prima del push
+- Passaggio al PC nuovo — PC acceso: la CPU al 100% era il Windows del vecchio HP, risolta con l'upgrade; restano A-XMP, Secure Boot e la pompa Kraken
+- Cercare prima di negare — REGOLA SEMPRE ATTIVA: mai dire "non esiste" senza aver cercato anche nelle sessioni salvate; se Whyed insiste ha ragione lui
+- Il meglio del meglio su questo PC — REGOLA INDELEBILE: cercare prima cosa esiste gia' di ottimo (GitHub, e dentro il PC stesso), poi montarlo; e guardare col proprio occhio prima di consegnare
+- Luci RGB: risolte col firmware — FUNZIONANO dal 02/09/2026: bastava il MCU FW Update da MSI Center, non erano i guardiani; dentro la procedura del flash
+- OCCHIO: vedere dalla webcam — il programma che guarda al posto mio e riconosce lo stato delle luci; si vede dal telefono su 8099
+- WhySoftRules — LEGGERE PRIMA DI LAVORARE: il registro delle regole di Whyed, numerate e datate; la 1 è la sicurezza dei file, la 2 niente processi in background
+- WhyPanel, il pannello di controllo — progetto futuro importante: widget stile Centro di Controllo iPhone per riprendere le sessioni Claude, lanciare agenti e promemoria
+- Le luci come le vuole Whyed — LA SPECIFICA COMPLETA: mai ferme, stili random, a ritmo di musica E di voce, desktop sincronizzato; se manca un pezzo il lavoro non è finito
+- SDK Mystic Light: cosa si può davvero — LEGGERE PRIMA DI PROGRAMMARE LE LUCI: 660 ms per colore quindi niente animazioni a mano, gli 9 stili che la scheda accetta, e le funzioni che danno -103
+- Telecamera AI e monitoraggio — progetto grosso: sorveglianza che lavora sempre, sonno con orologio; e la sua architettura a due cervelli, io per costruire e un modello piccolo che gira in locale
+- Ordine delle cartelle — REGOLA: la struttura si decide prima di produrre i file, non dopo; dentro la struttura numerata che funziona
+- NGDO: stato del lavoro — LEGGERE PRIMA DI RIPRENDERE GOYA: BPM vero 128 non 129,2; il MIDI del flauto è ancora da fare e i 4 metodi già falliti
+- Candidature AI settembre 2026 — 6 candidature spedite il 03/09; restano il video per Autostep e il link di LaunchFamily
+
+- Progetto Second Brain - [DAL MAC] Setup vault Obsidian connesso a Claude come knowledge base permanente
+- Profilo utente - [DAL MAC] Chi è l'utente e come vuole lavorare con Claude
+- Podcast con Simo — progetto ATTIVO da tenere separato: episodio 0 manifesto, test 5-7/09 e pubblicazione entro il 30/09; il nome non è ancora scelto
+- Lista dei lavori — LEGGERE SEMPRE: la lista che comanda lui (E:\Lavori, importata in CLAUDE.md) e le regole per non farlo faticare quando mi parla
+
+- Gruppo WhatsApp Live Time — le regole scritte al positivo e il ponte che avvisa il gruppo quando si apre una stanza vocale; manca solo il QR

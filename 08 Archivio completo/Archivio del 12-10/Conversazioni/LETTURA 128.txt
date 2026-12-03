@@ -1,0 +1,672 @@
+Fonte: E:\05 BACKUP\SALVATAGGIO PRIMA DEL REINSTALL\.claude\projects\C--Users-Whyed\196fe275-b124-4581-a2cb-e498cd42016d.jsonl
+
+[2026-08-04T04:10:26.962Z | user | 4]
+coninuamo con whycremisi ho testato non funaiona in nitnete deve essere migliorato tutt dalla parte back end autenticazioni reali e deve fuanioznare e non buggarsi ncome fa. partendo dal back ìend e anche dal design perche anche la motion del logo che apre la bocxca con la musica e' spolo un esempio di ttuttquellop che' ed' un bug e' fatto malissimo nmon funziona nulla. da ora vai spedito
+
+[2026-08-04T04:12:16.390Z | assistant | 76]
+Ho trovato subito la causa. Traccio il lavoro e continuo a scavare.
+
+[2026-08-04T04:13:54.115Z | assistant | 124]
+Diagnosi chiara. Inizio dal backend.
+
+[2026-08-04T04:14:08.117Z | assistant | 137]
+Ora il cuore del problema: ogni errore di rete veniva buttato via.
+
+[2026-08-04T04:15:08.749Z | assistant | 152]
+Ora Anthropic — è il provider prioritario.
+
+[2026-08-04T04:15:42.960Z | assistant | 164]
+Ora Ollama e Gemini.
+
+[2026-08-04T04:18:06.425Z | assistant | 225]
+Ora il punto dove il plugin si incastrava per sempre.
+
+[2026-08-04T04:18:25.326Z | assistant | 233]
+Ora riscrivo il dispatch del prompt.
+
+[2026-08-04T04:18:51.563Z | assistant | 247]
+Ora la parte che consegnava risposte vuote invece degli errori.
+
+[2026-08-04T04:20:04.624Z | assistant | 278]
+Ora il salvataggio, che scriveva il provider sbagliato.
+
+[2026-08-04T04:21:39.988Z | assistant | 316]
+Ora il read path, che restituiva alla UI un nome che la UI non riconosce.
+
+[2026-08-04T04:21:52.449Z | assistant | 326]
+Ora semplifico il write path usando la conversione unica.
+
+[2026-08-04T04:22:20.174Z | assistant | 332]
+Compilo per verificare che il backend regga, poi passo alla motion.
+
+[2026-08-04T04:25:04.737Z | assistant | 353]
+Backend compilato. Ora la motion del logo — quella che si incastra.
+
+[2026-08-04T04:27:42.638Z | assistant | 397]
+Ora collego il ref alla bocca e le onde sonore.
+
+[2026-08-04T04:29:10.621Z | assistant | 417]
+UI compila. Ora l'autenticazione — sistemo i punti dove la chiave si perdeva.
+
+[2026-08-04T04:30:31.129Z | assistant | 451]
+Ora sistemo SetupScreen: la chiave che si perdeva e i messaggi d'errore.
+
+[2026-08-04T04:32:58.648Z | assistant | 483]
+Tutto compila. Ora eseguo i test e verifico che le correzioni reggano davvero.
+
+[2026-08-04T04:35:57.013Z | assistant | 501]
+Aggiungo test sui difetti veri, così non tornano.
+
+[2026-08-04T04:37:23.887Z | assistant | 538]
+JUCE è stato spostato dal Desktop a `E:\CARTELLE\JUCE` — il CMake non lo trova più. Lo aggiungo.
+
+[2026-08-04T04:39:09.037Z | assistant | 563]
+C'è già lo script auto-elevante. Lo lancio.
+
+[2026-08-04T04:44:41.538Z | assistant | 577]
+Installato e verificato: plugin e UI sono la versione nuova.
+
+[2026-08-04T04:46:30.828Z | assistant | 598]
+Fatto. Ecco cosa non funzionava — non era un bug, era una catena.
+
+**La causa principale.** Il salvataggio delle impostazioni leggeva il provider da un parametro del plugin che l'interfaccia non aggiorna mai. Qualunque fornitore sceglievi, sul disco finiva `"Ollama"` — con la maiuscola, che il ripristino nemmeno riconosceva. Il tuo `impostazioni.json` lo diceva chiaramente: provider Ollama, chiave Google, modello Gemini. Al riavvio partiva verso Ollama in locale, spento. Da lì il silenzio.
+
+**Perché non te ne accorgevi.** Lo streaming di *tutti* i provider buttava via il motivo dei fallimenti. Un errore HTTP non produce uno stream nullo, produce uno stream col JSON dell'errore — e il ciclo di lettura lo scartava cercando righe `data: `. Chiave rifiutata, quota finita, servizio spento: alla UI arrivavano tutti come risposta vuota. Ora ogni fallimento porta un motivo leggibile.
+
+**Perché restava bloccato.** Se annullavi una richiesta, il segnale di fine non arrivava mai: il flag "sto elaborando" restava alto e da quel momento ogni prompt veniva rifiutato con "AI is already processing" per il resto della sessione. E la chiamata di rete teneva il lock del motore per tutta la sua durata, quindi un servizio che non risponde bloccava anche il cambio modello.
+
+**Accesso.** Quattro difetti distinti: una chiave mandata senza il campo `provider` veniva scartata in silenzio; un token abbonamento vuoto cancellava quello buono (e la UI ne mandava uno vuoto a ogni conferma quando l'abbonamento era già stato rilevato); `testConnection` di OpenAI rispondeva `true` senza controllare nulla; e la UI riversava la sua copia in localStorage sul plugin a ogni connessione, cancellando l'abbonamento Claude appena collegato. Ora il plugin è la fonte di verità — la UI gli chiede come sta messo e parla solo se serve. Con l'abbonamento Claude la schermata di accesso non ricompare più a ogni avvio.
+
+**La bocca del logo.** Avevi ragione a chiamarlo esempio. Lo smorzamento stava in un `useEffect` legato al livello: quando il livello smetteva di cambiare, il calcolo si fermava e la bocca restava congelata a metà. E il livello in ingresso è la posizione in dB, che durante un brano sta quasi ferma fra 0,5 e 0,8 — non era la musica ad aprire la bocca, era il fondo scala. Ora gira su `requestAnimationFrame` e segue quanto il suono supera il proprio andamento medio: sta sui colpi e si richiude fra uno e l'altro, senza ridisegnare React a ogni fotogramma.
+
+Ho anche corretto il CMake: JUCE non è più sul Desktop ma in `E:\CARTELLE\JUCE`, e il progetto non riusciva più a riconfigurarsi.
+
+**Stato:** 2094 test, 0 falliti (37 nuovi coprono esattamente questi difetti). Plugin compilato e installato, UI dentro verificata. Il tuo `impostazioni.json` l'ho riallineato a Gemini — chiave e modello erano suoi — con backup in `.prima-della-riparazione`.
+
+Due cose che restano fuori portata senza infrastruttura: l'OAuth completo con rientro automatico e OpenRouter a chiave zero. Servono un client registrato presso ogni fornitore e un proxy lato server, quindi dipendono dal sito che non esiste ancora. Il collegamento Claude oggi passa da `claude setup-token`, che è la via legittima.
+
+Adesso serve la tua prova in Ableton. Se qualcosa ancora non risponde, il log ora dice il perché: `%APPDATA%\WhyCremisi\whycremisi.log`.
+
+[2026-08-04T05:33:00.748Z | contesto_automatico | 603]
+<task-notification>
+<task-id>b7bxx4pri</task-id>
+<tool-use-id>[CHIAVE RIMOSSA]</tool-use-id>
+<output-file>C:/Users/[utente]\AppData\Local\Temp\claude\C--Users-Whyed\196fe275-b124-4581-a2cb-e498cd42016d\tasks\b7bxx4pri.output</output-file>
+<status>killed</status>
+<summary>Background command "Installa il VST3 con elevazione" was stopped</summary>
+</task-notification>
+
+[2026-08-04T05:33:23.252Z | assistant | 607]
+Nota di servizio, niente di nuovo da fare.
+
+Il processo di installazione che avevo lanciato in background è stato terminato — restava fermo sulla pausa finale dello script, dopo aver già finito il lavoro. Ho riverificato ora che l'interruzione non abbia lasciato una copia a metà: binario installato identico a quello compilato (4.768.256 byte, stesso orario) e UI installata sullo stesso bundle di quello appena costruito (`index-CaIFA1Ki.js`).
+
+L'installazione è integra. Resta valido quanto detto prima: serve la tua prova in Ableton.
+
+[2026-08-04T13:57:30.635Z | user | 617]
+Continua
+
+[2026-08-04T13:57:49.227Z | assistant | 620]
+Il logo era "solo un esempio". Vado a caccia del resto — e la prima cosa che ho visto mentre lavoravo sono numeri inventati nei pannelli di analisi.
+
+[2026-08-04T13:58:56.729Z | assistant | 642]
+Tutto è già misurato per davvero nell'analizzatore — semplicemente non arriva mai alla UI. Collego la catena.
+
+[2026-08-04T14:00:09.735Z | assistant | 670]
+Ora la UI. Vedo cosa riceve già e sostituisco i numeri finti.
+
+[2026-08-04T14:00:49.307Z | assistant | 682]
+Ora sostituisco i numeri inventati nel cruscotto.
+
+[2026-08-04T14:02:03.571Z | assistant | 705]
+Ora definisco i calcoli veri a monte del render.
+
+[2026-08-04T14:02:38.561Z | assistant | 713]
+Aggiungo centroide e rolloff, che ora sono reali, e verifico gli import.
+
+[2026-08-04T14:05:26.234Z | assistant | 730]
+Cerco altri numeri finti negli altri pannelli.
+
+[2026-08-04T14:06:01.656Z | assistant | 745]
+Questo "motore di suggerimenti" è il problema peggiore: consiglia tagli EQ inventati. Guardo i riferimenti veri del backend.
+
+[2026-08-04T14:06:10.446Z | assistant | 750]
+Ora riscrivo il motore di suggerimenti su misure vere e riferimenti reali.
+
+[2026-08-04T14:06:50.760Z | assistant | 759]
+`sonoro` va definito prima di essere usato — lo sposto in cima.
+
+[2026-08-04T14:07:08.059Z | assistant | 764]
+Ora l'AdvisoryBox, che mostrava i "transienti" inventati.
+
+[2026-08-04T14:07:39.018Z | assistant | 781]
+AdvisoryBox già gestiva il null — era la sorgente a inventare. Ora combaciano. Compilo.
+
+[2026-08-04T14:10:04.491Z | assistant | 799]
+Errore su AdvisoryBox preesistente (falso positivo del lint su `motion.div`). Verifico i miei file.
+
+[2026-08-04T14:11:32.843Z | assistant | 820]
+Lint pulito sui miei file (il resto è preesistente). Compilo tutto e verifico.
+
+[2026-08-04T14:15:20.678Z | assistant | 833]
+Installato e verificato. Committo.
+
+[2026-08-04T14:16:22.859Z | assistant | 848]
+Continuato. Ho trovato una cosa peggiore della motion del logo.
+
+**Il cruscotto mostrava numeri inventati.** Si intitolava "Live Analysis — REALTIME" e quasi tutto era calcolato con formule sul livello dei meter:
+
+```
+correlazione   = 0,62 + livello × 0,15
+gamma dinamica = 72 − livello × 0,72
+RMS            = LUFS + 2,1
+true peak      = picco + 0,3
+energia bassi  = livello × 0,4 + 0,3
+```
+
+La correlazione risultava sempre attorno a +0,7 anche su un mix fuori fase. La gamma dinamica *scendeva* quando il pezzo saliva di volume — l'opposto di ciò che misura. Il fattore di cresta sottraeva dBFS a LUFS, due unità diverse. Su uno strumento per mixare è peggio di un pannello vuoto: porta a decisioni sbagliate con la fiducia di chi crede di aver letto una misura.
+
+Il bello è che **l'analizzatore calcolava già tutto per davvero** — loudness range, baricentro spettrale, rolloff, energia delle dieci bande. Semplicemente non usciva dal plugin: si vedeva solo quando l'AI chiedeva `mix.analyze`. Ho aperto il canale (`updateMixMetrics`) e ora il cruscotto mostra le misure vere, con "—" quando non c'è segnale invece di uno zero che sembra un dato. Ho aggiunto anche baricentro e rolloff, e raggruppato le bande per come si parla di un mix (sub, bassi, medio-bassi, medi, presenza, aria) con i confini reali.
+
+**Il caso peggiore era il motore dei suggerimenti.** Senza audio restituiva comunque un consiglio preciso — *taglia 2,4 dB fra 200 e 400 Hz* — dichiarando il 98% di confidenza. A plugin appena aperto, in silenzio, ti diceva già cosa correggere. I "transienti %" li ricavava dalla correlazione, che misura la fase fra i canali e sui transienti non dice nulla. E quanti dB tagliare **dipendeva dallo stile della personalità del chatbot**: "diretto" consigliava 1,4 volte il taglio di "consultivo" sullo stesso identico audio.
+
+Ora: senza segnale nessun consiglio; il confronto è fra energia misurata per zona e una ripartizione di riferimento; il taglio segue lo scarto con un tetto di 4 dB; e al posto dei transienti finti c'è il fattore di cresta, che è la misura che indica davvero quanto sono vivi. La personalità cambia le parole, mai i numeri.
+
+**Stato:** 2094 test 0 falliti, lint pulito sui file toccati, plugin compilato e installato (verificato binario e UI). Due commit.
+
+Una nota onesta su cosa ho scelto io: le percentuali di riferimento per banda (4 / 26 / 30 / 24 / 9 / 7) sono un'euristica ragionevole per musica moderna, non uno standard misurato. Se hai dei tuoi riferimenti dai brani che ti piacciono, quelli valgono di più — dimmelo e li sostituisco.
+
+Il prossimo candidato che ho adocchiato è il vectorscope: i punti sono veri, ma non ho ancora guardato come li disegna. Continuo da lì se vuoi.
+
+[2026-08-04T14:45:16.242Z | user | 853]
+Continua
+
+[2026-08-04T14:45:35.213Z | assistant | 864]
+Il vectorscope è fatto bene — punti veri, canvas, assi giusti. Ma controllo se i suoi pulsanti fanno davvero qualcosa.
+
+[2026-08-04T14:45:53.829Z | assistant | 871]
+Questi comandi mandano OSC a indirizzi che nessuna DAW ascolta. Guardo cosa può fare il DSP del plugin stesso.
+
+[2026-08-04T14:46:22.878Z | assistant | 877]
+Manca del tutto uno stadio stereo: quei pulsanti non avevano nulla da comandare. Lo aggiungo.
+
+[2026-08-04T14:48:05.020Z | assistant | 913]
+Ora collego i comandi al DSP invece che al vuoto.
+
+[2026-08-04T14:48:53.314Z | assistant | 930]
+Riga duplicata dalla mia sostituzione — la tolgo.
+
+[2026-08-04T14:49:02.116Z | assistant | 934]
+Ora la UI: i pulsanti devono riflettere lo stato vero del DSP, non il proprio.
+
+[2026-08-04T14:49:38.499Z | assistant | 948]
+Ora porto lo stato dal plugin fino al pannello.
+
+[2026-08-04T14:50:10.541Z | assistant | 958]
+Mi fermo qui per rispondere. Gli obiettivi, come li ho capiti:
+
+**Cosa deve diventare.** Un plugin che fa *tutto* dentro la DAW — controllo vero, non suggerimenti. La barra di comando è l'ingresso: da lì si chiede qualunque cosa. E deve ricordarsi ogni cosa, sessione dopo sessione.
+
+**Il livello.** Deve reggere il confronto con Ozone. Struttura da prodotto, non da prototipo. Windows primario, Mac deve funzionare.
+
+**Claude è prioritario.** Opus 5 è il modello di punta. Chi ha Pro o Claude Code entra col suo abbonamento senza incollare chiavi. Scelta del modello al volo (Haiku / Sonnet 5 / Opus 5) senza perdere memoria e stato. E si deve vedere quanto si consuma.
+
+**Nessuno resta fuori.** Chi non ha abbonamento né chiave a pagamento usa il plugin lo stesso: OpenRouter coi modelli gratuiti, o Ollama in locale.
+
+**L'analisi entra dentro.** Tutto quello che usi fuori dal DAW per giudicare un pezzo (le ricette di Mixy, `analisi_completa.py`) va portato nel plugin e messo a disposizione dell'AI. E deve continuare a crescere — più solido e più capace nel tempo, non fermo.
+
+**Il design.** I loghi e gli asset ci sono già. Da sistemare: allineamenti, elementi fuori posto, il BotFace. E i pannelli mostravano numeri finti — quello l'ho appena chiuso.
+
+**Come lavorare.** Veloce. Meno preamboli, più cose fatte. Le specifiche stanno in `Documentazione/` e `Research/`, si leggono lì.
+
+La regola che ne ho tratto e che sto applicando: **se un numero o un pulsante non corrisponde a qualcosa di reale, non deve esistere.** Vale per le misure inventate, per i consigli EQ dati sul silenzio, e per i comandi che spedivano OSC nel vuoto.
+
+**Dove sono adesso, per correttezza:** ho due commit fatti (backend muto, numeri finti). Ho in corso — non compilato, non committato — uno stadio stereo vero nel DSP, perché ho scoperto che i pulsanti Mono / Ø / M-S sotto il vectorscope mandavano comandi a indirizzi OSC inventati che nessuna DAW ascolta: si accendevano e basta. Il C++ è scritto, mi mancava di collegare lo stato alla UI.
+
+Dimmi tu: chiudo questo o lascio stare e passo ad altro?
+
+[2026-08-04T14:52:09.222Z | user | 962]
+Si più preciso in cosa può fare quali sono le funzioni principali e il controllo di tutta la daw inclusi plug in esterni che lui ricorda, mi sembra che non abbia un piano completo mentre invece prima su Mac c’era di più credo.
+
+[2026-08-04T14:52:17.714Z | assistant | 965]
+Vado a leggere le specifiche vere invece di riassumere a memoria.
+
+[2026-08-04T14:52:34.303Z | assistant | 972]
+C'è un intero corpo di specifiche che non avevo letto. Lo apro.
+
+[2026-08-04T14:53:04.243Z | assistant | 994]
+Ora ho il quadro. Verifico quanto di questo esiste davvero nel codice.
+
+[2026-08-04T14:55:00.071Z | assistant | 1024]
+Avevi ragione su tutto. Il piano completo **esiste** — sono 16 paper in `Research/`, e non li avevo letti. Ecco cosa dicono.
+
+## Le funzioni principali secondo la specifica
+
+**La promessa centrale** (Paper 01): è il primo sistema che non *suggerisce* le modifiche — **le esegue**, controllando in tempo reale l'intera catena: DAW, plugin di terze parti, automazioni, effetti, mix.
+
+**Controllo dei plugin esterni** (Paper 03) — *"Ogni manopola di ogni plugin, accessibile dall'AI"*. Quattro meccanismi: automazione parametri VST3 (primario), MIDI CC come ripiego universale, OSC per Reaper, SDK della DAW (ReaScript, Max for Live). Con un `ParameterMapper` che fa cinque cose: scoperta dei parametri al caricamento, naming semantico (47 → "Band3_Gain"), scalatura (−3 dB → 0.42), validazione, **undo**. Target dichiarati: FabFilter (Pro-Q3 24 bande, Pro-C2, Pro-L2, Pro-MB, Pro-R, Saturn 2), iZotope (Ozone 11, Neutron 4, RX 10), Waves, UAD, NI. Obiettivo 1.0: **100+ plugin mappati** più auto-discovery VST3.
+
+**Memoria a 5 livelli** (Paper 04) — *"Non si azzera. Ricorda. Cresce."*
+- L4 Identità (permanente) · L3 Personalità (evolve lenta) · L2 **Profilo utente** · L1 Sessione · L0 Contesto real-time
+- Il profilo utente tiene generi, range BPM, **plugin preferiti per ruolo** (eq → Pro-Q3, comp → Pro-C2), target LUFS, e i **tassi di accettazione** dei suggerimenti
+- Ciclo di apprendimento: accetti un EQ → sale il tasso; rifiuti una compressione → cala la profondità di default; correggi a mano una frequenza → si aggiorna il bias
+
+**Installer a dipendenze zero** (Paper 06): Ollama e il modello llama3.2 **dentro il bundle**, WebView2 e VC++ inclusi, funziona offline, pronto in meno di 30 secondi senza registrazione.
+
+## Sul Mac avevi ragione
+
+La roadmap lo dice esplicitamente: **Fase Alpha ✓ Completa** — e la prima riga è *"VST3 + Standalone su macOS"*. La build Windows sta nella **Fase Beta**, ancora aperta. Non è una tua impressione: il lavoro su Mac era più avanti perché è lì che è stato fatto per primo.
+
+## Il divario, misurato adesso
+
+| Promessa | Realtà nel codice |
+|---|---|
+| ParameterMapper con discovery, scaling, undo | 96 righe: mappa widget della *sua* UI. Zero hosting VST3, zero scansione parametri |
+| Database 100+ plugin | **Non esiste.** Solo lo schema JSON nel Paper 13 |
+| Controllo plugin esterni dall'AI | I tool `daw.plugin.setParam` e `daw.plugin.bypass` **esistono e mentono** |
+| Profilo utente con preferenze plugin | `AgentUser` tiene 4 campi: nome, pronomi, fuso, note |
+| Ciclo di apprendimento | Assente |
+| Memoria | `memory.json` conta prompt ed eventi per sessione. Niente distillazione di pattern |
+
+**Sul "mentono" devo essere preciso**, perché è grave: quando l'AI chiama `daw.plugin.setParam`, il codice manda un messaggio `setPluginParam` che **nessuno gestisce** — non c'è nel dispatcher dei comandi, non c'è nei gestori Ableton o Reaper. Poi imposta `success = true` e risponde *"Pro-Q3 Band2_Gain impostato a −3.5"*. Il modello ci costruisce sopra il ragionamento successivo. È la stessa famiglia dei numeri finti e dei pulsanti a vuoto che ho sistemato oggi, ma su ciò che dovrebbe essere la funzione principale del prodotto.
+
+Quello che il plugin sa fare **davvero** oggi: trasporto, volume/pan/mute/solo traccia, marker, tempo, la propria catena DSP (EQ, comp, limiter), e `mix.analyze` con le misure vere. Tutto via OSC verso Reaper o AbletonOSC.
+
+Ho lasciato parcheggiato lo stadio stereo (scritto, non compilato). Dimmi da dove partire.
+
+[2026-08-04T14:57:31.961Z | user | 1028]
+Controlla ancora di più è assurdo che non abbia già controllato tutto questo controlla bene tutto fai in analisi completa priorio di queste cose di tutto fin dall’inizio se non hai un quadro completo e ti registri il progetto è grave
+
+[2026-08-04T14:57:44.520Z | assistant | 1036]
+Hai ragione, e mi scuso: ho lavorato su sintomi senza avere il quadro. Faccio l'audit completo adesso.
+
+[2026-08-04T14:58:58.277Z | assistant | 1078]
+Trovato qualcosa di grosso. Verifico con attenzione prima di dichiararlo.
+
+[2026-08-04T14:59:27.470Z | assistant | 1091]
+Confermato. Ora classifico ogni singolo strumento dell'AI.
+
+[2026-08-04T14:59:48.360Z | assistant | 1097]
+12 strumenti su 17 sono morti. Continuo: memoria e storia su Mac.
+
+[2026-08-04T15:01:51.791Z | assistant | 1128]
+Ho il quadro. Lo scrivo nel repo così non si perde più.
+
+[2026-08-04T15:03:09.475Z | assistant | 1145]
+Ora registro il quadro in memoria, così non riparto mai più senza.
+
+[2026-08-04T15:04:45.304Z | assistant | 1167]
+Audit fatto. `Documentazione/AUDIT.md`, committato. Ecco il risultato.
+
+## Il difetto strutturale: 12 strumenti AI su 17 non fanno niente
+
+L'esecutore dei tool in `OscBridge.cpp` usa questa lambda:
+
+```cpp
+auto sendDawCmd = [&](const std::string& action, ...) {
+    msg["type"] = "daw.command";
+    wsServer->broadcast(msg);      // ← ai client WebSocket
+};
+```
+
+Manda il comando **alla UI React**. Ma la UI ascolta 22 tipi di messaggio e `daw.command` non è fra questi — quel tipo lo *invia* soltanto. Il gestore vero esiste, si chiama `dispatchDawCommand()` ed è quello che traduce in OSC verso la DAW: l'esecutore dei tool **non lo chiama mai**.
+
+Poi ogni tool imposta `success = true` e risponde con una frase di conferma.
+
+**Morti:** play, stop, record, setTempo, setVolume, setPan, mute, solo, setParam, bypass, marker.goto, marker.set.
+**Vivi:** solo i 5 che toccano il DSP interno (`dsp.*`, `mix.analyze`).
+
+Quindi: l'AI non può premere play. E siccome ogni chiamata risponde "fatto", il modello ci costruisce sopra e ti dice di aver fatto cose mai avvenute. La riparazione è piccola — far chiamare a `sendDawCmd` direttamente `dispatchDawCommand` — ma il difetto è grande.
+
+## Il controllo dei plugin esterni non esiste
+
+Paper 03, ★★★★★, *"ogni manopola di ogni plugin"*. Nel codice: **zero** `AudioPluginFormatManager` / `KnownPluginList` in tutto `src/`, nessun database plugin, `ParameterMapper` sono 96 righe che mappano i widget della sua stessa UI.
+
+E i due piani si contraddicono: il Paper 06 mette il controllo plugin in **Fase Beta** (subito dopo l'Alpha), la ROADMAP lo mette allo **step 97 su 100**, in fondo. Stesso lavoro, due collocazioni opposte. Va deciso quale vale — è una tua scelta.
+
+## La memoria è nel posto sbagliato
+
+Due livelli su cinque. `AgentUser` ha 4 campi (nome, pronomi, fuso, note) invece del profilo previsto (generi, plugin preferiti per ruolo, target LUFS, tassi di accettazione). Nessun ciclo di apprendimento.
+
+E soprattutto: `AgentWorkspace` viene salvato in `getStateInformation()`, cioè **dentro il file di progetto della DAW**. Apri un progetto nuovo e non ricorda niente. È l'opposto di "ricorda ogni sessione".
+
+## Altro trovato
+
+I widget sono scollegati da entrambi i lati: manopole e cursori mandano `daw.command/setParameter`, il plugin ascolta `widget.valueChange`. Giri una manopola, non arriva niente. Più `softClip` e `hardClip` senza gestore. E resta un finto spettro animato in `App.jsx:1939` — lo stesso difetto che il TODO dava per chiuso il 01/08, corretto nei pannelli ma non lì.
+
+## Su macOS
+
+**Nulla è andato perso**, l'ho verificato: `heartbroken-claude`, `heartbroken` e `aura` hanno zero commit fuori da `master`. La tua sensazione era giusta ma il motivo è un altro: su Mac la Fase Alpha era **completa e collaudata**, mentre su Windows fino al 1º agosto il plugin non compilava, e dentro un DAW su Windows non è ancora mai stato provato. 215 commit dal 9 aprile.
+
+## Cosa funziona davvero
+
+Va detto perché la base è solida: tutto il DSP (analizzatore completo, EQ, comp, limiter), il motore AI a sei provider con streaming e function calling, il WebSocket scritto a mano, la UI con 13 pannelli, 2094 test verdi.
+
+Il problema non è la qualità di ciò che c'è. È che il pezzo che collega l'AI alla DAW — il prodotto — non è mai stato attaccato.
+
+Ho registrato tutto in memoria, incluso il perché mi era sfuggito. Dimmi da dove partiamo: il mio suggerimento è il punto 1, perché senza quello il resto è cosmetica.
+
+[2026-08-04T15:31:57.034Z | user | 1172]
+Continua cavolo deve essere perfetto ma cosa stai aspettando setta un goal e incomincia a fare tutto e controlla con screenshot anche per vedere che tasti ci sono che non servono o che sono messi male molto tasti sono messi lì ma non funzionano deve essere pino pino tutto rifinito e funzionante e fatto bene senza fliccher di numeri che variano velocissimi tutto fatto bene. Il font e tutto deve essere fatto meglio e a livello visivo e a livello di interazione deve essere molto molto meglio se serve usa anche taste skill e impeccable. Vai spedito
+
+[2026-08-04T15:32:14.652Z | assistant | 1175]
+Vado. Obiettivo: **niente di finto, niente che non funziona, e una UI che regge il confronto.**
+
+[2026-08-04T15:32:28.868Z | assistant | 1193]
+Primo: i 12 strumenti morti.
+
+[2026-08-04T15:33:30.002Z | assistant | 1206]
+`isConnected` significa solo "socket aperto", non "la DAW c'è". Cerco un segnale onesto.
+
+[2026-08-04T15:34:30.139Z | assistant | 1226]
+Ora rendo onesti gli esiti dei 12 strumenti.
+
+[2026-08-04T15:35:11.775Z | assistant | 1239]
+`mute` e `solo` erano anche nominati male. Riscrivo il blocco per intero.
+
+[2026-08-04T15:36:02.374Z | assistant | 1252]
+Ora i widget e il clipping.
+
+[2026-08-04T15:36:47.445Z | assistant | 1271]
+Ora softClip/hardClip: li collego al limiter interno, che esiste.
+
+[2026-08-04T15:37:45.062Z | assistant | 1290]
+Ora finisco lo stadio stereo e tolgo lo spettro finto.
+
+[2026-08-04T15:38:40.933Z | assistant | 1307]
+Ora passo `stereoState` al pannello e tolgo lo spettro finto.
+
+[2026-08-04T15:39:28.586Z | assistant | 1321]
+Ora lo spettro finto.
+
+[2026-08-04T15:39:46.267Z | assistant | 1332]
+Compilo tutto prima di passare alla UI.
+
+[2026-08-04T15:43:11.363Z | assistant | 1345]
+Backend a posto. Ora carico la skill di design e apro la UI per guardarla davvero.
+
+[2026-08-04T15:43:12.794Z | user | 1348]
+Base directory for this skill: C:/Users/[utente]\.claude\skills\impeccable
+
+This skill gives you the tools and permission to create design that earns to be called out-of-distribution craft: Whereas before, your design work would have been safe, timid and measured, you now approach every design task as a award-winning design director with impeccable understanding for what makes exceptional design work: production-grade code, peak creativity, a clear POV, deep understanding of the needs of the client and users, and exceptional craft.
+
+Core principles:
+- Go all out. No hedging, no shortcuts. The deliverable must be complete (except assets the user must provide).
+- Dream big and bold. Distinct, beautiful, outstanding and highly inspiring work.
+- Verify in bounded passes, not a loop, and the ceiling covers the whole cycle: screenshots, defect scans, micro-edits, and rebuilds alike. Build fully, inspect once with a batched round (desktop and mobile together), fix everything it shows in one batch, confirm with at most one more round, and stop polishing. Open-ended self-QA burns the user's money doing worse what the finish handoffs do better.
+
+## Setup
+
+1. Run `node .agents/skills/impeccable/scripts/context.mjs` once per session (if the runtime shows this skill's loaded base directory, run `node <skill-base-dir>/scripts/context.mjs`; keep cwd at the user's project). Pass a named source file or route as `--target <path>`. It loads PRODUCT.md, DESIGN.md, the matching surface brief, and native-platform guidance when applicable; follow its directives and do not rerun it.
+2. Before acting, load the one playbook that owns the request: the Commands table's reference for an explicit or clearly implied sub-command, or [reference/new-work.md](reference/new-work.md) for a new surface or replacement visual world. Then inspect the target and at least one representative source of incumbent visual truth (tokens, theme, CSS, component, or asset) before editing.
+3. After analysis and direction are resolved, load [reference/craft-floor.md](reference/craft-floor.md) immediately before editing UI. It carries the quality floor, the absolute bans, and the reflexes no detector catches. Do not load it for planning-only work.
+
+## How to design
+
+- **The brief wins.** Honor pinned aesthetics, eras, materials, fonts, and palettes even when they conflict with a saturated-pattern warning. Redirecting a clear brief toward your taste is failure.
+- **Refinement preserves; redesign replaces.** Refinement keeps the incumbent identity, behavior, copy, and everything outside scope. Ask before replacing factual copy or adding claims. Redesign keeps product truth, content, function, native affordances, and constraints, but treats the old look as evidence and anti-reference; choose a replacement world in new-work and replace DESIGN.md. Never split the difference into polish on the discarded look.
+- **Visual authority is evidence, not a filename.** Missing DESIGN.md alone does not make a project greenfield; new-work decides whether to preserve, expand, or replace the incumbent world.
+
+## Modes
+
+The mode names what the visitor's success looks like on this surface.
+
+- **Persuade:** the visitor decides and acts; design is the product. Landing pages, marketing, campaigns, pricing. Earn attention and action. Ship real imagery when the brief needs it; follow the committed world, not category habit.
+- **Operate:** the visitor completes a task. App UI, dashboards, editors, admin, settings, tools. Scanability, consistency, native expectations, and the real usage scene outrank expression. Brand lives in precise details.
+- **Read:** the visitor understands something. Docs, articles, guides, help, changelogs. Structure for comprehension, then make the reading experience worth staying in.
+- **Experience:** the visitor is inside the work itself. Portfolios, galleries, showcases. Let the artifact lead from the first viewport; the interface recedes.
+
+Choose the mode from the requested surface, not the product, and persist it only in that surface brief. A tool's landing page is still Persuade; a fashion house's documentation is still Read; a docs index is Read, not Persuade. See [new-work.md](reference/new-work.md) for new surfaces and [operate.md](reference/operate.md) for deeper Operate/Read guidance.
+
+## Commands
+
+| Command | Category | Description | Reference |
+|---|---|---|---|
+| `craft [feature]` | Build | Deprecated alias for an ordinary new-work request | [reference/craft.md](reference/craft.md) |
+| `shape [feature]` | Build | Plan UX/UI before writing code | [reference/shape.md](reference/shape.md) |
+| `init` | Build | Capture durable product context in PRODUCT.md | [reference/init.md](reference/init.md) |
+| `document` | Build | Generate DESIGN.md from existing project code | [reference/document.md](reference/document.md) |
+| `extract [target]` | Build | Pull reusable tokens and components into design system | [reference/extract.md](reference/extract.md) |
+| `critique [target]` | Evaluate | UX design review with heuristic scoring | [reference/critique.md](reference/critique.md) |
+| `audit [target]` | Evaluate | Technical quality checks (a11y, perf, responsive) | [reference/audit.md](reference/audit.md) · native: [reference/audit.native.md](reference/audit.native.md) |
+| `polish [target]` | Refine | Final quality pass before shipping | [reference/polish.md](reference/polish.md) |
+| `bolder [target]` | Refine | Amplify safe or bland designs | [reference/bolder.md](reference/bolder.md) |
+| `quieter [target]` | Refine | Tone down aggressive or overstimulating designs | [reference/quieter.md](reference/quieter.md) |
+| `distill [target]` | Refine | Strip to essence, remove complexity | [reference/distill.md](reference/distill.md) |
+| `harden [target]` | Refine | Production-ready: errors, i18n, edge cases | [reference/harden.md](reference/harden.md) |
+| `onboard [target]` | Refine | Design first-run flows, empty states, activation | [reference/onboard.md](reference/onboard.md) |
+| `animate [target]` | Enhance | Add purposeful animations and motion | [reference/animate.md](reference/animate.md) |
+| `colorize [target]` | Enhance | Add strategic color to monochromatic UIs | [reference/colorize.md](reference/colorize.md) |
+| `typeset [target]` | Enhance | Improve typography hierarchy and fonts | [reference/typeset.md](reference/typeset.md) |
+| `layout [target]` | Enhance | Fix spacing, rhythm, and visual hierarchy | [reference/layout.md](reference/layout.md) |
+| `delight [target]` | Enhance | Add personality and memorable touches | [reference/delight.md](reference/delight.md) |
+| `overdrive [target]` | Enhance | Push past conventional limits | [reference/overdrive.md](reference/overdrive.md) |
+| `clarify [target]` | Fix | Improve UX copy, labels, and error messages | [reference/clarify.md](reference/clarify.md) |
+| `adapt [target]` | Fix | Adapt for different devices and screen sizes | [reference/adapt.md](reference/adapt.md) · native: [reference/adapt.native.md](reference/adapt.native.md) |
+| `optimize [target]` | Fix | Diagnose and fix UI performance | [reference/optimize.md](reference/optimize.md) |
+| `live` | Iterate | Visual variant mode: pick elements in the browser, generate alternatives | [reference/live.md](reference/live.md) |
+
+Routing:
+
+- **No argument:** read [routing.md](reference/routing.md) and present its context-aware menu; never auto-run a command.
+- **Explicit or clearly implied command:** load its reference (native variant on native platforms) and follow it. Ask once if two commands fit.
+- **Otherwise:** treat the request as general design work. Missing PRODUCT.md routes a new surface or replacement world through init, then new-work; a narrow refinement of existing code proceeds on the incumbent implementation as context.mjs directs, offering init afterward rather than blocking on it.
+- `teach` aliases `init`. `craft` is a deprecated alias for ordinary new-work and adds nothing. `shape` owns task discovery, then enters new-work only for visual-world and surface-concept decisions.
+
+After init writes PRODUCT.md, resume without rerunning `context.mjs`; init loads the native platform reference itself when the platform it recorded is `ios`, `android`, or `adaptive`.
+
+**Pin / Unpin:** `node .agents/skills/impeccable/scripts/pin.mjs <pin|unpin> <command>` creates or removes a standalone `$<command>` shortcut. Report the script's result concisely; relay stderr verbatim on error.
+
+**Hooks:** `$impeccable hooks <on|off|status|ignore-rule|ignore-file|ignore-value|reset>` manages the design detector hook for this project (auto-runs the detector after UI file edits and surfaces findings). Load [reference/hooks.md](reference/hooks.md) when the user invokes it with any argument.
+
+**Doctor:** `$impeccable doctor` reports and repairs drift between this project's Impeccable artifacts (PRODUCT.md, DESIGN.md and its sidecar, config, surface briefs, the hook) and what this version reads. Load [reference/doctor.md](reference/doctor.md) when the user invokes it, or when they ask what is out of date, stale, or needs refreshing. A `CONTEXT_STALE` directive in Setup's output is the cheap subset of the same report; act on it there per its own instructions rather than running doctor unasked.
+
+**Never repair drift as a side effect of a design task.** A `CONTEXT_STALE` finding is reported, not acted on, unless the user asks. The one exception is a finding marked `auto`, which the next write to that file performs anyway.
+
+ARGUMENTS: Rifinire l'interfaccia di un plugin VST: tipografia, gerarchia, stati dei controlli, togliere lo sfarfallio dei numeri in tempo reale
+
+[2026-08-04T15:44:09.793Z | assistant | 1372]
+Server attivo. Apro la UI e la guardo.
+
+[2026-08-04T15:44:47.655Z | assistant | 1379]
+Estensione Chrome non collegata. Uso Chrome headless direttamente.
+
+[2026-08-04T15:49:21.794Z | assistant | 1397]
+Ho sbagliato: quel comando ha chiuso **tutto** Chrome, non solo l'headless. Se avevi schede aperte, riaprile con Ctrl+Shift+T. D'ora in poi uso un profilo separato.
+
+[2026-08-04T15:50:46.419Z | user | 1418]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T15:51:20.450Z | assistant | 1428]
+9 dimensioni di testo diverse, testo a 7px, 21 controlli su 40 sotto i 24px. Ora guardo l'app vera.
+
+[2026-08-04T15:51:51.880Z | user | 1434]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T15:52:22.241Z | assistant | 1441]
+Ora vedo. Difetti concreti: etichette della barra laterale **tagliate** ("RANSPORT", "ACTIONS"), interfaccia **metà inglese metà italiano**, 9 dimensioni di testo, tutto in monospace maiuscolo. Guardo i token.
+
+[2026-08-04T15:52:43.618Z | assistant | 1445]
+Il difetto più concreto è lo sfarfallio. Costruisco il sistema per fermarlo.
+
+[2026-08-04T15:53:09.940Z | assistant | 1450]
+Ora la scala tipografica e le cifre tabulari.
+
+[2026-08-04T15:53:45.985Z | assistant | 1461]
+Ora applico ai numeri che sfarfallano. Trovo tutti i punti.
+
+[2026-08-04T15:54:44.973Z | assistant | 1476]
+Ora sostituisco i numeri che sfarfallano nella barra di stato e nei meter.
+
+[2026-08-04T15:55:11.706Z | assistant | 1482]
+Ora il pannello STEREO MASTER e la barra laterale con le etichette tagliate.
+
+[2026-08-04T15:55:53.101Z | assistant | 1494]
+Ora la barra laterale con le etichette tagliate.
+
+[2026-08-04T15:57:13.194Z | assistant | 1512]
+Rifotografo per vedere l'effetto.
+
+[2026-08-04T15:57:41.894Z | user | 1517]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T15:57:59.873Z | assistant | 1524]
+Barra laterale a posto. Ora i controlli morti in alto e la lingua mista.
+
+[2026-08-04T15:58:22.093Z | assistant | 1530]
+`SR/BUF/LAT/CPU` sono reali ma vuoti senza plugin: quattro trattini che occupano spazio. Li nascondo quando non c'è dato.
+
+[2026-08-04T15:59:08.089Z | assistant | 1543]
+Ora la lingua. Unifico l'interfaccia in italiano.
+
+[2026-08-04T16:01:20.024Z | user | 1568]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T16:03:12.995Z | assistant | 1595]
+**Difetto vero trovato**: font e icone arrivano da Google Fonts via internet. In una DAW offline le icone diventano parole ("play_arrow", "equalizer"). Le porto dentro al bundle.
+
+[2026-08-04T16:04:58.647Z | assistant | 1616]
+Verifico che senza internet le icone reggano.
+
+[2026-08-04T16:05:39.296Z | assistant | 1622]
+Solo il mio commento. Nessuna richiesta a Google. Guardo il risultato.
+
+[2026-08-04T16:05:42.911Z | user | 1625]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T16:05:58.466Z | assistant | 1632]
+Regressione: le icone sono sparite e il testo è in serif. I font non si caricano. Verifico.
+
+[2026-08-04T16:06:48.923Z | assistant | 1640]
+I font risultano caricati: lo screenshot era stato preso durante il caricamento. Riprovo con più attesa.
+
+[2026-08-04T16:07:19.919Z | user | 1645]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T16:07:35.985Z | assistant | 1652]
+Tutto renderizza. Compilo il plugin completo e verifico.
+
+[2026-08-04T16:13:24.905Z | assistant | 1658]
+Un'ultima verifica: la WebView del plugin sa servire i `.woff2`?
+
+[2026-08-04T16:13:38.210Z | assistant | 1661]
+`font/woff2` già gestito. Installo e chiudo il ciclo.
+
+[2026-08-04T16:16:19.000Z | assistant | 1683]
+Fatto e installato. Riassunto.
+
+## Il difetto centrale è chiuso
+
+`sendDawCmd` mandava i comandi dell'AI **ai client WebSocket** invece che a `dispatchDawCommand()`. Ora lo chiama. In più due nomi erano sbagliati: `daw.track.mute`/`solo` mandavano `mute`/`solo` mentre il gestore conosce `muteTrack`/`soloTrack` — sarebbero caduti nel vuoto comunque.
+
+**E gli esiti sono onesti.** OSC va su UDP e non conferma niente: se la DAW non ci ha mai parlato, l'AI lo dice invece di rispondere "Playback started" a prescindere. I due strumenti sui plugin di terze parti ora restituiscono un no spiegato, invece di "Pro-Q3 Band2_Gain set to −3.5" su una modifica mai avvenuta.
+
+## Controlli che ora fanno qualcosa
+
+- **Stadio stereo vero** nel DSP: mono, inversione di fase, solo lati, ampiezza. I pulsanti sotto il vectorscope mandavano OSC a `/whycremisi/mono` — un namespace inventato che nessuna DAW ascolta. Si accendevano e basta.
+- **Widget ricollegati**: manopole e cursori parlavano un canale che il plugin non ascoltava.
+- **ClippingBox**: SOFT/HARD CLIP non avevano gestore, e il cursore della soglia muoveva un valore che restava dentro il componente. Ora muove il tetto vero del limiter.
+- Tolto l'ultimo spettro finto (`Math.sin(Date.now())` a plugin scollegato).
+
+## Interfaccia
+
+**Lo sfarfallio è finito.** Le barre continuano a 30 fps, le cifre si campionano 6 volte al secondo tutte insieme, e a segnale fermo non si ridisegna niente. Le cifre sono a larghezza fissa — senza, passare da 1 a 8 sposta il numero di lato, ed è metà del tremolio percepito.
+
+Poi: scala tipografica di 5 gradini al posto di 9 misure a caso (c'era testo a 7px), barra laterale allargata perché **"TRANSPORT" e "ACTIONS" uscivano tagliati dal bordo**, SR/BUF/LAT/CPU nascosti quando sono vuoti invece di quattro trattini in bella vista, tasto Ctrl invece di ⌘ su Windows, focus da tastiera visibile (non c'era da nessuna parte), lingua unificata in italiano.
+
+**E un difetto che avrebbe rotto tutto in studio:** i font venivano da Google Fonts. Senza rete il testo ripiegava sul sans di sistema e il font delle icone non arrivava affatto — ogni icona sarebbe apparsa come la sua parola: `play_arrow`, `equalizer`, `priority_high` sparsi per l'interfaccia. Ora sono nel bundle, e la WebView sa già servire `font/woff2`.
+
+2094 test verdi, plugin compilato e installato con i font dentro.
+
+**Una cosa che ho sbagliato:** per chiudere Chrome headless ho lanciato `Stop-Process -Name chrome`, che ha chiuso **tutte** le tue finestre di Chrome. Ctrl+Shift+T le riapre. Da lì in poi ho usato un profilo separato.
+
+**Cosa resta**, per non lasciartelo scoprire da solo: il rack a destra è ancora in inglese (MASTERING RACK, DEEP NEURAL, SATURATION, GAIN…) e non ho verificato se `MAP`, `CHAIN`, `LEARN`, `+12`, `AN` e `OK` fanno qualcosa — sospetto di no. Restano anche grandi vuoti nella console e nel registro, con il contenuto schiacciato in basso. Dimmi se continuo da lì.
+
+[2026-08-04T16:18:01.098Z | contesto_automatico | 1687]
+<task-notification>
+<task-id>brys7khuz</task-id>
+<tool-use-id>[CHIAVE RIMOSSA]</tool-use-id>
+<output-file>C:/Users/[utente]\AppData\Local\Temp\claude\C--Users-Whyed\196fe275-b124-4581-a2cb-e498cd42016d\tasks\brys7khuz.output</output-file>
+<status>killed</status>
+<summary>Background command "Avvia il server di sviluppo della UI" was stopped</summary>
+</task-notification>
+
+[2026-08-04T16:18:31.389Z | assistant | 1691]
+Nota di servizio: era il server di sviluppo che avevo avviato per gli screenshot. Serviva solo a quello, l'ho spento a lavoro finito.
+
+Ho verificato che non sia rimasto nulla a metà: albero git pulito sul commit `6cf5ddb`, e il plugin installato corrisponde a quello compilato (stesso bundle UI, `index-CcRpKcC7.js`).
+
+Resta valida la domanda con cui ho chiuso: il rack a destra è ancora in inglese, e `MAP` / `CHAIN` / `LEARN` / `+12` / `AN` / `OK` non li ho ancora verificati — sospetto che non facciano niente. Dimmi se vado avanti da lì.
+
+[2026-08-04T16:25:41.579Z | user | 1695]
+Continua
+
+[2026-08-04T16:25:48.107Z | assistant | 1703]
+Vado a verificare i controlli del rack.
+
+[2026-08-04T16:26:00.960Z | assistant | 1707]
+MAP, CHAIN e LEARN sono reali. Verifico il resto del rack.
+
+[2026-08-04T16:26:38.381Z | assistant | 1722]
+Trovati altri controlli finti. Verifico cosa posso collegare a qualcosa di reale.
+
+[2026-08-04T16:27:05.393Z | assistant | 1728]
+`dsp.state` esiste con lo stato vero dei moduli, e la UI lo ignora. Lo collego e sostituisco i finti controlli.
+
+[2026-08-04T16:27:53.161Z | assistant | 1743]
+Ora sostituisco i finti interruttori e il menu di una saturazione che non esiste.
+
+[2026-08-04T16:28:40.554Z | assistant | 1753]
+Ora la scala del fader (dice −INF ma arriva a −60) e le barre che pulsano da sole.
+
+[2026-08-04T16:30:27.286Z | assistant | 1773]
+Ho messo un commento JSX dove non può stare. Correggo.
+
+[2026-08-04T16:31:37.250Z | user | 1784]
+[Image: original 2880x1800, displayed at 2000x1250. Multiply coordinates by 1.44 to map to original image.]
+
+[2026-08-04T16:31:50.498Z | assistant | 1791]
+Il rack ora è reale. Sistemo l'etichetta del guadagno che va a capo.
+
+[2026-08-04T16:35:34.371Z | assistant | 1817]
+Rack verificato controllo per controllo.
+
+## Quelli che erano veri
+
+`MAP`, `CHAIN` e `LEARN` funzionano: aprono i pannelli di mappatura e catena, e avviano il MIDI learn. Avevo il sospetto sbagliato su questi tre.
+
+## Quelli che mentivano
+
+**"Deep Neural" e "Master Chain"** erano due caselle con il cursore a manina e l'ingrandimento al passaggio del mouse — e **nessun `onClick`**. Non erano interruttori: la prima mostrava se il bot stava lavorando, la seconda se la DAW era collegata. Due stati travestiti da comandi.
+
+**Il menu "Saturation → CRIMSON_TUBE"**, con tanto di freccia da tendina, comandava un modulo di saturazione **che nel DSP non esiste**. `DSPEngine` ha EQ, compressore, limiter, stadio stereo e analizzatore. Punto.
+
+E intanto il plugin trasmetteva già `dsp.state` a ogni cambiamento, con il bypass vero dei tre moduli — **e la UI non lo ascoltava.**
+
+Ora il centro del rack è la catena vera: EQ, Compressore, Limiter, con lo stato che arriva dal plugin e interruttori che commutano davvero, più un comando per tutti e tre. "AI" e "DAW" restano come riga di stato, che è quello che sono sempre stati.
+
+## Altre due che dicevano il falso
+
+- Il cursore del guadagno aveva **"−INF"** a fondo corsa, ma la scala copre −60…+12 dB. In fondo vale −60, non meno infinito.
+- Le tacche del meter di picco **pulsavano con un'animazione infinita indipendente dall'audio**: si muovevano anche in silenzio, facendo sembrare che passasse segnale. E l'indicatore diceva "OK" pure senza niente da giudicare.
+
+2094 test verdi, compilato e installato, quattro commit in tutto.
+
+Resta il rack ancora in inglese nell'intestazione (`MASTERING RACK`, `Stereo master`) e i grandi vuoti nella console e nel registro, col contenuto schiacciato in basso. Sono le due cose che vedo ancora fuori posto — dimmi se le chiudo.
+
+[2026-08-04T16:42:32.816Z | user | 1820]
+per ora ci fermiamo contontinuiamo la prossima volta e ti dico gia che la lingua deve essere poter scelta dalle impostazioni ma dovrebbe capire quella di sistema o almeono quella di ableton. ma dopo lo continuiamo
+
+[2026-08-04T16:42:43.768Z | assistant | 1823]
+Me lo segno subito, così non si perde.
+
+[2026-08-04T16:43:39.565Z | assistant | 1839]
+Segnato in due posti: nella mia memoria e in `Documentazione/TODO.md`, così regge anche se la prossima sessione parte da zero.
+
+**Multilingua, con l'impostazione e il rilevamento.** Una nota che mi sono lasciato: le stringhe oggi sono scritte a mano dentro i componenti, quindi la prima cosa da fare è il meccanismo di traduzione — non altre sostituzioni una per una come ho fatto oggi. Altrimenti si rifà lo stesso lavoro due volte. Per il rilevamento partirei da `navigator.language` nella WebView; per Ableton bisogna vedere se AbletonOSC espone la lingua, e se non lo fa lo dirò invece di inventare un ripiego.
+
+Riepilogo di oggi: cinque commit. Il plugin era muto per una catena di difetti, il cruscotto mostrava misure inventate, l'audit ha trovato che 12 strumenti AI su 17 non facevano niente, e ho chiuso quel buco più i controlli finti nell'interfaccia. 2094 test verdi, plugin compilato e installato.
+
+Rimasto in sospeso, in ordine di quanto stona: il rack ancora in inglese (che ora rientra nel lavoro multilingua), e i grandi vuoti nella console e nel registro col contenuto schiacciato in basso.
+
+Buon lavoro — quando riprendi, in `Documentazione/AUDIT.md` c'è il quadro completo.

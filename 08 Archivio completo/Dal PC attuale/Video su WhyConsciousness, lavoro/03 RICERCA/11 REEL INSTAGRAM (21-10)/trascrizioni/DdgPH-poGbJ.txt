@@ -1,0 +1,9 @@
+lingua en 1.00
+[  0.0-  4.5] These orb animations are insanely popular right now and somebody just open-sourced them.
+[  4.5-  8.2] It's called Thinking Orbs and it's a whole library of orb animations,
+[  8.2- 12.2] one for each state your product goes through, ready to drop into an app or a site.
+[ 12.2- 15.4] I keep reaching for these in any interface that has a waiting state
+[ 15.4- 19.1] and they slot into almost any kind of app without looking out of place.
+[ 19.1- 23.0] Nothing about them slows a page down, they respect reduced motion out of the box
+[ 23.0- 28.5] and the whole set is MIT licensed so you can ship them in a paid product without asking anyone.
+[ 28.5- 31.8] Follow and comment Orbs to get the repo in your DMs.

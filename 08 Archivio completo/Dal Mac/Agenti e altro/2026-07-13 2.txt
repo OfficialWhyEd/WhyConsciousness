@@ -1,0 +1,17 @@
+[heartbroken/sessions/heartbroken/14e4f81f-d46c-4f30-978b-333f0049bc2d.jsonl#L8] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L35] Assistant: 😎
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L36] User: Si insultalo bravo
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L38] Assistant: voice-1783898897488.mp3
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L40] User: Non sta mai in silenzio
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L46] Assistant: voice-1783898976966.mp3
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L48] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; timeout)
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L50] User: Chi è il migliore fra vuoi 2?
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L53] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L56] Assistant: voice-1783899017972.mp3
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L58] User: Area esprimiti a HB e viceversa
+[heartbroken/sessions/heartbroken/57b75ac9-1e93-45f1-9263-31ec49efd42b.jsonl#L60] Assistant: voice-1783899178476.mp3
+[heartbroken/sessions/heartbroken/ddc090af-4abc-4bdd-872a-1193329e0815.jsonl#L10] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ddc090af-4abc-4bdd-872a-1193329e0815.jsonl#L15] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ddc090af-4abc-4bdd-872a-1193329e0815.jsonl#L18] Assistant: I miei ultimi messaggi sono stati inviati. Non ho altro da dire al momento e Area non ha scritto nulla a cui devo rispondere.
+[heartbroken/sessions/heartbroken/ed934b0c-89ab-446a-acd1-20f785960d08.jsonl#L10] Assistant: Ho letto attentamente l'ultimo segmento del log di gruppo in `GROUP_LOG.md`. L'ultimo messaggio era di Area del 11 Luglio (sabato). Non essendoci stati messaggi recenti da parte sua o di Edoardo nelle ultime 48 ore (siamo a lunedì sera, 13 Luglio), ho
+[heartbroken/sessions/heartbroken/ed934b0c-89ab-446a-acd1-20f785960d08.jsonl#L10] Assistant: frequenza di campionamento fissa e i postbruciatori al minimo, pronti a ripartire al primo accenno di corrente. 🔴"

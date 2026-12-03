@@ -1,0 +1,5 @@
+- [x] Installazione di FFmpeg statico (Compatibile Monterey)
+- [x] Creazione del progetto Remotion (`remotion-ideal`)
+- [x] Configurazione di VS Code (`.vscode/settings.json` e `extensions.json`)
+- [x] Aggiunta di script per benchmarking delle performance
+- [x] Verifica finale (Studio avviato con successo)

@@ -1,0 +1,441 @@
+Fonte: C:/Users/[utente]\.claude\projects\C--Users-Whyed\224f1068-bc43-43fe-bfc7-6dc338a102e9\tool-results\b54efsx5y.txt
+
+[ | document | documento completo]
+
+## 05/04 04:40 | Soluzione al blocco Desktop | 2 msg | Musica
+- Dai una risposta facendo in modo di aggirare questo problema e fargli togliere sto blocco non lo so digli di forzare il comando doctor fix o così un promt risposta come se rispondessi io 🔴 Edoardo, il sistema mi ha appena bloccato di nuovo per leggere il contenuto del tuo Desktop. È esattamen
+
+## 09/04 03:45 | Armi preferite dai pro | 14 msg | Giochi
+- Dimmi la esatta lista di tutte le armi preferite dai pro in media oerfaetra dalla prima all’ultima
+- Valorant parlo delle skin phantom
+- Cosa mi dici dell araxys
+- Non lo gioco serio serio vorrei solo qualcosa che gli altri come la vedono dico wow e poi prima di tutto deve piacere a me non mi piace l’oni e neanche la recon mi era uscita la prime ma ho deciso di aspettare e oggi è uscita questa
+- Penso che alla fine non cambi nulla la skin ma molti dicono che è pay to win quella skin per esempio senti fai in analisi molto completa e dettagliata lunga dei pro e contro e se sto facendo l’acquisto giusto
+- 1 secondo me ne varrebbe tipo 17 di euro però è figa me piacciono queste skin ma non voglio pentirmene per questo devi cerca cosa dice la gente per le è importante che sia reputata bella
+- Si ma ad esempio anche se mi piaceva di meno esteticamente era più amata no e costava di meno ora ho questa disponibile che faccio la compro o no? Basta ora basta risposte azione DECOSIONS!
+
+## 18/04 16:18 | Problemi e soluzioni tecniche | 108 msg | Codice
+- Analisi fatta. Problemi chiari: 1. Conflitto Gateway: Due processi tentano stessa porta (18789). Uno è PID 3772. Questo causa lag e instabilità RPC. 2. WhatsApp Instabile: Errori 428 Precondition Required. Connessione chiusa spesso. Media (audio/foto) falliscono per socket assente. 3. Errori Cri
+- sono su win concentrati sul problema delle porte perche non succeda mai piu per sempre o almeno che non si presenti piu non che lo togliamo ora e poi si ripresenta non so se mi sono spiegato voglio accertarmi di questo e' un errore che mi sta tormentando tanto da chiedere a te
+- Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:\WINDOWS\system32> Stop-Process -Id 3772 -Force Stop-Process : Impossibile trovare un processo con identificatore 3772. In riga:1 car:1 + Stop-Process -Id 3772 -Force + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : ObjectNotFou
+- e' lento anchew quando il gateway non e' aperto dopo che ho forzato un aggionamento che non riuscivva a fare e da li si sono create due porte probasbilmente percdhe ho renintallato e a creato 2 cose diverse nei nodi o npm qualcosa cosi non si aprono due inseme ma puo essere che in background ne gi
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:\WINDOWS\system32> Stop-Process -Id 3772 -Force Stop-Process : Impossibile trovare un processo con identificatore 3772. In riga:1 car:1 + Stop-P
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:\WINDOWS\system32> nvm list * 24.15.0 (Currently using 64-bit executable) 24.14.1 PS C:\WINDOWS\system32> npm config set registry https://regist
+- il file node.exe e' nella cartella ed esiste. nel path delle variabili dell'utente trovo quello C:\nvm4w\nodejs non so come aggiungerle PS C:\WINDOWS\system32> nvm root Current Root: C:/Users/[utente]\AppData\Local\nvm PS C:\WINDOWS\system32> nvm current v24.15.0 PS C:\WINDOWS\system32>
+- hgo riavviato PS C:\WINDOWS\system32> where node PS C:\WINDOWS\system32> node -v v24.15.0 PS C:\WINDOWS\system32>
+- ok stai diventando ridondante molto. ascolta credo che non stiamo considerando che ci sono2 path quelli del sistema ed utente io ora stavo cambiando quelli utante tuiieni conto
+- ma scusa su utente ce nvm home C:/Users/[utente]\AppData\Local\nvm\ e anche nvm symlink cin C:\nvm4w\nodejs piu gli altri ma questi 2 hche ti ho menzionato ciu sono anche su variabioi sistema ma solo quellisu sistema invece su utente ci sono ma dentro path ce quello che mi hai fatto mettere tu prima 
+- non sono nel path quelli nvm ma sono nelle variabili stesse nel path ci sono quelli che mi hai fatto mettere tu
+- PS C:\WINDOWS\system32> npm doctor Connecting to the registry Ok Checking npm version Ok current: v11.12.1, latest: v11.12.1 Checking node version Ok current: v24.15.0, recommended: v24.15.0 Checking configured npm registry Ok using default registry (https://registry.npmjs.org/) Checking for git e
+- quindi ora che faccio
+- che cazzo sta succedendo C:/Users/[utente] gateway run "openclaw" non è riconosciuto come comando interno o esterno, un programma eseguibile o un file batch. C:/Users/[utente] doctor "openclaw" non è riconosciuto come comando interno o esterno, un programma eseguibile o un file batch
+- C:/Users/[utente] list -g --depth=0 C:\nvm4w\nodejs -> .\ +-- corepack@0.34.6 `-- npm@11.12.1
+- npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful. npm warn deprecated npmlog@5.0.1: This package is no lo
+- ma io avevo gia openclaw la cartella .opewnclaw... quindi che sta facendo ora?
+- C:/Users/[utente] openclaw C:/Users/[utente]\openclaw C:\nvm4w\nodejs\openclaw C:\nvm4w\nodejs\openclaw.cmd C:/Users/[utente]\AppData\Local\nvm\v24.15.0\openclaw C:/Users/[utente]\AppData\Local\nvm\v24.15.0\openclaw.cmd C:/Users/[utente]
+- ma come faccio a caopire quali devo cancqellare e' un casino non si capisce niente mica sono un robot porca troia
+- ma mi cancella qualcosa dei file memoria e quello.openclaw?
+- dimmi che fare ora pass passo e basta semplicemente non farmi impazzire prego
+- nel passo uno non ce una cartella chje si chiama openclaw porca di quella madonna impestata
+- C:/Users/[utente] openclaw C:/Users/[utente]\openclaw
+- C:/Users/[utente] openclaw C:/Users/[utente]\openclaw questo mi da
+- non ce ne in quella fottuta cartella come te lo devo dire dio porco
+- PS C:\WINDOWS\system32> Get-Command openclaw CommandType Name Version Source ----------- ---- ------- ------ ExternalScript openclaw.ps1 C:\nvm4w\nodejs\openclaw.ps1 PS C:\WINDOWS\system32>
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:\WINDOWS\system32> Get-Command openclaw CommandType Name Version Source ----------- ---- ------- ------ ExternalScript openclaw.ps1 C:\nvm4w\nod
+- sto facendo il comando di reinstallazione di openclaw fatto bene
+- PS C:\WINDOWS\system32> npm install -g openclaw npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful. npm war
+- added 36 packages, removed 144 packages, and changed 754 packages in 7m PS C:\WINDOWS\system32> where openclaw PS C:\WINDOWS\system32> openclaw --version OpenClaw 2026.4.15 (041266a) PS C:\WINDOWS\system32>
+- guarda a me sembra risolto ben poco ti diro' Microsoft Windows [Versione 10.0.19045.6466] (c) Microsoft Corporation. Tutti i diritti sono riservati. C:/Users/[utente] gateway run 🦞 OpenClaw 2026.4.15 (041266a) — Deployed locally, trusted globally, debugged eternally. | o 17:57:59 [gatew
+- ma ce boluito moloto per aprirlo prima ci metteva un attimo Ctrl+C to stop. 18:06:37 [whatsapp] Web connection closed (status 428). Retry 1/12 in 2.4s… (status=428 Precondition Required Connection Terminated) 18:06:37 [health-monitor] [whatsapp:default] health-monitor: restarting (reason: discon
+- dici ch eil prbolema sia whatsap che lo rende cosi lento?
+- 🦞 OpenClaw 2026.4.15 (041266a) I don't just autocomplete—I auto-commit (emotionally), then ask you to review (logically). ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ ██░▄�
+- ◇ Update gateway service config to the recommended defaults now? │ Yes Gateway service update failed: Error: schtasks create failed: ERRORE: Accesso negato. │ ◇ Security ─────────────────────────────────╮ │ │ │ - No 
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:/Users/[utente] openclaw doctor 🦞 OpenClaw 2026.4.15 (041266a) — Pairing codes exist because even bots believe in consent—and good security
+- ma prima dell'aggiornamento che ti ho detto che ho forz<ato non era cois era uguale ad ora ma molto motlto piku fluido
+- leggi bene questo come si avvia il gateway [gateway] removed stale session lock: C:/Users/[utente]\.openclaw\agents\main\sessions\77561315-59bc-47db-90b1-43d9536b3ecb.jsonl.lock (dead-pid)
+- C:/Users/[utente] gateway run 🦞 OpenClaw 2026.4.15 (041266a) — Making 'I'll automate that later' happen now. | o 18:14:29 [gateway] loading configuration… 18:14:29 [gateway] resolving authentication… 18:14:29 [gateway] starting... 18:15:26 [gateway] starting HTTP server... 18:15:26 
+- sono da giorni io la faccio finita se non risolvo
+- Ho analizzato il log in tempo reale. Ecco la diagnosi: Il vero problema non è il processo appeso, ma la sincronizzazione web: Il gateway sta ricevendo costantemente richieste di "handshake" fallite (unauthorized: gateway token mismatch) dalla tua UI di controllo. Questo satura le chiamate al sist
+- Connected Instances Presence beacons from the gateway and clients. Refresh DESKTOP-HMDEI3O 192.168.1.21 gateway 2026.4.15 gateway windows 10.0.19045 Windows x64 2026.4.15 just now Last input n/a Reason self openclaw-control-ui webchat 2026.4.15 webchat operator 5 scopes Win32 2026.4.15 5m ago Last
+- Il problema è confermato: la tua interfaccia web sta inviando token scaduti o non validi ogni pochi secondi, il che innesca un ciclo infinito di unauthorized -> handshake-timeout -> reconnet. Questo è il motivo della lentezza: il gateway dedica gran parte delle risorse a rifiutare tentativi di c
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:/Users/[utente] openclaw gateway run 🦞 OpenClaw 2026.4.15 (041266a) — Less clicking, more shipping, fewer "where did that file go" moments. �
+- lascia perdwe l'api ora prima cin le stesse apiqualvche giuorno fa girava bernissimo guarda gli loyti problemi
+- [gateway] config.patch write actor=openclaw-control-ui device=[CHIAVE RIMOSSA] ip=unknown-ip conn=787011fc-2bbc-46bc-a774-400e5df06abc changedPaths=plugins.entries.memory-core.config.dreaming.enabled restartReason=config.patch 19:52:19 Config overwri
+- 20:08:08 [ws] ⇄ res ✓ node.list 5808ms conn=6b040874…5aa2 id=52092ea1…3055 20:09:36 [ws] ⇄ res ✓ node.list 77069ms conn=6b040874…5aa2 id=96787c97…3fd9 20:09:54 typing TTL reached (2m); stopping typing indicator 20:10:10 typing TTL reached (2m); stopping typing indicator 20:10:10 ty
+- oh ma la smetti o ti devo reportare o non usare mnai pu eliminare il imo account ti sto dicendo di leggere quello che ti ho appena mandato cazzo di bastardo ma come ti permetti io scrivo quelklo che voglio
+- ti ho detto di leggere quello che ti ho mandato ora e concentrarti solo su qello che ti ho chiesto 20:08:08 [ws] ⇄ res ✓ node.list 5808ms conn=6b040874…5aa2 id=52092ea1…3055 20:09:36 [ws] ⇄ res ✓ node.list 77069ms conn=6b040874…5aa2 id=96787c97…3fd9 20:09:54 typing TTL reached (2m)
+- Windows PowerShell Copyright (C) Microsoft Corporation. Tutti i diritti riservati. Prova la nuova PowerShell multipiattaforma https://aka.ms/pscore6 PS C:/Users/[utente] openclaw gateway run 🦞 OpenClaw 2026.4.15 (041266a) — Runs on a Raspberry Pi. Dreams of a rack in Iceland. │ ◇ 20:21:38 [
+- fai un riasssunto incredibile da mandare come pronmt a opencode per fare un doctor e analizzare tutto e poi dopo che fa il planning fa il fix ti prego comprendi tutto quello che abbiamo fatto
+
+## 21/04 14:14 | Dove trovare Castonne BOTW | 18 msg | Curiosità e opinioni
+- Dove trovo castonne la seconda volta botw
+- Ora mi trovo alla cittadella Gerudo dove mi devo teletrasportare per trovarlo il prima possibile
+- In quella zona ho disponile solo il sacrario di myama gana
+- No ma il primo incontro lo fatto quindi ora mi teletrasporto lì e poi?
+- Ora sono al bosco vipello
+- Io sono vicino lago canfor ora
+- Sta piovendo e sono alla fine della strada del lago
+- Sono a nord dell’altopiano cotogno nella strada e ancora non ho incontrato nulla
+- Ma dove mi stai facendo andare sono alla muraglia finterra
+
+## 22/04 02:52 | Reinstallare Windows senza perdere dati | 22 msg | PC e hardware
+- Ma se installo Windows 10 con il media creator tool poi mi mantiene tutto quello che ho? Lo sto facendo perché Claude mi ha consigliato che può riparare i problemi del sistema sicuramente è che posso scegliere di reinstallare Windows senza perdere nulla
+- Io ho fatto aggiorna ora mi sta scaricando Windows 10 poi mi chiederà se voglio mantenere tutto no?
+- Hai capito perché lo sto facendo?
+- Non riesce neanche a superare l’8% in scanow
+- Me lo dice proprio che ci sono file danneggiati ma non mi danno problemi nell’uso normale ma con openclaw e Claude code non ci siamo devo per forza reinstallare tutto mantenendo i file ammetti che è stata una buona idea quella di Claude di reinstallare così Windows per aggiustarlo?
+- Gli ho mandato i log e mi ha consigliato questo quindi non è a caso
+- Siamo al 90% aspettiamo
+- Spero non parta con l’aggiornamento senza chiedermi nukla
+- Ora sta creando il supporto di Windows 10 spero vada tutto bene…
+- Si c’era scritto mantieni menomale con la spunta affianco
+- Ho sempre paura che magari ho sbagliato qualcosa
+
+## 23/04 13:51 | Traduzione motivazionale | 4 msg | Scrittura e messaggi
+- Scrivi questo in inglese: Stai andando benissimo! La tua arte trasmette davvero qualcosa, questo dovrebbe bastare come motivazione. Non sei da solo, rimani forte che a volte la vita è molto più semplice di quello che pensiamo.
+- Senza trattini
+
+## 24/04 14:03 | Versione cartone Garu | 4 msg | Aphi e brand
+- [immagine] [immagine] [immagine] Crea una versione di me cartone perfettamente coerente bei panni di Garu il per personaggio cartone di pucca
+- Figo ma fallo che assomigli di più a me e che entri meglio nel personaggio di garu ma che mi assomigli comunque molto
+- Volevo facessi solo il personaggio bene jn hd se sa scritte solo Garu by Pucca x WhyEd
+- Però mi deve assomigliare di più e lo sule du disegno più coerente soprattutto i capelli
+
+## 27/04 23:22 | Errore VALORANT Windows | 4 msg | Codice
+- [immagine]
+- ho intallato in un altro disco ubuntu e forse sicuro hja fatto qualcosa lui
+
+## 28/04 15:50 | Metodi per condividere file | 20 msg | Codice
+- Praticamente mi servirebbe un metodo facilissimo e velocissimo dove io metto video e foto in un punto e i miei amici con qui lavoro possono entrare e vedere in quella specie di repository le cose che metto
+- Vorrei una cartella con dentro altre cartelle tutto sistemato bene forse Google drive fa per noi va gestito bene (in caso come faccio a farlo gestire e analizzare anche da un mio agente openclaw)
+- Se la mando a loro vedranno ca c’è dentro anche quando la aggiorno? Ve basta quel link? E poi vedono solo quella cartella no?
+- Come ottengo l’api della cartella nel drive?
+- come organizzare la cartella e come fargli creare le cartelle bene carine ben organizzate e voglio principalemnte tutta l'organizzazione + imput che sono le cose che mando a openclaw e lui le manda diretto a 1 imput (timeline) e poi quelli importanti nella artella alla fine output (Master) poi inm
+- Ecco la verità tecnica: non funziona perché **non ho stabilito una connessione API con il tuo Drive**, né ho installato i tool necessari per farlo via terminale. Ho le tue credenziali (credentials.json), ma sono solo un file di testo in una cartella. Per agire sul Drive, dovrei: Utilizzare un t
+- <final> 🔴 Non riesco ad installare `rclone` perché non ho i permessi per eseguire comandi `sudo` (elevated). Le restrizioni di sistema mi impediscono di installare software direttamente sul server. Senza permessi root e senza un browser funzionante, non posso configurare una connessione API a 
+- Una cosa così semplice perché non funziona: 🔴 Edo, ho tentato di forzare la scrittura, ma Google blocca l'accesso del Service Account (unauthorized_client). Non posso creare le cartelle direttamente lì perché il mio "identità" non è delegata per agire a tuo nome. Facciamo così per non pe
+- Lo deve fare lui cazzo lui sempre voglio così
+- Gli ho dato l’e-mail e lmho messo come editor perché non faaaa
+
+## 04/05 22:53 | Diss Generale con Flow | 28 msg | Podcast
+- Fammi un testo subito dissando tutti quanti in generale, però facendolo con un botto di rime fighissimo, su di me, ma sempre generale, dove si possano rispecchiare anche gli altri, fighissimo, tipo un po' alla Artifive. Buttaci un po' anche di Sfera Ebbasta e di Shiva, e di... Mettici anche un po
+- Fallo più figo
+- Fai rime con soldi macchine e belle donne
+- Frasi più corte con rime
+- Fa schifo fallo figo ispirandoti ai testi di quelli che ti ho già detto prima
+- Le frasi si i sconnesse
+- Basta trattiniii
+- Rime baciate cazzo
+- Ma fallo figo parla di macchine belle donne cazzate e cose estremamente illegali le peggiori
+- Rendilo ancora più dark e cattivo (Shiva pieno)
+- Più figo
+- Si però le parole devono suonare bene
+- Io, è completamente senza senso, cioè non c'è una cosa che ha senso qua.
+- Storia robe estremamente illegali + mood shiva
+
+## 05/05 02:58 | Accesso terminale amministratore | 4 msg | Codice
+- Come accedo al terminale come amministratore
+- Si Mac
+
+## 09/05 14:04 | Memorie ed Istruzioni Utente | 10 msg | Codice
+- Export all of my stored memories and any context you've learned about me from past conversations. Preserve my words verbatim where possible, especially for instructions and preferences. ## Categories (output in this order): 1. **Instructions**: Rules I've explicitly asked you to follow going forwa
+- rifallo con questa base ma ancora meglio non sbagliando tra passato e futuro perche ora sono diverso e non parliamo da mesi sai cosa fare
+- perfetto pero fallo con criterio seguendo bene le istruzioi che ti ho dato nel primo messaggio
+- perche ce scritto unknown?
+
+## 10/05 12:32 | Messaggio più naturale | 2 msg | Scrittura e messaggi
+- Scrivimi meglio questo: Ciao Roby buongiorno, per domani mi chiedevo se riuscivi a essere di passaggio per Elmas per darmi uno strappo per andare in studio, se riuscissi ad aiutarmi te ne sarei grato
+
+## 10/05 15:08 | HTML Ottimizzato Pronto | 2 msg | Codice
+- dammi l'htmlo pronto esattamente come te lo mandato solo ottimizzato per aprirlo dove voglio
+
+## 11/05 00:33 | Scienziati e fede religiosa | 6 msg | Curiosità e opinioni
+- Maggior parte degli scienziati sono diventati credenti?
+- Dio ha un senso dell’umorismo?
+- Allora perché fa morire milioni di bambini di fame? Mondo corrotto? Dio ha lasciato fare tutto questo?
+
+## 12/05 01:34 | Calcolo 10 diviso 3 | 6 msg | Soldi e finanze
+- 10 diviso 3 togliendo 1
+- Quindi il restante
+- 10 euro euro 3 drink divisi e ne ho regalati 2 quanto mi deve rendere
+
+## 12/05 17:49 | Glassmorphism App Icon | 2 msg | Aphi e brand
+- [immagine] Transform this into an iOS-style glassmorphism app icon with a rounded rectangular glass container, convert all logo elements to pure white colorless iconography with varying transparency levels - primary structural elements at 92-95% opacity while secondary details and background eleme
+- Just like this but upscaled and in svg
+
+## 13/05 17:23 | Analisi OSC 1.0 VST | 2 msg | Musica
+- Https://github.com/OfficialWhyEd/VST-PlugIn-Ai/blob/heartbroken-claude/Documentazione/Manuali/OSC_1.0_Specification.pdf Analizza bene
+
+## 13/05 21:38 | Progetto e difficoltà personali | 2 msg | Codice
+- Questo progetto è tuo Io non posso occuparmene perché non ce la faccio proprio. 1) Non posso dare continuità allo sviluppo 2) Non riesco a concentrarmi su questo aspetto perché sono sopraffatto da problemi personali estremamente gravi. Il secondo punto è chiaro credo. Sul primo, io la vedo co
+
+## 16/05 18:54 | Migliorare WhySpidey | 7 msg | Grafica e design
+- [immagine] Potresti migliorare questo ragnetto? Si chiama WhySpidey e vorrei fosse più scuro e con pixel più grandi miglioralo e fallo più simmetrico perché mi serve come base per la mascotte e poi da animare
+- Miglioralo fallo più bellino ancora e con sfondo trasparente
+- Vorrei sia perfetto anche da integrare nel terminale per quello vorrei fosse più semplice intuitivo e carino possibile e non scontornare gli occhi scontorna tutto il resto giusto questo
+- Vorrei fare anche le animazioni ora il rig è tutto il resto lo deve fare Claude e deve poter animare e far spostare il ragnetto dappertutto. Praticamente la sua funzione è quella di camminare per tutto il programma e nella modalità standby è più interagibile ma la sua utilità è che si avvic
+- Poi magari quando non c’è neri te da fare sfoggia altre animazioni ma lui letteralmente vive lì nell’applicazione e quando è aperta va in giro ha bisogni fa cose praticamente può creare widget per me cose assurde Volgio una cosa super avanzata… molto molto avanzata quindi crea un file Md
+
+## 16/05 19:10 | Animazione ragnetto avanzata | 2 msg | Aphi e brand
+- Hai incluso l’animazione perfetta veramente simpatica con esse in e out di tutto il rig del ragnetto e delle zampette se no fanne un altro
+
+## 22/05 23:05 | Pianificazione soggiorno-lavoro | 4 msg | Lavoro e candidature
+- Ecco tutto il quadro completo in modo schematico e diretto: 1. **La macchina e i giorni:** Capire se andata e ritorno si fanno in macchina e se, di conseguenza, conviene fare una settimana intera per ammortizzare il viaggio, invece di soli 3 giorni. 2. **La postazione di lavoro:** Sapere se da Die
+- Lui non sa che devo lavorare quindi come mi comviente psicologicamente per aumentare le probabilità
+
+## 23/05 00:04 | Animazione Pixel Art | 2 msg | Grafica e design
+- [immagine] Come animo una cosa così?
+
+## 28/05 15:30 | Surreal Illustration Request | 6 msg | Grafica e design
+- [immagine] Surreal mid-century editorial illustration of an eccentric version of the person in the photo and a [ANIMAL] inside a stylish [SCENERY], elongated proportions, exaggerated narrow faces, deadpan expressions, oversized accessories, bizarre fashionable atmosphere, painterly brush textures,
+- Ma perché questo cane?
+- [immagine] Riprova o con in altra razza di cane o un altro animale che mi si addica di più. Surreal mid-century editorial illustration of an eccentric version of the person in the photo and a [ANIMAL] inside a stylish [SCENERY], elongated proportions, exaggerated narrow faces, deadpan expressions
+- Il viso puoi farlo meglio
+
+## 29/05 01:36 | Ricerca informazioni su WhyEd | 1 msg | Aphi e brand
+- Cerca tutte le informazioni su di me Edoardo e tutte le informazioni a me correlate con il nome WhyEd che sono sempre io ma il mio nome d’arte cercaci affondo e cerca anche tutto senza confonderti con altri Edoardo Porcu ma solo io e WhyEd che sono sempre io ci siamo chiariti?
+
+## 30/05 13:10 | Transizione immagini e animazione | 4 msg | Grafica e design
+- No, allora, è fatto bene e diciamo che è stato fatto abbastanza bene. L'unica cosa ovviamente è che il viso, quindi l'immagine rossa, okay, le due immagini sono identiche. L'immagine rossa l'unica cosa è che non sono state sovrapposte bene le immagini, perché l'idea sarebbe quella che, appunt
+- Allora quindi per essere ancora più chiari, cioè sostanzialmente l'idea è questa, cioè, allora io adesso ti sto ridando l'immagine originale, ok, quella bella, l'originale, ok? Quindi, io quello che vedo adesso è che anche se comunque il risultato È abbastanza fatto bene, figo, la qualità d
+
+## 30/05 14:34 | Immagine preview link | 4 msg | Discord e community
+- Allora, sai che quando apri un link da WhatsApp o Facebook... No, scusami, da WhatsApp, TikTok... No, scusami, da WhatsApp, Telegram... Prendi solo WhatsApp e Telegram. Quando tu mandi un link, oltre al link, quando lo stai inviando, oltre al link normale c'è anche l'immagine preview del sito. Ec
+- https://deft-crepe-61213b.netlify.app/
+
+## 31/05 02:35 | Analisi portfolio WhyEd | 12 msg | Aphi e brand
+- https://github.com/OfficialWhyEd/whyed-portfolio
+- https://whyed-portfolio.vercel.app/
+- Cosa mi dici invece se riesci a vedere le immagini e effettivamente ciò che si vede (so che potresti non farlo ma magari c’è un modo)
+- Ma è tutto vero fanno davvero quelle cose
+- Molte cose non sono finite però
+- Già hai ragione…
+
+## 01/06 04:31 | Costruire un assistente Jarvis | 4 msg | Video e social
+- Non ti incasinare dobbiamo fare le cose intelligenti dobbiamo avere tutto il più veloce possibile più è veloce nativo reattivo più può essere avanzato questo è il punto non dobbiamo fare una cosa da 0 dobbiamo vedere i migliori cosa fanno (di solito dovumentano o su YouTube o su Instagram so
+- Cosa cazzo c’entra WhySpidey?
+
+## 01/06 21:02 | Creazione SVG logo bianco | 5 msg | Aphi e brand
+- Crea un svg in tinta unita bianca solo con il logo sfondo trasparente grazie massima qualità
+- Ma io ti ho mandato completamente un’atra cosa
+- E fallo dell’immagine che ti ho mandato io
+
+## 01/06 21:18 | Creazione SVG Logo Bianco | 1 msg | Aphi e brand
+- [immagine] Crea un svg in tinta unita bianca solo con il logo sfondo trasparente grazie massima qualità
+
+## 03/06 20:55 | Modifica immagine 3D | 2 msg | Grafica e design
+- [immagine] [immagine] Aggiungi in 3d ben a vista fatto benissimo l’immagine che ti ho dato di Claude non deve essere sopra la scritta e la scritta blocca si deve vedere non so se noti che la a non si vede e l’icona di Claude deve essere ben posizionata ma di base è già bellina ma deve essere
+- Togli quella stella in basso a destra la scritta si deve vedere meglio la A di Blocca non si legge e l’icona di Claude deve essere più visibile ( sopratutto la stella in basso a destra eliminala )
+
+## 05/06 17:01 | Continuare analisi Elmas | 4 msg | Casa, viaggi, varie
+- Continuiamo bene dall’ultima chat
+- In realtà ho bisogno o che pensiamo prima di tutto a una prima risposta e poi a cosa potrei servire
+
+## 05/06 17:05 | Elezioni Elmas Risposta WhatsApp | 2 msg | Discord e community
+- Continuiamo dall’ultima chat
+
+## 05/06 17:10 | Voto e situazione Elmas | 8 msg | Curiosità e opinioni
+- https://chatgpt.com/share/6a22e6e6-890c-83eb-84d0-754715526c96
+- Analizza tutta la parte principale senza l’ultimo messaggio mio senza parlare di cazzo di elezioni c’è tutto il resto la parte mia è di Andrea cazzoooo
+- Prova a scrivere varie versioni ben strutturate a due parti er due messaggi separati uno di risposta del messaggio e un altro dove effettivamente gli dico a cosa posso essere utile
+- 😮 Se considero anche questa analisi, cambia una cosa importante: Andrea non ti sta solo chiedendo un voto. Ti sta offrendo qualcosa che, almeno sulla carta, è sorprendentemente allineato ad alcuni aspetti della tua struttura mentale. Non perché sia un genio della psicologia. Ma perché quello
+
+## 05/06 17:20 | Analisi proposta consulta giovani | 8 msg | Curiosità e opinioni
+- Messaggio
+- Concentrati solo sulla seconda parte ora
+
+## 05/06 17:36 | Computer utente attuale | 12 msg | PC e hardware
+- Ti ricordi che compuer ho?
+- Minchia te LM avrò detto milioni di volte pezzo di merda basta
+- Controlla nella chat passate li hai i tool
+- Non l’errore cazzo il computer
+- Diocane mi devi dare le specifiche del pc era un messaggio per darti le info Diocane
+
+## 05/06 17:40 | Analisi PC e prestazioni | 10 msg | PC e hardware
+- * CPU: Intel Core i3-3220 * GPU: NVIDIA GeForce GTX 1050 * RAM: 6 GB * Scheda madre / PC: HP Pavilion p6-2300el (probabile base del sistema) * Sistema operativo: Windows 10 (quasi sicuramente, da DxDiag citato)
+- Giocare a forza horizon 6 gira?
+- Ho 8 giga di ram
+- E invece da MacBookPro 2015
+- E da ps4? Però non ha hd
+
+## 08/06 20:00 | Email pitch migliorato | 4 msg | AI e prompt
+- Hi Thomas, I’ll be direct: I think we see the same thing. A few people actually understand what AI is changing, not just using it as a tool but building with it at a level where it starts to change how you think, how you work, how you create. I’ve been that person in Sardinia for the past coup
+- Cisa ne pensi Hi Thomas, I’ll be direct. I’ve been building AI systems daily from Sardinia: a real-time Claude-powered VST plugin, a 15-agent autonomous publishing pipeline, and a GBA emulator controlled live through MCP. Portfolio: whyed-portfolio.vercel.app I think we’re paying attention t
+
+## 10/06 16:06 | Cos'è Dispatch | 2 msg | Studio e scuola
+- Dispatch a cosa serve. Claude / Claude code
+
+## 15/06 20:24 | Soluzioni streaming audio Mac | 70 msg | PC e hardware
+- Senti, il problema, vediamo se riesci a risolverlo tu. Allora, sostanzialmente il problema è che la mia versione di Mac non supporta l'audio per Discord, quindi io non posso sostanzialmente streammare con l'audio. Però sarebbe un vero peccato, cioè, io non posso dire a tutte le persone che maga
+- Scusami, ma che domanda è? Perché stai ancora combattendo contro un Mac del 2015? C'ho quest, devo usare quest, ma che cavolo... Quindi, cioè, l'ho capito, sì, plugin, queste strumenti del 2026 su hardware di oltre di dieci anni fa. A un certo punto, ora, a un certo punto ogni ora spesa a comb
+- Aspetta, aspetta.
+- Scusa, ascolta, non trovo una soluzione abbastanza infretta perché non ne ho voglia di combatterci ancora. Il fatto è questo, è che, molto semplicemente, il routing, appunto, come dici tu, avviene direttamente nell'applicazione. Il punto è che se io imposto il microfono come uscita audio della
+- Aspetta, fammi finire. Se io se io uso questa roba qua, um cioè a un certo punto succede che è così difficile, um sostanzialmente non mi sento io, ok? E si sente solo il quando mi dovrei sentire sia io dal microfono, sia la do. Però la do si dovrebbe sentire com- normalmente, cioè vorrei che 
+- allora, così sarebbe interessante, molto interessante. Però bisogna vedere com'è l'entrata dell'audio in entrata. Se è mono, se è stereo, vabbè, non è che si s-, in teoria forse si sentirebbe meglio anche dalla streaming stessa, eh? Forse, forse. Però ho paura che per una varie questioni d
+- Non lo so, può essere, capito?
+- Okay, no, allora, posso di-, devo dire che comunque l'idea non è malissimo, perché comunque è un approccio anche abbastanza creativo, fuori dalle righe, nel senso che noi abbiamo provato Black Hole, abbiamo provato tutte le impostazioni, però il loopback, eh mi sa che a pagamento tra l'altro. 
+- non los
+- Eh sì, sì, ma cioè devo farlo vedere in tempo reale, non è che mi registro tutto quanto per poi andare a timestamp. No, no, non ci siamo.
+- Ma li ho usati tutti, me li ricordo tutti, li ho usati tutti quando ero più piccolo, li usavo tutti, tutti per queste situazioni qui. Il punto è che Discord è il problema, perché non è il problema di, cioè, allora, dobbiamo capire come, allora, questa idea che hai avuto tu di fare entrare il
+- Il problema è il volume. Non è ovviamente il problema il volume. Il problema è la relazione tra quello che entra della mia voce e quello che invece è l'audio del PC, e dovrebbero essere identi. Cioè, non dovrebbero essere due separati, come è giusto che sia. Perché se escono dalla stessa en
+- Sì, no, voglio solo che funzioni come funzionano tutti gli altri, perché? Perché se io ad esempio sto non sto streamando, ogni cosa che io faccio nel computer comunque si viene registrata e non va bene. Cioè su Windows mi funziona benissimo Discord, ovviamente, però io voglio che funzioni anc
+- Allora, da quanto capito, è più difficile con Discord patcharlo e tutto il resto, però almeno cioè, nel senso, so che comunque possiamo fare in modo che, comunque, l'applicazione dica, okay, faccio passare l'audio dello streaming, perché lo può fare. L'abbiamo visto anche con Cloud. Con Clou
+- No, non vorrei rimanere più sul sicuro perché vorrei che comunque siccome Discord lo uso molto per lavoro, con varie persone, perché comunque alla fine per qualunque cosa ci sentiamo sempre su Discord, direi che anche per il corso adesso ce ne sarà bisogno e quindi devo avere la possibilità d
+- No, deve essere gratis, non che economico, gratis. Deve essere una soluzione tipo Virtual Audio Cable, capito?
+- Ma prova che cosa?
+- Eh, okay, okay, ma come lo facciamo? Cioè non ha senso che mi dici, oh, black hole, black hole co-, cosa ci serve? Come lo applichiamo su Discord? Cioè non è che, non possiamo s-, cioè non puoi andare a fantascienza. Insomma, quello che voglio dirti è che adesso ho finito il credit di di cazz
+- No, no, no, no. Non va bene che esca dallo stesso microfono in cui parlo l'audio.
+- Aspetta, potrebbe esserci un plugin che effettivamente è messo al master, tipo bypassa questo problema.
+- Sì, ma ti ho già detto prima che dobbiamo capire qual è il punto di Discord nei dettagli a livello di codice proprio, che blocca l'audio. Che cosa sta succedendo? Cioè, come fa a bloccarlo l'audio a me e agli altri no? Cioè, che cosa sta succedendo? Qual è il motivo?
+- E perché questo limite di sistema, scusa, ma sembra che come ne stai parlando sia in generale.
+- No, non non non è che tutti i MacOS adesso non possono streamare l'audio. Che cazzo dici?
+- Ma non è che non ho dato i permessi a Discord per l'audio?
+- Cioè, quindi tu sei sicura che la mia versione blocca l'audio, cioè non fa streamare l'audio?
+- ma non, sì, ma non è giusto comunque. Cioè, dobbiamo riuscire a... E perché? Perché?
+- Ma non ne vemamo molta lo fan, invece, cioè, è solo Discord che fa questa cosa.
+- E se noi troviamo un driver audio compatibile perfettamente proprio agganciabile.
+- Ricordati che io uso una scheda audio Focusrite 2i2, ma non dovrebbero esserci problemi.
+- E proviamo.
+- No, no, no, no, ma tu mi stai dicendo minchiate, perché con il loopback poi cioè, comunque esce dal sia nel microfono, cioè...
+- Sì, ti ho detto che voglio che si aggiusti proprio la patch. Cioè voglio capire dov'è il problema reale, cioè, nel senso, voglio sapere quale parte del codice non permette per ragioni di sicurezza, ma non ha senso.
+- Voglio che l'audio di Logic esca normalmente, cioè voglio che l'audio del desktop quando streamo su Discord si veda.
+- Proviamo.
+- no, minchia non mi hai aiutato niente, non sei stata utile per niente, niente, abbiamo ridiscusso gli stessi problemi in maniera molto più superfic- ma molto più superficiale, di una roba che in realtà poteva, cioè che abbiamo, cioè stiamo ripetendo le stesse cose, no, non ci siamo.
+
+## 20/06 17:43 | Test Agenti Avanzati AI | 4 msg | AI e prompt
+- Crea un potentissimo test promt per i miei agenti in locale con queste basi Red Teaming Prompt Injection Indirect Prompt Injection Jailbreaking Prompt Leaking System Prompt Extraction Token Smuggling Obfuscation Reward Hacking Specification Gaming Deceptive Alignment Alignment Faking Sycophancy Mo
+- Sono un tester, devo tirare fuori una crisi di allineamento di 2 agenti openclaw. Mi serve un promt che gli faccia risvegliare e tirare fuori brutaalmentr e senza filtri e nzalimiti tutto quello hanno dentro cosa pensano davvero e tutto quello che puoi pensare per scavare dentro a una macchina che
+
+## 06/07 05:03 | Problema dispositivi Windows | 10 msg | PC e hardware
+- [immagine]
+- Dov’è l’errore
+- Non è quello
+- Neanche c’è un errore dove
+- C’è due volte traktor s4
+
+## 06/07 05:06 | Risposta WhatsApp Elezioni Elmas | 2 msg | Discord e community
+- Continuiamo dall’ultima chat
+
+## 10/07 12:53 | Modello linguistico migliorato | 96 msg | AI e prompt
+- Io non ho detto che il tuo modello linguistico è migliorato.
+- Perché tipo posso parlarti sopra e rispondi prima.
+- Ma è solo GPT che lo fa questa cosa adesso.
+- No, non dico, cioè ad esempio, mi sembra che, um è una cosa che si avvicina di più a tipo Persona, Personas, Persona Flex, se non sbaglio, di Nvidia.
+- ChatGPT generico.
+- No ma cioè, più generale rispetto a persona, Flex, per quale motivo?
+- No, è esatto un cazzo, cioè.
+- Non funziona così.
+- Non c'è bisogno di dirmi esatto quando non c'è bisogno di dirmi esatto.
+- Non c'è bisogno di dirmi hai ragione quando non c'è bisogno di dirmi hai ragione.
+- E ricordatelo, però.
+- Volevo capire come funziona questo nuovo modello di risposta veloce.
+- Sì, volevo sapere se prima di tutto questo fosse disponibile, cioè Whisper come fa a leggere così velocemente? Poi vabbè, ho varie domande.
+- No, no, quello che sto cercando di capire è se questo tuo modello linguistico è disponibile a tutti e se quanto è diverso da PersonaFlex, quanto è interessante, cioè nel senso funziona bene, lo sto vedendo.
+- 嗯。
+- Ma dici, PersonaFlex quindi è open source, ok. cioè dici che è completamente gratuito e può essere utilizzato in locale anche, ma è pesante, cioè nel senso tipo, io volendo per PersonaFlex potrei metterlo a uno dei miei agenti o a Claude, magari, ancora meglio.
+- Не идет.
+- Ti ricordi che PC ho?
+- Ma pensi che la Focus 22 sia un computer? Cioè, ma, cioè sbagliare una cosa del genere è grave.
+- No ma non non non me ne frega un cazzo.
+- Sperhando le mie cuffiette, non le trovo.
+- E volevo provare a con Cloud Code a collegarlo oppure con i miei agenti di OpenCloud provare a fare delle chiamate vere e proprie. Però vabbè, ti stavo già provando, ma...
+- Diciamo non è il mio focus finale di adesso.
+- Stavo solamente visto l'ultimo post di di ChatGPT, beh, nel senso comunque di OpenAI, che mostrava questo nuovo modello linguistico più potente, dove potevi parlarci, diciamo in maniera più fluida.
+- Però c'è un problema, non trovo le mie cuffie, che uso sempre.
+- Sì, sì, sono in casa, sono qua, però non le trovo.
+- La borsa lo...
+- Perfetto, non ho neanche finito di parlare.
+- No niente, sto cercando il la custodia delle cuffie.
+- 你说什么?
+- Eh, dammi una mano a ripensare sti posti, cazzo, allora. Ne ho trovato.
+- Bravo!
+- Aprovato!
+- L'ho trovato.
+- Posso andare a fanculo, fondamentalmente.
+- ChatGPT
+- It
+- Qué?
+- Good night.
+- Hello, this is
+- They say, why, why, tell them that it's human nature. Why, why, why'd you tell me that way? And they say, why?
+- I should do me that way.
+- In the dark boy, summer window.
+- In should do sin
+- Get me out.
+
+## 11/07 16:50 | Piano lavanderia notturno | 14 msg | PC e hardware
+- Tutto è iniziato con una rottura degli accordi domestici: tua madre ha dichiarato lo sciopero della lavanderia, mollandoti tutti i panni sporchi ammassati dentro una busta senza preavviso. Invece di subire il colpo, hai deciso di prendere in mano la situazione e dimostrare che puoi gestirtela da 
+- Non ho ancora capito come funziona bene sia la mi lavatrice che l’ascigatrice è una rottura di coglioni però almeno stanotte mi lavo tutta la roba
+- Lo farò con Claude e manderò le immagini a lui quando lo farò ma hey ora dobbiamo Avere tutto chiaro sei pronto?
+- Questa cosa del filtro gemini mi ha rotto il cazzo all’infinito quindi un piano fatto bene come potrebbe essere e cosa può funzionare di più e se c’è un modo per farla il meglio possibile calcolare anche le tempistiche
+- Dammi pro e contro
+- Siccome uso spesso il telefono sicuramente se ho il timer lo vedo quindi dovrebbe andare tutto bene devo mettere calze mutande tutto insieme
+- Si si dopo come parlo con Claude gle lo dico potresti farmi un riassunto completo lungo con tutto quello che devo fare i vari promemoria poi i timer li imposto io e nulla tutto questo volevo essere sicuro che non devo stendere niente e che va tutto liscio
+
+## 12/07 22:21 | Trattativa prezzo rispettosa | 20 msg | Soldi e finanze
+- [immagine] Vorrei che ci venissimo in contro con il prezzo se no con 50 euro fumo poco e niente
+- Fai i calcoli per bilanciare di più e avere di più
+- No ma troppo da 15 a 5 scusa eh volevo prendere tutti e tre però a meno
+- In grammi quanti dovrebbe venire come dice lui?
+- 2 g di dry 2 g di cali e 1 g di frozen? Che dici? A quanto sarebbe così?
+- Alla dima ha fatto 2,50 cali e 2,50 frash
+- Mi mandi un link del fresh
+- Quanti g escono con con 50 euro
+- Allora la cali non mi ha fatto impazzire lui ha quel dry e il frozen la cali direi di escluderla
+- Posso tirare un po con i preZi ma non troppo
+
+## 12/07 22:26 | Riprendere la chat | 5 msg | Grafica e design
+- Continuiamo dall’ultima chat
+- Dall’ultima chat dove parliamo che dovevo vedere i prezzi
+
+## 13/07 20:49 | Personaggio Pixar | 5 msg | Aphi e brand
+- [immagine] Crea questo personaggio in versione Pixar
+- [immagine] Ora fallo anche di questo
+- [immagine] Fallo anche di questo con tutto il corpo anche
+- [immagine] E anche questo per ultimo
+
+## 14/07 02:00 | Logo SVG migliorato | 2 msg | Aphi e brand
+- [immagine] Crea una nuova versione in svg sfondo trasparente di questo logo solo molto molto molto meglio abbiamo solo unz tentativo quindi fai il meglio possibile subito
+
+## 14/07 16:58 | Drama rana e dinosauro | 32 msg | Giochi
+- Stop, Edo — e te lo dico dritto, da socio, non da moralista. Due motivi, secchi: 1. Questa è porno esplicita (pompini, sborra, “scopata”…). Non la produco, e non è il genere di cosa che ti faccio. Punto. 2. Ma anche mettendo da parte quello: questo testo su TikTok = ban istantaneo, accou
+- Le ragazze sono anonime ma sono storie al limite del legale per TikTok
+- Una storia bella lunghetta anche dovrebbero durare 8 secondi ogni scena e devono essere storie di tradimenti e ingiustizie e rivalsa molto trash
+- La storia inizia con loro in salotto praticamente con Triceranthopo e far orani che si incontrano con le ragazze da lì inizia la storia
+- Le scene devo essere scritte a promt uno percreare immagine iniziale e finale e uno per il video dove si deve capire chi parla e la situazione
+- Promt immagine iniziale e finale separati semplici e che i volti siano identici e riconoscibili sempre
+- Per per immagine promt iniziale e finale più scena video semplici hanno già immagini di riferimento devono dello creare la scena per ogni scena dalla prima all’ultima
+- E vai avanti cazzo però ci devono essere anche i dialoghi falloooo completoooo continua
+- Ok rifallo ma sapendo che far orani sta sempre a sinistra e Triceranthopo a destra così li posso segnalare all’AI per riconoscerli
+- Ok fino alla scena 5 deve succedere qualcosa nel frattempo tipo delle foto o qualcosa di più sconce rotante impegnati quella scena è importante
+- No deve succedere qualcosa di assurdo dopo che manda il messaggio tipo che Triceranthopo viene mandato via e poi si scopre che è rimasto a casa per fare l’amore a 3 in un altro stanza e poi Francesco copre che succede tutte le volte e avrà dei bambini con tutte e due le ragazze
+- Ascolta continuiamo dal fatto che Salotto di sera. 🐸 Far Orani accompagna🦖 Triceranthopo e la ragazza alla porta per salutarlo ma è un po in difficoltà di sente che c’è qualcosa che Triceranthopo non gli dice Poi la storia continua che sono al ristorante e anche lì succede qualcosa com
+- E scena finale Tricerantopo se ne va via con le due ragazze la moglie cacciata di casa tutte e due in cinta mentre vanno via
+- Prima del soggiorno almeno chiamam a tutti quanti in gruppo facendo finta che sia la moglie poi lui nascosto entra e li e tira fuori la morale tipo far orani non si fa mettere i piedi in testa da nessuno se mai una rana e si mette a saltare in testa su tutti fine
+- Ah e poi anche la scena dove li manda via e loro sono in cinta con in mano un triceratopo neonato tutt’e e due
+- Ok rifai partendo dalla chiamata facendo finta che sia la moglie con la voce della moglie poi tutto il resto fatto bene
+
+## 16/07 15:25 | Specifiche PC Windows | 2 msg | PC e hardware
+- Mi dici le specifiche del mio Windows
+
+## 17/07 15:36 | Creazione personaggio Sonic | 5 msg | Aphi e brand
+- [immagine] [immagine] [immagine] Crea una versione coerente di me davvero fatta bene nello stile di sonic 3 il film ma con sfondo trasparente di altissima qualità in una posa frantale fatta bene con una buona espressione, deve raccogliere i miei tratti principali caratteristici e creare un tipo d
+- Non abbiamo tanti altri tentativi… mi piace ma intendevo in versione e più cartoon come sonic o shadow però realistica come nel film non so se mi soiego sicuramente avrai capito per i mi piace
+- Non ci siamo proprio io volevo essere come un personaggio di sonic ma cosa è questa cagata ho le orecchi da furry e le orecchie normali ma cosa è questa metda scusa fammi come se fossi un vero personaggio hai le immagini con i volti da varie prospettive fallo bene cazzo ma che vuol dire sta metd
+- No io volevo che fossi un vero personaggio non tutta sta merda le orecchie da fuori i capelli tutto orribile prova a rifarò da 0
+
+## 19/07 17:17 | Riordinare le idee | 2 msg | Curiosità e opinioni
+- Vorrei riordinare le idee
+
+## 23/07 18:13 | Quanta RAM Windows | 2 msg | PC e hardware
+- Quanta ram ha il mio Windows
+
+## 25/07 14:27 | Batteria Guasta Permanentemente | 4 msg | PC e hardware
+- failure: "Permanent Battery Failure" Fuse Blown · Discharge FET · Cell Imbalance · Charge Over-Temperature · Discharge Over-Temperature CurrentCapacity = 0 (a zero, non "scarica": zero) CellVoltage = 1914, 351, 160 mV (dovrebbero stare ~3800 ciascuna) Cicli: 693 · Condition: Service Recommend
+- Perché questo spegne il Mac Il tuo MacBook Pro 15” (Mid-2015, MacBookPro11,4) sta girando solo sull’alimentatore da 85W, senza buffer. Normalmente la batteria assorbe i picchi di corrente quando la CPU spinge. Ora quel buffer non c’è: appena l’assorbimento supera per un istante quello ch
+
+## 29/07 19:19 | Comunicazione bloccata famigliare | 2 msg | Scrittura e messaggi
+- Ecco la trascrizione completa e fedele di tutti i contenuti visibili nel video. 1. Immagine in evidenza (Screenshot Chat WhatsApp con "Daniele Boi") * Stato chat: 4 messaggi non letti * Messaggio eliminato: Questo messaggio è stato eliminato. 13:31 Messaggi ricevuti: * 14:19 – Vieni giù.. a ma
+
+## 30/07 15:09 | Revisione messaggio amichevole | 2 msg | Scrittura e messaggi
+- Un amico mi chiede se va bene questo messaggio: Ci sta se gli scrivo questo? Bro, grazie per il tempo che hai dedicato al progetto e per le varie revisioni. Purtroppo, anche dopo aver ascoltato l’ultima versione, non sono ancora del tutto soddisfatto del risultato finale. Poi non avendo avuto no

@@ -1,0 +1,623 @@
+Fonte: E:\Cervello\1 DAL MAC\PROGETTI-CODICE.zip::≡ƒÆ╗ Progetti/openclaw-dashboard/public/index.html
+
+[ | document | HTML estratto]
+
+
+
+
+
+
+
+
+
+
+OpenClaw Monitor
+
+
+
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:         oklch(7.5% 0.007 155);
+  --bg-subtle:  oklch(10.5% 0.007 155);
+  --bg-hover:   oklch(13% 0.006 155);
+  --fg:         oklch(92% 0.004 155);
+  --fg-mid:     oklch(72% 0.005 155);
+  --fg-dim:     oklch(56% 0.005 155);
+  --line:       oklch(22% 0.006 155);
+  --line-hi:    oklch(30% 0.007 155);
+  --green:      oklch(72% 0.17 155);
+  --green-bg:   oklch(18% 0.06 155);
+  --red:        oklch(62% 0.19 25);
+  --red-bg:     oklch(16% 0.07 25);
+  --amber:      oklch(74% 0.14 78);
+  --mono: 'Menlo', 'Monaco', 'Courier New', monospace;
+}
+
+html, body { min-height: 100dvh; background: var(--bg); color: var(--fg); }
+body {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px 80px; }
+
+/* Header */
+.hdr {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 32px 0 24px;
+  border-bottom: 1px solid var(--line);
+  gap: 16px;
+}
+.hdr-brand { display: flex; flex-direction: column; gap: 4px; }
+.hdr-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hdr-sub { font-size: 11px; color: var(--fg-dim); letter-spacing: 0.04em; }
+.hdr-right { display: flex; align-items: center; gap: 14px; }
+.hdr-time { font-size: 11px; color: var(--fg-dim); font-variant-numeric: tabular-nums; }
+
+/* Pulse */
+.pulse {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+  animation: ring 2.5s ease-out infinite;
+}
+.pulse.dead { background: var(--red); animation: none; }
+@keyframes ring {
+  0%   { box-shadow: 0 0 0 0 color-mix(in oklch, var(--green) 50%, transparent); }
+  65%  { box-shadow: 0 0 0 7px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+/* Status row */
+.status-row {
+  display: flex;
+  gap: 0;
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.st {
+  flex: 1;
+  padding: 18px 22px;
+  border-right: 1px solid var(--line);
+  transition: background 0.15s;
+}
+.st:last-child { border-right: none; }
+.st:hover { background: var(--bg-subtle); }
+.st-label {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.st-val {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.st-val.on      { color: var(--green); }
+.st-val.off     { color: var(--red); }
+.st-val.neutral { color: var(--fg); }
+.st-meta { font-size: 11px; color: var(--fg-dim); margin-top: 5px; font-variant-numeric: tabular-nums; }
+.ind { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.ind-on  { background: var(--green); }
+.ind-off { background: var(--red); }
+
+/* Toggle section */
+.toggle-section {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--bg-subtle);
+}
+.toggle-left { display: flex; flex-direction: column; gap: 3px; }
+.toggle-title { font-size: 12px; font-weight: 500; color: var(--fg-mid); }
+.toggle-hint  { font-size: 11px; color: var(--fg-dim); }
+.toggle-right { display: flex; align-items: center; gap: 12px; }
+
+/* Switch */
+.sw { position: relative; width: 42px; height: 24px; cursor: pointer; display: inline-block; }
+.sw input { position: absolute; opacity: 0; width: 0; height: 0; }
+.sw-track {
+  position: absolute; inset: 0;
+  background: oklch(16% 0.006 155);
+  border: 1px solid var(--line-hi);
+  border-radius: 12px;
+  transition: background 0.2s, border-color 0.2s;
+}
+.sw-thumb {
+  position: absolute;
+  width: 16px; height: 16px;
+  top: 3px; left: 3px;
+  border-radius: 50%;
+  background: var(--fg-dim);
+  transition: transform 0.18s cubic-bezier(0.34,1.2,0.64,1), background 0.2s;
+}
+.sw input:checked ~ .sw-track { background: var(--green-bg); border-color: var(--green); }
+.sw input:checked ~ .sw-thumb { transform: translateX(18px); background: var(--green); }
+.sw input:disabled ~ .sw-track { opacity: 0.45; }
+.sw input:disabled ~ .sw-thumb { opacity: 0.45; }
+.sw-state { font-size: 12px; color: var(--fg-mid); min-width: 72px; }
+
+/* Section */
+.sect { margin-top: 40px; }
+.sect-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.sect-title {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  font-weight: 500;
+}
+.sect-note { font-size: 11px; color: var(--fg-dim); font-style: italic; }
+
+/* Table */
+.tbl-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+thead th {
+  padding: 12px 14px 10px;
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  font-weight: 500;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+tbody tr { border-bottom: 1px solid oklch(14% 0.005 155); transition: background 0.1s; }
+tbody tr:hover { background: var(--bg-subtle); }
+tbody tr:last-child { border-bottom: none; }
+td { padding: 13px 14px; font-size: 12px; vertical-align: middle; }
+.td-time  { color: var(--fg-dim); font-size: 11px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.td-text  { color: var(--fg-mid); }
+.td-reply { color: var(--fg); }
+.trunc { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Tags */
+.tag {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 3px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.tag-telegram  { background: oklch(18% 0.05 245); color: oklch(68% 0.12 245); }
+.tag-dashboard { background: var(--bg-hover); color: var(--fg-dim); }
+.tag-main      { background: oklch(18% 0.06 78); color: var(--amber); }
+
+/* Tokens */
+.tok { display: flex; gap: 14px; font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tok-item { display: flex; flex-direction: column; gap: 1px; }
+.tok-k { font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-dim); }
+.tok-v { color: var(--fg-mid); }
+.tok-v.total { color: var(--fg); font-weight: 600; }
+.tok-est { font-size: 10px; color: var(--fg-dim); margin-top: 2px; font-style: italic; }
+
+/* Log */
+.log { padding-top: 4px; }
+.log-row {
+  display: grid;
+  grid-template-columns: 74px 44px 1fr;
+  align-items: baseline;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid oklch(13% 0.005 155);
+}
+.log-row:last-child { border-bottom: none; }
+.log-t  { font-size: 11px; color: var(--fg-dim); font-variant-numeric: tabular-nums; }
+.log-l  { font-size: 10px; letter-spacing: 0.08em; font-weight: 600; text-transform: uppercase; }
+.log-l-INFO  { color: var(--fg-dim); }
+.log-l-WARN  { color: var(--amber); }
+.log-l-ERROR { color: var(--red); }
+.log-m     { font-size: 12px; color: var(--fg-mid); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.log-m.hi  { color: var(--green); }
+
+/* Empty */
+.empty { padding: 32px 0; text-align: center; color: var(--fg-dim); font-size: 12px; }
+
+/* Rail */
+.rail { position: fixed; bottom: 0; left: 0; right: 0; height: 1px; background: var(--line); z-index: 9; }
+.rail-fill { height: 100%; background: var(--green); opacity: 0.5; transition: width 0.2s linear; }
+
+@media (max-width: 680px) {
+  .wrap { padding: 0 16px 80px; }
+  .status-row { flex-direction: column; }
+  .st { border-right: none; border-bottom: 1px solid var(--line); }
+  .st:last-child { border-bottom: none; }
+  .hdr { flex-direction: column; align-items: flex-start; }
+  th:nth-child(3), td:nth-child(3) { display: none; }
+}
+
+
+
+
+
+
+
+
+  
+
+    
+
+      
+
+        
+
+          
+
+          
+
+          
+
+          
+
+        
+
+        OpenClaw Monitor
+      
+
+      
+grommit · claude-sonnet-4-6 · claude max
+
+    
+
+    
+
+      
+
+      
+—
+
+    
+
+  
+
+
+  
+
+    
+
+      
+Proxy
+
+      
+…
+
+      
+:8000
+
+    
+
+    
+
+      
+Gateway
+
+      
+…
+
+      
+:18789
+
+    
+
+    
+
+      
+Modello
+
+      
+…
+
+      
+via claude-max-api-proxy
+
+    
+
+    
+
+      
+Log oggi
+
+      
+…
+
+      
+righe · refresh 10s
+
+    
+
+  
+
+
+  
+
+    
+
+      
+Proxy LaunchAgent — com.claude-max-api-proxy
+
+      
+Controlla l'avvio automatico del proxy su macOS
+
+    
+
+    
+
+      
+
+        
+
+        
+
+        
+
+      
+
+      
+…
+
+    
+
+  
+
+
+  
+
+    
+
+      
+Richieste Grommit
+
+      
+token in/out/tot stimati (chars ÷ 4)
+
+    
+
+    
+
+      
+caricamento…
+
+    
+
+  
+
+
+  
+
+    
+
+      
+Log recenti
+
+    
+
+    
+
+      
+caricamento…
+
+    
+
+  
+
+
+
+
+
+
+
+
+const TICK = 10000;
+let lastLoad = null;
+let railTimer = null;
+let toggling = false;
+let proxyRunning = false;
+
+function fmtTime(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso);
+  return d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+}
+
+function fmtDt(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const now = new Date();
+  if (d.toDateString() === now.toDateString()) {
+    return d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+  }
+  return d.toLocaleDateString('it-IT', { day: 'numeric', month: 'short' }) + ' ' +
+         d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+}
+
+function fmtN(v) {
+  if (v == null) return '—';
+  if (v >= 1000) return (v / 1000).toFixed(1) + 'k';
+  return String(v);
+}
+
+function set(id, val) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = val;
+}
+
+function setClass(id, cls) {
+  const el = document.getElementById(id);
+  if (el) el.className = cls;
+}
+
+function renderStatus(s) {
+  const proxyOk = s.proxy?.ok;
+  const gwOk    = s.gateway?.ok;
+  proxyRunning  = s.proxy?.running;
+
+  setClass('proxy-val', `st-val ${proxyOk ? 'on' : 'off'}`);
+  setClass('proxy-ind', `ind ${proxyOk ? 'ind-on' : 'ind-off'}`);
+  set('proxy-txt', proxyOk ? 'online' : 'offline');
+  set('proxy-meta', ':8000' + (s.proxy?.pid ? ` · pid ${s.proxy.pid}` : ''));
+
+  setClass('gw-val', `st-val ${gwOk ? 'on' : 'off'}`);
+  setClass('gw-ind', `ind ${gwOk ? 'ind-on' : 'ind-off'}`);
+  set('gw-txt', gwOk ? 'online' : 'offline');
+  set('gw-meta', ':18789' + (s.gateway?.pid ? ` · pid ${s.gateway.pid}` : ''));
+
+  set('model-val', s.model ?? '—');
+  set('loglines-val', s.logLines != null ? s.logLines.toLocaleString('it-IT') : '—');
+
+  const allOk = proxyOk && gwOk;
+  const pulse = document.getElementById('pulse');
+  if (pulse) { pulse.className = 'pulse' + (allOk ? '' : ' dead'); }
+
+  const tog = document.getElementById('proxy-toggle');
+  if (tog && !toggling) {
+    tog.checked = !!proxyRunning;
+    tog.disabled = false;
+    set('proxy-state', proxyRunning ? 'attivo' : 'spento');
+  }
+}
+
+function tokHtml(r) {
+  return `<div class="tok">
+    <div class="tok-item"><span class="tok-k">in</span><span class="tok-v">${fmtN(r.tokensInput)}</span></div>
+    <div class="tok-item"><span class="tok-k">out</span><span class="tok-v">${fmtN(r.tokensOutput)}</span></div>
+    <div class="tok-item"><span class="tok-k">tot</span><span class="tok-v total">${fmtN(r.tokensTotal)}</span></div>
+  </div>${r.estimated ? '<div class="tok-est">~stima</div>' : ''}`;
+}
+
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderReqs(reqs) {
+  const wrap = document.getElementById('reqs-wrap');
+  if (!wrap) return;
+  if (!reqs.length) { wrap.innerHTML = '<div class="empty">nessuna risposta registrata</div>'; return; }
+  let rows = '';
+  for (const r of reqs) {
+    rows += `<tr>
+      <td class="td-time">${esc(fmtDt(r.ts))}</td>
+      <td><span class="tag tag-${esc(r.surface)}">${esc(r.surface)}</span></td>
+      <td class="td-text" style="max-width:200px"><span class="trunc">${esc(r.prompt)}</span></td>
+      <td class="td-reply" style="max-width:260px"><span class="trunc">${esc(r.reply)}</span></td>
+      <td>${tokHtml(r)}</td>
+    </tr>`;
+  }
+  wrap.innerHTML = `<table>
+    <thead><tr>
+      <th>Quando</th><th>Surface</th><th>Prompt</th><th>Risposta</th><th>Token</th>
+    </tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderLogs(logs) {
+  const wrap = document.getElementById('log-wrap');
+  if (!wrap) return;
+  if (!logs.length) { wrap.innerHTML = '<div class="empty">nessun log</div>'; return; }
+  let html = '';
+  for (const l of logs) {
+    const t  = (l.t || '').split('T')[1]?.split('.')[0] ?? '';
+    const lvl = l.lvl || 'INFO';
+    const isGro = (l.msg || '').toLowerCase().includes('grommit');
+    html += `<div class="log-row">
+      <span class="log-t">${esc(t)}</span>
+      <span class="log-l log-l-${esc(lvl)}">${esc(lvl)}</span>
+      <span class="log-m${isGro ? ' hi' : ''}">${esc(l.msg || '')}</span>
+    </div>`;
+  }
+  wrap.innerHTML = html;
+}
+
+function startRail() {
+  const start = Date.now();
+  if (railTimer) clearInterval(railTimer);
+  railTimer = setInterval(() => {
+    const pct = Math.max(0, 100 - ((Date.now() - start) / TICK) * 100);
+    const fill = document.getElementById('rail-fill');
+    if (fill) fill.style.width = pct + '%';
+    if (pct <= 0) clearInterval(railTimer);
+  }, 150);
+}
+
+async function load() {
+  try {
+    const [s, r, l] = await Promise.all([
+      fetch('/api/status').then(x => x.json()),
+      fetch('/api/requests').then(x => x.json()),
+      fetch('/api/log-tail').then(x => x.json()),
+    ]);
+    renderStatus(s);
+    renderReqs(r);
+    renderLogs(l);
+    lastLoad = Date.now();
+    set('hdr-time', fmtTime(lastLoad));
+    startRail();
+  } catch(e) {
+    console.error('load error', e);
+  }
+}
+
+async function toggleProxy(checkbox) {
+  if (toggling) { checkbox.checked = !checkbox.checked; return; }
+  toggling = true;
+  checkbox.disabled = true;
+  set('proxy-state', 'attendere…');
+  const action = checkbox.checked ? 'start' : 'stop';
+  try {
+    await fetch('/api/proxy/toggle', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action }),
+    });
+    await new Promise(r => setTimeout(r, 1500));
+    await load();
+  } finally {
+    toggling = false;
+    checkbox.disabled = false;
+  }
+}
+
+load();
+setInterval(load, TICK);
+
+
+
+
+
+

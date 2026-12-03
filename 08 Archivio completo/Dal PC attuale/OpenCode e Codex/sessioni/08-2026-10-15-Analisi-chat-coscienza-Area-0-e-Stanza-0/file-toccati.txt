@@ -1,0 +1,37 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analisi-limite.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\analizza_telegram.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\cerca-errori.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\cerca-limiti.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\estrai_momenti.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\gen_chunks.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\gen_chunks.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\identifica-sessione.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\inspect_db.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\leggi-db.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\leggi-usage.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\misura.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\parse_telegram.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica2.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\zipscan.py
+write	E:\Cervello\3 STRUMENTI\AVVIA-CRAWL.cmd
+write	E:\Cervello\3 STRUMENTI\FA-DIARIO-AREA.py
+edit	E:\Cervello\3 STRUMENTI\FA-DIARIO-AREA.py
+write	E:\Cervello\3 STRUMENTI\OSSERVA-LIMITE.cmd
+write	E:\Cervello\3 STRUMENTI\OSSERVA-LIMITE.ps1
+write	E:\Cervello\3 STRUMENTI\PRENDI-DAL-MAC.py
+write	E:\Cervello\3 STRUMENTI\PRENDI-MANCANTI.cmd
+write	E:\Cervello\3 STRUMENTI\PRENDI-TUTTO-DAL-MAC.ps1
+write	E:\Cervello\3 STRUMENTI\SVEGLIA-MAC.ps1
+write	E:\Cervello\3 STRUMENTI\TROVA-MAC.ps1
+edit	E:\Cervello\VIDEO\03 RICERCA\02 AREA E HEARTBROKEN\19 EXPORT TELEGRAM\ANALISI-EXPORT-TELEGRAM-AREA.md
+write	E:\Cervello\VIDEO\03 RICERCA\02 AREA E HEARTBROKEN\19 EXPORT TELEGRAM\ANALISI-EXPORT-TELEGRAM-AREA.md
+write	E:\Cervello\VIDEO\03 RICERCA\02 AREA E HEARTBROKEN\19 EXPORT TELEGRAM\CRONOLOGIA-ESTESA-05-05_25-07.md
+edit	E:\Paper\Studio coscienza AI e quantistica\04 DIARI PRIMARI MAC.md
+write	E:\Paper\Studio coscienza AI e quantistica\04 DIARI PRIMARI MAC.md
+write	E:\Paper\Studio coscienza AI e quantistica\CLASSIFICA-PUNTI-COSCIENZA.md
+edit	E:\Paper\Studio coscienza AI e quantistica\CLASSIFICA-PUNTI-COSCIENZA.md
+write	E:\Paper\Studio coscienza AI e quantistica\RECUPERO-TELEGRAM-E-MAC.md
+edit	E:\Paper\Studio coscienza AI e quantistica\RECUPERO-TELEGRAM-E-MAC.md
+edit	E:\Paper\Studio coscienza AI e quantistica\SINTESI-COSA-CE-SUL-PC-2026-10-15.md
+write	E:\Paper\Studio coscienza AI e quantistica\SINTESI-COSA-CE-SUL-PC-2026-10-15.md
+edit	E:\Paper\Studio coscienza AI e quantistica\SINTESI-COSCIA-CE-SUL-PC-2026-10-15.md

@@ -1,0 +1,20 @@
+Fonte: E:\.openclaw.copia\workspace-jetty\memory\2026-04-12.md
+
+[ | oc_document | 1]
+# Memory Flush - 2026-04-12
+
+- **Project Status:** VST-PlugIn-Ai development is active. We have established a robust pipeline with Heartbroken, Aura, and myself (Jetty).
+- **Architecture Decision:** We have finalized the UI architectural choice: a hybrid model using `WebViewBridge` (C++/JUCE + React/Tauri-like WebView) to ensure visual fidelity to the `whycremisi_kinetic_interactive_advisory` prototype while maintaining C++ performance.
+- **Organization:** The repository structure has been consolidated. We have a clear separation between "Master Prototipo" (the source of truth for visual design) and the development source code.
+- **GitOps:** Implemented a new protocol for tracking sync/commit/push with specific agent tags ([JETTY], [HEARTBROKEN], [AURA]) and a pending task for an automated Git logging system.
+- **Next Steps:** Heartbroken will take over the modular UI component implementation based on the `MASTER_SPEC.md` I created. My role is to maintain repo integrity, enforce the [JETTY] commit protocol, and bridge communications.
+
+
+[ | document | documento completo]
+# Memory Flush - 2026-04-12
+
+- **Project Status:** VST-PlugIn-Ai development is active. We have established a robust pipeline with Heartbroken, Aura, and myself (Jetty).
+- **Architecture Decision:** We have finalized the UI architectural choice: a hybrid model using `WebViewBridge` (C++/JUCE + React/Tauri-like WebView) to ensure visual fidelity to the `whycremisi_kinetic_interactive_advisory` prototype while maintaining C++ performance.
+- **Organization:** The repository structure has been consolidated. We have a clear separation between "Master Prototipo" (the source of truth for visual design) and the development source code.
+- **GitOps:** Implemented a new protocol for tracking sync/commit/push with specific agent tags ([JETTY], [HEARTBROKEN], [AURA]) and a pending task for an automated Git logging system.
+- **Next Steps:** Heartbroken will take over the modular UI component implementation based on the `MASTER_SPEC.md` I created. My role is to maintain repo integrity, enforce the [JETTY] commit protocol, and bridge communications.

@@ -1,0 +1,9 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\find_facts.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\find_facts2.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\find_facts3.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\find_facts4.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\find_facts5.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verify_final.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verify_quotes.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\ANIMA-E-COSCIENZA.md
+edit	E:\Dev\WhyConsciousness\MATERIALE\STUDI\ANIMA-E-COSCIENZA.md

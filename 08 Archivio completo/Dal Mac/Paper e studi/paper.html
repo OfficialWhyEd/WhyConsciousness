@@ -1,0 +1,477 @@
+<title>Style and Systems by Necessity — Giocher / newover</title>
+<style>
+  :root{
+    --paper:#E8E7E1; --panel:#F1F0EA; --ink:#1A1A15; --muted:#6B6A61; --faint:#908F85;
+    --hair:#D2D1C7; --ember:#B4471F; --ember-soft:rgba(180,71,31,.10); --slate:#2E3736;
+    --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;
+    --mono:'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace;
+    --measure:68ch;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#15150F; --panel:#1C1C15; --ink:#E8E6DD; --muted:#9C9A8F; --faint:#767467;
+      --hair:#2E2E25; --ember:#D9673B; --ember-soft:rgba(217,103,59,.15); --slate:#B7C0BE;
+    }
+  }
+  :root[data-theme="light"]{
+    --paper:#E8E7E1; --panel:#F1F0EA; --ink:#1A1A15; --muted:#6B6A61; --faint:#908F85;
+    --hair:#D2D1C7; --ember:#B4471F; --ember-soft:rgba(180,71,31,.10); --slate:#2E3736;
+  }
+  :root[data-theme="dark"]{
+    --paper:#15150F; --panel:#1C1C15; --ink:#E8E6DD; --muted:#9C9A8F; --faint:#767467;
+    --hair:#2E2E25; --ember:#D9673B; --ember-soft:rgba(217,103,59,.15); --slate:#B7C0BE;
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+    font-size:19px;line-height:1.66;font-feature-settings:"kern" 1,"liga" 1;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  .wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,40px) 120px;}
+
+  /* utility / mono labels */
+  .kick{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--faint);}
+  .mono{font-family:var(--mono);}
+
+  /* masthead */
+  .mast{border-bottom:1px solid var(--hair);padding-bottom:30px;margin-bottom:12px;
+    animation:rise .8s cubic-bezier(.2,.7,.2,1) both;}
+  .mast .ey{display:flex;gap:14px;align-items:center;color:var(--ember);}
+  .mast .ey .dot{width:7px;height:7px;background:var(--ember);border-radius:50%;flex:none;
+    box-shadow:0 0 0 4px var(--ember-soft);}
+  h1{font-size:clamp(34px,6vw,52px);line-height:1.06;margin:20px 0 10px;font-weight:600;
+    letter-spacing:-.015em;text-wrap:balance;}
+  .sub{font-size:clamp(19px,2.6vw,23px);color:var(--muted);font-style:italic;margin:0;
+    text-wrap:balance;max-width:34ch;}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;}
+  .meta span{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em;}
+  .meta b{color:var(--ink);font-weight:400;}
+
+  /* abstract */
+  .abstract{background:var(--panel);border:1px solid var(--hair);border-left:2px solid var(--ember);
+    padding:24px 28px;margin:40px 0 8px;border-radius:2px;}
+  .abstract p{margin:0;font-size:17.5px;line-height:1.62;color:var(--ink);max-width:none;}
+  .abstract .kick{display:block;margin-bottom:12px;}
+
+  /* sections */
+  section{margin-top:56px;}
+  h2{font-size:clamp(24px,3.4vw,30px);font-weight:600;letter-spacing:-.01em;line-height:1.15;
+    margin:0 0 18px;text-wrap:balance;display:flex;gap:16px;align-items:baseline;}
+  h2 .n{font-family:var(--mono);font-size:14px;color:var(--ember);font-weight:400;flex:none;
+    letter-spacing:.04em;padding-top:4px;}
+  h3{font-size:19px;font-weight:600;margin:34px 0 6px;color:var(--ink);letter-spacing:-.005em;}
+  h3 .src{font-family:var(--mono);font-size:11px;color:var(--faint);font-weight:400;
+    letter-spacing:.04em;text-transform:uppercase;margin-left:2px;display:block;margin-top:3px;}
+  p{max-width:var(--measure);margin:0 0 18px;}
+  p .ref{font-family:var(--mono);font-size:.72em;color:var(--faint);vertical-align:.15em;
+    letter-spacing:.02em;white-space:nowrap;}
+  em{font-style:italic;}
+  strong{font-weight:600;}
+  a{color:var(--ember);text-underline-offset:3px;text-decoration-thickness:1px;}
+
+  /* pull-thesis */
+  .thesis{margin:34px 0;padding:6px 0 6px 28px;border-left:2px solid var(--ember);}
+  .thesis p{font-size:clamp(21px,3vw,26px);line-height:1.34;font-style:italic;color:var(--ink);
+    margin:0;text-wrap:pretty;}
+
+  /* figures */
+  figure{margin:40px 0;}
+  figure .frame{background:var(--panel);border:1px solid var(--hair);border-radius:3px;
+    padding:clamp(20px,3.5vw,34px);overflow-x:auto;}
+  figcaption{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:12px;
+    line-height:1.5;letter-spacing:.01em;}
+  figcaption b{color:var(--ember);font-weight:400;letter-spacing:.06em;margin-right:8px;}
+
+  /* fig1 nine elements grid */
+  .nine{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);
+    border:1px solid var(--hair);min-width:440px;}
+  .nine .cell{background:var(--panel);padding:16px 16px 18px;}
+  .nine .cell .en{font-family:var(--mono);font-size:11px;color:var(--ember);letter-spacing:.1em;}
+  .nine .cell .nm{font-size:16px;font-weight:600;margin:5px 0 4px;letter-spacing:-.01em;}
+  .nine .cell .ds{font-size:12.5px;color:var(--muted);line-height:1.4;font-family:var(--mono);}
+
+  /* fig2 tier list */
+  .tier{display:flex;flex-direction:column;gap:1px;background:var(--hair);border:1px solid var(--hair);
+    min-width:460px;}
+  .tier .row{display:grid;grid-template-columns:52px 1fr;background:var(--panel);align-items:center;}
+  .tier .rk{font-family:var(--mono);font-weight:700;font-size:20px;text-align:center;padding:12px 0;
+    align-self:stretch;display:flex;align-items:center;justify-content:center;color:var(--paper);}
+  .tier .rk.S{background:var(--ember);}
+  .tier .rk.A{background:var(--slate);color:var(--panel);}
+  .tier .rk.B{background:#8a8f86;color:#fff;}
+  .tier .rk.C{background:var(--faint);color:var(--panel);}
+  .tier .rk.D{background:var(--hair);color:var(--muted);}
+  .tier .chips{display:flex;flex-wrap:wrap;gap:7px;padding:11px 14px;}
+  .tier .chip{font-family:var(--mono);font-size:12px;padding:4px 10px;border:1px solid var(--hair);
+    border-radius:2px;color:var(--muted);background:var(--paper);white-space:nowrap;}
+  .tier .chip.pick{border-color:var(--ember);color:var(--ember);background:var(--ember-soft);font-weight:600;}
+  .tier .chip.pick::after{content:" ◄ newover";color:var(--ember);opacity:.7;font-size:10px;letter-spacing:.05em;}
+
+  /* fig4 stack */
+  .stack{display:flex;flex-direction:column;gap:10px;min-width:440px;}
+  .stack .layer{border:1px solid var(--hair);border-radius:2px;padding:13px 16px;background:var(--paper);}
+  .stack .layer .lb{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--faint);margin-bottom:7px;}
+  .stack .layer .it{font-family:var(--mono);font-size:12.5px;color:var(--muted);line-height:1.7;}
+  .stack .spine{background:var(--ember-soft);border-color:var(--ember);}
+  .stack .spine .lb{color:var(--ember);}
+  .stack .spine .big{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink);font-style:italic;}
+  .stack .arrow{align-self:center;color:var(--faint);font-family:var(--mono);font-size:15px;line-height:1;}
+
+  /* data table */
+  .tbl-scroll{overflow-x:auto;margin:26px 0;border:1px solid var(--hair);border-radius:3px;}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;}
+  th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--hair);vertical-align:top;
+    line-height:1.45;}
+  thead th{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--faint);font-weight:400;background:var(--panel);}
+  tbody tr:last-child td{border-bottom:none;}
+  td .s{font-family:var(--mono);font-size:11px;color:var(--ember);letter-spacing:.03em;white-space:nowrap;}
+  td strong{font-weight:600;}
+
+  /* principles list */
+  ol.princ{list-style:none;counter-reset:p;margin:24px 0;padding:0;display:flex;flex-direction:column;gap:2px;}
+  ol.princ li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:6px;
+    padding:16px 0;border-top:1px solid var(--hair);max-width:var(--measure);}
+  ol.princ li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:13px;
+    color:var(--ember);padding-top:3px;letter-spacing:.02em;}
+  ol.princ li b{font-weight:600;}
+  ol.princ .pt{color:var(--muted);}
+  ol.princ li .pt b{color:var(--ink);}
+
+  /* source list */
+  ol.src{margin:20px 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:0;}
+  ol.src li{counter-increment:s;display:grid;grid-template-columns:34px 1fr auto;gap:12px;
+    padding:11px 0;border-bottom:1px solid var(--hair);align-items:baseline;font-size:15px;}
+  ol.src li::before{content:counter(s);font-family:var(--mono);color:var(--faint);font-size:12px;}
+  ol.src .ti{font-style:italic;color:var(--ink);}
+  ol.src .id{font-family:var(--mono);font-size:11.5px;color:var(--faint);white-space:nowrap;}
+
+  .note{font-size:13.5px;color:var(--muted);font-style:italic;max-width:var(--measure);margin-top:22px;
+    padding-top:18px;border-top:1px solid var(--hair);}
+
+  .foot{margin-top:80px;padding-top:24px;border-top:1px solid var(--hair);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .foot span{font-family:var(--mono);font-size:11.5px;color:var(--faint);letter-spacing:.03em;}
+
+  /* theme toggle */
+  .tgl{position:fixed;top:16px;right:16px;z-index:10;font-family:var(--mono);font-size:11px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--panel);
+    border:1px solid var(--hair);border-radius:20px;padding:7px 13px;cursor:pointer;}
+  .tgl:hover{color:var(--ember);border-color:var(--ember);}
+  .tgl:focus-visible{outline:2px solid var(--ember);outline-offset:2px;}
+
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  @media (max-width:560px){body{font-size:17.5px}.meta{gap:6px 16px}}
+</style>
+
+<button class="tgl" id="tgl" aria-label="Cambia tema">◐ tema</button>
+
+<div class="wrap">
+
+  <header class="mast">
+    <div class="ey"><span class="dot"></span><span class="kick">Giocher · dottrina di design · addestramento</span></div>
+    <h1>Style and Systems by Necessity</h1>
+    <p class="sub">A design doctrine for <em>newover</em>, distilled from a game-development curriculum.</p>
+    <div class="meta">
+      <span><b>Project</b> newover — sandbox RPG</span>
+      <span><b>Sources</b> 8 videos · ~79 min</span>
+      <span><b>Compiled</b> 2026-07-24</span>
+      <span><b>Status</b> playlist 8/8</span>
+    </div>
+  </header>
+
+  <div class="abstract">
+    <span class="kick">Abstract</span>
+    <p><em>newover</em> is a multiplayer sandbox RPG with a living, unscripted world — built by one
+    person, on 2015 Intel integrated graphics, with narrative driven by tiered LLM calls. This
+    document trains <strong>Giocher</strong>, the agent that will build it, by distilling an
+    eight-video game-development curriculum against the project brief. The sources converge, from
+    independent directions, on a single thesis: <strong>treat every constraint as the origin of the
+    aesthetic and the architecture, not as an obstacle to fidelity.</strong> We formalize six
+    convergent findings, map each to a pillar of the brief, specify the concrete production doctrine
+    for <em>newover</em>, and state honestly what this curriculum does <em>not</em> teach.</p>
+  </div>
+
+  <section id="intro">
+    <h2><span class="n">1</span>Introduction</h2>
+    <p>Giocher is not a game engine and not a renderer. It is the operating mind that will build
+    <em>newover</em> — the taste, the priorities, and the production discipline applied on top of the
+    project's architecture. This paper is Giocher's training: not fine-tuned weights, but a distilled
+    body of judgement, drawn from studying every second of a curated curriculum and reconciling it
+    with the <em>newover</em> brief.</p>
+    <p><strong>Method.</strong> Eight videos (≈79 minutes) were transcribed, cleaned, and distilled
+    into cited evidence notes. This paper synthesizes them — the recurring ideas become principles;
+    the one-off ideas become tactics; and everything is measured against what <em>newover</em>
+    actually is.</p>
+    <p><strong>The spine.</strong> An earlier draft of the brief proposed a concrete mechanism for this — a
+    <strong>World Mood Vector</strong> per zone (tension, prosperity, mystery, decay), computed once
+    per tick, from which every system reads — shader, animation, music, post-processing, and the LLM's
+    reasoning context. The consolidated brief (v2) leaves the mechanism open; but the curriculum's strongest lesson about
+    <em>aesthetics</em> turns out to be the same lesson the brief encodes about <em>architecture</em>.
+    That coincidence is the subject of §3.</p>
+  </section>
+
+  <section id="findings">
+    <h2><span class="n">2</span>Six convergent findings</h2>
+
+    <h3>2.1 — Execution is the bottleneck, not tooling<span class="src">Sources · v02 · v01 · v05</span></h3>
+    <p>The 30-second engine video says it outright: the best engine for a beginner is <em>none</em> —
+    "you must do something, make something," expecting to "burn out, fail, recalibrate, and get back
+    on your grind" <span class="ref">[v02 0:10]</span>. The tips video ranks the same idea twice:
+    prototype first, to learn if the game is boring before you sink time in
+    <span class="ref">[v05 0:14]</span>; make small games specifically to <em>learn to finish them</em>
+    <span class="ref">[v05 4:00]</span>. For <em>newover</em>, whose engine plan has itself pivoted from build-from-scratch to forking a minimal MIT skeleton, spending energy only on what differentiates, this
+    is permission to stop agonizing over technology and to measure progress in <em>playable core
+    loop</em>, not in cleverness.</p>
+
+    <h3>2.2 — An art style is a ruleset, not a talent<span class="src">Source · v03</span></h3>
+    <p>The most valuable source reframes "art style" from something you <em>have</em> to something you
+    <em>specify</em>. A style is what the brain recognizes before it processes the image
+    <span class="ref">[v03 0:01]</span>, and it decomposes into <strong>nine independent
+    decisions</strong> (Figure 1). Applied to Hollow Knight, the framework reveals a subtler truth: a
+    great style applies these axes with <strong>different rules per layer</strong> — characters flat
+    and untextured for cheap animation, environments painterly and textured — each internally coherent
+    <span class="ref">[v03 11:55]</span>. For a code-led project with no artist, this is the difference
+    between "we can't do art" and "we can <em>define</em> an art."</p>
+
+    <figure>
+      <div class="frame">
+        <div class="nine">
+          <div class="cell"><div class="en">01</div><div class="nm">Process</div><div class="ds">the tool that makes the art shapes the look</div></div>
+          <div class="cell"><div class="en">02</div><div class="nm">Perspective</div><div class="ds">camera + faked depth; 2D can cheat</div></div>
+          <div class="cell"><div class="en">03</div><div class="nm">Resolution</div><div class="ds">pixel size / poly count / voxel</div></div>
+          <div class="cell"><div class="en">04</div><div class="nm">Color</div><div class="ds">restrained palette = identity</div></div>
+          <div class="cell"><div class="en">05</div><div class="nm">Proportions</div><div class="ds">distance from real shapes</div></div>
+          <div class="cell"><div class="en">06</div><div class="nm">Light &amp; Shadow</div><div class="ds">flat → painterly → shader</div></div>
+          <div class="cell"><div class="en">07</div><div class="nm">Texture</div><div class="ds">surface detail, kept consistent</div></div>
+          <div class="cell"><div class="en">08</div><div class="nm">Line</div><div class="ds">weight, color, taper = attitude</div></div>
+          <div class="cell"><div class="en">09</div><div class="nm">Post-processing</div><div class="ds">the pass that pulls it together</div></div>
+        </div>
+      </div>
+      <figcaption><b>FIG. 1</b> The nine elements of an art style. Each axis is a decision, not a gift; a style is a coherent set of choices across all nine — applied with different rules per layer. — v03.</figcaption>
+    </figure>
+
+    <h3>2.3 — The constraint is the style<span class="src">Sources · v06 · v04 · v08</span></h3>
+    <p>This is the thesis. "Style by necessity" <span class="ref">[v06 0:45]</span> names the pattern
+    behind <em>A Short Hike</em> (simple shapes, pixelated, colored from a photograph of Canada in
+    autumn) and <em>Thomas Was Alone</em> (rectangles with lighting) — solo developers who turned a
+    <em>lack</em> of skill and time into a recognizable identity. The tier list confirms the safe
+    ground (Figure 2): for a first game, <strong>pixel art and low-poly 3D are S-tier</strong> — fast,
+    and <em>forgiving</em>, because the player suspends disbelief and excuses stiff animation that
+    photorealism would punish <span class="ref">[v04 12:50]</span>. And the corollary for a programmer:
+    cell-shading lets you "hide your lack of artistic ability with your technical skills" — beautiful
+    <em>because you're a programmer</em>, not an artist <span class="ref">[v04 5:40]</span>.</p>
+
+    <div class="thesis"><p>Constraint is not the enemy of the look. Constraint <em>is</em> the look.</p></div>
+
+    <figure>
+      <div class="frame">
+        <div class="tier">
+          <div class="row"><div class="rk S">S</div><div class="chips"><span class="chip pick">pixel art · 2.5D</span><span class="chip">low-poly 3D</span><span class="chip">monochromatic</span></div></div>
+          <div class="row"><div class="rk B">B</div><div class="chips"><span class="chip">vector</span><span class="chip">stylized 3D</span><span class="chip">isometric</span></div></div>
+          <div class="row"><div class="rk C">C</div><div class="chips"><span class="chip">voxel</span><span class="chip">hand-painted</span><span class="chip">anime</span><span class="chip">cell-shaded*</span></div></div>
+          <div class="row"><div class="rk D">D</div><div class="chips"><span class="chip">photorealistic</span></div></div>
+        </div>
+      </div>
+      <figcaption><b>FIG. 2</b> Beginner art-style tiers (consensus, v04). newover sits in S-tier by design; the current lean is kawaii pixel-art 2.5D (the Capybara direction, packs like Tiny Swords), with low-poly 3D the standing alternative — engine and medium are still in recon. *Cell-shading rises to A when technical skill substitutes for artistic skill.</figcaption>
+    </figure>
+
+    <h3>2.4 — Nothing is made from scratch; assets are sourced and flipped<span class="src">Sources · v07 · v08</span></h3>
+    <p>The "secret" one developer took ten years to learn: "games generally should not be made from
+    scratch" — art, music, even scripts are sourced and then <em>flipped</em> to a cohesive style, and
+    "that's where great developers outshine the bad ones: being economical with sourcing and flipping"
+    <span class="ref">[v07 11:10]</span>. The companion video shows the mechanics: filter to
+    <strong>CC0</strong>, build a scene from a Kenney kit in thirty minutes, then stylize — swap all
+    materials to a generated palette, shrink textures to PS1 crunch, flicker a point light to earn a
+    campfire <span class="ref">[v08 2:10]</span>. This <em>is</em> the brief's asset rule, with a
+    workflow attached.</p>
+    <p><strong>But sourcing widely fights being curated.</strong> Mixing five packs reads as
+    asset-flip — the opposite of professional. The brief's resolution is the operational heart of
+    this doctrine: choose <strong>one anchor pack</strong> — professional, with editable sources —
+    then bend everything else to it: one Lospec palette, a rework pass in Aseprite, one font.
+    Concrete stack: <span class="mono">itch.io</span> (editable Aseprite/PSD sources),
+    <span class="mono">Kenney</span> and <span class="mono">game-icons.net</span> for CC0 fills; the
+    current anchor candidate is <em>Tiny Swords</em> — kawaii with weight and clean animation. The
+    aesthetic target, in one phrase: <strong>kawaii, but serious and curated.</strong></p>
+
+    <h3>2.5 — Buy juice with code, not animation frames<span class="src">Source · v06</span></h3>
+    <p>The single most useful production tactic for a solo, animation-poor project: squash &amp;
+    stretch, tweening, screen shake, freeze frames, particles, and IK make characters feel organic
+    <strong>without drawing many animation frames</strong> <span class="ref">[v06 1:55]</span>. Life is
+    purchased with code, not hand-drawn cels — exactly how <em>newover</em> must animate, given a brief
+    that forbids raw or from-scratch animation.</p>
+
+    <h3>2.6 — Reuse over rebuild; one system for many<span class="src">Sources · v05 · v07</span></h3>
+    <p>"No point rewriting a dialog system if you've already coded one that works"
+    <span class="ref">[v05 0:55]</span>. The "how games are made" video describes, almost verbatim, an
+    ECS: game objects are empty containers assembled from <strong>components</strong> with tweakable
+    variables, in parent/child hierarchies, driven by a <span class="mono">start</span> (once) and
+    <span class="mono">update</span> (every tick) split <span class="ref">[v07 3:40]</span>.
+    <em>newover</em> already builds exactly this — and the brief's rule that important objects reuse the
+    <em>same</em> soul-file system as NPCs is the same instinct, one level up.</p>
+  </section>
+
+  <section id="loop">
+    <h2><span class="n">3</span>One central source, and the loop it closes</h2>
+    <p>Finding 2.2 ends on post-processing — "the bit that pulls it all together"; <em>A Short Hike</em>
+    becomes a new art style only after low-poly models pass through a pixel filter
+    <span class="ref">[v03 10:30]</span>. This is a GPU-cheap, high-impact lever: the look is created in
+    a final pass, not modeled into every asset.</p>
+    <p>That is the aesthetic case for a single central source. The <strong>World Mood
+    Vector</strong> drives shader, palette, light, animation blend, music mix, and post-processing from
+    one compact per-zone state; and the loop is closed in both directions — world state generates the
+    aesthetic, and accumulated visual entropy re-enters as input for new, coherent events (Figure 3).
+    The curriculum reached "style is a cheap final pass" from art; the brief reached "one central source drives
+    everything" from systems.</p>
+
+    <figure>
+      <div class="frame" style="text-align:center">
+        <svg viewBox="0 0 560 300" width="100%" style="max-width:560px" role="img" aria-label="Closed loop: World Mood Vector drives the aesthetic; accumulated visual entropy feeds new events back into the vector.">
+          <defs>
+            <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+              <path d="M0,0 L9,4.5 L0,9 Z" fill="var(--ember)"/>
+            </marker>
+          </defs>
+          <!-- center -->
+          <circle cx="280" cy="150" r="66" fill="var(--ember-soft)" stroke="var(--ember)" stroke-width="1.4"/>
+          <text x="280" y="142" text-anchor="middle" fill="var(--ink)" font-family="var(--serif)" font-size="16" font-weight="600">World Mood</text>
+          <text x="280" y="163" text-anchor="middle" fill="var(--ink)" font-family="var(--serif)" font-size="16" font-weight="600">Vector</text>
+          <text x="280" y="184" text-anchor="middle" fill="var(--muted)" font-family="var(--mono)" font-size="8.5" letter-spacing="1">TENSION · DECAY · …</text>
+          <!-- nodes -->
+          <g font-family="var(--mono)" font-size="11" fill="var(--ink)">
+            <text x="280" y="34" text-anchor="middle">shader · palette · light</text>
+            <text x="516" y="154" text-anchor="end">music · motion · VFX</text>
+            <text x="280" y="276" text-anchor="middle">accumulated visual entropy</text>
+            <text x="44" y="154" text-anchor="start">new events · LLM context</text>
+          </g>
+          <!-- arrows clockwise -->
+          <path d="M245,92 A150 150 0 0 1 315,92" fill="none" stroke="var(--ember)" stroke-width="1.4" marker-end="url(#ah)" transform="translate(0,-2)"/>
+          <path d="M352,120 A130 130 0 0 1 352,180" fill="none" stroke="var(--hair)" stroke-width="1.4" marker-end="url(#ah)"/>
+          <path d="M315,208 A150 150 0 0 1 245,208" fill="none" stroke="var(--hair)" stroke-width="1.4" marker-end="url(#ah)"/>
+          <path d="M208,180 A130 130 0 0 1 208,120" fill="none" stroke="var(--ember)" stroke-width="1.4" marker-end="url(#ah)"/>
+        </svg>
+      </div>
+      <figcaption><b>FIG. 3</b> Coherence produced centrally and cheaply. One vector radiates the aesthetic outward (ember); accumulated entropy returns as input for the next events (ember), closing the loop — never hand-tuned per asset. — brief × v03.</figcaption>
+    </figure>
+
+    <p>Giocher should treat them as the same principle: <strong>coherence is produced centrally and
+    cheaply, not assembled by hand per asset.</strong></p>
+  </section>
+
+  <section id="doctrine">
+    <h2><span class="n">4</span>newover's production doctrine</h2>
+    <p>The convergent findings resolve into a concrete stack (Figure 4). Each row is a constraint
+    turned into a decision.</p>
+
+    <div class="tbl-scroll">
+      <table>
+        <thead><tr><th>Constraint</th><th>Decision</th><th>Src</th></tr></thead>
+        <tbody>
+          <tr><td>Undifferentiated engine plumbing (render loop, pathfinding, multiplayer SDK)</td><td>Fork a <strong>minimal MIT skeleton</strong> (Capybara, under evaluation); build only the bridge — the systems no engine gives you</td><td><span class="s">brief v2</span></td></tr>
+          <tr><td>NPCs must be genuinely alive</td><td>Engine = <strong>body</strong>; the <strong>brain</strong> is ours, on WhyChat keys (3 Groq + 2 Gemini) — a plan→act→remember→talk loop à la AI Town, rewritten, never wired into the engine</td><td><span class="s">brief v2</span></td></tr>
+          <tr><td>Weak hardware, minimal resources</td><td><strong>Kawaii pixel-art 2.5D</strong> (low-poly 3D the alternative), one anchor pack; look carried by a cohesive style, not fidelity</td><td><span class="s">v04·v03</span></td></tr>
+          <tr><td>No artist on the team</td><td>Style <strong>specified</strong> along the nine axes; "beautiful because you're a programmer"</td><td><span class="s">v03·v04</span></td></tr>
+          <tr><td>Must feel intentional on weak GPU</td><td>Render preset: reduced internal resolution, no AA, <strong>one unifying post-process shader</strong>, contrast without specular, light baked into vertex colors, one main light + point lights</td><td><span class="s">v06</span></td></tr>
+          <tr><td>Diegetic ASCII/pixel UI (brief)</td><td><strong>Per-layer rules</strong>: 3D world (vertex-color + toon + outline) vs ASCII/UI (limited palette + dithering) — coherent but distinct</td><td><span class="s">v03</span></td></tr>
+          <tr><td>No from-scratch animation (brief)</td><td><strong>Juice by code</strong>: squash &amp; stretch, tweening, screen shake, freeze frames, IK, instanced particles — keyed to entity state / World Mood</td><td><span class="s">v06</span></td></tr>
+          <tr><td>No from-scratch assets (brief)</td><td><strong>One anchor pack</strong>, everything bent to it: Lospec palette, Aseprite rework, one font; CC0 fills from itch.io / Kenney; source + license recorded</td><td><span class="s">v07·v08</span></td></tr>
+          <tr><td>Choosing colors by intuition</td><td>Palette <strong>generated and/or sampled</strong> (à la <em>A Short Hike</em>), limited on purpose — "fewer colors, fewer clashes"</td><td><span class="s">v06·v08</span></td></tr>
+          <tr><td>Infinite world, one dev</td><td><strong>Reuse mechanisms</strong>, not per-feature systems; prototype rough, then optimize</td><td><span class="s">v05·v07</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure>
+      <div class="frame">
+        <div class="stack">
+          <div class="layer"><div class="lb">The constraints</div><div class="it">weak GPU · no artist · no animation budget · infinite world · one developer · LLM cost</div></div>
+          <div class="arrow">▼</div>
+          <div class="layer spine"><div class="lb">The move</div><div class="big">Style &amp; systems by necessity</div><div class="it" style="margin-top:6px">each limit becomes a deliberate, recognizable rule</div></div>
+          <div class="arrow">▼</div>
+          <div class="layer"><div class="lb">The look &amp; the build</div><div class="it">low-poly + toon + outline · one post-process pass · limited sampled palette · flipped CC0 assets · juice-by-code · one reactive system · driven by the World Mood Vector</div></div>
+        </div>
+      </div>
+      <figcaption><b>FIG. 4</b> The style-by-necessity stack: constraints are not absorbed at the top and hidden — they pass through a single deliberate move and emerge as the identity.</figcaption>
+    </figure>
+
+    <p>The governing mantra, taken from the asset-flipping video and true across every row:
+    <strong>"remove rather than add; simple never meant bad, and complex never meant good"</strong>
+    <span class="ref">[v08 3:00]</span>.</p>
+  </section>
+
+  <section id="limits">
+    <h2><span class="n">5</span>Honest limitations</h2>
+    <p>This curriculum shapes <em>taste and production discipline</em>. It does <strong>not</strong>
+    teach the systems that make <em>newover</em> hard, and Giocher must not mistake the one for the
+    other. The eight videos are silent on:</p>
+    <p style="margin-bottom:10px">— <strong>Authoritative netcode and shared-world consistency</strong> — the brief's rule of one
+    LLM call per interaction, shared across clients, has no analog here.<br>
+    — <strong>Tiered LLM orchestration, caching, and cost</strong> — the routing (static → Groq →
+    Gemini) that is the beating heart of <em>newover</em> is entirely outside this material.<br>
+    — <strong>Custom ECS performance</strong>, procedural infinite terrain with delta persistence, the
+    relationship-graph narrative engine, adaptive stem-based audio, and dynamic economy design.</p>
+    <p>The videos are, by nature, <strong>beginner-oriented, art-weighted, Unity/Godot-centric, and
+    single-player-assumed</strong>. Their advice on engines and drawing tools is largely inapplicable to
+    a TypeScript / Capybara-2.5D-fork direction (itself still in recon against AI Town and nAIVE) and is kept as context, not doctrine. Treat this paper as
+    authoritative on <em>how newover should look and be produced</em>, and the brief as authoritative on
+    <em>how newover should be built</em>. Where a future video covers systems, this section is where its
+    lesson will land.</p>
+  </section>
+
+  <section id="principles">
+    <h2><span class="n">6</span>Giocher's operating principles</h2>
+    <p>The doctrine, compressed to the directives Giocher carries into every session on
+    <em>newover</em>:</p>
+    <ol class="princ">
+      <li><span class="pt"><b>Playable before pretty.</b> Validate the World Mood Vector + soul-file + LLM router on a placeholder world with no art. The core loop is the deliverable; the aesthetic is a later pass.</span></li>
+      <li><span class="pt"><b>Specify the style; don't wish for it.</b> Every visual decision lives on one of the nine axes, with different but coherent rules for the 3D world layer and the ASCII/UI layer.</span></li>
+      <li><span class="pt"><b>Constraint is the aesthetic.</b> Reduced resolution, a single unifying post-process shader, a deliberately small palette, baked light — the weak GPU is the reason the look is what it is.</span></li>
+      <li><span class="pt"><b>Coherence is central and cheap.</b> Drive shader, palette, light, motion, and music from one central source — a World Mood Vector, or whatever v2 settles on; never hand-tune per asset what a central pass can produce.</span></li>
+      <li><span class="pt"><b>Source and flip; never build from scratch.</b> CC0 only (or tracked attribution); flip every asset into the one Style Bible; record its origin.</span></li>
+      <li><span class="pt"><b>Buy life with code.</b> Squash &amp; stretch, tweening, IK, particles, camera — organic feel without an animation budget, keyed to entity state.</span></li>
+      <li><span class="pt"><b>Reuse the mechanism.</b> One reactive system for any entity; objects use the soul-file too. Prototype rough, keep it readable, optimize only what survives.</span></li>
+      <li><span class="pt"><b>Remove rather than add.</b> Fewer colors, fewer clashes. Simple is not a compromise; it is the craft. Keep a devlog; never delete work; version everything.</span></li>
+    </ol>
+  </section>
+
+  <section id="appendix">
+    <h2><span class="n">A</span>Sources</h2>
+    <p>Playlist <span class="mono">PLOTeY-EsQSeA</span>. Full cited evidence notes in
+    <span class="mono">giocher/knowledge/</span>.</p>
+    <ol class="src">
+      <li><span class="ti">Everything You Need To Start Making Games (As A Beginner)</span><span class="id">16:11 · _eK26atXTds</span></li>
+      <li><span class="ti">Best Game Engines for Beginners to Learn in 2023</span><span class="id">0:30 · r_2WwqKrvjg</span></li>
+      <li><span class="ti">The 9 Elements of Video Game Art Style</span><span class="id">16:02 · D5BcoOCLur4</span></li>
+      <li><span class="ti">Best Art Style for Beginner Game Developers?</span><span class="id">18:26 · yXh4d0lEzaQ</span></li>
+      <li><span class="ti">25 Game Dev Tips for Beginners</span><span class="id">6:40 · sVVn1C3F87A</span></li>
+      <li><span class="ti">Indie Game Art: Style By Necessity</span><span class="id">5:19 · IgJBLXBG1Yc</span></li>
+      <li><span class="ti">Game Development for Dummies · The Ultimate Guide</span><span class="id">12:28 · eANjGomWZp4</span></li>
+      <li><span class="ti">Flipping Assets · Making Game Art When You Don't Know How</span><span class="id">3:51 · FLTN9HJtO_k</span></li>
+    </ol>
+    <p class="note">Method note: figures are original diagrams; game titles are named as textual
+    references, not reproduced. Timestamps refer to the source videos' auto-captions. "Fine-tuning"
+    here means a distilled knowledge base wired into the agent, not modified model weights.</p>
+  </section>
+
+  <footer class="foot">
+    <span>GIOCHER — DESIGN DOCTRINE v1</span>
+    <span>newover · 2026-07-24</span>
+  </footer>
+
+</div>
+
+<script>
+  (function(){
+    var b=document.getElementById('tgl');
+    function cur(){var t=document.documentElement.getAttribute('data-theme');
+      if(t) return t;
+      return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    b.addEventListener('click',function(){
+      var n=cur()==='dark'?'light':'dark';
+      document.documentElement.setAttribute('data-theme',n);
+    });
+  })();
+</script>

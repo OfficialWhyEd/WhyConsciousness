@@ -1,0 +1,9 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\censisci-candidati.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\cerca-citazioni2.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\ispeziona-candidati.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\ispeziona-lunghi.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\trova-header.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-codex.py
+edit	E:\Dev\WhyConsciousness\MATERIALE\STRUMENTI\analisi-whyed.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STRUMENTI\analisi-whyed.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\COME-PENSA-WHYED.md

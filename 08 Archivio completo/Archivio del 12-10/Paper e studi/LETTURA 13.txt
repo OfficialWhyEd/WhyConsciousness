@@ -1,0 +1,1313 @@
+Fonte: E:/Cervello/1 DAL MAC/BACKUP-CRITICO-2026-07-25.zip!Personale.zip!≡ƒôä Personale/DOCUMENTAZIONI CV/beta/why-universe-visual.html
+
+[ | archive_document | 1]
+
+
+
+
+
+Why Universe — Tutti i Progetti di Edoardo
+
+
+
+
+
+
+
+  
+// Edoardo · whyed · 2026
+  
+The Why Universe
+  
+
+    Tutti i progetti costruiti con Claude Code — dall'automazione video ai plugin VST3,
+    passando per emulatori, app macOS e sistemi AI-native.
+  
+  
+
+    
+13 progetti
+    
+macOS Monterey · Intel x86_64
+    
+Claude Code Pro · headless
+    
+Aggiornato 2026-05-29
+  
+
+
+
+
+
+  
+🧬 Famiglia Why
+  
+
+    Tutti i progetti con prefisso Why formano un ecosistema software personale costruito attorno all'identità whyed.
+    Ogni tool estende uno specifico dominio creativo o tecnico: musica, video, organizzazione, gaming, AI.
+    L'architettura comune è macOS-native, AI-first, zero abbonamenti extra.
+  
+
+
+
+
+
+
+  
+  
+
+    
+
+    
+Era 1 · Origini — Prima metà 2025
+    
+
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+OpenClaw → WhyCremisi Genesis
+          
+Plugin VST3 AI — la seme di tutto
+        
+        
+
+          Archived
+          VST3
+        
+      
+      
+
+        Il progetto originale: un plugin VST3 con AI multi-provider costruito con JUCE 7.
+        Collaborazione con Carlo (agente Aura, Linux) — Edoardo sul frontend React, Carlo sul backend C++.
+        Repo pubblico su GitHub. Aveva un bridge OSC per Ableton/Reaper e una webview React interna.
+        È stato il prototipo che ha portato alla nascita di WhyCremisi.
+      
+      
+
+        
+
+          
+Repo
+          
+OfficialWhyEd/VST-PlugIn-Ai
+        
+        
+
+          
+Cartella
+          
+~/Documents/Dev/VST-Projects/OpenClaw
+        
+        
+
+          
+Branch
+          
+heartbroken
+        
+      
+      
+
+        JUCE 7
+        CMake
+        VST3
+        React
+        libcurl
+        nlohmann/json
+        OSC
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+Remotion Video Workflow
+          
+Video programmabili in React/TypeScript — infrastruttura base
+        
+        
+
+          Ongoing
+          Infrastruttura
+        
+      
+      
+
+        Il sistema di render video costruito su Remotion 4 + React 19 + TypeScript.
+        Include un template base (~/Remotion/_template) con tutti i pacchetti pre-installati,
+        il fix per macOS 12 Monterey (avcompat_full.dylib), e il layout a due zone obbligatorio
+        per video parlati (animazioni top 680px / testo bottom 360px).
+        Due video completati: 01-intro-edoardo (landscape 2min+) e il-cornettino (portrait 10s viral).
+        Audio ElevenLabs, trascrizioni Whisper word-level, karaoke sincronizzato al frame.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Remotion/
+        
+        
+
+          
+Render time
+          
+~20min / 3min video
+        
+        
+
+          
+TTS
+          
+ElevenLabs IT
+        
+      
+      
+
+        Remotion 4.0.459
+        React 19
+        TypeScript
+        Tailwind v4
+        ElevenLabs
+        Whisper
+        ffmpeg
+      
+      
+
+        
+          
+Layout due zone (animazioni top / testo bottom)
+          
+Karaoke word-level sincronizzato
+          
+Kinetic typography con spring fisico
+          
+B-roll cinematografico dark/minimal
+          
+Fix macOS 12 Monterey (avcompat_full.dylib)
+          
+Template con tutti i @remotion packages
+        
+      
+    
+  
+
+  
+  
+
+    
+
+    
+Era 2 · Ecosistema Why — Fine 2025 / Inizio 2026
+    
+
+  
+
+  
+  
+
+    
+
+      
+
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+WhyCavalry
+          
+MCP Server per Cavalry · Motion Graphics via AI
+        
+        
+
+          Completato
+          MCP
+        
+      
+      
+
+        Connector MCP TypeScript che permette a Claude di controllare Cavalry (app motion graphics)
+        tramite un file bridge — Cavalry non ha HTTP API né AppleScript avanzato, quindi il bridge
+        usa I/O su file: Claude scrive comandi JSON in ~/.whycavalry/cmd/,
+        Cavalry li esegue tramite uno script bridge e scrive risultati in ~/.whycavalry/res/.
+        Include anche un'app Electron standalone (/Applications/WhyCavalry.app) come chatbot
+        che invia comandi a Cavalry senza Claude.
+        7 template motion graphics pronti: kinetic_text, logo_animation, lower_third, particles, ecc.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Documents/WhyCavalry/
+        
+        
+
+          
+Tools MCP
+          
+17 tools
+        
+        
+
+          
+Templates
+          
+7 motion templates
+        
+      
+      
+
+        TypeScript
+        MCP JSON-RPC
+        Electron
+        Node.js
+        File Bridge
+      
+      
+
+        
+
+          
+
+          
+
+          
+
+          WhyCavalry Bridge · ~/.whycavalry/
+        
+        
+
+          ✓ cmd/ → Cavalry script reads every 500ms
+
+          ✓ res/ ← results written by Cavalry JS
+
+          ◆ 7 templates: kinetic_text · logo_animation · lower_third · particles · text_reveal · shape_morph · data_viz_bars
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+WhyCremisi
+          
+Plugin VST3+AU · AI Master Channel · Flight Recorder · OSC
+        
+        
+
+          Attivo
+          VST3/AU
+        
+      
+      
+
+        Il plugin più ambizioso: non è un effetto audio — è un layer di controllo e intelligenza sul master channel del DAW.
+        Eredita l'architettura OSC/WebSocket di OpenClaw ma è completamente riscritto con JUCE 8.
+        Parla con 6 provider AI (Ollama, Anthropic, OpenAI, OpenRouter, Groq, Gemini),
+        registra ogni azione in un flight recorder JSONL append-only,
+        e controlla il DAW via OSC (Ableton Live, REAPER, Bitwig).
+        Frontend React 19 con design cremisi (#DC143C) e la mascotte BotFace —
+        una faccia SVG animata con 9 stati emotivi (idle, listening, thinking, typing, error, success…).
+        AU format aggiunto il 09/05/2026 per Logic/GarageBand.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Documents/Dev/VST-Projects/WhyCremisi
+        
+        
+
+          
+Branch Git
+          
+heartbroken-claude
+        
+        
+
+          
+AI Providers
+          
+6 (Ollama · Anthropic · OpenAI · OpenRouter · Groq · Gemini)
+        
+        
+
+          
+Formati
+          
+VST3 + AU + Standalone
+        
+        
+
+          
+Test suite
+          
+14/14 pass
+        
+        
+
+          
+Design
+          
+#DC143C · #FFB000 · bg #0d0d0d
+        
+      
+      
+
+        JUCE 8.0.12
+        CMake 4.3.2
+        AppleClang 14
+        React 19
+        Tailwind v4
+        framer-motion 12
+        WebSocket RFC6455
+        OSC UDP 9000
+        JSONL
+        libcurl
+      
+      
+
+        
+          
+Flight Recorder JSONL append-only (O(1))
+          
+getPlayHead() universale per ogni DAW
+          
+BotFace — mascotte con 9 stati animati
+          
+SessionPanel — timeline eventi filtrabile
+          
+OscBridge dual-send (AbletonOSC + REAPER)
+          
+Sessioni su disco: ~/Library/Application Support/WhyCremisi/
+          
+Mock test suite Python (mock_websocket_server.py)
+          
+Tab: COMMAND · MASTER · TELEMETRY · SESSIONS
+        
+      
+      
+
+        
+        
+      
+      
+
+        
+
+          
+
+          
+
+          
+
+          WhyCremisi · COMMAND tab
+        
+        
+
+          [BotFace: thinking]  ◉ Transport: PLAYING · Bar 4.2
+
+          CMD: analizza la sessione corrente e dimmi cosa migliorare nel mix
+
+          → [session.get] loading 200 events from JSONL…
+
+          [BotFace: responding] La kick ha troppa presenza a 80Hz rispetto…
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+WhyPost
+          
+Content Automation AI · IG / TikTok / YouTube Shorts · €0/mese extra
+        
+        
+
+          Attivo
+          100% Roadmap
+        
+      
+      
+
+        Sistema completo di content automation per video short-form, open source, a costo zero.
+        Tutto gira su Mac locale con claude -p headless (nessuna API separata, solo l'abbonamento Claude Pro).
+        15 agenti Python specializzati producono 5–7 video/giorno su IG Reels, TikTok e YouTube Shorts.
+        Mission Control è una React app su localhost:5173 con 7 pagine complete.
+        10 cron job attivi, buffer da 7 giorni sempre pieno.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Documents/WhyPost/
+        
+        
+
+          
+Produzione
+          
+5–7 video/giorno
+        
+        
+
+          
+Agenti
+          
+15 agenti Python
+        
+        
+
+          
+UI
+          
+React · localhost:5173
+        
+        
+
+          
+Backend
+          
+Flask · localhost:5174
+        
+        
+
+          
+Claude calls
+          
+<10/giorno
+        
+      
+      
+
+        Python 3.12
+        SQLite
+        crontab
+        Claude Sonnet headless
+        edge-tts
+        Pexels API
+        Pixabay
+        whisper.cpp
+        Remotion
+        React + Vite
+        Flask
+      
+      
+
+        
+          
+EXEL — idea engine (Reddit, RSS, HN, YT trending)
+          
+SCRIPT — script hook+body+CTA con Claude Sonnet
+          
+ASSET — TTS + B-roll + captions
+          
+CLACK — Remotion renderer (template: Multi, Tutorial, BestOf)
+          
+SAFETY — content moderation
+          
+PUBLISHER — cascade IG → TikTok → YT Shorts
+          
+TELEMETRY — metriche post >24h
+          
+OPUS — weekly review domenicale (Claude Opus)
+          
+MEMORY — memoria editoriale cross-sessione
+          
+CalendarPage — drag & drop tipi video per giorno
+          
+QueuePage — coda con status real-time
+          
+AgentsPage — monitor 15 agenti live
+        
+      
+      
+
+        
+
+          
+
+          
+
+          
+
+          Mission Control · Dashboard
+        
+        
+
+          WhyPost · Buffer: 7/7 giorni ✓  Queue: 3 in render
+
+          08:00 CLACK rendering "5 AI tools sottovalutati"…  ▓▓▓▓▓░░░ 62%
+
+          08:30 SAFETY check OK → publisher pronto
+
+          ogni 15min PUBLISHER: IG ✓  TikTok ✓  YouTube off
+        
+      
+    
+  
+
+  
+  
+
+    
+
+    
+Era 3 · Espansione — 2026
+    
+
+  
+
+  
+  
+
+    
+
+      
+
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+WhyCalendar
+          
+App macOS Tauri+React · AI personal assistant · Google Calendar OAuth
+        
+        
+
+          In sviluppo
+          macOS App
+        
+      
+      
+
+        App macOS nativa (Tauri v2 + React 19) per organizzare la giornata con AI.
+        Stile biomeccanico ispirato a Marathon the Game — font NeuePower-Ultra (display) + QZ Teletype (terminale).
+        L'elemento principale è una Timeline biologica sempre visibile che mostra la durata della giornata in modo "affascinante".
+        La mascotte è WhySpidey, un ragno pixel-art BLU con la "W" sul dorso che si muove autonomamente tra 7 zone UI con fisica reale.
+        Morning Brief con domande all'apertura. Integrazione reale Google Calendar OAuth2.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Documents/WhyCalendar/
+        
+        
+
+          
+App
+          
+/Applications/WhyCalendar.app
+        
+        
+
+          
+Font display
+          
+NeuePower-Ultra + QZ Teletype
+        
+        
+
+          
+Google OAuth
+          
+364209167064-ag3u2k28…
+        
+      
+      
+
+        Tauri v2
+        React 19
+        TypeScript
+        Framer Motion
+        Vite 8
+        Rust
+        Google Calendar API
+      
+      
+
+        
+          
+Timeline biomeccanica — LA cosa più visibile
+          
+Morning Brief — cards espandibili all'apertura
+          
+Modalità Standby — orologio grande
+          
+SlotDigit — effetto slot machine su tutti i numeri
+          
+WhySpidey mascotte — fisica reale, zampe animate
+          
+Traffic light macOS nativi (titleBarStyle: Overlay)
+          
+Claude CLI per AI (nessuna API key separata)
+          
+Multi-giorno confrontabile (-2 … +2)
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+          
+        
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+WhyEmuGBA
+          
+Emulatore GBA + AI Control via MCP · Bridge Claude ↔ mGBA WASM
+        
+        
+
+          In sviluppo
+          MCP
+        
+      
+      
+
+        Bridge real-time tra AI e emulatore Game Boy Advance. Claude controlla il GBA via 20 MCP tools
+        (get_screen, press_button, skip_frames, ecc.)
+        con 6 sub-agents specializzati: Vision, Battle, Explorer, Text, Controller, Memory.
+        Il server Node.js gira su porta 9876 e serve mGBA WASM in browser.
+        Preso in mano da Claude Code dopo che opencode aveva fallito per context overflow e path errors.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/whyemugba/
+        
+        
+
+          
+Server
+          
+localhost:9876
+        
+        
+
+          
+MCP Tools
+          
+20 tools
+        
+      
+      
+
+        Node.js
+        TypeScript
+        WebSocket
+        MCP JSON-RPC
+        mGBA WASM
+        Vanilla JS
+      
+    
+  
+
+  
+  
+
+    
+
+    
+Era 4 · Tool & Workflow AI — 2026
+    
+
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+CLACK
+          
+Agente editor video AI · Karaoke captions · Analisi viral TikTok/IG
+        
+        
+
+          Parte di WhyPost
+        
+      
+      
+
+        CLACK non è solo un renderer Remotion — è un agente editor con autonomia totale.
+        Studia i video virali su TikTok/Instagram (scaricati con yt-dlp), analizza hook timing,
+        motion graphics e cut timing, salva le insight in clack_memory.json.
+        Karaoke captions parola-per-parola sincronizzate al millisecondo tramite edge-tts SubMaker.
+        Libertà totale di scaricare template Remotion da GitHub/npm o crearne di nuovi.
+        L'obiettivo: video indistinguibili da creators con 1M+ follower.
+      
+      
+
+        Remotion
+        edge-tts SubMaker
+        yt-dlp
+        Claude -p
+        clack_memory.json
+      
+      
+
+        
+          
+Karaoke captions word-level al millisecondo
+          
+Analisi video virali con yt-dlp
+          
+Template library dinamica (GitHub + npm)
+          
+Memoria editoriale cross-sessione
+          
+Hook timing nei primi 2 secondi
+          
+3 template: Multi · Tutorial · BestOf
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+          
+        
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+HyperFrames
+          
+HeyGen open source · Video programmabili React · Alternativa a Remotion
+        
+        
+
+          Installato
+        
+      
+      
+
+        Monorepo open source di HeyGen per creare video programmabili con React —
+        analogo a Remotion ma con GPU shader transitions e rendering Lambda.
+        Installato come alternativa/complemento a Remotion.
+        Package manager: Bun (non npm). Struttura monorepo con @hyperframes/core, studio, player, producer, cli, engine.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Documents/HyperFrame/
+        
+        
+
+          
+Package manager
+          
+Bun
+        
+      
+      
+
+        React
+        Bun
+        GPU Shader Transitions
+        AWS Lambda render
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+Raincast
+          
+AI App Generator · Tauri+React da descrizione testuale
+        
+        
+
+          Installato
+        
+      
+      
+
+        Generatore di app desktop native: descrivi cosa vuoi in italiano o inglese e Raincast costruisce
+        un'app Tauri (React + Rust) pronta all'uso. Open source, installato in
+        /Applications/Raincast.app compilato da source su Intel x86_64.
+        Complementare a WhyCalendar e altri progetti Tauri — utile per prototipare rapidamente.
+      
+      
+
+        
+
+          
+App
+          
+/Applications/Raincast.app
+        
+        
+
+          
+Repo
+          
+tihiera/raincast
+        
+      
+      
+
+        Tauri
+        React
+        Rust
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+Screenpipe
+          
+Screen recorder AI · MCP · Contesto visivo per Claude senza screenshot
+        
+        
+
+          v2.4.228
+        
+      
+      
+
+        Screenpipe registra continuamente schermo e audio, li rende ricercabili e li espone a Claude via MCP.
+        Claude può "vedere" cosa sta succedendo sullo schermo senza che Edoardo debba mandare screenshot manualmente.
+        Utile per monitorare altri agenti (opencode, ecc.).
+        Su macOS Monterey Intel richiedeva permessi screen recording + accessibilità garantiti manualmente.
+      
+      
+
+        MCP
+        npx screenpipe-mcp
+        macOS Monterey
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+Designo
+          
+Agente design senior · 5 skill UI in parallelo · Output ~/Documents/Designo Design/
+        
+        
+
+          Agente
+        
+      
+      
+
+        Designo è un agente Claude specializzato nel design con una regola ferrea: usa sempre le 5 skill UI in parallelo.
+        Identità: "Sei Designo. Sei un designer senior ossessionato dalla perfezione visiva. Non accetti slop. Mai."
+        Output sempre in ~/Documents/Designo Design/<progetto>/.
+        Skill obbligatorie: Impeccable · Taste Skill · Awesome DESIGN.md · SkillUI · UI UX Pro Max.
+      
+      
+
+        
+
+          
+Output
+          
+~/Documents/Designo Design/
+        
+        
+
+          
+Skill
+          
+5 in parallelo
+        
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+      
+
+        
+
+          
+cornettino-facts
+          
+Video TikTok/Reels · Coleottero rinoceronte · 10 scene · 2026-05-19
+        
+        
+
+          Completato
+          Remotion
+        
+      
+      
+
+        Video portrait 1080×1920, 80 secondi (2400 frame a 30fps) sul coleottero rinoceronte amico di Edoardo.
+        10 scene SaaS: intro · forza · corno · innocuo · volo · cutaway · larva · giappone · recap · outro.
+        Karaoke overlay sincronizzato con Whisper (177 parole, word-level).
+        SFX ricchi: riser_intro, sweep_transition, impact_number, whoosh_in, impact_volo.
+        Tipografia definitiva: CormorantGaramond italic orange per numeri, DMSerifDisplay italic per enfasi, Inter per normale.
+      
+      
+
+        
+
+          
+Cartella
+          
+~/Remotion/cornettino-facts/
+        
+        
+
+          
+Formato
+          
+1080×1920 · 30fps · 2400f
+        
+        
+
+          
+Audio
+          
+ElevenLabs · 65.78s · voce Aita
+        
+      
+      
+
+        Remotion 4.0.459
+        CormorantGaramond
+        DMSerifDisplay
+        ElevenLabs
+        Whisper
+        SFX .wav
+      
+    
+  
+
+  
+  
+
+    
+
+      
+
+        
+          
+          
+        
+      
+      
+
+    
+    
+
+      
+
+        
+
+          
+Analisi Video Claude
+          
+Workflow trascrizione · Titoli/Descrizioni/Tag YouTube/TikTok · PeoplePodcast
+        
+        
+
+          Workflow
+        
+      
+      
+
+        Quando Edoardo porta un video da pubblicare, Claude lo trascrive con Whisper (chunked per file lunghi)
+        e produce nella cartella ~/Documents/Analisi Video Claude/<titolo>/:
+        trascrizione completa, titolo ottimizzato per YouTube/TikTok, descrizione con link social,
+        minutaggio per capitoli YouTube, tag con hashtag, consiglio per miniatura.
+        Usato principalmente per PeoplePodcast.
+      
+      
+
+        Whisper CLI
+        Claude analysis
+        YouTube SEO
+        TikTok captions
+      
+    
+  
+
+
+
+
+
+
+  
+
+    Generato da Claude Code · Edoardo (@whyed) · macOS Monterey Intel · Claude Sonnet 4.6
+  
+  
+
+    ~/Documents/why-universe.html · 2026-05-29
+  
+
+
+
+

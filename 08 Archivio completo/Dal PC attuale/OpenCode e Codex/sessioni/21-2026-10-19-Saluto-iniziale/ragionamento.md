@@ -1,0 +1,1 @@
+# Ragionamento interno: Saluto iniziale

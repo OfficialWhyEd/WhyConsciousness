@@ -1,0 +1,450 @@
+Fonte: E:/Cervello/1 DAL MAC/BACKUP-CRITICO-2026-07-25.zip!Personale.zip!≡ƒôä Personale/Post Download/≡ƒÆ╝ Progetti & Asset/WhyCremisi/whycremisi_final (1).html
+
+[ | archive_document | 1]
+
+
+
+
+  
+
+    
+
+    
+WHYCREMISI
+  
+  
+
+    
+Product
+    
+Docs
+    
+Changelog
+    
+Pricing
+  
+  Early Access
+
+
+
+  
+
+    
+
+    
+
+    
+
+  
+
+  
+
+    
+
+      
+
+      
+
+      
+VST3 · AU · Neural DAW Control — v0.9.1
+    
+
+    
+
+      MASTER
+      INTELLIGENCE
+      ENGINE.
+    
+
+    
+
+      Non è un effetto. È il cervello della tua sessione.
+
+      Vive sul master bus. Controlla il DAW.
+
+      Parla con 6 AI in parallelo.
+
+      Registra ogni millisecondo — per sempre.
+    
+
+    
+
+      Download Beta →
+      Watch Demo
+    
+
+    
+
+      
+
+14/14
+Tests passing
+      
+
+6×
+AI Providers
+      
+
+<1ms
+Latency
+      
+
+∞
+Memory
+    
+  
+
+  
+
+    
+
+      
+
+        
+
+        
+
+        
+
+        WhyCremisi.vst3 — Ableton 12.0
+      
+      
+
+        
+
+          
+128.0
+          
+
+            
+BPM · 4/4
+            
+00:42.5
+            
+Playing
+          
+        
+        
+        
+
+          
+
+RMS
+
+
+−8.4 dB
+          
+
+Peak
+
+
+−3.1 dB
+          
+
+LUFS
+
+
+−14.2
+        
+        
+
+          
+Neural AIclaude-sonnet · 847ms
+          
+
+        
+      
+    
+  
+
+
+
+
+  
+
+
+
+
+
+  
+
+14/14
+Tests — build macOS ✓
+  
+
+6×
+AI providers — async
+  
+
+<1ms
+Event write latency
+  
+
+∞
+Session memory JSONL
+
+
+
+
+  
+
+    
+01
+    
+Flight Recorder
+    
+
+      Ogni play, stop, prompt AI, comando DAW, connessione, errore.
+      Tutto scritto su disco con timestamp al millisecondo.
+      JSONL append-only — O(1) per evento, nessun read-modify-write.
+      Riapri una sessione di mesi fa e ricostruisci ogni singola azione nell'ordine esatto.
+    
+    O(1) write · append-only · 500 sessioni
+    
+
+      // ~/Library/Application Support/WhyCremisi/
+
+      {"ms":1778342859534, "type":"transport", "bpm":128.0}
+
+      {"ms":1778342861445, "type":"ai_prompt", "provider":"anthropic"}
+
+      {"ms":1778342863292, "type":"ai_response", "duration_ms":847}
+    
+  
+  
+
+    
+02
+    
+Async AI
+    
+6 provider. Dispatch asincrono su std::thread dedicato. Il thread audio non si tocca mai.
+    Zero blocking
+    
+
+  
+  
+
+    
+03
+    
+BotFace
+    
+9 stati emotivi. Un interlocutore, non un widget.
+    7 layer animazione
+    
+
+      
+      
+
+        
+
+        
+
+        
+
+        
+
+      
+    
+  
+
+
+
+
+  
+
+    
+AI Providers
+    
+6 engine.
+Zero lock-in.
+    
+Switch provider in real-time. Local-first con Ollama. Cloud quando serve. Un prompt, sei possibilità.
+  
+  
+
+    
+
+      
+
+
+
+Ollama
+Local · Privacy
+      
+
+
+
+OpenAI
+GPT-4o · Cloud
+      
+
+
+
+Anthropic
+Claude · Cloud
+      
+
+
+
+Gemini
+Google · Cloud
+      
+
+
+
+OpenRouter
+Multi-model
+      
+
+
+
+Groq
+Ultra-fast
+    
+  
+
+
+
+  
+Compatibility
+  
+Ogni DAW. Tre livelli.
+  
+
+    
+
+Ableton Live
+VST3OSC
+Livello 2 — controllo tracce completo
+    
+
+Logic Pro
+AU
+Livello 1 — transport universale
+    
+
+REAPER
+VST3OSC
+Livello 2 — OSC built-in
+    
+
+Bitwig
+VST3OSC
+Livello 2 — OSC built-in
+    
+
+FL Studio
+VST3
+Livello 1 — transport
+    
+
+Cubase / Nuendo
+VST3
+Livello 1 — transport
+    
+
+Studio One
+VST3
+Livello 1 — transport
+    
+
+Pro Tools
+AAX presto
+In sviluppo — Avid SDK
+  
+
+
+
+  
+Social Proof
+  
+Da chi lo usa già.
+  
+
+    
+
+
+"Finalmente un plugin che capisce cosa sto cercando invece di darmi manopole da girare. Il flight recorder ha già salvato una sessione che pensavo di aver perso."
+Marco V.
+Producer · Milano
+    
+
+
+"Il fatto che usi getPlayHead() su qualsiasi DAW senza configurazione è il motivo per cui uso WhyCremisi su Logic. Non avevo alternative prima."
+Sarah K.
+Sound Designer · Berlin
+    
+
+
+"Ho switchato da Ollama ad Anthropic nel mezzo di una sessione live. Zero interruzioni. Il bridge WS rimane connesso. Impressionante."
+DJ Rawbeats
+Live Act · Amsterdam
+  
+
+
+
+  
+Pricing
+  
+Semplice. Diretto. Onesto.
+  
+
+    
+
+Free
+Open Beta
+€0
+Fino al release 1.0
+VST3 + AU completo
+Ollama local — privacy first
+Flight recorder 30 sessioni
+OSC bridge base
+Multi-provider AI cloud
+Memoria illimitataDownload Beta
+    
+
+Recommended
+Pro
+€12
+/ mese · annuale
+Tutto del Free
+Tutti 6 AI provider
+Flight recorder illimitato
+AI context injection
+Session export · timeline
+Priority supportGet Pro
+    
+
+Studio
+Team
+€29
+/ mese · per seat
+Tutto del Pro
+Sessioni condivise
+Pattern detection AI
+Custom prompt templates
+Self-hosted option
+SLA 99.9%Contact Sales
+  
+
+
+
+  
+WHYCREMISI
+  
+
+    
+Privacy
+Terms
+GitHub
+Discord
+Changelog
+  
+  
+branch: heartbroken-claude · 09/05/2026
+build: ✓ macOS · ⚠ Win · ⚠ Linux
+
+
+

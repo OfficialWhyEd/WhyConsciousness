@@ -1,0 +1,5 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tsbuild\build_inventory.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tsbuild\cand_a.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tsbuild\parse_mac.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tsbuild\probe.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tsbuild\search.py

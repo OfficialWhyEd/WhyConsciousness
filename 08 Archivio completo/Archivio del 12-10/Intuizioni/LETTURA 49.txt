@@ -1,0 +1,125 @@
+Fonte: E:\Cervello\1 DAL MAC\PROGETTI-CODICE.zip::≡ƒÆ╗ Progetti/WhyMail/store/docs/PROFILO_WHYED.md
+
+[ | document | documento completo]
+# PROFILO_WHYED — Profilo unico e completo
+*Consolidato da Fable · 2026-07-03 · fonti: WHYED DOSSIER.md v1.0 + documenti reali sul Mac (v. INDICE_FILE.md)*
+
+---
+
+## 1 · Identità
+
+- **Nome:** Edoardo Porcu · **nato il 14 dicembre 2000** (fonte: CV Indeed)
+- **Handle:** WhyEd · musica **@whyed.music**
+- **Base:** Via Henri Farman 46, Elmas (CA), Sardegna · studio a Cagliari (dal 2023)
+- **Email:** [EMAIL] · **Tel:** [ID]
+- **PEC (solo canale legale):** [EMAIL] (Aruba)
+- **Lingue:** italiano madrelingua, **inglese C1**, spagnolo base
+- **Disponibilità:** preferenza remoto; aperto a trasferimento ("Ovunque" sul CV) se offerta buona + vitto/alloggio
+
+**Link pubblici:** [whyed-portfolio.vercel.app](https://whyed-portfolio.vercel.app) · [github.com/OfficialWhyEd](https://github.com/OfficialWhyEd) · [linkedin.com/in/edoardo-porcu-24b380111](https://linkedin.com/in/edoardo-porcu-24b380111) (headline: *AI Systems Builder · Audio Engineer · Claude Code · MCP · VST3*) · [SoundBetter](https://soundbetter.com/profiles/650221-whyed) · Spotify: WhyEd · IG @whyed.music
+
+---
+
+## 2 · Formazione & esperienza
+
+**Formazione**
+- **London School of Sound** (2017–18): acustica, tracking, mix, mastering
+- Diploma di scuola secondaria superiore
+- Autodidatta AI/dev: early adopter Claude Code (dalla research preview), OpenClaw (dal primo rilascio), Google AI Studio
+
+**Esperienza lavorativa (dai CV reali — 7+ anni customer-facing)**
+- Front-of-House Specialist & Guest Experience Coordinator — **051 Osteria / Famiglia 051, Bologna** (commis di sala, accoglienza e direzione)
+- **Dealer Vodafone** — gestione contratti
+- **Customer service / consulente energia — Enel Energia**
+- **Digital Project Manager** — lancio eCommerce con ottimizzazione via AI
+- **DJ / Tecnico Audio & Luci** — gestione banchi e console live; post-produzione, sincronizzazione, time-coding audio/video (Ableton, Logic Pro X, Premiere)
+- Sistemi POS, Google Analytics
+
+> Nota per candidature: i 3 CV sul Mac (Indeed 2025/2026 + "Settembre 2025") raccontano il profilo *customer service/audio*, **non** il profilo AI-builder. Il CV inglese citato nel dossier non è sul Mac: va recuperato dalla chat d'origine o ricostruito — il materiale per farlo c'è tutto (PRODUCT.md, why-universe-paper, portfolio).
+
+---
+
+## 3 · Neuroprofilo 🔒 (rilevante per *come lavora meglio*)
+
+- **Diagnosi (Relazione ASL Cagliari, Neuropsichiatria Infantile, ~2015, Dott.ssa Marchei):** ADHD combinato (DSM-5); dislessia documentata (screening positivo 2ª elementare, prove MT sotto norma, misure L.170/2010). File: `~/Downloads/Relazione Clinica DSA Porcu Edoardo .pdf` (scansione, 7 pp).
+- **Indici cognitivi:** comprensione verbale **142** · IAG **136** — profilo disarmonico: ragionamento verbale altissimo, bottleneck su meccanico/ripetitivo.
+- **Certificato DSA "puro" (Centro Petretto, elementari):** mancante, da recuperare dalla madre.
+- **Auto-analisi (7 paper WhyAnalysis + edo-analisi-psicologica.pdf, 32 pp su 26 giorni di dati reali):** pattern ricorrenti — reward system che si aggancia alla *novità*, funzione esecutiva che cede sul completamento, cronobiologia serale, iperfocus produttivo (2.73 sessioni/giorno, 7 giorni su 7, ~23.6 prompt/sessione, **783M token/mese**), 15+ progetti aperti in parallelo.
+
+**Traduzione operativa (dossier §0.2):** dargli chiarezza di direzione, poi autonomia; mostrare risultati e iterare con critica tagliente invece di fare troppe domande; tenere sempre un elemento di novità dentro una struttura; **spingere alla chiusura e alla prova pubblica** — il collo di bottiglia è spedire, non ideare.
+
+---
+
+## 4 · Competenze
+
+- **Audio/musica:** produzione, sound design, mixing/mastering, insegnamento beat-making; Ableton, Logic Pro X, catena Waves V14 (233 plugin censiti in WavesCheck)
+- **AI/agenti (forza originale):** pipeline multi-agente autonome; integrazioni MCP con software creativi senza API pubblica (Cavalry, DaVinci, Premiere, Blender); plugin VST3/AU con AI in tempo reale; video programmatici; Claude Code come ambiente primario (no API key — piano Pro, `claude --print`)
+- **Sviluppo:** Next.js, React/Vite, Socket.io, Postgres, Redis, TypeScript/Node, Python, C++/JUCE 8, Tauri/Electron, Cloudflare (Workers, Pages, DO, KV), HTML5 Canvas
+- **Motion/video:** HyperFrames (Remotion dismesso), DaVinci Resolve, Cavalry, After Effects 2024; librosa, ffmpeg, Whisper word-level, ElevenLabs
+- **Computer vision:** MediaPipe, OpenCV, tracking multi-oggetto; protocolli hardware (ARSDK3)
+- **Design:** gusto forte anti-generico (riferimento Taste Skill); workflow a 5 skill UI in parallelo
+
+---
+
+## 5 · Progetti (proof of work, con percorsi reali)
+
+> Stato onesto: repo pubblici recenti, diversi non testati in produzione — non sovrastimare. LIVE verificati: portfolio (Vercel), WhyCasinò (whycasino.pages.dev), WavesCheck (GitHub Pages).
+
+| Progetto | Cosa dimostra | Stack | Dove |
+|---|---|---|---|
+| **WhyCremisi** | AI che osserva la sessione DAW live, auto-discovery parametri di ogni plugin, 6 provider AI, 9 stati emotivi | VST3/AU, C++/JUCE 8 + React | `💻 Progetti/WhyCremisi` · app su Desktop · repo pub |
+| **WhyPost** | Content factory autonoma: 10 cron/giorno, 5 agenti (Reddit mining → script → video karaoke → publish IG/TikTok/YT) | Python multi-agente + Claude CLI | `💻 Progetti/WhyPost` · repo pub |
+| **WhyEmuGBA** | Claude gioca ai GBA da solo: 20 tool MCP, 6 sub-agenti, rewind 120 frame | MCP JSON-RPC, Node | `💻 Progetti/WhyEmuGba` + `~/whyemugba` · repo pub |
+| **WhyCavalry** | Testo → Cavalry.js → scena live via AppleScript; MCP per software senza API | TypeScript/MCP, Electron | `💻 Progetti/WhyCavalry` + `/Applications/WhyCavalry.app` · repo pub |
+| **WhyCalendar** | Calendario macOS AI-native con identità persistente (MEMORY/SOUL/HEARTBEAT.md), Google Calendar in linguaggio naturale | Tauri 2 + React + Claude CLI | `💻 Progetti/WhyCalendar` · repo pub |
+| **WhyCasinò** | Social casino della crew, slot + live stile Evolution/Stake, lore degli amici | React + Cloudflare DO | `💻 Progetti/WhyCasino` · **LIVE** · repo pub |
+| **WavesCheck** | Reference 233 plugin Waves + chatbot che consiglia catene | React/Vite + Groq | `💻 Progetti/WavesCheck` · **LIVE** · repo pub |
+| **WhyChat** | "Anima digitale" di WhyEd: chatbot personalità su Pages + Worker | React + Cloudflare Worker/KV | `💻 Progetti/WhyChat` + `whychat-core` (priv) |
+| **WhyJarv** | Voice assistant: Groq LLaMA 70B vs Gemini Flash in gara, <300ms, azioni Mac reali via MCP | Python, SQLite TF-IDF | `💻 Progetti/WhyJarv` · repo pub |
+| **Heartbroken / OpenClaw / Grokka** | Multi-agente con identità persistente + heartbeat proattivo su Telegram/WhatsApp | Node.js | `🗄️ Archivio/OPENCLAW OLD (WIN)` |
+| **Portfolio WhyEd** | Sito sci-fi personale | Next.js 14 + GSAP + Lenis | `💻 Progetti/WhyEd Portfolio` · **LIVE** |
+| **Pipeline video WhyEd MOTION** | Video programmatici, karaoke Whisper word-level, render cloud | HyperFrames, librosa, ffmpeg, ElevenLabs | `💻 Progetti/HyperFrame` (+ Remotion legacy in Archivio) |
+| **Landing corso beat-making (€500)** | Vendita reale di formazione, design Taste Skill | HTML | `Post Download/🌐 Pagine Web (HTML)/home-studio-production-landing.html` |
+| **RuView, WhyTrack, WhySpidey, WhyAllLinks, Test Ai (ADAS sim), skrillex-soma** | Ricerca RF/vision, tracking, mascotte, hub link, simulazioni | vari | `💻 Progetti/…` |
+
+**Non sul Mac (solo nelle chat claude.ai):** WhyPet (Parrot Jumping Sumo), AI Co-pilot Mac (Gemini Live), audit talesandlegendsband.com, moodboard CARI KULTURE.
+
+---
+
+## 6 · Persona pubblica & rete
+
+- **Twitch — WhyEd:** live quotidiane a taglio comico; obiettivo monetizzazione + veicolo musica
+- **Rete musicale:** Woozi (conosciuta a un matrimonio in Sardegna) · Bruno Riva — Art&Music
+- **Posizionamento AI pubblico:** commento LinkedIn all'essay di Dario Amodei (regolazione AI); contro-argomento documentato a Talent Garden Italy su reel AI/SEO (fact-check con fonti)
+- **Target dichiarato:** **Anthropic Milano** — contattati Thomas Remy (LinkedIn) + careers email, nessuna risposta finora
+
+---
+
+## 7 · Discografia (WhyEd)
+
+- **SAY I'M DIFFERENT** — album, 25 tracce, 2022 (Spotify)
+- Collaborazioni **RAGEWINGS** · **My Loosing Dreams** · singoli dal 2018
+- Inedito con stems sul Mac: **"Non Chiedo Di Più"** (8 stems + bounce — pronto per music video / proof of work audio)
+
+---
+
+## 8 · Vincoli operativi
+
+- **Hardware:** MacBook Pro 15" Mid-2015, macOS Monterey 12.6.3, i7 quad 2.2GHz, 16GB, Intel Iris Pro, no GPU NVIDIA → task pesanti via cloud
+- **Software vincolato:** AE 2024 (non 2025), iconutil per .icns, HyperFrames al posto di Remotion
+- **AI:** piano Claude Pro, niente API key Anthropic — tutto via Claude Code CLI
+
+---
+
+## 9 · Sintesi in 30 secondi (per chi lo valuta)
+
+Edoardo Porcu (WhyEd), 25 anni, Cagliari. Fonico formato a Londra e produttore con un album da 25 tracce, diventato **AI systems builder autodidatta**: in un anno ha costruito da solo, su un Mac del 2015, un ecosistema di 15+ progetti AI-native — un VST che lascia Claude suonare la DAW in tempo reale, una content factory autonoma che pubblica ogni giorno, server MCP per software creativi senza API, agenti con memoria e identità persistente. Profilo cognitivo raro (comprensione verbale 142, ADHD): genera architetture e prototipi a velocità anomala (783M token/mese di lavoro reale con Claude); il punto debole storico — chiudere e rendere pubblico — è esattamente ciò su cui sta lavorando adesso. Il tecnico che capisce la musica, e il musicista che si costruisce gli strumenti da zero.
+
+---
+
+## 10 · Gap aperti (azione)
+
+1. **CV inglese** → riscaricarlo dalla chat `7da9a567…` o ricostruirlo da PRODUCT.md + why-universe-paper (1 sessione di lavoro).
+2. **Certificato Petretto** → chiedere alla madre.
+3. **Relazione clinica** → spostarla da `~/Downloads/` a `📄 Personale/` + backup (è l'unica copia ed è in Downloads).
+4. **Trazione pubblica** → il salto passa dal rendere dimostrabile ciò che già esiste: meno progetti nuovi, più deploy verificati e numeri visibili.

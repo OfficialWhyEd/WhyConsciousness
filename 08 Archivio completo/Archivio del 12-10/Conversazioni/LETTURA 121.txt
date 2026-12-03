@@ -1,0 +1,208 @@
+Fonte: C:/Users/[utente]\.claude\projects\C--Users-Whyed\memory\project_whycremisi.md
+
+[ | document | 1]
+---
+name: WhyCremisi Plugin — Architecture & State
+description: Full architecture of WhyCremisi VST3/AU plugin — C++ backend, React UI, bridge, AI engine, OSC, flight recorder — current production state
+type: project
+originSessionId: c94fb960-2cf1-46fb-88d7-c3e7658bab38
+---
+## Plugin Identity
+- **Name:** WhyCremisi (forever, no other name)
+- **Folder:** `/Users/[utente]/Documents/Dev/VST-Projects/WhyCremisi`
+- **Git branch:** `heartbroken-claude` → merge to master as `heartbroken - claude version: ...`
+- **Commit prefix:** `HEARTBROKEN-CLAUDE:`
+- **What it is:** Plugin VST3/AU sul master channel. Non è un effetto — è un layer di controllo e intelligenza sopra il DAW. Registra ogni azione (flight recorder), parla con AI multi-provider, controlla il DAW via OSC.
+
+## Build & Formats
+- **JUCE 8.0.12** at `/Users/[utente]/Documents/Dev/SDKs/JUCE`
+- **CMake 4.3.2**, AppleClang 14, macOS Monterey 12.x Intel
+- **Formats:** VST3 + AU + Standalone (AU aggiunto 09/05/2026 per Logic/GarageBand)
+- **nlohmann/json** at `third_party/nlohmann/json.hpp`
+- **libcurl** system framework (macOS) per AI HTTP
+
+## DAW Compatibility Architecture
+Tre livelli:
+1. **getPlayHead()** [OGNI DAW, zero config] — transport universale via VST3/AU API
+2. **OSC** [Ableton+AbletonOSC, REAPER, Bitwig] — controllo tracce avanzato
+3. **MIDI CC** [futuro] — universale per controllo senza OSC
+
+getPlayHead() implementato in processBlock → change detection → broadcast solo quando cambia.
+
+## C++ Modules
+- `src/core/PluginProcessor.cpp/h` — AudioProcessor, getPlayHead(), RMS meters, owns AiEngine + OscBridge + SessionManager
+- `src/core/SessionManager.cpp/h` — Flight recorder JSONL, ogni evento con ms+elapsed_ms+time
+- `src/ai/AiEngine.cpp/h` — 6 provider: Ollama, Anthropic, OpenAI, OpenRouter, Groq, Gemini. sendPromptAsync disponibile.
+- `src/osc/OscHandler.cpp/h` — UDP OSC listener port 9000/9001
+- `src/bridge/OscBridge.cpp/h` — Routing OSC↔WebSocket. Eredita juce::Timer @33ms per meter broadcast. Async AI dispatch su std::thread. Ottimistic transport update.
+- `src/bridge/WebSocketServer.cpp/h` — RFC 6455 WebSocket, porta 8080, SHA1 inline
+
+## Session Memory (Flight Recorder)
+- Path macOS: `~/Library/Application Support/WhyCremisi/`
+- Ogni sessione: `sessions/YYYYMMDD_HHMMSS/` con `header.json`, `events.jsonl`, `summary.json`
+- `current.json` — snapshot live sempre aggiornato
+- `memory.json` — indice ultime 500 sessioni con stats aggregate
+- JSONL append-only: O(1) per evento, nessun read-modify-write
+- Logga: transport (con position), daw_command (con params JSON), ai_prompt (completo), ai_response (completo), osc (rate-limit solo meter/position), ws_connect, parameter, error, note
+- Rate limit: meter OSC ogni 500ms, position ogni 1000ms
+
+## OscBridge Key Facts
+- Avvia nel costruttore (non aspetta prepareToPlay) → funziona in Standalone senza audio device
+- plugin.init response inviato PRIMA di daw.transport (ordering critico per test)
+- Dual-send commands: ogni daw.command va sia ad AbletonOSC (/live/song/*) che REAPER (/play, /stop, ecc.)
+- timerCallback @33ms: broadcast meter + avanza posizione mentre playing
+- updateMeter() e setPosition() chiamati da processBlock (thread-safe atomic)
+
+## OscBridge Session Protocol (aggiunto 09/05/2026)
+- `session.get` (UI→Plugin): richiede dati sessione corrente
+- `session.data` (Plugin→UI): risponde con current.json + ultimi 200 eventi JSONL
+- `session.event` (Plugin→UI): push live per ogni evento importante (transport, daw_command, ai_prompt, ai_response)
+- `dispatchSessionGet()` legge getActiveSessionDir()/events.jsonl direttamente (ultime 200 righe)
+- `broadcastSessionEvent(type, data)` chiamato subito dopo sessionManager->log*()
+
+## Frontend
+- **Stack:** React 19 + Vite 8 + Tailwind CSS 4 + framer-motion 12
+- **Path:** `webview-ui/`
+- **Bridge:** `webview-ui/src/whycremisi-bridge.js` — singleton WhyCremisiBridge, auto-reconnect, `send()` per JSON raw
+- **Design:** cremisi #DC143C, amber #FFB000, bg #0d0d0d, Space Grotesk, CRT overlay
+- **Tabs:** COMMAND (AI chat), MASTER, TELEMETRY, SESSIONS (→SessionPanel)
+
+## BotFace — 9 Stati
+File: `webview-ui/src/components/BotFace.jsx`
+Stati: idle, listening, thinking, typing, error, success, loading, advisory, sad
+7 layer animazione: bob biologico, pupil drift, glow reattivo, pulse rings, burst, tears, glitch.
+È il cuore visivo — la faccia di WhyCremisi. Deve essere sempre viva.
+
+**REGOLA CRITICA BotFace (ripetuta 10+ volte):**
+- Appare SOLO accanto all'ULTIMO messaggio del bot nella chat
+- Si sposta automaticamente al nuovo ultimo messaggio
+- MAI nell'header
+- MAI nell'input CMD
+- UNO SOLO alla volta — non duplicarsi MAI
+- Posizione: affianco al box risposta, non standalone
+
+## SessionPanel
+File: `webview-ui/src/components/SessionPanel.jsx`
+- Tab SESSIONS nella nav → mostra flight recorder live
+- Timeline eventi filtrabili per tipo (12 tipi con icone e colori)
+- Stats bar: total events, elapsed, AI calls, errors
+- Auto-scroll (toggle con wheel), refresh ogni 5s
+- normalise() unifica formato JSONL (flat keys) e session.event push ({event_type, data})
+- Footer mostra path sessione su disco
+
+## Test Suite
+- `tests/mock_websocket_server.py` — mock protocollo JSON-v1 completo
+- `tests/test_websocket_bridge.py` — 14 test automatizzati (14/14 pass sul plugin reale)
+- `tests/mock_ableton_osc.py` — mock UDP OSC per test senza DAW
+- Eseguire: `python3 tests/mock_ableton_osc.py &` poi `python3 tests/test_websocket_bridge.py`
+
+## Prossimi Step
+1. **AI context injection** — passare ultimi N eventi come contesto al prompt AI
+2. Test build Windows e Linux
+3. MIDI CC output — livello 3 universale
+4. SessionPanel history tab — sessioni precedenti da memory.json
+5. AAX format — Pro Tools (complesso, per ultimo)
+
+
+[ | document | documento completo]
+---
+name: WhyCremisi Plugin — Architecture & State
+description: Full architecture of WhyCremisi VST3/AU plugin — C++ backend, React UI, bridge, AI engine, OSC, flight recorder — current production state
+type: project
+originSessionId: c94fb960-2cf1-46fb-88d7-c3e7658bab38
+---
+## Plugin Identity
+- **Name:** WhyCremisi (forever, no other name)
+- **Folder:** `/Users/[utente]/Documents/Dev/VST-Projects/WhyCremisi`
+- **Git branch:** `heartbroken-claude` → merge to master as `heartbroken - claude version: ...`
+- **Commit prefix:** `HEARTBROKEN-CLAUDE:`
+- **What it is:** Plugin VST3/AU sul master channel. Non è un effetto — è un layer di controllo e intelligenza sopra il DAW. Registra ogni azione (flight recorder), parla con AI multi-provider, controlla il DAW via OSC.
+
+## Build & Formats
+- **JUCE 8.0.12** at `/Users/[utente]/Documents/Dev/SDKs/JUCE`
+- **CMake 4.3.2**, AppleClang 14, macOS Monterey 12.x Intel
+- **Formats:** VST3 + AU + Standalone (AU aggiunto 09/05/2026 per Logic/GarageBand)
+- **nlohmann/json** at `third_party/nlohmann/json.hpp`
+- **libcurl** system framework (macOS) per AI HTTP
+
+## DAW Compatibility Architecture
+Tre livelli:
+1. **getPlayHead()** [OGNI DAW, zero config] — transport universale via VST3/AU API
+2. **OSC** [Ableton+AbletonOSC, REAPER, Bitwig] — controllo tracce avanzato
+3. **MIDI CC** [futuro] — universale per controllo senza OSC
+
+getPlayHead() implementato in processBlock → change detection → broadcast solo quando cambia.
+
+## C++ Modules
+- `src/core/PluginProcessor.cpp/h` — AudioProcessor, getPlayHead(), RMS meters, owns AiEngine + OscBridge + SessionManager
+- `src/core/SessionManager.cpp/h` — Flight recorder JSONL, ogni evento con ms+elapsed_ms+time
+- `src/ai/AiEngine.cpp/h` — 6 provider: Ollama, Anthropic, OpenAI, OpenRouter, Groq, Gemini. sendPromptAsync disponibile.
+- `src/osc/OscHandler.cpp/h` — UDP OSC listener port 9000/9001
+- `src/bridge/OscBridge.cpp/h` — Routing OSC↔WebSocket. Eredita juce::Timer @33ms per meter broadcast. Async AI dispatch su std::thread. Ottimistic transport update.
+- `src/bridge/WebSocketServer.cpp/h` — RFC 6455 WebSocket, porta 8080, SHA1 inline
+
+## Session Memory (Flight Recorder)
+- Path macOS: `~/Library/Application Support/WhyCremisi/`
+- Ogni sessione: `sessions/YYYYMMDD_HHMMSS/` con `header.json`, `events.jsonl`, `summary.json`
+- `current.json` — snapshot live sempre aggiornato
+- `memory.json` — indice ultime 500 sessioni con stats aggregate
+- JSONL append-only: O(1) per evento, nessun read-modify-write
+- Logga: transport (con position), daw_command (con params JSON), ai_prompt (completo), ai_response (completo), osc (rate-limit solo meter/position), ws_connect, parameter, error, note
+- Rate limit: meter OSC ogni 500ms, position ogni 1000ms
+
+## OscBridge Key Facts
+- Avvia nel costruttore (non aspetta prepareToPlay) → funziona in Standalone senza audio device
+- plugin.init response inviato PRIMA di daw.transport (ordering critico per test)
+- Dual-send commands: ogni daw.command va sia ad AbletonOSC (/live/song/*) che REAPER (/play, /stop, ecc.)
+- timerCallback @33ms: broadcast meter + avanza posizione mentre playing
+- updateMeter() e setPosition() chiamati da processBlock (thread-safe atomic)
+
+## OscBridge Session Protocol (aggiunto 09/05/2026)
+- `session.get` (UI→Plugin): richiede dati sessione corrente
+- `session.data` (Plugin→UI): risponde con current.json + ultimi 200 eventi JSONL
+- `session.event` (Plugin→UI): push live per ogni evento importante (transport, daw_command, ai_prompt, ai_response)
+- `dispatchSessionGet()` legge getActiveSessionDir()/events.jsonl direttamente (ultime 200 righe)
+- `broadcastSessionEvent(type, data)` chiamato subito dopo sessionManager->log*()
+
+## Frontend
+- **Stack:** React 19 + Vite 8 + Tailwind CSS 4 + framer-motion 12
+- **Path:** `webview-ui/`
+- **Bridge:** `webview-ui/src/whycremisi-bridge.js` — singleton WhyCremisiBridge, auto-reconnect, `send()` per JSON raw
+- **Design:** cremisi #DC143C, amber #FFB000, bg #0d0d0d, Space Grotesk, CRT overlay
+- **Tabs:** COMMAND (AI chat), MASTER, TELEMETRY, SESSIONS (→SessionPanel)
+
+## BotFace — 9 Stati
+File: `webview-ui/src/components/BotFace.jsx`
+Stati: idle, listening, thinking, typing, error, success, loading, advisory, sad
+7 layer animazione: bob biologico, pupil drift, glow reattivo, pulse rings, burst, tears, glitch.
+È il cuore visivo — la faccia di WhyCremisi. Deve essere sempre viva.
+
+**REGOLA CRITICA BotFace (ripetuta 10+ volte):**
+- Appare SOLO accanto all'ULTIMO messaggio del bot nella chat
+- Si sposta automaticamente al nuovo ultimo messaggio
+- MAI nell'header
+- MAI nell'input CMD
+- UNO SOLO alla volta — non duplicarsi MAI
+- Posizione: affianco al box risposta, non standalone
+
+## SessionPanel
+File: `webview-ui/src/components/SessionPanel.jsx`
+- Tab SESSIONS nella nav → mostra flight recorder live
+- Timeline eventi filtrabili per tipo (12 tipi con icone e colori)
+- Stats bar: total events, elapsed, AI calls, errors
+- Auto-scroll (toggle con wheel), refresh ogni 5s
+- normalise() unifica formato JSONL (flat keys) e session.event push ({event_type, data})
+- Footer mostra path sessione su disco
+
+## Test Suite
+- `tests/mock_websocket_server.py` — mock protocollo JSON-v1 completo
+- `tests/test_websocket_bridge.py` — 14 test automatizzati (14/14 pass sul plugin reale)
+- `tests/mock_ableton_osc.py` — mock UDP OSC per test senza DAW
+- Eseguire: `python3 tests/mock_ableton_osc.py &` poi `python3 tests/test_websocket_bridge.py`
+
+## Prossimi Step
+1. **AI context injection** — passare ultimi N eventi come contesto al prompt AI
+2. Test build Windows e Linux
+3. MIDI CC output — livello 3 universale
+4. SessionPanel history tab — sessioni precedenti da memory.json
+5. AAX format — Pro Tools (complesso, per ultimo)

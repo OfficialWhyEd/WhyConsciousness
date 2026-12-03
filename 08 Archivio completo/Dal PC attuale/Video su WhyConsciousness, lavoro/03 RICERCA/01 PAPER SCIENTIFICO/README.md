@@ -1,0 +1,14 @@
+# 01 PAPER SCIENTIFICO
+
+
+
+## Cartelle
+
+* [MATERIALE](MATERIALE/) · 6 file.
+
+## File
+
+* [01 PAPER](01%20PAPER.html)
+* [01 PAPER](01%20PAPER.md)
+* [01 PAPER](01%20PAPER.pdf)
+* [05 METODO](05%20METODO.md)

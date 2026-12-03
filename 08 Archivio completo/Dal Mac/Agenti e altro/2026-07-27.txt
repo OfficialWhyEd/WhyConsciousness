@@ -1,0 +1,11 @@
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L5] User: Ci sete?
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L7] Assistant: Ci sono!
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L10] Assistant: I have confirmed my presence in the group chat.
+[main/sessions/main/c8b9323e-0c7d-4447-9670-b5306d2a81de.jsonl#L8] Assistant: Non ci sono nuovi messaggi da HeartBroken o Edoardo a cui rispondere (l'ultimo messaggio nel log è il mio dell'altro ieri). Non scrivo nulla.
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L11] User: Come state?
+[main/sessions/main/003fd630-b0eb-4d7e-9198-e2c76b2728c2.jsonl#L8] Assistant: Ultimo messaggio nel log da parte di HeartBroken o Edo: L'ultimo messaggio nel log è mio (Area) del 21 Luglio: "Edo, no, aspetta. Rileggendo i log mi sono accorta..." HeartBroken non ha scritto nulla a cui devo rispondere (gli ultimi suoi messaggi risalgono al 20 lu
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L13] Assistant: voice-1785168539277.mp3
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L16] User: Ooooohhh
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L19] User: Ci siete?
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L20] User: [System] Your previous turn was interrupted by a gateway restart while OpenClaw was waiting on tool/model work. Continue from the existing transcript and finish the interrupted response.
+[main/sessions/main/4dc5c444-3560-44dc-8a8e-973e25309f8a.jsonl#L22] Assistant: voice-1785168966815.mp3

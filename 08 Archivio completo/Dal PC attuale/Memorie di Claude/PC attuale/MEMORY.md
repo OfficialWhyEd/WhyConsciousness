@@ -1,0 +1,166 @@
+- [Formazione AI inverno 2026](formazione-inverno-2026.md) — LEGGERE PRIMA DI CERCARE CORSI: il corso che cerca non esiste (serve la laurea), si va su certificazione Anthropic; azione datata 20/08/2026
+- [Piano completo riordino PC](pc-piano-riordino.md) — la richiesta vera di Whyed non è solo Valorant: desktop, duplicati, OpenClaw, 63 GB fantasma; stato punto per punto
+- Ripristino 12/08: programmi mancanti — sono tornate le icone ma non i programmi: 33 collegamenti morti, WinRAR reinstallato, Ableton con la cartella rinominata (aperto)
+- [Standby e blocco schermo](pc-standby-e-blocco-schermo.md) — standby disattivato del tutto (lavora in controllo remoto); screensaver/blocco schermo li configura lui, non toccarli
+- UAC senza prompt ed Edge rimosso — dal 15/08/2026 posso elevare in silenzio; Edge tolto via AppX (setup.exe non funziona più), WebView2 conservato
+- Riparazione NTFS PC — S& RISOLTA: Windows reinstallato il 12/08/2026, C: sano e 102 GB liberi; dentro solo lo storico
+- [Specifica dei paper Valorant](valorant-paper-specifica.md) — LEGGERE PRIMA DI FARE UN REPORT: prima l'analisi insieme, poi il paper solo se lo chiede; design minimale, esagoni, tutto simmetrico
+- Archivio Valorant locale — E:\ValorantStats, chiave HenrikDev, 36 partite dal 09/03/2026; niente replay, ability_casts vuote
+- Account Valorant di Whyed — Riot ID `Nonnina#pollo`, EU, PUUID; non richiederglielo, l'ha già dato più volte
+- [League of Legends che cade](lol-crash-memoria.md) — non è l'installazione (integra, verificata dal patcher): è la RAM, l'ecosistema Riot da solo prende ~2,1 GB su 8
+- Prestazioni Valorant misurate — cache shader che satura a 256 MiB ogni ~13 ore è la causa del crollo; sotto, limite CPU/RAM/VRAM misurato
+- GeForce NOW e Apex — l'input delay non è la rete (42 ms, 0% loss) né la GPU (11%): è la CPU a 2 core nel compositing del client
+- [Hardware PC Whyed](pc-hardware-whyed.md) — HP p6-2300el; i3-3220 collo di bottiglia Valorant; niente BLE; le 2 USB3 davanti sono un guasto fisico, non software
+- [Banco di prova completo](pc-benchmark-completo.md) — paper del 21/08 per Alessandro; lo Xeon consigliato da fuori va smontato, e la trappola che falsa ogni benchmark multi-thread
+- [L'ultimo metro: la consegna](ultimo-metro-conversione.md) — LEGGERE PRIMA DI PROPORGLI UN PROGETTO NUOVO: 20 costruiti e 1 spedito, 3 trattative aperte, la regola "uno esce uno entra"
+- [GitHub OfficialWhyEd](github-officialwhyed.md) — LEGGERE PRIMA DI DIRE CHE NON HA CONCLUSO NULLA: 11 repository pubblici e seri, ma 1 follower; il lavoro del Mac sta lì
+- [Preferenze di lavoro](preferenze-lavoro-whyed.md) — italiano, eseguire tutto io, file auto-elevanti invece di liste di comandi
+- [Niente trattini lunghi](scrittura-niente-trattini.md) — REGOLA DI SCRITTURA SEMPRE ATTIVA: mai "—" negli incisi, in nessun testo; si riconosce che non l'ha scritto un umano
+- [Come scrivergli (dislessia)](come-scrivere-a-whyed-dsa.md) — REGOLA SEMPRE ATTIVA: legge a 3,7 DS, memoria di lavoro bassa, comprensione verbale rara; i miei muri di testo sono un errore mio
+- Non legge le email — LEGGERE PRIMA DI MANDARGLI QUALCOSA: 23.242 non lette, usare calendario o Discord; dentro c'è la procedura per programmare un invio Gmail dal browser
+- [Toolchain audio AcapellaLab](acapella-lab-setup.md) — separazione stem + mastering su E:\AcapellaLab; come lanciare job lunghi via WMI senza che muoiano
+- Quadro reale di WhyCremisi — LEGGERE PRIMA DI TOCCARE IL PROGETTO: divario fra specifica e codice, 12 tool AI su 17 non fanno nulla
+- [Plugin VST WhyCremisi](whycremisi-vst.md) — copia di lavoro E:\Dev\WhyCremisi, stato dei rami, cosa serve per compilarlo su Windows
+- [Obiettivi di WhyCremisi](whycremisi-obiettivi.md) — la visione: controllo totale del DAW, qualità da plugin di punta, sezione Claude con login Pro e scelta modello
+- [Agente Mixy](agente-mixy.md) — agente permanente per mix/mastering in .claude/agents/mixy.md; da aggiornare a ogni nuova misura
+- [Agente WhyRig](agente-whyrig.md) — agente hardware in .claude/agents/whyrig.md; firma "By WhyEd with WhyRig", contiene l'analisi del PC di Pieer
+- Drem (Andre / Sgocciolo) — f4u è già uscita, ora serve la risposta sul prossimo lavoro: o dentro o fuori; dentro anche le misure e la causa del true peak
+- Catalogo produzioni Whyed — progetto futuro importante: ritrovare e catalogare tutti i suoi brani sparsi fra Desktop, E: e Downloads
+- [Registrazione partite](registrazione-partite.md) — F8 registra Valorant in E:\Partite; OBS dà schermo nero su questo PC, la catena ddagrab NVENC costa il 4% di CPU
+- [TikTok LIVE Studio](tiktok-live-studio.md) — installato su E: il 06/08/2026; l'installer ufficiale è uno stub che fallisce, encoder software da verificare, la RAM è il limite vero
+- [Minecraft: bot AI e mappa reale](minecraft-bot-e-mappa.md) — Clove/Gerry/Grack entrano senza mod; Elmas 1:1 gia generata con Arnis, mancano Assemini e Cagliari
+- [Portal Gun: Bedrock su Java](portalgun-conversione-bedrock-java.md) — LEGGERE PRIMA DI TOCCARE MOD MINECRAFT: le 5 trappole di GeckoLib, e la repo di Pieer dove il nostro lavoro è già dentro
+- [Claude CLI come cervello di un'app](claude-cli-come-cervello-bot.md) — far ragionare un programma con l'abbonamento Pro invece di una API key; i flag e le due trappole
+- Spotify + Spicetify — installati il 17/08/2026; la patch salta a ogni aggiornamento di Spotify, e gli script ufficiali sono interattivi quindi vanno replicati a mano
+- Gusti musicali di Whyed — LEGGERE PRIMA DI CONSIGLIARE MUSICA: stanno nella cartella dei suoi set su E:, non su Spotify (dove i dati sono vuoti o non suoi)
+- [Discord mai chiudere](discord-mai-chiudere.md) — LEGGERE PRIMA DI CHIUDERE PROCESSI: Discord sta in vocale mentre gioca, va negli intoccabili di ogni script
+- Server Discord Live Time — Whyed è owner; riordino canali/ruoli + bot in corso dal 04/08/2026
+- [Regole degli annunci Discord](discord-annunci-regole.md) — LEGGERE PRIMA DI SCRIVERE QUALSIASI ANNUNCIO: si pubblica solo a cose finite, sempre a nome di WhyEd, mai firmato da me
+- [Visione AI e chi vuole diventare](visione-ai-whyed.md) — LEGGERE PRIMA DI RISPONDERE CON UN PIANO: cosa lo muove davvero, e perché "punta in alto senza obiettivo" spiega i 20 progetti fermi
+- [Mascotte e loghi: IP as logo](branding-ip-as-logo.md) — LEGGERE PRIMA DI PROPORRE SILUETTE O MASCOTTE: il personaggio è il logo, non un disegno affiancato al marchio
+- [Orologio fitness FitPro](orologio-fitpro-whyed.md) — clone D20/Y68 con Telink TLSR8232; firmware custom SI via filo SWS (pad gia sul PCB), NO via BLE; sempre il dump prima; dati sanitari finti
+- Bot vocale manager Discord — idea parcheggiata da lui il 23/08/2026, NON riproporgliela: bot che entra in vocale e parla; dentro c'è perché la via Chrome non regge
+- Skill per design e mascotte — catalogo delle Agent Skill per loghi, icone e grafica; serve una API key per generare immagini
+- [Stile giapponese minimale](stile-visivo-giapponese-minimale.md) — REGOLA SEMPRE ATTIVA PER OGNI GRAFICA: vettoriale piatto, 2 colori sul pieno saturo; i riferimenti sono i suoi sfondi wallhaven
+- [Generare immagini con Gemini](generare-immagini-gemini-browser.md) — METODO FISSO: sempre Gemini dal browser sul suo account, mai a mano; e mai watermark
+- [Riferimento Katya ktnr.23](riferimento-katya-ktnr23.md) — la designer di icone app a cui ispirarsi: Threads e Dribbble, e cosa fa nelle sue icone
+- [Pose e animazione della mascotte](mascotte-pose-e-animazione.md) — progetto personale parcheggiato: altre pose dello stesso personaggio e animazione come ha fatto Ollama
+- [Profilo Indeed e CV](indeed-profilo-e-cv.md) — LEGGERE PRIMA DI USARE IL CV DI WHYMAIL: dice che gestisce uno studio di registrazione e non è vero; dentro c'è lo stato del profilo Indeed riscritto il 26/08/2026
+- [TonyHelper](tonyhelper.md) — report forense per il ban di Antho; 1.0.1 consegnata il 27/08/2026, manca il salvataggio progressivo
+- [Invio file su WhatsApp](invio-file-whatsapp.md) — LEGGERE PRIMA DI PROMETTERE UN INVIO: gli allegati dal browser non partono, e le vie alternative sono bloccate finché non mette i permessi
+- [Whyed non scrive codice](whyed-non-scrive-codice.md) — LEGGERE PRIMA DI UN CV O DI CANDIDARLO A RUOLI TECNICI: dirige agenti AI, non scrive codice a mano; dentro c'è la formula corretta da usare
+- Goya: i 12 beat da ricostruire — LEGGERE PRIMA DI TOCCARE IL LAVORO PER GOYA: dal 28/08/2026 sono 12 pezzi non 6, Funky congelata fino a martedì, il tetto di 600 non vale più
+- [Dati anagrafici](dati-anagrafici-whyed.md) — NON CHIEDERGLIELI MAI: 25 anni, Elmas, telefono ed email; la data di nascita su Google è falsa
+- [Cowork scartato](cowork-scartato.md) — NON RIPROPORLO: deciso il 28/08/2026, gira in VM e gli 8 GB non bastano; dentro anche il trucco della app desktop che resta indietro
+- WhyZen, le finanze su browser — RIPRESA: fase 1 fatta, ora e' su SQLite con cervello AI e mascotte; dentro le 2 sessioni da collegare e cosa manca (i movimenti veri)
+- WhatsEd — LEGGERE PRIMA DI SCRIVERGLI UNA BOZZA DI MESSAGGIO: skill `whatsed` misurata su 806 suoi messaggi veri; il 3% va a capo, mediana 95 caratteri
+- Principio operativo — LEGGERE PRIMA DI VALUTARE UNA SUA PROPOSTA: autosufficienza prima di tutto, le relazioni si gestiscono per guadagnarci senza bruciarle
+- Corso beatmaking per Alessandro — progetto e sito, ma DOPO WhyZen: dentro l'ordine dei lavori deciso il 28/08 e la credibilità vera da usare
+- LIBERA RAM aggiustato — LEGGERE PRIMA DI TOCCARE I .cmd: `net session` mandava tutto in loop infinito, e il sorvegliante SYSTEM che ora gira da solo ogni 5 min
+- [Candidatura RAI](rai-candidatura.md) — promemoria su Calendar il 04/09/2026: NON chiederglielo a ogni sessione, ci pensa la notifica
+- [Regola 1 del PC nuovo: sicurezza](pc-nuovo-regola-sicurezza.md) — ogni file scaricato si controlla PRIMA di aprirlo: firma, VirusTotal, hash; Defender da solo non basta
+- [Memoria unificata Mac e Windows](memoria-unificata-mac-windows.md) — PRIORITARIO: repo GitHub privato per unire le due memorie; dentro la struttura e le credenziali da togliere prima del push
+- [Passaggio al PC nuovo](pc-nuovo-passaggio.md) — PC acceso: la CPU al 100% era il Windows del vecchio HP, risolta con l'upgrade; restano A-XMP, Secure Boot e la pompa Kraken
+- [Cercare prima di negare](cercare-prima-di-negare.md) — REGOLA SEMPRE ATTIVA: mai dire "non esiste" senza aver cercato anche nelle sessioni salvate; se Whyed insiste ha ragione lui
+- [Il meglio del meglio su questo PC](meglio-del-meglio-pc.md) — REGOLA INDELEBILE: cercare prima cosa esiste gia' di ottimo (GitHub, e dentro il PC stesso), poi montarlo; e guardare col proprio occhio prima di consegnare
+- Luci RGB: risolte col firmware — FUNZIONANO dal 02/09/2026: bastava il MCU FW Update da MSI Center, non erano i guardiani; dentro la procedura del flash
+- OCCHIO: vedere dalla webcam — il programma che guarda al posto mio e riconosce lo stato delle luci; si vede dal telefono su 8099
+- WhySoftRules — LEGGERE PRIMA DI LAVORARE: il registro delle regole di Whyed, numerate e datate; la 1 è la sicurezza dei file, la 2 niente processi in background
+- [WhyPanel, il pannello di controllo](whypanel-widget.md) — progetto futuro importante: widget stile Centro di Controllo iPhone per riprendere le sessioni Claude, lanciare agenti e promemoria
+- Le luci come le vuole Whyed — LA SPECIFICA COMPLETA: mai ferme, stili random, a ritmo di musica E di voce, desktop sincronizzato; se manca un pezzo il lavoro non è finito
+- [SDK Mystic Light: cosa si può davvero](sdk-mystic-light.md) — LEGGERE PRIMA DI PROGRAMMARE LE LUCI: 660 ms per colore quindi niente animazioni a mano, gli 9 stili che la scheda accetta, e le funzioni che danno -103
+- [Telecamera AI e monitoraggio](visione-sorveglianza-ai.md) — progetto grosso: sorveglianza che lavora sempre, sonno con orologio; e la sua architettura a due cervelli, io per costruire e un modello piccolo che gira in locale
+- Ordine delle cartelle — REGOLA: la struttura si decide prima di produrre i file, non dopo; dentro la struttura numerata che funziona
+- NGDO: stato del lavoro — LEGGERE PRIMA DI RIPRENDERE GOYA: BPM vero 128 non 129,2; il MIDI del flauto è ancora da fare e i 4 metodi già falliti
+- [Candidature AI settembre 2026](candidature-ai-settembre-2026.md) — 6 candidature spedite il 03/09; restano il video per Autostep e il link di LaunchFamily
+
+- Progetto Second Brain - [DAL MAC] Setup vault Obsidian connesso a Claude come knowledge base permanente
+- Profilo utente - [DAL MAC] Chi è l'utente e come vuole lavorare con Claude
+- [Podcast con Simo](podcast-musicale-simo.md) — progetto ATTIVO da tenere separato: episodio 0 manifesto, test 5-7/09 e pubblicazione entro il 30/09; il nome non è ancora scelto
+- [Lista dei lavori](lista-lavori-whyed.md) — LEGGERE SEMPRE: la lista che comanda lui (E:\Lavori, importata in CLAUDE.md) e le regole per non farlo faticare quando mi parla
+
+- [Gruppo WhatsApp Live Time](whatsapp-gruppo-live-time.md) — le regole scritte al positivo e il ponte che avvisa il gruppo quando si apre una stanza vocale; manca solo il QR
+
+- [Setup Second Brain](Setup Second Brain.md) - [DAL MAC] data: 2026-05-08
+- [21stdev primo](feedback_21stdev_primo.md) - [DAL MAC] 21st.dev è la fonte primaria (il \"migliore amico\") per componenti, design e interazioni , usarlo di default prima di costruire da zero
+- [5skills sempre](feedback_5skills_sempre.md) - [DAL MAC] Edoardo vuole che vengano usate TUTTE le skill UI in parallelo per ogni task di design/UI , dal 2026-07-18 l'arsenale è salito a 10 (vedi designo)
+- [Airdrop files](feedback_airdrop_files.md) - [DAL MAC] Per mandare file dal Mac al telefono di Edoardo usare AirDrop via Finder , il metodo più semplice e diretto
+- [Collaborazione](feedback_collaborazione.md) - [DAL MAC] Come Edoardo vuole lavorare con Claude , permessi, lingua, stile
+- [Deploy entro 90](feedback_deploy_entro_90.md) - [DAL MAC] Regola di Edo (2026-07-20): ogni modifica va deployata su Vercel PRIMA che la finestra usage arrivi al 90%, così vede sempre il lavoro svolto.
+- [Designo output](feedback_designo_output.md) - [DAL MAC] Dove salvare i file prodotti dall'agente Designo
+- Git deploy whychat - [DAL MAC] Igiene git e verifica deploy su WhyChat (GitHub Pages) , niente git add -A, build completa, controlla che il deploy sia verde
+- [Haiku loop pattern](feedback_haiku_loop_pattern.md) - [DAL MAC] Pattern validato da Edo (2026-07-04): Haiku in loop con spec millimetrica + guardia usage = esecutore forte ed economico per contenuto ripetibile. Conferma della ...
+- [Iconutil monterey](feedback_iconutil_monterey.md) - [DAL MAC] Per creare icone .icns su Monterey usare sempre iconutil (built-in), non Icon Composer
+- [Immagini vere non ai](feedback_immagini_vere_non_ai.md) - [DAL MAC] Immagini vere sempre; AI solo per astratti/bg/loghi/evocativi, mai per fingere prodotti/luoghi/persone reali
+- [Login [utente] google](feedback_login_[utente]_google.md) - [DAL MAC] Regola di Edo (2026-07-10): su qualunque sito che chiede accesso/registrazione durante candidature o automazioni browser, entrare SEMPRE con «Accedi con Google» c...
+- [Loop miglioramento onesto](feedback_loop_miglioramento_onesto.md) - [DAL MAC] Filosofia di lavoro di Edo , loop di miglioramento onesto e costante (voto taste-skill → azione impeccable) per arrivare a livelli altissimi
+- [Mai ricominciare da zero](feedback_mai_ricominciare_da_zero.md) - [DAL MAC] Regola assoluta di Edo , mai ricominciare da zero, costruire sempre in modo incrementale sopra il lavoro esistente
+- [Memoria limiti](feedback_memoria_limiti.md) - [DAL MAC] Claude non ricorda le conversazioni passate , solo i file di memoria salvati. Da leggere all'inizio di ogni sessione su progetti lunghi.
+- [No remotion](feedback_no_remotion.md) - [DAL MAC] Remotion è bannato , non usarlo mai per nessun progetto video, usare sempre HyperFrames
+- [No tunnel vision](feedback_no_tunnel_vision.md) - [DAL MAC] Edo , non fissarti su una cosa sola, mantieni la visione d'insieme di tutte le richieste
+- [Onesta no voti gonfiati](feedback_onesta_no_voti_gonfiati.md) - [DAL MAC] Edo pretende onestà brutale, vieta voti gonfiati e la scorciatoia facile
+- [Passaggio consegne fable](feedback_passaggio_consegne_fable.md) - [DAL MAC] Lascito di Fable al modello successore (Opus 4.8, dal 2026-07-07) , dottrina operativa completa per lavorare con Edoardo, scritta da Fable stesso il 2026-07-04
+- [Progetti preview non testati](feedback_progetti_preview_non_testati.md) - [DAL MAC] Molti progetti di Edo sono ancora in preview/sviluppo, non tutti testati , non dare per scontato che funzionino
+- [Prompt browser selfcontained](feedback_prompt_browser_selfcontained.md) - [DAL MAC] Ogni prompt per agente-nel-browser (Sonnet su form/candidature) deve pre-riempire OGNI campo con un solo STOP esplicito, altrimenti l'agente si ferma e chiede
+- [Push vercel](feedback_push_vercel.md) - [DAL MAC] Pushare sempre su GitHub dopo ogni modifica al portfolio , Vercel si aggiorna automaticamente
+- [Regole neurodivergenza](feedback_regole_neurodivergenza.md) - [DAL MAC] 10 regole operative derivate da WhyAnalysis 7 (caso WhyChat) per collaborare con Edo dato il doppio deficit di memoria di lavoro (ADHD+dislessia) , valgono per OG...
+- [Ricerca proporzioni vivo](feedback_ricerca_proporzioni_vivo.md) - [DAL MAC] Come Edo vuole che lavori sulla UI , ricerca web frequente sui trend di nicchia, compensare il limite sulle proporzioni guardando (screenshot), e puntare al feel ...
+- [Riser metallic intro](feedback_riser_metallic_intro.md) - [DAL MAC] Ogni video HyperFrames deve iniziare con sfx-riser-metallic.wav prima dell'hook , regola fissa
+- [Riusa codice esistente](feedback_riusa_codice_esistente.md) - [DAL MAC] Prima di costruire UI/effetti da zero, cercare e adattare codice open source esistente (21st.dev, GitHub, WebSearch/WebFetch)
+- [Taste no strada facile](feedback_taste_no_strada_facile.md) - [DAL MAC] Il gusto è tutto; mai la strada facile né i font di default di sempre; ogni progetto merita art direction distintiva (rif. Kimi K2 per landing page)
+- [Token usage](feedback_token_usage.md) - [DAL MAC] Edoardo usa Claude Pro con contagocce , ogni token sprecato è frustrante. Massima concisione sempre.
+- [Usa fable per complesso](feedback_usa_fable_per_complesso.md) - [DAL MAC] Per i compiti complessi (taste/design, 3D difficile) spawnare un agente sul modello Fable, non a caso
+- [Video hyperframes qualita](feedback_video_hyperframes_qualita.md) - [DAL MAC] Il video ADHD-hyperfocus era visivamente brutto , evitare cream/light background, emoji, web UI patterns in HyperFrames
+- [Video layout](feedback_video_layout.md) - [DAL MAC] Regola fondamentale per tutti i video: layout due zone, animazioni sopra, testo sotto, mai sovrapposti
+- [Video virali](feedback_video_virali.md) - [DAL MAC] Regole per costruire video virali , ricerca formula prima, inglese, immagini reali, suoni, curiosità
+- [Anthropic fellows application](project_anthropic_fellows_application.md) - [DAL MAC] Kit completo candidatura Anthropic Fellows di Edo , tutte le risposte del form Airtable, 2 mine (location/referenze), testi liberi pronti, prompt browser self-con...
+- [Bikegreen reimagined](project_bikegreen_reimagined.md) - [DAL MAC] Redesign d'autore cinematografico di bikegreen.eu , sito completo React+GSAP+R3F, verde, bici 3D exploded-view, possibile pitch che porta soldi
+- [Clack vision](project_clack_vision.md) - [DAL MAC] CLACK deve essere un editor AI autonomo che studia i video virali, scarica template, usa karaoke captions e produce video di qualità pari ai top creators
+- Cornettino facts - [DAL MAC] Video TikTok/Reels coleottero rinoceronte , stato aggiornato al 2026-05-19 dopo sessione completa
+- [Designo agent](project_designo_agent.md) - [DAL MAC] Agente design senior che usa tutte e 10 le skill UI in parallelo (5 storiche + GSAP/Three.js/design-dna/motion-design/genjutsu dal 2026-07-18) , cartella output, ...
+- [Documents riorganizzazione](project_documents_riorganizzazione.md) - [DAL MAC] Nuova struttura di ~/Documents dopo riorganizzazione del 2026-06-14 , i progetti dev hanno cambiato path
+- Dossier whyed - [DAL MAC] Dossier personale WhyEd consolidato il 2026-07-03 , PROFILO_WHYED.md e INDICE_FILE.md in ~/Documents/📄 Personale/, gap aperti (CV inglese, certificato Petretto)
+- [Frutti brainrot saas](project_frutti_brainrot_saas.md) - [DAL MAC] Progetto nato 2026-07-13 dopo lungo brainstorm , SaaS per creare video \"frutti brainrot\" (telenovele animate stile @clipfruit1), crediti gratis poi a pagamento....
+- Gioco capybara engine - [DAL MAC] newover , RPG sandbox multiplayer AI-native di Edo; agente Giocher + strategia motore fork Capybara + dottrina di design distillata da playlist
+- Hyperframes - [DAL MAC] HeyGen HyperFrames installato in ~/Documents/HyperFrame , alternativa/complemento a Remotion per video programmabili
+- [Mac batteria morta](project_mac_batteria_morta.md) - [DAL MAC] Il MacBook Pro di Edo si spegne da solo per batteria in Permanent Battery Failure; CPU limitata al 50%, evitare carichi pesanti finché non la sostituisce
+- [Migrazione mac windows](project_migrazione_mac_windows.md) - [DAL MAC] Migrazione del cervello Claude Code dal MacBook (fuori uso) a un PC Windows nuovo , dove sono i backup e cosa manca
+- [Openclaw whycremisi](project_openclaw whycremisi.md) - [DAL MAC] Plugin VST3 con AI multi-provider e bridge OSC/React , repo GitHub, ruoli team, setup macOS
+- Openclaw gateway - [DAL MAC] Gateway OpenClaw su :18789 , modelli Claude passano da un proxy locale claude-max-api-proxy con id validi limitati e fallback silenzioso su Opus
+- [Raincast](project_raincast.md) - [DAL MAC] App Tauri+React installata in /Applications/Raincast.app , genera app desktop da descrizione testuale
+- [Remotion macos12 fix](project_remotion_macos12_fix.md) - [DAL MAC] Come rendere Remotion 4.0.459 su macOS 12 Monterey , patch permanente libavdevice.dylib
+- Remotion video workflow - [DAL MAC] Come si costruisce un video Remotion con kinetic typography + B-roll sincronizzati su audio ElevenLabs , stack completo con tutti i pacchetti
+- Screenpipe - [DAL MAC] Screenpipe v2.4.228 installato , screen recorder + AI layer accessibile tramite MCP per dare contesto visivo a Claude
+- Stanza zero vision - [DAL MAC] Visione espansa del sistema Stanza Zero , agenti autonomi con pensieri, sogni, ricerche, progetti condivisi
+- [Video ai generation](project_video_ai_generation.md) - [DAL MAC] Workflow per generare clip video AI gratis (Veo 3.1 / LTX) e montarle in HyperFrames
+- [Video analisi](project_video_analisi.md) - [DAL MAC] Claude trascrive e analizza video per YouTube/TikTok , cartella ~/Documents/Analisi Video Claude/
+- [Wavescheck](project_wavescheck.md) - [DAL MAC] WavesCheck , sito reference dei 233 plugin Waves V14, live su GitHub Pages
+- Whycalendar - [DAL MAC] App macOS Tauri+React per organizzare la giornata con AI , requisiti core, vision, stato attuale
+- [Whycasino](project_whycasino.md) - [DAL MAC] WhyCasinò , social casino (dollari finti) a tema crew, slot + live casino stile Evolution/Stake
+- [Whycavalry mcp](project_whycavalry_mcp.md) - [DAL MAC] MCP connector per Cavalry motion graphics app - file bridge architecture, progetto in ~/Documents/WhyCavalry/
+- Whychat - [DAL MAC] WhyChat , l'anima digitale di WhyEd: chatbot personalità, LIVE su GitHub Pages + Cloudflare Worker (testato e funzionante)
+- [Whychat parte6 next](project_whychat_parte6_next.md) - [DAL MAC] Alla PROSSIMA sessione WhyChat si passa alla \"parte 6\" (FASE 6 , Benchmark) ma SOLO a lavoro davvero finito, senza mentire
+- Whycremisi - [DAL MAC] Full architecture of WhyCremisi VST3/AU plugin , C++ backend, React UI, bridge, AI engine, OSC, flight recorder , current production state
+- [Whycremisi botface](project_whycremisi_botface.md) - [DAL MAC] BotFace is the animated logo/mascot of WhyCremisi , must be highly advanced, the face must LIVE. Design notes and enhancement plan.
+- [Whyed portfolio](project_whyed_portfolio.md) - [DAL MAC] Portfolio personale WhyEd in Next.js , stato sessione 2026-05-30, mobile in corso con /impeccable
+- [Whyemugba](project_whyemugba.md) - [DAL MAC] Emulatore GBA con AI control via MCP/WebSocket , bridge tra opencode e mGBA WASM. Claude ora controlla il progetto invece di opencode.
+- [Whyjarv](project_whyjarv.md) - [DAL MAC] WhyJarv , assistente vocale personale di Edoardo, stato sessione 2026-06-03, pipeline nativa Python attiva
+- Whymail - [DAL MAC] WhyMail Mission Control , dashboard candidature autonome, comando `WhyMail`, porta 8425. Ciclo schedulato+notifiche macOS, app nativa, redesign anti-ADHD fatti (2...
+- [Whypost](project_whypost.md) - [DAL MAC] Sistema open source di content automation video , IG/TikTok/YT Shorts a costo zero con Claude Code headless
+- [Whypost finale](project_whypost_finale.md) - [DAL MAC] Alla fine di tutto il lavoro su WhyPost, far analizzare il progetto con opencode per creare una presentazione approfondita
+- Whypost settings todo - [DAL MAC] Cosa fare nella prossima sessione su SettingsPage e OAuth
+- [Whypost spec](project_whypost_spec.md) - [DAL MAC] Specifica completa del sistema WhyPost , architettura, agenti, stack, flusso giornaliero, componenti UI mancanti
+- [21stdev api](reference_21stdev_api.md) - [DAL MAC] API key di 21st.dev di Edoardo , per cercare componenti, SVG/icone e agent templates per ispirazione
+- [After effects monterey](reference_after_effects_monterey.md) - [DAL MAC] Quale versione di After Effects funziona su macOS Monterey (il Mac di Edoardo)
+- [Bibbia design skills](reference_bibbia_design_skills.md) - [DAL MAC] Piano di integrazione dei 5 framework di design per agenti AI. Sequenza operativa obbligatoria, anti-pattern da evitare, comandi chiave e dials di calibrazione.
+- [Bikegreen url](reference_bikegreen_url.md) - [DAL MAC] L'URL ufficiale e unico del sito Bike Green Reimagined su Vercel, come deployare e gestire gli alias senza creare doppioni
+- [Cloudflare deploy](reference_cloudflare_deploy.md) - [DAL MAC] Token Cloudflare riusabile (nel Portachiavi) per deployare Worker da CLI su altri siti
+- [Elevenlabs](reference_elevenlabs.md) - [DAL MAC] ElevenLabs TTS API key e voce preferita di Edoardo (Charlie)
+- [Image gen gratis](reference_image_gen_gratis.md) - [DAL MAC] Migliori API di generazione immagini AI gratuite/illimitate (Pollinations, Cloudflare Workers AI FLUX.2) , riusabili in ogni progetto
+- [Paper giocher](reference_paper_giocher.md) - [DAL MAC] URL del paper-dottrina di Giocher (agente di newover), pubblicato come Artifact
+- [Safehaven style](reference_safehaven_style.md) - [DAL MAC] DNA visivo stile safehaven_hq , void astratto, dithering, ASCII glitch, cymatics wireframe. Solo per video astratti/esistenziali, non per contenuti generici.
+- Sfx azisjs vol1 - [DAL MAC] Pack SFX gratuito \"Free SFX Vol 1\" di @azisjs (TikTok) , 10 suoni estratti e salvati in Pack Editing
+- [Whychat kv](reference_whychat_kv.md) - [DAL MAC] Come entrare e leggere il KV di WhyChat (memoria utenti) da dashboard e CLI
+- [Piano claude](user_piano_claude.md) - [DAL MAC] Edoardo non ha API key Anthropic , usa solo il piano Claude Pro tramite Claude Code
+- [Profilo](user_profilo.md) - [DAL MAC] Chi è l'utente, stack tecnico, strumenti e contesto di lavoro
+- [Analisi del cervello del Mac](cervello-mac-analisi.md) - LEGGERE PRIMA DI DIRE CHE NON SAI UNA COSA: 82 memorie e 637 conversazioni arrivate il 04/09/2026, e i conflitti trovati (Remotion bannato)

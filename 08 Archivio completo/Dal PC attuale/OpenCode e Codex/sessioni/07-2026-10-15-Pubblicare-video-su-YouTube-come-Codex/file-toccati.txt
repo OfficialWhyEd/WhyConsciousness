@@ -1,0 +1,9 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\gliner-crop.mjs
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\loghi.mjs
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\loghi.mjs
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\logo-proc.mjs
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\logo-proc.mjs
+write	E:\02 VIDEO\01 WhyEd Archives\02 TESTI\09-system-one.json
+write	E:\02 VIDEO\01 WhyEd Archives\02 TESTI\10-quiz-system-one.json
+write	E:\02 VIDEO\01 WhyEd Archives\04 COPERTINE\12-prompt-system-one-gpt.json
+write	E:\Dev\WhyLocalLM\system-one\SCHEDA-VIDEO-E-MODELLI.md

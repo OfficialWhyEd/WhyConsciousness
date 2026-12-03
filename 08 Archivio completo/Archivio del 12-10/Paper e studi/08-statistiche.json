@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-10-11T21:35:29.249195",
+  "chatgpt_chat": 3004,
+  "chatgpt_msg": 40461,
+  "chat_selezionate": 84,
+  "msg_estratti": 3425,
+  "user_attivi": 1379,
+  "caratteri_user": 523740,
+  "precedente_match": 110,
+  "live_jsonl": 1111,
+  "live_righe": 435920,
+  "live_match": 592,
+  "inventario_file": 245004,
+  "errors": [],
+  "pattern_espanso": "coscien|cosien|coscen|conscious|sentien|quantistic|quantum|quantica|quantico|stocastic|teoria del riflesso|meta.?comprens|synthesis|madre ai|memoria a nodi|subconscio",
+  "live_pattern_iniziale": "coscienz|consciousness|sentien|quantistic|quantum|quantica|quantico|stocastic|teoria del riflesso|meta.?comprens"
+}

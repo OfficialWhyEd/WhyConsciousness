@@ -1,0 +1,102 @@
+Fonte: E:\Cervello\1 DAL MAC\estratto\ESSENZIALE\Documents\SecondBrain\Prompt â€” Crea repo GitHub progetti Why.md
+
+[ | document | 1]
+# Sessione: crea le repo GitHub per tutti i progetti Why
+
+## Contesto
+
+Sono Edoardo. Ho una serie di progetti personali con il prefisso "Why" che vivono solo in locale sul mio Mac (Intel, macOS Monterey). Voglio creare una repo GitHub privata per ognuno, con un primo commit pulito. GitHub CLI (`gh`) è già installato e autenticato sull'account `OfficialWhyEd`.
+
+Leggi prima il documento di stato progetti allegato per capire cosa fa ognuno:
+`~/Documents/SecondBrain/Stato Progetti — Giugno 2026.md`
+
+---
+
+## Cosa fare
+
+Per ogni progetto nella lista qui sotto:
+
+1. Entra nella cartella locale
+2. Se non c'è già un git repo: `git init`
+3. Crea un `.gitignore` adatto al tipo di progetto (Node, Python, C++/JUCE, Tauri/Rust, Next.js)
+4. Fai un primo commit con tutti i file rilevanti (escludi `node_modules`, `build`, `.env`, credenziali, binari pesanti)
+5. Crea la repo su GitHub con `gh repo create OfficialWhyEd/<nome> --private --source=. --push`
+6. Conferma che il push è andato a buon fine
+
+---
+
+## Lista progetti
+
+| Progetto | Cartella locale | Note |
+|----------|----------------|-------|
+| **WhyPost** | `~/Documents/WhyPost/` | Python + React/Vite. Escludere `.env`, `data/*.db`, `node_modules`, `venv` |
+| **WhyJarv** | `~/Documents/WhyJarv/` | Repo già esistente (`OfficialWhyEd/whyjarv`) — verificare che sia aggiornata con `git push` |
+| **WhyCremisi** | `~/Documents/Dev/VST-Projects/WhyCremisi/` | C++/JUCE + React. Repo già esistente su branch `heartbroken-claude` — verificare stato e push |
+| **WhyCalendar** | `~/Documents/WhyCalendar/` | Tauri + React + Rust. Escludere `src-tauri/target/` |
+| **WhyemuGBA** | `/Users/[utente]/whyemugba/` | Node.js + TypeScript. Nessun git repo — inizializzare da zero |
+| **WhyCavalry** | `~/Documents/WhyCavalry/` | Node.js + Electron. Verificare se ha già git |
+| **WhySpidey** | `~/Documents/WhySpidey/` | Remotion + GSAP. Escludere `node_modules`, `out/` |
+
+Il portfolio (`OfficialWhyEd/whyed-portfolio`) è già su GitHub e aggiornato — non toccarlo.
+
+---
+
+## Come procedere
+
+Vai progetto per progetto nell'ordine della lista. Per ogni uno dimmi:
+- cosa hai trovato (git già presente o no)
+- cosa hai fatto
+- link alla repo creata
+
+Se trovi file `.env` o credenziali esposte, segnalami prima di fare il push.
+
+
+[ | document | documento completo]
+# Sessione: crea le repo GitHub per tutti i progetti Why
+
+## Contesto
+
+Sono Edoardo. Ho una serie di progetti personali con il prefisso "Why" che vivono solo in locale sul mio Mac (Intel, macOS Monterey). Voglio creare una repo GitHub privata per ognuno, con un primo commit pulito. GitHub CLI (`gh`) è già installato e autenticato sull'account `OfficialWhyEd`.
+
+Leggi prima il documento di stato progetti allegato per capire cosa fa ognuno:
+`~/Documents/SecondBrain/Stato Progetti — Giugno 2026.md`
+
+---
+
+## Cosa fare
+
+Per ogni progetto nella lista qui sotto:
+
+1. Entra nella cartella locale
+2. Se non c'è già un git repo: `git init`
+3. Crea un `.gitignore` adatto al tipo di progetto (Node, Python, C++/JUCE, Tauri/Rust, Next.js)
+4. Fai un primo commit con tutti i file rilevanti (escludi `node_modules`, `build`, `.env`, credenziali, binari pesanti)
+5. Crea la repo su GitHub con `gh repo create OfficialWhyEd/<nome> --private --source=. --push`
+6. Conferma che il push è andato a buon fine
+
+---
+
+## Lista progetti
+
+| Progetto | Cartella locale | Note |
+|----------|----------------|-------|
+| **WhyPost** | `~/Documents/WhyPost/` | Python + React/Vite. Escludere `.env`, `data/*.db`, `node_modules`, `venv` |
+| **WhyJarv** | `~/Documents/WhyJarv/` | Repo già esistente (`OfficialWhyEd/whyjarv`) — verificare che sia aggiornata con `git push` |
+| **WhyCremisi** | `~/Documents/Dev/VST-Projects/WhyCremisi/` | C++/JUCE + React. Repo già esistente su branch `heartbroken-claude` — verificare stato e push |
+| **WhyCalendar** | `~/Documents/WhyCalendar/` | Tauri + React + Rust. Escludere `src-tauri/target/` |
+| **WhyemuGBA** | `/Users/[utente]/whyemugba/` | Node.js + TypeScript. Nessun git repo — inizializzare da zero |
+| **WhyCavalry** | `~/Documents/WhyCavalry/` | Node.js + Electron. Verificare se ha già git |
+| **WhySpidey** | `~/Documents/WhySpidey/` | Remotion + GSAP. Escludere `node_modules`, `out/` |
+
+Il portfolio (`OfficialWhyEd/whyed-portfolio`) è già su GitHub e aggiornato — non toccarlo.
+
+---
+
+## Come procedere
+
+Vai progetto per progetto nell'ordine della lista. Per ogni uno dimmi:
+- cosa hai trovato (git già presente o no)
+- cosa hai fatto
+- link alla repo creata
+
+Se trovi file `.env` o credenziali esposte, segnalami prima di fare il push.

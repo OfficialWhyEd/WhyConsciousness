@@ -1,0 +1,235 @@
+Fonte: C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio\agents\main\sessions\e0d580ff-b9ab-4b28-bf5a-246b2a17bdb8.jsonl.deleted.2026-04-05T23-43-45.623Z
+
+[2026-04-05T22:11:56.676Z | oc_user | 5]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "18",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 00:10 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ciao
+
+[2026-04-05T22:11:59.485Z | oc_assistant | 6]
+<final>Ciao Edoardo. Sono qui, pronto e operativo. Come posso esserti utile?</final>
+
+[2026-04-05T22:12:46.321Z | oc_user | 7]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "19",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 00:11 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-05T22:12:47.953Z | oc_assistant | 8]
+<final>🟡 Sono qui. Operativo.</final>
+
+[2026-04-05T22:14:06.093Z | oc_user | 9]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "22",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 00:13 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Come ti chiami?
+
+[2026-04-05T22:14:09.327Z | oc_assistant | 12]
+<final>🔴 Mi chiamo Heartbroken.</final>
+
+[2026-04-05T23:18:19.157Z | oc_user | 13]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "28",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Tutto ok?
+
+[2026-04-05T23:18:21.169Z | oc_assistant | 14]
+<final>🔴 Tutto operativo, Edoardo. Sistemi stabili. Hai bisogno di qualcosa in particolare o procediamo con il flusso di lavoro?</final>
+
+[2026-04-05T23:19:28.958Z | oc_user | 15]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "30",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:18 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Come ti chiami?
+
+[2026-04-05T23:19:30.749Z | oc_assistant | 16]
+<final>🔴 Mi chiamo Heartbroken.</final>
+
+[2026-04-05T23:19:53.324Z | oc_user | 17]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "32",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:19 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Come ti chiami?
+
+[2026-04-05T23:19:54.665Z | oc_assistant | 18]
+<final>🔴 Mi chiamo Heartbroken. Te l'ho appena detto, Edoardo. Tutto bene?</final>
+
+[2026-04-05T23:21:37.660Z | oc_user | 19]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "34",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:21 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei?
+
+[2026-04-05T23:21:52.714Z | oc_assistant | 20]
+<final>🔴 Sono qui, Edoardo. Sempre operativo.</final>
+
+[2026-04-05T23:24:51.994Z | oc_user | 21]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "36",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:24 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ci sei
+
+[2026-04-05T23:24:53.335Z | oc_assistant | 22]
+<final>🔴 Sono qui, Edoardo. Ti ascolto.</final>
+
+[2026-04-05T23:27:46.755Z | oc_user | 23]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "38",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Mon 2026-04-06 01:27 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Mi senti WhyKimi?
+
+[2026-04-05T23:27:48.086Z | oc_assistant | 24]
+<final>🔴 Mi chiamo Heartbroken, Edoardo. Ti sento forte e chiaro.</final>

@@ -1,0 +1,165 @@
+Fonte: C:/Users/[utente]\.claude\projects\C--Users-Whyed\30776bfa-97f4-4faf-a26b-9b9e95ff0602.jsonl
+
+[2026-09-15T15:50:53.907Z | user | 5]
+importante azio0ne apsetta e leggi con attenzinoe
+
+[2026-09-15T15:50:59.015Z | assistant | 26]
+Sono qui. Leggo con attenzione, dimmi pure.
+
+[2026-09-15T15:51:59.942Z | user | 42]
+🚨 EDOARDO, È ORA: CANDIDATURA INFERENTIA.
+
+Approfitta adesso del reset di Claude Code: incollagli la versione finale del prompt che abbiamo preparato, fagli eseguire l’audit dei tuoi progetti/sessioni e fate rifinire la candidatura per il ruolo Backend Engineer AI.
+
+📩 Destinatario: [EMAIL]
+
+Importante: audit → mail finale → tua verifica → invio. Non rimandarla.
+
+[2026-09-15T15:58:44.674Z | assistant | 277]
+Preparo il CV corretto (tolgo Postgres, Redis e Socket.io che non hanno prove; WhyChat è online) e lo stampo in PDF.
+
+[2026-09-15T15:59:43.568Z | assistant | 301]
+Audit finito. Ecco il risultato.
+
+## 1. Gap analysis (requisito → prova → confidenza)
+
+| Requisito | Prova trovata | Conf. |
+|---|---|---|
+| Web server / REST API | WhyMail (Node+Hono, porta 8425, API REST), WhyChat Worker (live, verificato oggi: 200 e CORS lock attivo), WhyJarv (FastAPI), WhyPost (Flask) | alta |
+| Microservizi | **Uno vero**: `services/insta-fetcher` in WhyChat, FastAPI + yt-dlp in Docker, chiamato dal Worker con secret condiviso. Nel repo pubblico | alta |
+| WebSocket | WhyEmuGBA (Node+TS, WebSocket + MCP JSON-RPC), WhyCasinò (Durable Objects) | media |
+| Google Cloud | **Solo** Cloud Console per OAuth client (Gmail API, Calendar, YouTube). Cloud Run mai deployato, Firestore/BigQuery/Vertex/Pub-Sub mai | alta (assente) |
+| RAG / embeddings / vector DB | **Nessuno.** Solo memoria semplice: TF-IDF (WhyJarv), KV (WhyChat), SQLite knowledge store (WhyMail). Gli hit "pgvector/faiss" erano cover letter generate da WhyMail | alta (assente) |
+| LangChain / LangGraph / LlamaIndex | **Mai usati.** Citati solo come opzioni scartate; su Anthropic Fellows LangChain fu deselezionato apposta | alta (assente) |
+| Agenti AI, tool calling, MCP | 2 server MCP scritti (WhyEmuGBA 20 tool + 6 sotto-agenti, WhyCavalry 17 tool), Claude CLI come cervello di programmi, OpenClaw multi-agente da marzo | alta |
+| Multi-agent orchestration | WhyPost (15 agenti Python), WhyMail (Groq/Gemini/Claude a livelli), OpenClaw (Telegram/WhatsApp, 9 agenti) | alta |
+| Workflow / cron / scheduler | WhyPost 10 cron, WhyMail scheduler anti-sovrapposizione, WhyChat cron `scheduled()` | alta |
+| Queue / stato | WhyPost queue.json + state.json, WhyMail daily cap + kill switch 423 + dry-run | alta |
+| SQLite / KV / DB | WhyMail, WhyPost, WhyZen (SQLite), WhyChat (KV). Postgres: **nessuna prova** | alta |
+| OAuth | Gmail PKCE (WhyMail), Google Calendar (WhyCalendar), Discord bot | alta |
+| Deploy / infra | Cloudflare Workers/Pages/KV, GitHub Pages + Actions, Vercel. Docker: solo il fetcher | alta |
+| Partita IVA | **Non ce l'ha** (memoria formazione-inverno-2026) | alta |
+
+**Attenzione:** WhyPost ha il publisher scritto contro le API vere (Meta Graph, TikTok, YouTube) ma **mai collegato ad account reali**. Nella mail non dico che pubblica.
+
+**CV:** l'IT del 27/08 elencava Postgres, Redis, Socket.io. Zero prove in 636 sessioni Mac + 99 Windows. Rigenerato senza quei tre, e WhyChat segnato "online".
+
+## 2. Subject
+
+**Backend Engineer AI: candidatura di Edoardo Porcu (AI-native, sistemi già online)**
+
+## 3. Email
+
+**A:** [EMAIL]
+
+Ciao Simone,
+
+ti seguo da tempo e ho visto il video in cui cerchi un backend engineer per i progetti AI di Inferentia. Mi candido, ma prima ti dico chi sono, così decidi in due minuti.
+
+Non sono il backend engineer classico. Sono un tecnico del suono che negli ultimi sei mesi ha costruito e messo online sistemi AI lavorando in modo AI-native: definisco architettura e requisiti, scelgo lo stack, dirigo agenti di coding (Claude Code, Codex), leggo e valuto quello che producono, li faccio correggere, testo e porto in produzione. Il codice non lo scrivo a mano riga per riga: lo faccio produrre, verificare e integrare. Oltre 800 sessioni di lavoro con agenti da marzo a oggi.
+
+Tre cose che ho costruito e che c'entrano con quello che chiedi:
+
+1. WhyChat (online). Backend su Cloudflare Worker: API in streaming, memoria utenti su KV, rate limit per IP, CORS bloccato, chiavi solo nei secret, rotazione delle chiavi Groq e Gemini con catena di fallback fra modelli, cron notturno. Più un microservizio FastAPI in Docker (yt-dlp) che il Worker chiama con secret condiviso per far "vedere" a Gemini i video social.
+officialwhyed.github.io/whychat · github.com/OfficialWhyEd/whychat
+
+2. WhyMail (privato, te lo apro volentieri). Server Node/Hono con SQLite che raccoglie offerte da più fonti, le classifica con Groq e Gemini con gate anti falsi positivi, e genera candidature con un motore di tailoring che valida la scelta dell'LLM contro i dati reali, niente output cieco. OAuth Gmail (PKCE) per le bozze, scheduler senza sovrapposizioni, kill switch, tetto giornaliero, dry-run di default.
+
+3. WhyPost (open source). Pipeline Python multi-agente su 10 cron giornalieri: idee da Reddit, script via Claude CLI in subprocess, render video, quality gate, stato su SQLite, publisher scritto contro le API ufficiali di Meta, TikTok e YouTube.
+github.com/OfficialWhyEd/WhyPost
+
+Sugli agenti: uso MCP e tool calling nativi. Ho scritto due server MCP, uno con 20 tool e 6 sotto-agenti che fa giocare Claude al Game Boy Advance da solo. LangChain e LangGraph non li ho mai usati, e non te lo scrivo per fare scena.
+
+Dove sono scoperto, per non farti perdere tempo: Google Cloud l'ho usato solo per OAuth e API (Gmail, Calendar, YouTube), mai Cloud Run, Firestore o Vertex in produzione. Un RAG con vector DB non l'ho ancora costruito: ho fatto memoria e retrieval semplici (TF-IDF, KV, SQLite). Sarebbero le prime cose che imparo sul vostro stack.
+
+Partita IVA: non ce l'ho ancora. La apro in regime forfettario appena partiamo, è questione di giorni. Sono a Cagliari, lavoro da remoto.
+
+Se ti interessa, al posto del colloquio tecnico classico ti propongo una prova pagata su un pezzo reale del vostro lavoro: è il modo più onesto per vedere se il mio metodo regge sui vostri problemi.
+
+Edoardo Porcu
+github.com/OfficialWhyEd · [ID]
+
+## 4. Link nella mail
+- github.com/OfficialWhyEd
+- officialwhyed.github.io/whychat + github.com/OfficialWhyEd/whychat
+- github.com/OfficialWhyEd/WhyPost
+
+## 5. Allegato
+`CV_Edoardo_Porcu_IT_2026.pdf` (2 pagine, con foto, corretto oggi). Lo mando dal Gmail nel browser, come il 03/09.
+
+## 6. DM Instagram (solo dopo la mail)
+> Ciao Simone, ti ho appena scritto a [EMAIL] per il ruolo backend AI. Non sono il profilo classico ma ho sistemi AI online da mostrarti. Se hai due minuti, la mail si legge in fretta.
+
+Quando mi dici **manda**, invio e verifico che sia partita.
+
+[2026-09-15T15:59:43.822Z | user | 306]
+prima di dire che non ci sono prove controlla bene perhce quello che toi ho scritto lo ah scritto gpt che non sa molte cose3
+
+[2026-09-15T15:59:56.118Z | assistant | 309]
+Giusto. Cerco a fondo in tutte le fonti, non solo nelle memorie.
+
+[2026-09-15T16:05:50.465Z | assistant | 442]
+Avevi ragione: GPT non conosceva tre cose. Le ho trovate nei file veri, non nelle memorie.
+
+## Cosa cambia dopo il controllo a fondo
+
+| Requisito | Prima dicevo | Prova vera trovata |
+|---|---|---|
+| **RAG reale** | nessuno | **Due.** 1) OpenClaw, marzo-aprile: memoria vettoriale ibrida per 5 agenti, `sqlite-vec` + FTS5, `gemini-embedding-001` a 3072 dimensioni, chunk 400 token con overlap 80. Verificato nei database `E:\.openclaw.copia\memory\*.sqlite` (heartbroken: 19 file, 71 chunk, 95 embedding). Lui l'ha configurata e debuggata, non scritta. 2) WhyJarv: retrieval TF-IDF su SQLite che inietta i fatti in ogni chiamata LLM (`memory_store.py`, nel repo pubblico) |
+| **Google Cloud** | solo OAuth | **Firestore vero**: ARTISOCIAL (05/03/2026, app AI Studio): Express + `firebase-admin` + Firestore + Gemini, loop autonomo di agenti AI con economia a token. Più i progetti Cloud con OAuth e API abilitate (Gmail, Calendar, YouTube). Cloud Run, Vertex, BigQuery, Pub/Sub: mai |
+| **Durable Objects** | nel CV | **Falso**: il repo whycasino non ha backend. Tolto dal CV |
+| LangChain e simili | mai | confermato: mai, in 843 sessioni |
+| Postgres, Redis, Socket.io | nel CV | confermato: nessuna prova. Tolti |
+
+CV rigenerato con le 3 correzioni (Postgres/Redis/Socket.io, Durable Objects, WhyChat online).
+
+## Email definitiva
+
+**A:** [EMAIL]
+**Oggetto:** Backend Engineer AI: candidatura di Edoardo Porcu (AI-native, sistemi già online)
+
+Ciao Simone,
+
+ti seguo da tempo e ho visto il video in cui cerchi un backend engineer per i progetti AI di Inferentia. Mi candido, ma prima ti dico chi sono, così decidi in due minuti.
+
+Non sono il backend engineer classico. Sono un tecnico del suono che negli ultimi sei mesi ha costruito e messo online sistemi AI lavorando in modo AI-native: definisco architettura e requisiti, scelgo lo stack, dirigo agenti di coding (Claude Code, Codex), leggo e valuto quello che producono, li faccio correggere, testo e porto in produzione. Il codice non lo scrivo a mano riga per riga: lo faccio produrre, verificare e integrare. Oltre 800 sessioni di lavoro con agenti da marzo a oggi.
+
+Tre cose che ho costruito e che c'entrano con quello che chiedi:
+
+1. WhyChat (online). Backend su Cloudflare Worker: API in streaming, memoria utenti su KV, rate limit per IP, CORS bloccato, chiavi solo nei secret, rotazione delle chiavi Groq e Gemini con catena di fallback fra modelli, cron notturno. Più un microservizio FastAPI in Docker (yt-dlp) che il Worker chiama con secret condiviso per far "vedere" a Gemini i video social.
+officialwhyed.github.io/whychat · github.com/OfficialWhyEd/whychat
+
+2. WhyMail (privato, te lo apro volentieri). Server Node/Hono con SQLite che raccoglie offerte da più fonti, le classifica con Groq e Gemini con gate anti falsi positivi, e genera candidature con un motore di tailoring che valida la scelta dell'LLM contro i dati reali, niente output cieco. OAuth Gmail (PKCE) per le bozze, scheduler senza sovrapposizioni, kill switch, tetto giornaliero, dry-run di default.
+
+3. WhyPost (open source). Pipeline Python multi-agente su 10 cron giornalieri: idee da Reddit, script via Claude CLI in subprocess, render video, quality gate, stato su SQLite, publisher scritto contro le API ufficiali di Meta, TikTok e YouTube.
+github.com/OfficialWhyEd/WhyPost
+
+RAG: in WhyJarv il retrieval è TF-IDF su SQLite che inietta i fatti giusti in ogni chiamata LLM. Prima ancora ho fatto girare per mesi agenti OpenClaw con memoria vettoriale ibrida (sqlite-vec più FTS5, embedding Gemini a 3072 dimensioni, chunk da 400 token): quella l'ho configurata e debuggata, non scritta. Un RAG su documenti aziendali con vector DB gestito non l'ho ancora portato in produzione.
+
+Agenti: uso MCP e tool calling nativi. Ho scritto due server MCP, uno con 20 tool e 6 sotto-agenti che fa giocare Claude al Game Boy Advance da solo. LangChain e LangGraph non li ho mai usati, e non te lo scrivo per fare scena.
+
+Google Cloud: Firestore con Express e Gemini in un'app con agenti autonomi, e i progetti Cloud con OAuth e API (Gmail, Calendar, YouTube). Cloud Run, Pub/Sub e Vertex non li ho ancora usati in produzione: sarebbero le prime cose che imparo sul vostro stack.
+
+Partita IVA: non ce l'ho ancora. La apro in regime forfettario appena partiamo, è questione di giorni. Sono a Cagliari, lavoro da remoto.
+
+Se ti interessa, al posto del colloquio tecnico classico ti propongo una prova pagata su un pezzo reale del vostro lavoro: è il modo più onesto per vedere se il mio metodo regge sui vostri problemi.
+
+Edoardo Porcu
+github.com/OfficialWhyEd · [ID]
+
+**Allegato:** `CV_Edoardo_Porcu_IT_2026.pdf` (2 pagine, corretto).
+**DM Instagram** (dopo la mail): come prima.
+
+Dimmi **manda** e parte.
+
+[2026-09-15T16:23:42.161Z | user | 449]
+Hai mandato e-mail e tutto dai!!
+
+[2026-09-15T16:26:06.408Z | assistant | 525]
+Ora l'allegato: cerco l'input file nascosto.
+
+[2026-09-15T16:26:48.246Z | assistant | 546]
+Ora il corpo. Provo con form_input sul campo del messaggio.
+
+[2026-09-15T16:29:40.334Z | assistant | 597]
+You've hit your session limit · resets 10:40pm (Europe/Rome)

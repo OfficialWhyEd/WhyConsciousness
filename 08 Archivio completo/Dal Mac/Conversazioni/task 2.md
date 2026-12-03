@@ -1,0 +1,9 @@
+- [x] Backend Analysis (C++)
+    - [x] Analyze `OscBridge.h/cpp` (OSC-WS translation logic)
+    - [x] Analyze `PluginProcessor.cpp/h` (Integration of bridge, meters, and transport)
+    - [x] Review `CMakeLists.txt` (New dependencies and files)
+- [x] Frontend Analysis (React)
+    - [x] Analyze `webview-ui/src/App.jsx` (New layout and bridge hooks)
+    - [x] Analyze `webview-ui/src/components/SessionPanel.jsx` (Flight recorder history)
+- [x] Create Summary Report
+    - [x] Generate comprehensive walkthrough of differences

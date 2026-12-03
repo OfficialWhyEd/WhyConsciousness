@@ -1,0 +1,4 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\sample_codex.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\stats_codex.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\stats_codex.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\STUDIO-CODEX-PROFONDO.md

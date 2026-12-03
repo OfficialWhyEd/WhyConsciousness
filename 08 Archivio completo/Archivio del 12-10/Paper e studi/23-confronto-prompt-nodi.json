@@ -1,0 +1,7 @@
+{
+  "fonte_assistant_id": "3ea0c500-4159-4ee5-b3ed-e3cd6ad4539e",
+  "testo_user_id": "eb1544eb-d7a7-4bd5-acc5-0f83881b8b01",
+  "identita_byte": false,
+  "somiglianza_token_lexicali": 0.9617074701820465,
+  "criterio": "Parole Unicode, minuscole, SequenceMatcher autojunk=False. Non misura plagio o autorialita intellettuale."
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubbi da scegliere</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#ffffff; --ink:#1d1c1a; --soft:#6b675f; --line:#e4e0d6;
+  --accent:#2f5d50; --accent-ink:#ffffff; --tag:#e8efe9; --tag-ink:#2f5d50; --urg:#a3392b;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#151513; --card:#1f1f1c; --ink:#efece4; --soft:#a29e94; --line:#33322e;
+    --accent:#7fbfa9; --accent-ink:#10201b; --tag:#24332d; --tag-ink:#9fd3c0; --urg:#e4806f;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em}
+.wrap{max-width:680px;margin:0 auto;padding:24px 16px 140px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 6px}
+.lead{color:var(--soft);margin:0 0 20px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.track{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+.count{font-size:15px;color:var(--soft);margin-top:6px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:32px 0 10px}
+h2.urg{color:var(--urg)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;margin:0 0 14px;transition:border-color .2s}
+.q.done{border-color:var(--accent)}
+.code{font-size:13px;font-weight:700;color:var(--soft);letter-spacing:.06em}
+.title{font-size:20px;font-weight:650;line-height:1.35;margin:2px 0 6px}
+.ctx{color:var(--soft);font-size:16px;margin:0 0 12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);
+  font:inherit;font-size:16px;padding:10px 14px;border-radius:12px;cursor:pointer;text-align:left;min-height:44px;
+  transition:background .15s,border-color .15s,color .15s}
+.opt:hover{border-color:var(--accent)}
+.opt.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.rec{display:inline-block;font-size:12px;font-weight:700;background:var(--tag);color:var(--tag-ink);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.opt.on .rec{background:rgba(255,255,255,.25);color:inherit}
+textarea{width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:12px;background:transparent;color:var(--ink);
+  font:inherit;font-size:16px;padding:10px 12px;min-height:44px;resize:vertical}
+textarea:focus,.opt:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.foot .in{max-width:680px;margin:0 auto;display:flex;gap:10px}
+.btn{flex:1;font:inherit;font-weight:650;font-size:17px;padding:14px;border-radius:14px;border:0;cursor:pointer}
+.main{background:var(--accent);color:var(--accent-ink)}
+.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Dubbi da scegliere</h1>
+  <p class="lead">Tocca una risposta per ogni domanda. Se vuoi, scrivi una nota. Le risposte restano salvate anche se chiudi. Alla fine premi <b>Copia risposte</b> e incollale nella chat.</p>
+  <div class="bar"><div class="track"><div class="fill" id="fill"></div></div><div class="count" id="count"></div></div>
+  <div id="list"></div>
+</div>
+<div class="foot"><div class="in">
+  <button class="btn main" id="copy">Copia risposte</button>
+  <button class="btn ghost" id="dl">Scarica</button>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>
+const SEZ = [
+ {t:"Urgenti: dati tuoi online", urg:true, q:[
+  ["D1","WhyConsciousness su GitHub è pubblica","Dentro ci sono almeno 7 file con nomi su salute e analisi psicologiche. Non li ho aperti.",["Rendila privata*","Lasciala pubblica","Ne parliamo"]],
+  ["D2","WhyChat su GitHub è pubblica","Dentro: la tua email, l'ID Cloudflare, il tuo nome completo e la cartella con memoria e sogni.",["Rendila privata*","Lasciala pubblica","Ne parliamo"]],
+  ["D3","WhyOffice su GitHub è pubblica","Dentro ci sono la visione e le specifiche.",["Rendila privata*","Lasciala pubblica","Ne parliamo"]],
+  ["D4","WhyCasino è pubblica con volti e nomi dei tuoi amici","Ci sono anche nomi di giochi simili a marchi veri.",["Rendila privata*","Prima chiedo agli amici","Lasciala così"]],
+  ["D5","WhyCode: lavoro non salvato e repo pubblica senza licenza","Il lavoro sulla comprensione è solo su questo disco. Se si rompe il disco, si perde.",["Backup e repo privata*","Backup e licenza aperta","Solo backup"]],
+  ["D6","Altre repo pubbliche senza licenza","WhyVallyAgent, WhyProtesi, WhyMouse, Aphelios, WhyOcchio, WhyEmuGBA, WhyCavalry, FruitFly.",["Rendile private*","Metti licenza MIT","Lasciale così","Decido una per una"]],
+  ["D7","Chiavi scritte in chiaro in vari file","In Paper (9 file), newover, WhyCasino e un file di WhyWidget che forse è anche su GitHub.",["Spostale in E:\\Chiavi e dimmi quali rigenerare*","Fammi solo l'elenco","Lasciale"]],
+  ["D8","Portfolio pubblico: email e telefono visibili","Nella storia del sito ci sono anche screenshot di WhyMail con candidature vere.",["Togli telefono e screenshot*","Togli tutto, anche l'email","Lascia così"]]
+ ]},
+ {t:"Soldi e clienti", q:[
+  ["D9","Goya ha pagato il saldo?","Risulta solo l'acconto di 212 euro.",["Sì, tutto pagato","Solo l'acconto","Non ricordo"]],
+  ["D10","Lo spot Blood Vibe per Doc Beats","È stato consegnato e pagato?",["Consegnato e pagato","Consegnato, non pagato","Mai consegnato"]],
+  ["D11","Le lezioni di AI continuano?","Se sì, le conto come servizio già attivo.",["Sì, attive","Ogni tanto","Ferme"]],
+  ["D12","Quali servizi paghi oggi?","Puoi toccarne più di uno. Servono per i costi veri.",["Claude","Groq","Gemini","Cloudflare","JUCE","OpenRouter","ElevenLabs","Nessuno di questi"],true],
+  ["D13","Tasse prima di vendere","Per incassare con continuità forse serve la partita IVA.",["Cerco io un commercialista da sentire*","Ne ho già uno","Più avanti"]],
+  ["D14","Chi ti ha dato il permesso di mostrare il lavoro fatto?","Puoi toccarne più di uno.",["Goya","Doc Beats","Gabri","Dama","Simo","Bike Green","Nessuno ancora"],true],
+  ["D15","La tua voce clonata","Si usa solo per te o anche per clienti con la loro voce?",["Solo per me","Anche per clienti","Ne parliamo"]],
+  ["D16","WhyBeatsAndTalkSlot","Dentro ci sono 3 brani di Doc Beats e tuoi beat scaricabili. Simo è d'accordo? È online?",["Sì e sì","D'accordo, non online","Non lo so"]]
+ ]},
+ {t:"Direzione", q:[
+  ["D17","Hotel e lounge bar","Oggi è solo un'idea: nessun prototipo, nessun cliente.",["Resta, facciamo un prototipo*","Toglila dalle priorità","Ne parliamo"]],
+  ["D18","WhyCremisi","Resta in pausa mentre vendiamo il resto?",["Resta in pausa*","Riparte adesso"]],
+  ["D19","Primo esempio da mostrare","Un pacchetto pezzo finito più video?",["Sì, pacchetto audio e video*","No, separati"]],
+  ["D20","Ricerca di mercato","Per AI locale, misura dei modelli e NPC con anima non c'è ancora.",["Falla adesso con WhyResearch*","Più avanti","Non serve"]],
+  ["D21","Clienti fuori dall'Italia","Lingua, pagamenti e fatture estere.",["Italia ed estero*","Solo Italia per ora"]],
+  ["D22","Volume 1","Ha 20 WAV pronti ma non è mai uscito.",["Facciamolo uscire","Più avanti","Non ancora pronto"]]
+ ]},
+ {t:"Quale versione è quella vera", q:[
+  ["D23","WhyCremisi","Ci sono tre copie.",["WhyCremisi-prova (DeepSeek)","Quella su GitHub","Non so"]],
+  ["D24","WhyOffice","12 copie in E:\\Dev.",["WhyOffice-unificato*","Un'altra","Non so"]],
+  ["D25","WhyWidget","Dove sta quello vivo?",["E:\\Dev\\WhyWidget","E:\\Lavori\\widget","Non so"]],
+  ["D26","Portfolio","Online c'è quello di luglio. Quello di ottobre è solo qui.",["Pubblica quello di ottobre","Prima lo rivediamo*","Lascia luglio"]]
+ ]},
+ {t:"Mac e backup", q:[
+  ["D27","Il vecchio Mac si può ancora usare?","Mancano i sorgenti di bikegreen, WhyJarv, WhyEmuGBA, WhyTrack e altri.",["Sì, c'è ancora","No, è resettato","Non so"]],
+  ["D28","Progetti senza nessun backup","Octo, mod Minecraft, WhyRec, CanonA2200Webcam, WhyGrooveMax, WhyJapan, Coucou.",["Backup in repo private*","Copia su un altro disco","Lascia così"]],
+  ["D29","Le chiavi sono tutte in E:\\Chiavi?","",["Sì, tutte","Altre sul Mac","Non so"]],
+  ["D30","Cos'era grommit?","La copia dal Mac è fallita. Scrivi nella nota se ricordi.",["Non ricordo","Non importa"]]
+ ]},
+ {t:"Sistemazioni", q:[
+  ["D31","WhyAlexa può usare comandi su tutto E:","Anche mentre fa i sogni di notte, da sola.",["Limitala alla sua cartella*","Lascia così"]],
+  ["D32","Goya: 22 GB su E:","Dopo la consegna, cosa teniamo?",["Solo finali e stem*","Tieni tutto","Spostalo su un altro disco"]],
+  ["D33","WhyAnalysis su GitHub (privata)","Ci sono profilo mentale e diario dei sogni.",["Sposta in locale dentro WhyLife*","Lasciala su GitHub"]],
+  ["D34","WhyDelusion ha contato una volta in più","La volta 28 era il messaggio di un agente, non tuo.",["Toglila*","Lasciala"]],
+  ["D35","Agenti: collegamenti e file di stato mancanti","4 agenti senza hook, 6 senza STATO.md.",["Sistemali tu*","Lascia così"]],
+  ["D36","WhyZen ha un kanji nel titolo","Contro la regola niente scritte giapponesi.",["Toglilo*","Lascia"]]
+ ]}
+];
+const KEY="whyed-dubbi-18-11";
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const list=document.getElementById("list"); let total=0;
+SEZ.forEach(s=>{
+  const h=document.createElement("h2"); h.textContent=s.t; if(s.urg)h.className="urg"; list.appendChild(h);
+  s.q.forEach(([id,title,ctx,opts,multi])=>{
+    total++; const a=st[id]||(st[id]={sel:[],note:""});
+    const box=document.createElement("div"); box.className="q"; box.dataset.id=id;
+    box.innerHTML=`<div class="code">${id}${multi?" · più risposte":""}</div><div class="title"></div>${ctx?'<p class="ctx"></p>':""}<div class="opts"></div><textarea rows="1" placeholder="Nota (facoltativa)"></textarea>`;
+    box.querySelector(".title").textContent=title; if(ctx)box.querySelector(".ctx").textContent=ctx;
+    const wrap=box.querySelector(".opts");
+    opts.forEach(o=>{
+      const rec=o.endsWith("*"), label=rec?o.slice(0,-1):o;
+      const b=document.createElement("button"); b.className="opt"; b.type="button";
+      b.textContent=label; if(rec){const t=document.createElement("span");t.className="rec";t.textContent="consigliato";b.appendChild(t)}
+      if(a.sel.includes(label))b.classList.add("on");
+      b.onclick=()=>{
+        if(multi){a.sel=a.sel.includes(label)?a.sel.filter(x=>x!==label):[...a.sel,label]}
+        else{a.sel=a.sel[0]===label?[]:[label]}
+        wrap.querySelectorAll(".opt").forEach(x=>x.classList.toggle("on",a.sel.includes(x.firstChild.textContent)));
+        save(); upd();
+      };
+      wrap.appendChild(b);
+    });
+    const ta=box.querySelector("textarea"); ta.value=a.note;
+    ta.oninput=()=>{a.note=ta.value; save(); upd()};
+    box._t=title; list.appendChild(box);
+  });
+});
+function upd(){
+  let n=0; document.querySelectorAll(".q").forEach(b=>{const a=st[b.dataset.id];const d=a.sel.length||a.note.trim();b.classList.toggle("done",!!d);if(d)n++});
+  document.getElementById("fill").style.width=(n/total*100)+"%";
+  document.getElementById("count").textContent=`${n} risposte su ${total}`;
+}
+function testo(){
+  let out="Risposte ai dubbi (18/11)\n";
+  document.querySelectorAll(".q").forEach(b=>{
+    const a=st[b.dataset.id]; if(!a.sel.length&&!a.note.trim())return;
+    out+=`\n${b.dataset.id} ${b._t}: ${a.sel.join(", ")||"(nessuna scelta)"}`;
+    if(a.note.trim())out+=` | nota: ${a.note.trim()}`;
+  });
+  return out;
+}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+document.getElementById("copy").onclick=async()=>{
+  const t=testo();
+  try{await navigator.clipboard.writeText(t);toast("Copiato. Incollalo in chat.")}
+  catch(e){const x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();try{document.execCommand("copy");toast("Copiato. Incollalo in chat.")}catch(_){toast("Copia non riuscita, usa Scarica")}x.remove()}
+};
+document.getElementById("dl").onclick=()=>{
+  const u=URL.createObjectURL(new Blob([testo()],{type:"text/plain"}));
+  const l=document.createElement("a");l.href=u;l.download="Risposte dubbi.txt";l.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+};
+upd();
+</script>
+</body>
+</html>

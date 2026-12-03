@@ -1,0 +1,8 @@
+# Registri
+
+
+
+## File
+
+* [CHATGPT-SELEZIONE](CHATGPT-SELEZIONE.json)
+* [CORPUS-SELEZIONE](CORPUS-SELEZIONE.json)

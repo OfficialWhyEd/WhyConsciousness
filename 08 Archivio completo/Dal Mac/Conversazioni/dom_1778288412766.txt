@@ -1,0 +1,98 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Skip to content
+Navigation Menu
+[0] (40,43)<a aria-label='Homepage' class='tmp-mr-lg-3 color-fg-inherit flex-order-2 js-prevent-focus-on-mobile-nav' href='/' />
+[1] (107,43)<button class='NavDropdown-module__button__PEHWX js-details-target'>Platform />
+[2] (191,43)<button class='NavDropdown-module__button__PEHWX js-details-target'>Solutions />
+[3] (281,43)<button class='NavDropdown-module__button__PEHWX js-details-target'>Resources />
+[4] (382,43)<button class='NavDropdown-module__button__PEHWX js-details-target'>Open Source />
+[5] (482,43)<button class='NavDropdown-module__button__PEHWX js-details-target'>Enterprise />
+[6] (555,43)<a class='[CHIAVE RIMOSSA] MarketingNavigation-module__navLink__hUomM' href='https://github.com/pricing' />
+	[7] (555,43)<span >Pricing />
+[8] (772,43)<button aria-label='Search or jump to…' class='header-search-button placeholder  input-button form-control d-flex flex-1 flex-self-stretch flex-items-center no-wrap width-full py-0 pl-2 pr-0 text-left border-0 box-shadow-none' placeholder='Search or jump to...' />
+	[9] (772,43)<div  />
+[10] (824,43)<a class='HeaderMenu-link HeaderMenu-link--sign-in HeaderMenu-button flex-shrink-0 no-underline d-none d-lg-inline-flex border border-lg-0 rounded px-2 py-1' href='/login?return_to=https%3A%2F%2Fgithub.com%2Fremotion-dev%2Fremotion%2Fissues%2F7027'>Sign in />
+[11] (893,43)<a class='HeaderMenu-link HeaderMenu-link--sign-up HeaderMenu-button flex-shrink-0 d-flex d-lg-inline-flex no-underline border color-border-default rounded px-2 py-1' href='/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=remotion-dev%2Fremotion'>Sign up />
+[12] (96,122)<a class='url fn' href='/remotion-dev'>remotion-dev />
+/
+[13] (191,122)<a href='/remotion-dev/remotion'>remotion />
+Public
+[14] (681,121)<a aria-label='You must be signed in to change notification settings' class='btn-sm btn' href='/login?return_to=%2Fremotion-dev%2Fremotion' id='repository-details-watch-button'>Notifications />
+[15] (789,121)<a class='btn-sm btn' href='/login?return_to=%2Fremotion-dev%2Fremotion' id='fork-button'>Fork />
+	[16] (812,121)<span >3.2k />
+[17] (900,121)<a aria-label='You must be signed in to star a repository' class='tooltipped tooltipped-sw btn-sm btn' href='/login?return_to=%2Fremotion-dev%2Fremotion' />
+	[18] (890,121)<span >Star />
+	[19] (924,121)<span >46.3k />
+[20] (58,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion' id='code-tab' />
+	[21] (68,188)<span >Code />
+[22] (147,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item selected' href='/remotion-dev/remotion/issues' id='issues-tab' />
+	[23] (141,188)<span >Issues />
+	[24] (178,188)<span >86 />
+[25] (269,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/pulls' id='pull-requests-tab' />
+	[26] (267,188)<span >Pull requests />
+	[27] (319,188)<span >6 />
+[28] (392,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/discussions' id='discussions-tab' />
+	[29] (402,188)<span >Discussions />
+[30] (487,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/actions' id='actions-tab' />
+	[31] (497,188)<span >Actions />
+[32] (572,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/projects' id='projects-tab' />
+	[33] (582,188)<span >Projects />
+[34] (691,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/security' id='security-and-quality-tab' />
+	[35] (701,188)<span >Security and quality />
+[36] (809,188)<a class='UnderlineNav-item no-wrap js-responsive-underlinenav-item js-selected-navigation-item' href='/remotion-dev/remotion/pulse' id='insights-tab' />
+	[37] (819,188)<span >Insights />
+Render error for ffmpeg
+#7027
+[38] (899,264)<button class='[CHIAVE RIMOSSA]' />
+	[39] (899,264)<span  />
+		[40] (899,264)<span >New issue />
+[41] (954,264)<button class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA]' />
+Closed
+[42] (137,335)<a class='LinkedPullRequest-module__pullRequestLink__WBgCH [CHIAVE RIMOSSA] prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/pull/7028' role='link' />
+	[43] (145,335)<span >#7028 />
+[44] (37,424)<a aria-label='@RanZiXuan's profile' class='[CHIAVE RIMOSSA] Avatar-module__avatarOuter__oECIk prc-Link-Link-9ZwDx' href='https://github.com/RanZiXuan' />
+	[45] (37,424)<img  />
+Description
+[46] (111,423)<a class='IssueBodyHeaderAuthor-module__authorLoginLink__aTls_ prc-Link-Link-9ZwDx' href='https://github.com/RanZiXuan'>RanZiXuan />
+opened
+[47] (228,423)<a class='IssueBodyHeader-module__dateLink__kYTxQ prc-Link-Link-9ZwDx' href='https://github.com/remotion-dev/remotion/issues/7027#issue-4229437432' />
+	[48] (228,423)<relative-time  />
+[49] (685,423)<button class='[CHIAVE RIMOSSA] [CHIAVE RIMOSSA]' id='_R_15bd2mtb_' />
+`
+╭─ Starting render
+│ Bundled code         ━━━━━━━━━━━━━━━━━━ 532ms
+│ Composition          ChuangYeXiaoZhen
+│ Codec                h264
+│ Output               out/ChuangYeXiaoZhen.mp4
+│ Concurrency          4x
+│ Rendering frames     ━━━━━━━━━━━━━━━━━━ 300/300
+│ Encoding video       ━━━━━━━━━━━━━━━━━━   0/300
+╰─  Failed to render
+Error: Command was killed with SIGABRT (Aborted): /Users/[utente]/Desktop/test/node_modules/@remotion/compositor-darwin-arm64/ffmpeg -f lavfi -i anullsrc=r=48000 -c:a pcm_s16le -t 10 -ar 48000 /var/folders/zh/__zwk_ks3gxgfjghxx7jf9wr0000gn/T/remotion-v4.0.447-assetsgg3j4vtqk9/remotion-audio-preprocessing/merged.wav
+dyld[64764]: Symbol not found: (_AVCaptureDeviceTypeContinuityCamera)
+Referenced from: '/Users/[utente]/Desktop/test/node_modules/@remotion/compositor-darwin-arm64/libavdevice.dylib'
+Expected in: '/System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation'
+at makeError (/Users/[utente]/Desktop/test/node_modules/execa/lib/error.js:60:11)
+at handlePromise (/Users/[utente]/Desktop/test/node_modules/execa/index.js:118:26)
+at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+Metadata
+Assignees
+No one assigned
+Labels
+No labels
+Type
+No type
+Projects
+No projects
+Milestone
+No milestone
+Relationships
+None yet
+Development
+No branches or pull requests
+Issue actions
+
+</current_dom>

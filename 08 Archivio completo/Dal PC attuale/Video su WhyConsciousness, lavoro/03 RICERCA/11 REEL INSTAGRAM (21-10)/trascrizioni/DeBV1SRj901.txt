@@ -1,0 +1,10 @@
+lingua en 1.00
+[  0.0-  4.7] Watch Skill turns video into timestamped proof your agent can cite.
+[  4.7-  7.7] Think of it as giving your AI helper eyes and ears.
+[  7.7- 11.2] Point it at a video, an audio file, or a screen recording,
+[ 11.2- 13.5] and it remembers what happened and when.
+[ 13.5- 17.8] Ask what changed at 3.12, and it jumps you straight to that moment.
+[ 17.8- 20.9] Then something other than the AI checks the real result.
+[ 20.9- 23.0] So you're not just trusting its word.
+[ 23.0- 25.3] Every step leaves a receipt you can open.
+[ 25.3- 28.0] Comment watch, and I'll send you the repo link.

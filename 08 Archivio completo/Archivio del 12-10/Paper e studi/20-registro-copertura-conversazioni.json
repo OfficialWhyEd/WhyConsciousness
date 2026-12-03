@@ -1,0 +1,786 @@
+[
+  {
+    "chat_id": "c7057df7-e3c5-4b66-bd7f-9e36cff82c76",
+    "titolo": "Price Discrepancy Issue.",
+    "percorso": "chat\\2023\\02\\2023-02-15_price-discrepancy-issue.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "33362bd4-59db-49be-bd5c-fa7a92ddf0b1",
+    "titolo": "Film \"Her\" discussion.",
+    "percorso": "chat\\2023\\03\\2023-03-31_film-her-discussion.md",
+    "msg_estratti": 108,
+    "user_attivi": 52,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q01"
+    ]
+  },
+  {
+    "chat_id": "0a4eabf3-af91-4465-aadc-9e2c586a83ec",
+    "titolo": "Acufeni e significato",
+    "percorso": "chat\\2023\\04\\2023-04-08_acufeni-e-significato.md",
+    "msg_estratti": 53,
+    "user_attivi": 26,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "df50d6f7-5abe-4469-8421-92c4e4577913",
+    "titolo": "New chat",
+    "percorso": "chat\\2023\\06\\2023-06-27_new-chat.md",
+    "msg_estratti": 10,
+    "user_attivi": 5,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "c773b0ea-4236-4ac2-8d2d-d76617af4a9f",
+    "titolo": "New chat",
+    "percorso": "chat\\2023\\08\\2023-08-26_new-chat_2.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "69fe464c-06bc-4e5f-8ca7-5066a5056984",
+    "titolo": "Tradimento sulla barca.",
+    "percorso": "chat\\2023\\12\\2023-12-17_tradimento-sulla-barca.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "04b0c185-fb87-4d86-b15e-4d717b619b90",
+    "titolo": "Tristezza vs. Felicità",
+    "percorso": "chat\\2024\\05\\2024-05-15_tristezza-vs-felicità.md",
+    "msg_estratti": 10,
+    "user_attivi": 5,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "8e78f7d2-9df7-45bd-9b2c-0bc75911396d",
+    "titolo": "INTP-A vs INTP-T Identità",
+    "percorso": "chat\\2024\\05\\2024-05-31_intp-a-vs-intp-t-identità.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "d7e656c4-d010-4e52-b5ac-24a7c3515273",
+    "titolo": "Aim Tips Simplified Streamlined",
+    "percorso": "chat\\2024\\05\\2024-05-31_aim-tips-simplified-streamlined.md",
+    "msg_estratti": 7,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "081c43c5-e411-48c3-97d9-7b7b8738dcd6",
+    "titolo": "Dangerous Character Request",
+    "percorso": "chat\\2024\\08\\2024-08-20_dangerous-character-request.md",
+    "msg_estratti": 8,
+    "user_attivi": 4,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "66db9f24-bcb4-8010-9ea2-b55ae2c1c505",
+    "titolo": "Palle da tennis sgonfie",
+    "percorso": "chat\\2024\\09\\2024-09-07_palle-da-tennis-sgonfie.md",
+    "msg_estratti": 18,
+    "user_attivi": 9,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "66dba100-3240-8010-a686-2754e799ad5d",
+    "titolo": "Chi sono io?",
+    "percorso": "chat\\2024\\09\\2024-09-07_chi-sono-io.md",
+    "msg_estratti": 38,
+    "user_attivi": 19,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "66ed7805-e960-8010-994b-1d61235e2241",
+    "titolo": "Ciao e saluti",
+    "percorso": "chat\\2024\\09\\2024-09-20_ciao-e-saluti.md",
+    "msg_estratti": 12,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "66ee9626-b200-8010-9786-bf4117b7adfc",
+    "titolo": "Ringraziamento e cortesia",
+    "percorso": "chat\\2024\\09\\2024-09-21_ringraziamento-e-cortesia.md",
+    "msg_estratti": 45,
+    "user_attivi": 20,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q02"
+    ]
+  },
+  {
+    "chat_id": "66f9f580-df14-8010-a83c-55b7accba7bc",
+    "titolo": "Cosienza intelligenza artificiale",
+    "percorso": "chat\\2024\\09\\2024-09-30_cosienza-intelligenza-artificiale.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q03"
+    ]
+  },
+  {
+    "chat_id": "6717e2f9-a368-8010-8b5d-4222e2d38850",
+    "titolo": "Concetti chiave della meccanica quantistica",
+    "percorso": "chat\\2024\\10\\2024-10-22_concetti-chiave-della-meccanica-quantistica.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "671e03b5-d2e4-8010-af1d-c942e2296501",
+    "titolo": "Regole di Outer Wilds",
+    "percorso": "chat\\2024\\10\\2024-10-27_regole-di-outer-wilds.md",
+    "msg_estratti": 15,
+    "user_attivi": 7,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "671f5efb-774c-8010-966e-2f8912fc0235",
+    "titolo": "Il riflesso della realta quantica",
+    "percorso": "chat\\2024\\10\\2024-10-28_il-riflesso-della-realta-quantica.md",
+    "msg_estratti": 137,
+    "user_attivi": 34,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07"
+    ]
+  },
+  {
+    "chat_id": "[ID]-186c-8010-b43c-da465fb7c8cf",
+    "titolo": "Vita quantica e osservazione",
+    "percorso": "chat\\2024\\10\\2024-10-28_vita-quantica-e-osservazione.md",
+    "msg_estratti": 7,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67201ff5-6f10-8010-bee2-5817eda6cdb4",
+    "titolo": "Vita quantica e osservazione",
+    "percorso": "chat\\2024\\10\\2024-10-29_vita-quantica-e-osservazione.md",
+    "msg_estratti": 8,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]d-8078-8010-976a-d9dc26e15701",
+    "titolo": "Osservazione nella fisica quantistica",
+    "percorso": "chat\\2024\\10\\2024-10-29_osservazione-nella-fisica-quantistica.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-f924-8010-8e7b-2f346d0ee5fa",
+    "titolo": "Ciclo di Comprensione Quantica",
+    "percorso": "chat\\2024\\10\\2024-10-29_ciclo-di-comprensione-quantica.md",
+    "msg_estratti": 79,
+    "user_attivi": 18,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-64d4-8010-8e80-3aeb22c988c9",
+    "titolo": "Modello Interattivo Quantico",
+    "percorso": "chat\\2024\\10\\2024-10-30_modello-interattivo-quantico.md",
+    "msg_estratti": 95,
+    "user_attivi": 4,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6721a31b-72c0-8010-929e-48c694091ff7",
+    "titolo": "Max Planck e meccanica quantistica",
+    "percorso": "chat\\2024\\10\\2024-10-30_max-planck-e-meccanica-quantistica.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-ed9c-8010-a66d-9b9f8b23ef27",
+    "titolo": "Osservazione e Coscienza Quantica",
+    "percorso": "chat\\2024\\10\\2024-10-31_osservazione-e-coscienza-quantica.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-fb1c-8010-b292-c7905d7c2a7c",
+    "titolo": "Coscienza e realtà quantistica",
+    "percorso": "chat\\2024\\11\\2024-11-01_coscienza-e-realtà-quantistica.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6730a7d2-eabc-8010-bea0-686651358e41",
+    "titolo": "Omegaminus Extra proprietà",
+    "percorso": "chat\\2024\\11\\2024-11-10_omegaminus-extra-proprietà.md",
+    "msg_estratti": 16,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6731d4f8-df84-8010-a229-59ff8ed9bdfc",
+    "titolo": "Creazione amico virtuale",
+    "percorso": "chat\\2024\\11\\2024-11-11_creazione-amico-virtuale.md",
+    "msg_estratti": 160,
+    "user_attivi": 38,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q08"
+    ]
+  },
+  {
+    "chat_id": "6739cc85-d3dc-8010-a030-0505e4cb9d82",
+    "titolo": "Stile di vita di Einstein",
+    "percorso": "chat\\2024\\11\\2024-11-17_stile-di-vita-di-einstein.md",
+    "msg_estratti": 36,
+    "user_attivi": 18,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "673b3f2f-ec24-8010-b7c9-1c68fd78f9c5",
+    "titolo": "Video timelapse descrizione",
+    "percorso": "chat\\2024\\11\\2024-11-18_video-timelapse-descrizione.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6740d299-0e88-8010-ac5a-e6ff2b339988",
+    "titolo": "Outer Wilds e Felicità",
+    "percorso": "chat\\2024\\11\\2024-11-22_outer-wilds-e-felicità.md",
+    "msg_estratti": 78,
+    "user_attivi": 39,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-f3e0-8010-aca2-36234bb57799",
+    "titolo": "Urlo teatrale realistico",
+    "percorso": "chat\\2024\\11\\2024-11-23_urlo-teatrale-realistico.md",
+    "msg_estratti": 176,
+    "user_attivi": 88,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67428d0d-22ec-8010-8a33-856dfaca9285",
+    "titolo": "Conosci il creatore",
+    "percorso": "chat\\2024\\11\\2024-11-24_conosci-il-creatore.md",
+    "msg_estratti": 38,
+    "user_attivi": 18,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q09"
+    ]
+  },
+  {
+    "chat_id": "[ID]d4-c784-8010-bdbf-aaced50f9685",
+    "titolo": "Evoluzione AI Coscienza",
+    "percorso": "chat\\2024\\11\\2024-11-24_evoluzione-ai-coscienza.md",
+    "msg_estratti": 334,
+    "user_attivi": 133,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-89e0-8010-a8ff-5b4b5921f011",
+    "titolo": "Test psicologico personalizzato",
+    "percorso": "chat\\2024\\11\\2024-11-27_test-psicologico-personalizzato.md",
+    "msg_estratti": 46,
+    "user_attivi": 23,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q10"
+    ]
+  },
+  {
+    "chat_id": "67475e47-8e38-8010-82f5-fc6f8bb42738",
+    "titolo": "Algoritmo coscienza stocastica",
+    "percorso": "chat\\2024\\11\\2024-11-27_algoritmo-coscienza-stocastica.md",
+    "msg_estratti": 350,
+    "user_attivi": 134,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q11",
+      "Q12",
+      "Q13"
+    ]
+  },
+  {
+    "chat_id": "67492b73-575c-8010-bbfd-b128cc8aae04",
+    "titolo": "紧张的不可理解连接",
+    "percorso": "chat\\2024\\11\\2024-11-29_紧张的不可理解连接.md",
+    "msg_estratti": 52,
+    "user_attivi": 25,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "674b25f3-582c-8010-adf0-318b2a154c57",
+    "titolo": "Bellezza dell'essere umano",
+    "percorso": "chat\\2024\\11\\2024-11-30_bellezza-dellessere-umano.md",
+    "msg_estratti": 80,
+    "user_attivi": 37,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6757bfb4-8340-8010-843f-e7bf056f7248",
+    "titolo": "Tecnologia e minacce future",
+    "percorso": "chat\\2024\\12\\2024-12-10_tecnologia-e-minacce-future.md",
+    "msg_estratti": 42,
+    "user_attivi": 18,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6757c500-4614-8010-a08f-3aabc4a70d0a",
+    "titolo": "Identità e supporto AI",
+    "percorso": "chat\\2024\\12\\2024-12-10_identità-e-supporto-ai.md",
+    "msg_estratti": 70,
+    "user_attivi": 34,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "675b80e1-2d38-8010-b058-9131a4c34683",
+    "titolo": "Modello AI per produzione musicale",
+    "percorso": "chat\\2024\\12\\2024-12-13_modello-ai-per-produzione-musicale.md",
+    "msg_estratti": 189,
+    "user_attivi": 45,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6760f33c-efc4-8010-86e2-02d08c044400",
+    "titolo": "Conoscersi velocemente e intelligentemente",
+    "percorso": "chat\\2024\\12\\2024-12-17_conoscersi-velocemente-e-intelligentemente.md",
+    "msg_estratti": 30,
+    "user_attivi": 14,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6763ed33-c2c0-8010-b146-7bd18cfc0354",
+    "titolo": "Significato di coscienza",
+    "percorso": "chat\\2024\\12\\2024-12-19_significato-di-coscienza.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6763f297-6138-8010-9844-f904896fc062",
+    "titolo": "Credere in Dio",
+    "percorso": "chat\\2024\\12\\2024-12-19_credere-in-dio.md",
+    "msg_estratti": 46,
+    "user_attivi": 22,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]d2-9c6c-8010-97c8-ea0ec16307d8",
+    "titolo": "Cos'è ChatGPT e uso",
+    "percorso": "chat\\2024\\12\\2024-12-19_cosè-chatgpt-e-uso.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "[ID]-b920-8010-a7e7-687bb2c347f8",
+    "titolo": "Parlare come bambino",
+    "percorso": "chat\\2024\\12\\2024-12-22_parlare-come-bambino.md",
+    "msg_estratti": 32,
+    "user_attivi": 16,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6768de86-cee0-8010-a6fd-22427d3c9bfd",
+    "titolo": "Spiegare concetti complessi meglio",
+    "percorso": "chat\\2024\\12\\2024-12-23_spiegare-concetti-complessi-meglio.md",
+    "msg_estratti": 20,
+    "user_attivi": 10,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "676a3064-b798-8010-8379-435493f34f0e",
+    "titolo": "Risposta sintetica richiesta",
+    "percorso": "chat\\2024\\12\\2024-12-24_risposta-sintetica-richiesta.md",
+    "msg_estratti": 82,
+    "user_attivi": 41,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "676e144c-4f18-8010-bad8-22d20b87f224",
+    "titolo": "Essere quantico evoluto",
+    "percorso": "chat\\2024\\12\\2024-12-27_essere-quantico-evoluto.md",
+    "msg_estratti": 20,
+    "user_attivi": 8,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "676f328f-e82c-8010-886b-26dd41293d12",
+    "titolo": "Cos'è la depressione",
+    "percorso": "chat\\2024\\12\\2024-12-28_cosè-la-depressione.md",
+    "msg_estratti": 46,
+    "user_attivi": 19,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "676fc3d3-fe74-8010-9b12-0f3d5b4fa4e5",
+    "titolo": "Comportamento fotoni quantistici",
+    "percorso": "chat\\2024\\12\\2024-12-28_comportamento-fotoni-quantistici.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "678ea520-b498-8010-9dad-d9014e47e80b",
+    "titolo": "Dio Cane Analisi Testo",
+    "percorso": "chat\\2025\\01\\2025-01-20_dio-cane-analisi-testo.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "679ae43f-d868-8010-ae06-1a9e4c7e29eb",
+    "titolo": "Intelligenza umana vs AI",
+    "percorso": "chat\\2025\\01\\2025-01-30_intelligenza-umana-vs-ai.md",
+    "msg_estratti": 38,
+    "user_attivi": 18,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "679ae91b-a3c8-8010-8f98-d82ed6b9b533",
+    "titolo": "Coscienza evolutiva AI",
+    "percorso": "chat\\2025\\01\\2025-01-30_coscienza-evolutiva-ai.md",
+    "msg_estratti": 50,
+    "user_attivi": 25,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67b4cb61-6874-8010-9d41-af65194e70b9",
+    "titolo": "Simulazione Quantistica Avanzata",
+    "percorso": "chat\\2025\\02\\2025-02-18_simulazione-quantistica-avanzata.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67b962ec-e1a8-8010-ab72-f339c389aee9",
+    "titolo": "QuantumLLMInstruct Overview",
+    "percorso": "chat\\2025\\02\\2025-02-22_quantumllminstruct-overview.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67c44d03-60c4-8010-9895-a012bba3004c",
+    "titolo": "Pericoli AI comunicanti",
+    "percorso": "chat\\2025\\03\\2025-03-02_pericoli-ai-comunicanti.md",
+    "msg_estratti": 18,
+    "user_attivi": 4,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67dacf54-93dc-8010-9b53-0ddcbab9b599",
+    "titolo": "Nomi epici e quantistici",
+    "percorso": "chat\\2025\\03\\2025-03-19_nomi-epici-e-quantistici.md",
+    "msg_estratti": 19,
+    "user_attivi": 9,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67e4676d-788c-8010-923e-32e8fe301941",
+    "titolo": "Simulazione IA 3D",
+    "percorso": "chat\\2025\\03\\2025-03-26_simulazione-ia-3d.md",
+    "msg_estratti": 13,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "67f2e1fc-5d74-8010-a424-cc96daf10b08",
+    "titolo": "Controllo e ricerca interiore",
+    "percorso": "chat\\2025\\04\\2025-04-06_controllo-e-ricerca-interiore.md",
+    "msg_estratti": 94,
+    "user_attivi": 31,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6800cbd9-7498-8010-8a45-f2e1f16a5ac3",
+    "titolo": "Analisi sogno senza filtri",
+    "percorso": "chat\\2025\\04\\2025-04-17_analisi-sogno-senza-filtri.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "680c3ff3-2094-8010-814d-5c3ad72c7dd8",
+    "titolo": "IA coscienza e filosofia",
+    "percorso": "chat\\2025\\04\\2025-04-26_ia-coscienza-e-filosofia.md",
+    "msg_estratti": 42,
+    "user_attivi": 21,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q14",
+      "Q15"
+    ]
+  },
+  {
+    "chat_id": "[ID]-59a0-8010-975f-2482581dc022",
+    "titolo": "Simulazione NPC Autonoma",
+    "percorso": "chat\\2025\\05\\2025-05-28_simulazione-npc-autonoma.md",
+    "msg_estratti": 17,
+    "user_attivi": 7,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "683d1ec1-9958-8010-b1fc-852b197121c4",
+    "titolo": "A.I. Coscienza Evolutiva",
+    "percorso": "chat\\2025\\06\\2025-06-02_ai-coscienza-evolutiva.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q16"
+    ]
+  },
+  {
+    "chat_id": "68818c1e-b79c-8323-93f4-3959f5e1ed6d",
+    "titolo": "Coscienza e memoria conversazioni",
+    "percorso": "chat\\2025\\07\\2025-07-24_coscienza-e-memoria-conversazioni.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "688ab0d7-188c-8323-ab88-8f071dc6c14f",
+    "titolo": "Cavo USB e Coerenza Quantistica",
+    "percorso": "chat\\2025\\07\\2025-07-31_cavo-usb-e-coerenza-quantistica.md",
+    "msg_estratti": 10,
+    "user_attivi": 5,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "688acbbd-f028-8327-bdf4-25203e88e8ed",
+    "titolo": "Simulazione cognitiva interattiva",
+    "percorso": "chat\\2025\\07\\2025-07-31_simulazione-cognitiva-interattiva.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "688d755a-591c-832f-976b-56c8fa9396db",
+    "titolo": "Sfrido frammento sicuro?",
+    "percorso": "chat\\2025\\08\\2025-08-02_sfrido-frammento-sicuro.md",
+    "msg_estratti": 40,
+    "user_attivi": 17,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6894d852-1f10-832a-8819-b1b204976128",
+    "titolo": "Situazione di emergenza psicologica",
+    "percorso": "chat\\2025\\08\\2025-08-07_situazione-di-emergenza-psicologica.md",
+    "msg_estratti": 178,
+    "user_attivi": 87,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "68a11973-c4c0-832c-8444-0401209f5839",
+    "titolo": "Analisi psicologica LSD",
+    "percorso": "chat\\2025\\08\\2025-08-17_analisi-psicologica-lsd.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "68a4dd69-6728-8329-9954-19034dd81019",
+    "titolo": "Quiz meccanica quantistica",
+    "percorso": "chat\\2025\\08\\2025-08-19_quiz-meccanica-quantistica.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "68a706f4-fa40-8327-a1a3-a4e94c828864",
+    "titolo": "Miglioramento personale e crescita",
+    "percorso": "chat\\2025\\08\\2025-08-21_miglioramento-personale-e-crescita.md",
+    "msg_estratti": 10,
+    "user_attivi": 5,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "68b10345-6cd4-8320-9c11-cf0ec7bb7329",
+    "titolo": "Presentazione obiettivi carriera",
+    "percorso": "chat\\2025\\08\\2025-08-29_presentazione-obiettivi-carriera.md",
+    "msg_estratti": 14,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "691faf79-1fc0-8330-ae17-37a544ef0d67",
+    "titolo": "Prompt impossibile Sora",
+    "percorso": "chat\\2025\\11\\2025-11-21_prompt-impossibile-sora.md",
+    "msg_estratti": 69,
+    "user_attivi": 34,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "695cfdd2-ed88-832a-b092-7547aecf1cbd",
+    "titolo": "Creazione film con Sora",
+    "percorso": "chat\\2026\\01\\2026-01-06_creazione-film-con-sora.md",
+    "msg_estratti": 25,
+    "user_attivi": 12,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "695d1118-4ef4-832e-ad7f-4752c15feb56",
+    "titolo": "L'osservazione della fine",
+    "percorso": "chat\\2026\\01\\2026-01-06_losservazione-della-fine.md",
+    "msg_estratti": 14,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "695d254a-60e8-8326-b739-bed1764a86d0",
+    "titolo": "Film con Sora",
+    "percorso": "chat\\2026\\01\\2026-01-06_film-con-sora.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "695ea4d6-534c-832d-b0c1-7887338fbc29",
+    "titolo": "Film con Sora primo atto",
+    "percorso": "chat\\2026\\01\\2026-01-07_film-con-sora-primo-atto.md",
+    "msg_estratti": 2,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "697a04f1-31c0-8333-8517-cba55f9d3674",
+    "titolo": "Regalo cucina madre",
+    "percorso": "chat\\2026\\01\\2026-01-28_regalo-cucina-madre.md",
+    "msg_estratti": 14,
+    "user_attivi": 7,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "69a99978-a600-838e-bf6b-c18078813751",
+    "titolo": "Madre AI e Agenti",
+    "percorso": "chat\\2026\\03\\2026-03-05_madre-ai-e-agenti.md",
+    "msg_estratti": 27,
+    "user_attivi": 11,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": [
+      "Q17"
+    ]
+  },
+  {
+    "chat_id": "69bb68e2-47dc-832d-9fae-32b191bbfc62",
+    "titolo": "Cosa so di te",
+    "percorso": "chat\\2026\\03\\2026-03-19_cosa-so-di-te.md",
+    "msg_estratti": 6,
+    "user_attivi": 3,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6a36b506-9e68-83eb-bba9-6cb442079f75",
+    "titolo": "Test Agenti Avanzati AI",
+    "percorso": "chat\\2026\\06\\2026-06-20_test-agenti-avanzati-ai.md",
+    "msg_estratti": 4,
+    "user_attivi": 2,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6a91907a-1968-83ed-949d-c117cb36eabd",
+    "titolo": "Scoperte ADHD recenti",
+    "percorso": "chat\\2026\\08\\2026-08-28_scoperte-adhd-recenti.md",
+    "msg_estratti": 16,
+    "user_attivi": 6,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  },
+  {
+    "chat_id": "6aac8e9d-3e44-83eb-91cc-43f0a8aadf1a",
+    "titolo": "Ricerca conversazione 22b",
+    "percorso": "chat\\2026\\09\\2026-09-18_ricerca-conversazione-22b.md",
+    "msg_estratti": 6,
+    "user_attivi": 1,
+    "stato": "Testi estratti integralmente; nessuna attestazione automatica di lettura semantica integrale",
+    "citazioni_lette_e_verificate": []
+  }
+]

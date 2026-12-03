@@ -1,0 +1,647 @@
+# Indice delle sessioni del Mac (maggio - settembre 2026)
+
+635 sessioni, 4328 messaggi di Edoardo, 11988 risposte di Claude.
+
+## 2026-05
+
+- **2026-05-08 16:39** — connettiamoci a obisdian — `~/` — 7 turni — apri
+- **2026-05-08 17:16** — sudo npm install -g openclaw — `~/` — 6 turni — apri
+- **2026-05-08 18:37** — guarda l'agente che planning ha preparato e dimmi cosa ne pensi — `~/` — 2 turni — apri
+- **2026-05-08 18:44** — controlla se abbiamo gia intallato remotion e tutto quello che serve — `~/` — 21 turni — apri
+- **2026-05-08 18:44** — controlla se abbiamo gia intallato remotion e tutto quello che serve — `~/` — 107 turni — apri
+- **2026-05-09 12:01** — questo e' esteremamente importante: # CONTESTO PROGETTO — OpenClaw VST Bridge AI — `~/` — 29 turni — apri
+- **2026-05-09 17:15** — riprendiamo dall'ultioma sessione — `~/` — 2 turni — apri
+- **2026-05-09 21:57** — metti il modello in mid — `~/` — 1 turni — apri
+- **2026-05-09 22:28** — <command-name>/effort</command-name> — `~/` — 85 turni — apri
+- **2026-05-12 16:12** — voglio cheintalli https://github.com/upscayl/upscayl e lo possa trovare nelle applicazioni senza far — `~/` — 6 turni — apri
+- **2026-05-13 01:54** — This session is being continued from a previous conversation that ran out of context. The summary be — `~/` — 32 turni — apri
+- **2026-05-13 23:50** — aiuta a far capire a opencode perche lo standalonenon si carica — `~/` — 38 turni — apri
+- **2026-05-14 12:31** — ho questo programma scaricato che si chiama cavalry e vorrei creare io se gia non esiste un mcp conn — `~/` — 53 turni — apri
+- **2026-05-14 14:02** — sei un test — `~/WhyCavalry` — 1 turni — apri
+- **2026-05-14 14:03** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `~/WhyCavalry` — 1 turni — apri
+- **2026-05-14 14:04** — Sei WhyCavalry. Converti in JS Cavalry tra tag <js></js>. Termina con JSON.stringify. — `~/WhyCavalry` — 1 turni — apri
+- **2026-05-14 21:19** — <command-name>/clear</command-name> — `~/` — 1 turni — apri
+- **2026-05-14 23:17** — <command-name>/recap</command-name> — `~/` — 1 turni — apri
+- **2026-05-14 23:44** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:46** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:47** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:47** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:52** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:53** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:54** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-14 23:56** — Sei WhyCavalry, assistente AI per creare motion graphics in Cavalry. — `varie` — 1 turni — apri
+- **2026-05-15 00:12** — Sei WhyCavalry — telecomando AI per Cavalry motion graphics. Rispondi SEMPRE in italiano. — `varie` — 1 turni — apri
+- **2026-05-15 00:21** — Sei WhyCavalry — telecomando AI per Cavalry motion graphics. Rispondi SEMPRE in italiano. — `varie` — 1 turni — apri
+- **2026-05-15 11:08** — # WhyCalendar — System Prompt for Claude Code — `~/` — 16 turni — apri
+- **2026-05-15 13:49** — senti ti sto mandando un video da guardare e mi serve una carella su documenti chiamata Analisi Vide — `~/` — 15 turni — apri
+- **2026-05-15 19:09** — se adesso io da telòefono ti mando le immagini tu me le metti in una cartella indownload perfaveopre — `~/` — 2 turni — apri
+- **2026-05-15 19:14** — fai unasemplice analisi della carella download e pensa a come la organizzeresti e separeresti le cos — `~/` — 2 turni — apri
+- **2026-05-15 20:02** — controlla la cartella whycalewndar e dimmi cosa ne pensi — `~/` — 98 turni — apri
+- **2026-05-15 21:24** — <command-name>/recap</command-name> — `~/` — 1 turni — apri
+- **2026-05-16 01:11** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 10:39** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 10:40** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 10:44** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 10:57** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 10:57** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:20** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:20** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:21** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:22** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:41** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:41** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 11:41** — Sei l'assistente AI di WhyCalendar, l'app personale di Edoardo. — `varie` — 1 turni — apri
+- **2026-05-16 12:51** — Sei WhyCalendar AI di Edoardo. Rispondi SOLO con JSON valido. Schema: {"type":"create_event","title" — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:51** — Sei WhyCalendar AI. Rispondi SOLO con JSON valido senza testo extra. Schema: {"type":"message","text — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:52** — Sei WhyCalendar AI. Rispondi SOLO JSON. Schema: {"type":"message","text":"..."} oppure {"type":"crea — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:52** — Rispondi solo: OK — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:52** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:53** — Sei WhyCalendar AI. Rispondi SOLO JSON. Schema: {"type":"message","text":"..."} o {"type":"create_ev — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 12:53** — Sei WhyCalendar AI. Rispondi SOLO JSON. Schema: {"type":"delete_event","eventId":"...","title":"..." — `~/WhyCalendar` — 1 turni — apri
+- **2026-05-16 13:07** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 14:11** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 14:58** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 14:58** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 14:59** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 14:59** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 15:00** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 15:01** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 15:02** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 15:03** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-16 15:04** — Sei WhyCalendar AI, assistente personale di Edoardo. Rispondi SOLO in JSON valido. — `varie` — 1 turni — apri
+- **2026-05-17 14:20** — installa quest app in appliucazioni Ricorda durante l'implementazione: Il costo marginale della comp — `~/` — 19 turni — apri
+- **2026-05-17 18:35** — installa in applicazioni e anche mcp e tutto quello che piotrebbe servirea  — `~/` — 2 turni — apri
+- **2026-05-17 21:00** — /Users/[utente]/Downloads/progetto_mascotte_blindato.zip devo creare WhySpidey da 0 — `~/` — 27 turni — apri
+- **2026-05-18 11:45** — Fai un'analisi completa del disco del mio Mac (250GB, quasi pieno). Voglio capire esattamente cosa o — `~/` — 11 turni — apri
+- **2026-05-18 13:04** — puoi scaricare la versione migiore per il mio mac di virtual studio code o quello che e' meglio per  — `~/` — 7 turni — apri
+- **2026-05-18 15:05** — vorrei una dashboard con design incredibile fatta per gestire il comuter attraverso quezta sessione  — `~/` — 74 turni — apri
+- **2026-05-18 15:34** — ❯ /plugin install frontend-design@claude-plugins-official  — `~/` — 34 turni — apri
+- **2026-05-19 08:46** — installa https://github.com/heygen-com/hyperframese esattamente come hai fatto per remotion e fai la — `~/` — 81 turni — apri
+- **2026-05-20 19:45** — <command-name>/install-slack-app</command-name> — `~/` — 10 turni — apri
+- **2026-05-20 22:03** — ora ti daro' dei file e dovrai fare tutto quello che ce sopra usando Agent Teams da integrare (crea  — `~/` — 135 turni — apri
+- **2026-05-20 22:03** — ora ti daro' dei file e dovrai fare tutto quello che ce sopra usando Agent Teams da integrare (crea  — `~/` — 16 turni — apri
+- **2026-05-20 23:01** — Rispondi solo: WHYPOST OK — `~/WhyPost` — 1 turni — apri
+- **2026-05-20 23:07** — Sei un content creator esperto di video virali brevi per TikTok e Instagram Reels. — `~/WhyPost` — 1 turni — apri
+- **2026-05-21 11:28** — Sei l'AI di WhyPost Mission Control. Hai memoria permanente: ogni correzione viene salvata per i vid — `~/WhyPost` — 1 turni — apri
+- **2026-05-21 17:20** — Sei l'AI di WhyPost Mission Control. Hai memoria permanente: ogni correzione viene salvata per i vid — `~/WhyPost` — 1 turni — apri
+- **2026-05-21 21:18** — analiizza e attiva agente clack adesso — `~/` — 46 turni — apri
+- **2026-05-22 15:11** — <command-name>/clear</command-name> — `~/` — 7 turni — apri
+- **2026-05-22 15:12** — Sei CLACK, un editor video AI che crea contenuti virali per TikTok e Instagram Reels. Analizza quest — `~/WhyPost` — 1 turni — apri
+- **2026-05-22 15:12** — Sei CLACK, editor video AI per TikTok/IG Reels. Valuta questi template Remotion per contenuti virali — `~/WhyPost` — 1 turni — apri
+- **2026-05-22 22:28** — <command-name>/clear</command-name> — `~/` — 22 turni — apri
+- **2026-05-22 22:32** — <command-name>/clear</command-name> — `~/` — 14 turni — apri
+- **2026-05-22 23:15** — <command-name>/clear</command-name> — `~/` — 14 turni — apri
+- **2026-05-23 11:12** — <command-name>/clear</command-name> — `~/` — 1 turni — apri
+- **2026-05-23 11:12** — /res — `~/` — 2 turni — apri
+- **2026-05-23 11:23** — <command-name>/clear</command-name> — `~/` — 9 turni — apri
+- **2026-05-23 11:45** — <command-name>/clear</command-name> — `~/` — 1 turni — apri
+- **2026-05-23 11:46** — <command-name>/clear</command-name> — `~/` — 34 turni — apri
+- **2026-05-23 13:23** — riesci a far diventare questo programma che ho creato da demo a ful version questa rom? /Users/[utente] — `~/` — 21 turni — apri
+- **2026-05-24 13:55** — molto velocemente fai fuznionare come prima opencode una volta per tutte non si vedon o piu i modell — `~/` — 1 turni — apri
+- **2026-05-26 11:53** — OpenClaw è già configurato con Grokka su Telegram. Installa solo claude-max-api-proxy globalmente e  — `~/` — 52 turni — apri
+- **2026-05-26 22:56** — comntrolla il progetto whyemuGBA — `~/` — 57 turni — apri
+- **2026-05-28 17:40** — rispondi solo: ok funziona — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 17:58** — Sei un assistente specializzato in giochi GBA (Game Boy Advance). Rispondi in italiano in modo natur — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:08** — Sei un assistente specializzato in giochi GBA (Game Boy Advance). Rispondi in italiano in modo natur — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:35** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:35** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:36** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:37** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:37** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:38** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:39** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:39** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 18:40** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-28 19:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-29 09:05** — Crea un file che racchiuda immagini e descrizione di ogni programma della famiglia Why e tutte le in — `~/` — 53 turni — apri
+- **2026-05-29 16:10** — /Users/[utente]/Documents/DOCUMENTAZIONI\ CV analizza questa cartella — `~/` — 42 turni — apri
+- **2026-05-29 21:32** — <command-name>/clear</command-name> — `~/` — 28 turni — apri
+- **2026-05-30 09:45** — <command-name>/clear</command-name> — `~/` — 82 turni — apri
+- **2026-05-30 16:47** — <command-name>/clear</command-name> — `~/` — 25 turni — apri
+- **2026-05-30 19:41** — <command-name>/clear</command-name> — `~/` — 38 turni — apri
+- **2026-05-30 22:47** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:47** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:47** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:48** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:48** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:49** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:49** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:50** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:50** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:50** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:51** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:51** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:51** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:52** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:52** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:52** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:53** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:53** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:53** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:54** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:54** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:54** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:55** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:55** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:55** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:56** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:56** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:57** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:58** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:58** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:58** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:59** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:59** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 22:59** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:00** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:00** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:00** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:00** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:01** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:01** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:01** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:02** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:02** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:02** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:03** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:03** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:04** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:04** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:04** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:05** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:05** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:06** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:06** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:06** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:07** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:07** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:08** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:08** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:08** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:09** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:09** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:10** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:10** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:10** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:10** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:11** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:11** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:12** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:12** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:12** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:12** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:12** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:13** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:13** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:13** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:13** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:13** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:14** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:14** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:14** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:14** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:14** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:15** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:15** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:15** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:15** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:15** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:16** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:16** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:16** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:16** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:16** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:17** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:18** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:19** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:20** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:21** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:22** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:23** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:24** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:25** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:26** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:27** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:28** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:29** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:30** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:31** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:32** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:33** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:34** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:35** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:35** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-30 23:35** — Sei un agente AI che controlla fisicamente un emulatore GBA (Game Boy Advance) nel browser. — `~/whyemugba-server` — 1 turni — apri
+- **2026-05-31 20:34** — <command-name>/clear</command-name> — `~/` — 40 turni — apri
+## 2026-06
+
+- **2026-06-01 11:20** — <command-name>/clear</command-name> — `~/` — 25 turni — apri
+- **2026-06-01 11:24** — fai in modo che ogni sessione passata e quelle future siano collegate al secondbrain perfettamente a — `~/` — 3 turni — apri
+- **2026-06-01 11:31** — ho un problema e dobbiamo risolvero nel modo piu veloce e facile che esiste lo abbiamo gia fatto. av — `~/` — 13 turni — apri
+- **2026-06-01 12:39** — vorrei scaricare questo per usare il microfono dellìipgone e le per usare la webcam https://support. — `~/` — 8 turni — apri
+- **2026-06-01 19:20** — <command-name>/clear</command-name> — `~/` — 30 turni — apri
+- **2026-06-02 01:30** — continuiamo con il test e l'ultima sessione diWhyJarv — `~/` — 21 turni — apri
+- **2026-06-03 00:37** — vorrei che ora seriamehnte controllassi tutto quello che abbiamo fatto fino ad ora che come ti parlo — `~/` — 5 turni — apri
+- **2026-06-03 02:48** — <command-name>/clear</command-name> — `~/` — 12 turni — apri
+- **2026-06-03 11:08** — whyjarv perche non si apre? — `~/` — 8 turni — apri
+- **2026-06-03 12:07** — <command-name>/clear</command-name> — `~/` — 9 turni — apri
+- **2026-06-03 12:13** — <command-name>/clear</command-name> — `~/` — 20 turni — apri
+- **2026-06-03 17:04** — fixiamo whyjarv e facciamolo fuznionare — `~/` — 44 turni — apri
+- **2026-06-03 17:15** — analisi completa edoardo mi piace molto com'èe fatto lavoraiamo su quello — `~/` — 47 turni — apri
+- **2026-06-05 13:15** — senza niente di rischioso o davvero ceraca di in caso se si puo libereare il piu possibile la ram ch — `~/` — 1 turni — apri
+- **2026-06-06 12:34** — Voglio fare un punto della situazione con tutti i progetti che che sto facendo e voglio sostanzialme — `~/` — 15 turni — apri
+- **2026-06-06 13:06** — ⏺ Write(Documents/SecondBrain/Prompt — Prossima sessione repo Why.md) — `~/` — 61 turni — apri
+- **2026-06-07 12:20** — ricontrolla tutto quell0o che abbiamo what we have done in the last session. Um, the part of the why — `~/` — 15 turni — apri
+- **2026-06-07 18:42** — crea un video per instagram e tiktok della repo di whycremisi per presentarla al pubblico prima ti s — `~/` — 48 turni — apri
+- **2026-06-07 19:12** — poi installare perfaviore questo https://github.com/nexu-io/open-design se possibile anche creare l' — `~/` — 3 turni — apri
+- **2026-06-07 19:30** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 19:31** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-07 19:31** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 19:35** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-07 19:35** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-07 19:35** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 19:41** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 19:42** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-07 19:43** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 19:55** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-07 19:55** — # Instructions (read first) — `[CHIAVE RIMOSSA]` — 1 turni — apri
+- **2026-06-07 20:04** — You are a memory extractor for a personal AI design assistant. — `-Applications-Open-Design-app-Contents-Resources-app-prebundled` — 1 turni — apri
+- **2026-06-09 22:03** — Volgio fare un video con hyperframe per TikTok e Instagram fatto nei migliore dei modi con animazion — `~/` — 33 turni — apri
+- **2026-06-10 16:59** — <command-name>/clear</command-name> — `~/` — 18 turni — apri
+- **2026-06-10 17:47** — ora ti mando un video e oltre ad analizzarlo devi guardare esattamente il tipo di video e motion gra — `~/` — 10 turni — apri
+- **2026-06-10 18:01** — hai tu le informazioni esistenti sui tranqcriopt delle scorse sessioni tutto il necessario voglio un — `~/` — 4 turni — apri
+- **2026-06-10 22:33** — <command-name>/clear</command-name> — `~/` — 3 turni — apri
+- **2026-06-11 09:19** — <command-name>/clear</command-name> — `~/` — 18 turni — apri
+- **2026-06-11 17:46** — conmtrolla se su github in progratti carlo ce la cartella di openclaw vecchia con hertbroken e il re — `~/` — 8 turni — apri
+- **2026-06-12 02:07** — trova tutte le infirmazioni di heartbroken sulla cartella openclaw copia e riportiamo in vida l'agen — `~/` — 70 turni — apri
+- **2026-06-13 11:02** — /Users/[utente]/Downloads/Waves\ Complete\ v14\ 28.09.22\ \(MacOS\) come decvo installare correttamente — `~/` — 46 turni — apri
+- **2026-06-14 11:50** — perche' gho cosi poco spazio nel computer controloli se ce qualcosa che nonva mi sembra strano che r — `~/` — 3 turni — apri
+- **2026-06-14 17:34** — <command-name>/model</command-name> — `~/` — 22 turni — apri
+- **2026-06-14 18:54** — abbiamo visto e fatto un html con tutti i plug in ti sembra fatto bene ? — `~/` — 61 turni — apri
+- **2026-06-14 22:44** — <command-name>/clear</command-name> — `~/` — 5 turni — apri
+- **2026-06-14 22:45** — <command-name>/clear</command-name> — `~/` — 7 turni — apri
+- **2026-06-14 23:45** — voglio fare un esperimento voglio mandarti un cvideo dove parlano di ia analizzarlo tutto e mettere  — `~/` — 5 turni — apri
+- **2026-06-15 16:21** — Avevo intenzione di creare un programmino molto molto figo da pubblicare online su una repo e poi su — `~/` — 141 turni — apri
+- **2026-06-15 16:43** — <command-name>/clear</command-name> — `~/` — 10 turni — apri
+- **2026-06-17 12:24** — <command-name>/clear</command-name> — `~/` — 2 turni — apri
+- **2026-06-17 16:52** — <command-name>/clear</command-name> — `~/` — 7 turni — apri
+- **2026-06-18 20:18** — facciamo un recap di ttto quello che abbiamo fatto la ultima settimana — `~/` — 2 turni — apri
+- **2026-06-19 01:51** — <command-name>/clear</command-name> — `~/` — 1 turni — apri
+- **2026-06-19 01:53** — non so perche ma da quando ho installato i pliug ion waves adesso si apre sempre sgst o comuqnue un  — `~/` — 7 turni — apri
+- **2026-06-19 13:46** — ho scaricato ltx ma non riesco a scaricarla per la mia versione di apple kmacbook riusciamo a instal — `~/` — 4 turni — apri
+- **2026-06-20 10:39** — continuamo con la fase 2 della sessione: Build WhyEd Box advanced chatbot website. — `~/` — 3 turni — apri
+- **2026-06-20 16:27** — fase 2: deploy ultime aggiungte e solidita generale obbiettivo di adesso ricontrollare ultima sessio — `~/` — 38 turni — apri
+- **2026-06-21 05:51** — dammi un file md con tutto questo testo identico senza modificarlo whymusic in whychat e’ un sistema — `~/` — 25 turni — apri
+- **2026-06-21 05:58** — controlla un attimo perche alcune cosenon le vedo correttamente nel terminale ad esempio a volte ved — `~/` — 4 turni — apri
+- **2026-06-21 23:36** — fase 4 whychat — `~/` — 64 turni — apri
+- **2026-06-24 17:08** — rianalizza dall'inizio il progettom whychat questa e' la fase 5. — `~/` — 35 turni — apri
+- **2026-06-24 17:10** — non so percghe ma la scheda audio focusrte che connetto solo a volte riesco a vederla come uscita au — `~/` — 8 turni — apri
+- **2026-06-26 18:37** — inizialmo fase 6 di whychat — `~/` — 33 turni — apri
+- **2026-06-27 22:01** — devo fare un sito per un mio aimco dobbiamo fare la cosa piu figa e intelligente per il suo profilo  — `~/` — 26 turni — apri
+- **2026-06-30 19:36** — installa la repo ghost os ────────── ── Installa e configura Ghost OS su questo sistema macOS, assic — `~/` — 2 turni — apri
+- **2026-06-30 19:56** — fase 7 whychat — `~/` — 4 turni — apri
+## 2026-07
+
+- **2026-07-01 01:13** — Voglio creare un sito mio e per i miei amici, ispirato a 888 ma completamente originale, che si chia — `~/` — 26 turni — apri
+- **2026-07-01 16:58** — continuamo con il progetto whycasino e con la creazione e miglioramento interfaccia e il resto — `~/` — 6 turni — apri
+- **2026-07-03 01:32** — <command-message>update-config</command-message> — `~/` — 5 turni — apri
+- **2026-07-03 01:34** — perche non posso usaree fable come modello? — `~/` — 5 turni — apri
+- **2026-07-03 01:44** — aggiornadavvero claude code basta. ci sono dubblicati... questa e' una dobbia installazione senza fa — `~/` — 1 turni — apri
+- **2026-07-03 01:49** — <command-name>/model</command-name> — `~/` — 2 turni — apri
+- **2026-07-03 11:56** — /Users/[utente]/Downloads/WHYED\ DOSSIER.md LEggi Attentamente — `~/` — 25 turni — apri
+- **2026-07-04 11:54** — fase 2 whychat — `~/` — 2 turni — apri
+- **2026-07-04 12:08** — fase 2 WhyMail — `~/` — 20 turni — apri
+- **2026-07-04 18:18** — <command-name>/model</command-name> — `~/` — 3 turni — apri
+- **2026-07-04 19:33** — fase 3 whymail — `~/` — 19 turni — apri
+- **2026-07-04 22:19** — fase 3b whymail — `~/` — 19 turni — apri
+- **2026-07-05 11:55** — Rispondi con una sola parola: ciao — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:08** — ciao, che pipeline ho oggi? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:09** — analizza la mia pipeline e spiegami che strategia consigli per aumentare il fit score medio — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:11** — Rispondi con una sola frase: che modello sei? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:11** — analizza la mia pipeline e spiegami che strategia consigli per aumentare il fit score medio — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:15** — analizza la mia pipeline e spiegami che strategia consigli per aumentare il fit score medio — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:22** — quanti job ho trovato in totale? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 12:35** — perche il job Anthropic Fellows ha un fit cosi alto rispetto agli altri? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-05 13:12** — <command-name>/model</command-name> — `~/` — 2 turni — apri
+- **2026-07-05 15:51** — da ora usero solo te quinid facciamo le cose come si deve nessun errore (sarebbe fatale): Nell’ultim — `~/` — 31 turni — apri
+- **2026-07-05 15:59** — In due frasi: quanti job ho in pipeline e qual è il migliore? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-07 01:47** — fase finale  — `~/` — 2 turni — apri
+- **2026-07-07 04:42** — continua whymail — `~/` — 47 turni — apri
+- **2026-07-08 17:11** — continuismo whymail ed entriamo con approccio in loop engineering — `~/` — 14 turni — apri
+- **2026-07-08 17:26** — Reply with only this JSON, nothing else: {"ok": true} — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:29** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:29** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:30** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:30** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:30** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-08 17:31** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:14** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:15** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:15** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:15** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:15** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:16** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:17** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:17** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:17** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:18** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:18** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:18** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:18** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:19** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:19** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:19** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:20** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:20** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:20** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:20** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:21** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:21** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 12:22** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:19** — whymail continua da dove abbiamo lasciato — `~/` — 11 turni — apri
+- **2026-07-09 21:23** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:23** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:24** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:24** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:24** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:26** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:26** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:26** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:27** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:28** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:29** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:29** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-09 21:29** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 02:33** — Che azienda è? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 10:38** — whymail continua — `~/` — 33 turni — apri
+- **2026-07-10 11:04** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:04** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:04** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:05** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:05** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:05** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:05** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:06** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:06** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:07** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:07** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 11:07** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 19:28** — Che azienda è? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 19:29** — questya dfell'ìannuncio — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:43** — Che azienda è? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:45** — Che azienda è? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:47** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:49** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:50** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:51** — Comunque i miei programmi sono ancora in fase di preview e non tutte funzionano bene nel senso che s — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:53** — Cosa ne pensi? — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:57** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:58** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-10 23:58** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:00** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:00** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:00** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:00** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:01** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:01** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:02** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:02** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:02** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:02** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:02** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:03** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:04** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:04** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:04** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:05** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:05** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:06** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:06** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:06** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:07** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:07** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:07** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:20** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:21** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:22** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:22** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:23** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:26** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:26** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:27** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:27** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:30** — Sei l'assistente da banco di WhyMail: Edoardo sta decidendo se candidarsi a UN annuncio e ti fa doma — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:32** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 00:32** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:13** — continuiamo con whymail da questa nuova fresh sessione — `~/` — 9 turni — apri
+- **2026-07-11 10:27** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:28** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:55** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:55** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:55** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:56** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:57** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:57** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:57** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:58** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:58** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 10:59** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:01** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:01** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:01** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:02** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:02** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:02** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:13** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:14** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:15** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:16** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 11:28** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-11 15:50** — whymail eì comleto versione finale e ultimi veloci controlli generali finenodi di fare lìultima sess — `~/` — 15 turni — apri
+- **2026-07-11 16:27** — Reply with exactly: OK — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 17:10** — finisci di completare whymail — `~/` — 29 turni — apri
+- **2026-07-12 17:36** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 17:37** — Sei il giudice finale di una email di candidatura importante. Confronta l'email con l'annuncio: è da — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 17:37** — Sei un controllore rapido di qualità per una email di candidatura. Pre-screen PRIMA dei controlli au — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 17:37** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 17:39** — Sei Edoardo Porcu e scrivi UNA email di candidatura, su misura ESCLUSIVA per QUESTO annuncio. Rispon — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 18:32** — la candidatura anthropic e' andata male perche non gho referenxze come conti9nuiamo? Ok, mollo il "c — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 18:34** — non ho referenze — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 18:39** — facciamo che ora andiamo avanti con le candidature — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-12 21:43** — perche' ls4 bnon si collega a traktor — `~/` — 7 turni — apri
+- **2026-07-12 22:26** — non riesco a registrare l'audio del desktop registranndolo da obs — `~/` — 4 turni — apri
+- **2026-07-13 17:06** — + — `~/` — 34 turni — apri
+- **2026-07-13 23:19** — ho una sfida incredibile ne abbiamo fatte tente ma questa e' assurda e potrebbe portare anche un po  — `~/` — 22 turni — apri
+- **2026-07-14 12:26** — Contesto sessione precedente — `~/` — 25 turni — apri
+- **2026-07-14 21:30** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 58 turni — apri
+- **2026-07-15 12:07** — cotninua da dove abbiamo lòasciato l'utima sessione a qui stavamo,lavorando per ilsito — `~/` — 6 turni — apri
+- **2026-07-15 12:16** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 5 turni — apri
+- **2026-07-15 12:20** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 3 turni — apri
+- **2026-07-17 12:55** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 62 turni — apri
+- **2026-07-17 12:55** — continuacon quello che stavamo facendo nell'ultima sessione — `~/` — 32 turni — apri
+- **2026-07-17 13:16** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 15 turni — apri
+- **2026-07-17 18:45** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 5 turni — apri
+- **2026-07-18 02:00** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 80 turni — apri
+- **2026-07-18 13:07** — <command-name>/model</command-name> — `~/` — 4 turni — apri
+- **2026-07-18 20:24** — <command-name>/login</command-name> — `~/` — 57 turni — apri
+- **2026-07-18 20:35** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 34 turni — apri
+- **2026-07-19 03:46** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 34 turni — apri
+- **2026-07-19 04:05** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 15 turni — apri
+- **2026-07-19 12:43** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 22 turni — apri
+- **2026-07-19 13:06** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 4 turni — apri
+- **2026-07-19 22:14** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 105 turni — apri
+- **2026-07-19 22:55** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 2 turni — apri
+- **2026-07-20 14:52** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 3 turni — apri
+- **2026-07-20 16:22** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 7 turni — apri
+- **2026-07-20 18:11** — finiamo il sito delle bici e rivedi la home perche la bioci che scende ancora si vedee tutta male su — `~/` — 2 turni — apri
+- **2026-07-21 12:27** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 106 turni — apri
+- **2026-07-21 12:27** — continuiamo con il sito e concludiamolo la hero va migliorata e la bici che non si muova cosi' tanto — `~/` — 16 turni — apri
+- **2026-07-21 22:38** — Hello memory agent, you are continuing to observe the primary Claude session. — `-Users-whyed--claude-mem-observer-sessions` — 8 turni — apri
+- **2026-07-21 22:41** — You are a Claude-Mem, a specialized observer tool for creating searchable memory FOR FUTURE SESSIONS — `-Users-whyed--claude-mem-observer-sessions` — 7 turni — apri
+- **2026-07-21 22:41** — controlliamo un pai9odi cose ok? — `~/` — 8 turni — apri
+- **2026-07-22 19:07** — https://gioelleriamarotta.guru.jobs/hrJobApplication/create?webCode=Gioeller iaMarotta&lang=Italian& — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-22 19:08** — si e ho bisogno di far fare a sonnet la candidatura — `-Users-whyed-Documents----Progetti-WhyMail` — 1 turni — apri
+- **2026-07-24 02:19** — nuovo progetto ambizioso del gioco nowover sei pronto? — `~/` — 13 turni — apri
+- **2026-07-24 21:50** — aggiorna claude code — `~/` — 3 turni — apri
+- **2026-07-24 21:57** — config — `~/` — 1 turni — apri
+- **2026-07-24 22:00** — <command-name>/model</command-name> — `~/` — 11 turni — apri
+- **2026-07-25 12:11** — il comupueer si spegne da solo a volte controlla perche si spegne da solo e controla e vediamos e ce — `~/` — 7 turni — apri
+- **2026-07-25 13:20** — cotninuamo il sito da dove lo avevi lasciato — `~/` — 51 turni — apri
+- **2026-07-27 15:40** — velocemente faidere opanclaw com'era prima e aggiornalo se possibile tutto velocissimo — `~/` — 2 turni — apri
+- **2026-07-27 19:00** — contionua dallìulitma sessione da desktop non si vede bee la cazzo di bici perche roitea e si bugga  — `~/` — 1 turni — apri
+## 2026-09
+
+- **2026-09-03 02:27** — metti nell CHIavetta la cartella . cclaude di questo mac e rurroq uello che puoi memori cose importN — `~/` — 7 turni — apri

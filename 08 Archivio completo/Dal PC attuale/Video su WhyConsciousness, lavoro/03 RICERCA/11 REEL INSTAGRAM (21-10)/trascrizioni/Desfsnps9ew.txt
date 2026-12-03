@@ -1,0 +1,9 @@
+lingua en 1.00
+[  0.0-  3.2] Want to give your AI agent ears? That's Earshot.
+[  3.2-  6.7] It's from Leon Lin, the same dev behind the famous taste skill.
+[  6.7- 11.8] It turns sound into evidence, so an agent can catch a hit landing 80 milliseconds late.
+[ 11.8- 14.6] Every sound in its launch film was made in code.
+[ 14.6- 29.5] Each command takes 20 to 40 seconds to load, so use the MCP server.
+[ 29.5- 33.8] Then the agent gets a sheet of everything it heard, with every sound event labeled.
+[ 33.8- 37.0] Agents already write and watch. Now they can listen.
+[ 37.0- 39.1] Follow for more curated tools.

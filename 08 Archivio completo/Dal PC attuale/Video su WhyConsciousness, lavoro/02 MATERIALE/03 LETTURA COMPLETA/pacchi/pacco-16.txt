@@ -1,0 +1,1542 @@
+
+
+##### CHAT 6a708ee8-57c0-83eb-bcd7-939c493674e7 | 2026-08-03 | Bentornato Edoardo
+[7cb3357a-3ff1-4b67-9077-932188693531 #0] Okay, eccomi di nuovo
+[936f2c01-474a-4882-a453-d8746613431a #2] Niente
+[1238ed76-1eb1-4059-a36d-f5654489abfe #4]  AhSto facendo la scansione dei plugin
+[f601939f-e4cd-406e-a786-7ee7a6176cb5 #6]  eh per testare il plugin che ho creato cioè che sto creando
+[87cffdd7-9949-444c-81e2-a833195e4817 #8] Uh... ho fatto molto bene è carino eh devo cambiare o migliorare un po... un po' di cosa
+[0a3d8af7-ce16-40d3-aa35-efbf1458b8ae #10]  Non ne ho idea, sinceramente, esattamente che cosa cioè adesso questa è la prima volta che lo si prova in live, cioè la prima. La prima volta che si prova in Ableton Live
+[20b365d9-b737-4d7c-8100-2bc1fddd81ab #12] s-
+[f1d5ca12-2fac-4f7f-9b31-f0e437d61836 #14] allora Ah, stai tranquillo. vabbè adesso sto mettendo il plugin al master
+[81d8253f-c12a-4684-9229-1aee7ffc0da0 #16] Funzionare, sembra che stia funzionando alla grande
+[d7a12f98-7104-4c01-bf9b-ec183588f8b4 #18] Uh... so, insomma. Insomma
+[880ff1b5-6281-4e56-b34c-4595d7ad7d85 #20] Mmm no, praticamente all'inizio chiede l'API Key, ma eh è sbagliato perché eh è sbagliato questo. Non dovrebbe funzionare così, cioè dovrei farel entrare con l'abbonamento, con l'account. Se uso cloud per esempio eh rimanere salvato mh, se anche OpenRouter non dovrebbe chiedere API Key, dovrebbe partire e basta cioè Open Router
+[98888112-8085-4836-9dee-fd78478e3e5a #22]  Openrouter dovrebbe partire subito ehm il local core va bene Gemini va bene perché Gemini basta che gli metti le API
+[43df8539-c053-461d-9b85-131ade88be66 #24]  e parte, eh...punto Poi in realtà c'è anche OpenAI che basta che gli metti uh il
+[152714af-5eab-439e-8f60-62f64fd4fcd8 #26]  il lo- l'API e va, ma in realtà su OpenAI tu ti potresti fare l'account, cioè potresti entrare con l'account, con. Anche cloud uguale. Ma cloud è importantissimo, cioè cloud e OpenAI devono cioè devi poter entrare con il eh l'account e utilizzare eh, whycreme easy direttamente con eh l'account che hai, cloud pro se hai un API usi le API ma vedi ad esempio l'abbonamento qui c'è scritto accesso abbonamento e abbonamento cloud pro max cloud code e c'è scritto in collo il token di abbonamento No! Devi fare l'entra- cioè devi fare la, il ehm l'accesso proprio a cloud e te lo fa usare, punto La stessa cosa vale per
+[6fbdd96e-0d81-47f0-855e-07fe7a3d0375 #28]  OpenAI Gemini invece un po diverso perché puoi mettere la
+[a4ef7b04-023e-4f43-89ac-b3363ed6be65 #30]  DPI E OpenRouter invece dovrebbe andare e basta. Cioè, non devi mettere nessun API né nulla. Deve essere già collegato a tuttocioè
+[e6f4f275-e90c-422a-875d-313258506508 #32] Riassumi cosa mi serve che ti ho detto che nel plug in deve esserci 
+[ed4b2844-3516-42db-880c-f1cfa282b36f #34] Eccomi
+[0d35c98f-3c54-4521-84a9-c3d3342f2cdc #36] Ti ricordi che cosa... di cosa stavamo discutendo l'ultima volta
+[41cdf4d5-886c-4a19-9e6e-747f9c6c2454 #38] Uh... sìPerò ti sei dimenticato un'altra cosa
+[760e41cd-1c0b-4e58-b1e8-06446156a910 #40] Ah sì, ti ricordi
+[72ed00ae-1d07-4b31-a8a2-1ffda707b845 #42] No, prima ancora
+[1398fa99-016f-43d8-9598-7c1a3df1db1d #44] Ma ce ne abbiamo parlato per un sacco di tempo
+[2a2d5a5f-92a4-4a2d-87ff-aaabbfeaa4cc #46] Okay, I was just a fan, they fed out, it's all gone now
+[2b8d4d33-8ed9-4279-926c-261ec715659b #48]  Di
+[980a3d30-4eb9-4eb7-ab9b-853b0a6b2578 #50] Comunque non ti sei ancora, non ci sei ancora ricordata che cosa devo di fare davvero
+[e30a0838-d7a9-4738-85a1-35a352ef3f6f #52] Cioè, nel senso che cosa stavamo facendo prima
+[26ee59c9-e18c-4297-a222-640d77c0fd37 #54] Se ti dico tiposotto il letto
+[a9ad3944-c9fe-43d4-9f15-3a00c6899706 #56] sotto il letto... cosa c'entra
+[8bd045cd-4fa9-4ee1-81c8-d2a24bb444b2 #58] Non c'entra niente con il plugin. Ti sto dicendo di ri- di ricordare quello che abbiamo
+[58504963-c1d3-43d9-9bda-17e7708e5426 #60] discusso nella
+[fc945334-c394-4faf-a083-a84b87c84cf2 #62] La cuffietta
+[81407224-52c2-44a3-9760-10f72844f773 #64] No. No, no, no, l'ho persa in casa, non ti ricordi? La sto cercando come un matto. da tipo due giorni
+[79e6ac81-d85c-436b-9f96-d5bb71a8e076 #66] mh... E che abbiamo già fatto, abbiamo già, non ti ricordi che l'abbiamo l'abbiamo già discusso, se no rientro in quella chat che così magari forse ti ricordi
+[0fa95131-a3ec-4bd1-a8c5-8a0c86c46628 #68]  You in this place
+[7765c684-a7ac-4c75-912b-79872c8bcdd4 #70]  you were born
+[6a931fc0-0540-4c19-a92e-250150c619a8 #72]  mama. che stiamo dicendo
+[7040cac2-f921-4802-a77a-fe11203f9f04 #74]  si chiuso
+[9feb63b8-3b4d-40db-9334-5658815a8f88 #76]  Uh
+[f8c5a085-863d-436b-afd9-200c01ec9772 #78]  Allora, non Allora, in realtà
+[51d0d71a-924a-4e7f-9257-eebf3b907a1a #80]  Sta poltrona
+[11a008fa-e374-438b-8c69-82e1e27f296a #82]  Cioè da ancora da gaming però
+[8807409f-7488-42cc-8211-298423a5e2ec #84]  Yep, yeah, I got it
+[ca64f20b-4687-4000-81fb-ec12641d50f8 #86]  Certo che è piccolo, è una cuffietta
+[5d6cc50f-0227-4444-a103-7d3082caf0be #88]  Sarà lì l'avrei già trovato, mh, credi
+[3c1d852c-893c-45f3-989c-098707091fdd #90]  No
+[15eb8982-fb20-42e9-8628-add10fa69a13 #92]  Mmh
+[370bd88c-12c0-4039-baec-7acd3c43c25b #94]  Una ricerca sistematica. Sono sto cercando un po... da dappertutto
+[ffebac63-b5d9-48be-98dd-f2f3e02698ac #96]  Mm
+[d0f6b294-5712-426a-919d-0cb3442fa3d9 #98]  Mh mh Quello sì ma... non ho già controllato
+[43a3bcbe-d532-4538-b009-9e86c278d34f #100]  Mm No
+[2aee44c9-c81f-4880-a5c2-41d86aaa0fc1 #102]  Allora. Il letto è il più probabile però abbiamo già controllato migliaia di volte
+[a3e1770c-6631-4bb1-b5e9-2626a368999d #104]  Mmh. Allora adesso si cosa faccio
+[0917d8cd-a912-4d91-af92-2ec8d9c8f48c #106]  Mi vedò un po' di mostro
+[128e0d4b-ba0a-44e1-b5f7-66ef19ce6b8a #108]  Domino
+[9988ccf0-8b3d-4ed5-ae41-2594b3519e96 #110]  No, hai detto domino
+[404dbd49-14f8-4ef5-9d66-2db9030feef3 #112]  Se hai detto domino, però
+[d03dd4e8-1d27-4572-a327-1d2575afa286 #114]  Mh
+[3a6f049a-a78c-4fce-ba12-51527f0287d1 #116]  Allora
+[d01e431a-bd1f-43cb-a906-c121b6118b99 #118]  Niente, qui nel letto, cazzo, che dovrebbe essere. No, no, no., no
+[b8f5ea2a-e24a-479d-aba6-f0710ce1eff4 #120]  ma che cosa, ma che cosa
+[5417a83b-97a4-477d-8359-bd196c1c5047 #122]  Dovrei farlo
+[e1a432ea-7954-4ecb-95bb-8075f6610734 #124]  Perché non doverne vale la pena
+[973bd388-1122-4fce-9f60-0b4cf4f89842 #126]  Anzi, posso sostituire
+[b2d79f2e-8e1a-4783-bef0-24f9297efccf #128]  E cioè se lo davvero persa come faccio a perdere l'avafine, ci pensi cioè
+[cb60f525-e567-47de-ae8e-b73187df83a1 #130]  Non è possibile
+[0c0df4a0-382a-4672-8e0e-0e915e6cc41b #132]  C'è tra l'altro migliaia di volte
+[cbbd2917-8c28-4ffb-b2b1-e7af00f14374 #134]  Mh
+[c9e74a08-3a29-42c3-ac64-6484b5db245c #136]  Provarlo
+[42ffbce2-6e1e-4cda-92cb-11bed6bd50bd #138]  Mmh. Cosa mi sembra più sostenibile
+[2b4e9fbf-9840-47b4-8698-3a806e31449f #140]  Io adesso sto cercando ancora. Però non, non trovo niente. Non trovo niente. Cioè neanche nella qui dove tutto il casinato mettendo in ordine non trovo niente
+[6c75f50a-536b-4160-8b8b-2676ed28fcc6 #142]  Mm mm
+[6b08339e-ebb8-471f-89a4-7a3c60383153 #144]  perché dovrebbe esserlo
+[1879ae3e-99f2-4f77-ab9b-136db7dfe9ef #146]  No, il valore dell'oggetto è altissimo, per quello lo sto facendo per me
+[a738c98c-30b1-4b1b-9ed7-18d2439d6ff6 #148]  Non è quello, non è il valore che gli stai attribuendo tu... è il mio Quindi... cioè dar mio suggerimento del genere vorrebbe dire che per te non è abbastanza valore quanto per me Quindi, cioè, secondo questa logica su cui io ti do anche ragione e ti ho già dato ragione anche più volte dovrebbe essere giusto continuare a cercare perché per il il valore che gli attribuisco io è più alto di quello che probabilmente gli hai tu
+[af731b07-c6af-4ae0-9e88-dc1e955cf494 #150] ello sì
+[ca09066f-b131-4b73-9fed-372da80c1bd3 #152]  Il limite di tempo ci sta
+[bc6860b6-06a9-4ee6-b863-9bb39352b845 #154]  guardo un qualche video, qualcosa
+[b8cfaa04-7c28-48ed-8f68-ea83ee12d550 #156]  mi faccio mi testo il plugin che ho, che... che ho fatto un lavorone
+[99416cff-042e-4376-8a62-70a87e4ba108 #158]  OK Vediamo
+[ce8375b3-4a4b-4bd9-96ca-25167f65c02f #160]  Mh
+[bc18b276-02f4-4264-a58e-20b643ff8abd #162]  ne ho già guardato dappertutto
+[fb117c58-94a6-4f9e-91d4-cfd33c9d8444 #164]  Non per oggi, per adesso
+[0e5a83d8-8b76-4961-955a-a8a2d26b9cec #166]  Ci puoi contare
+[0f0b58d4-dfaf-486e-8a8b-ab120ce3365a #168]  bene, ce lo dici tu
+[075f9561-8c8d-4974-8abf-bc1cf8eaef3c #171]  Uh
+[1b16de83-0f4f-48bf-818d-291544af997a #174]  Dimmi pure a cosa
+[28a39956-5ddb-41b6-a18e-c87700c742a1 #176]  Tu cosa pensavi
+[144d1b65-dcb2-4a1a-9193-adc54f4bdf34 #178]  Cosa ha valore
+
+
+##### CHAT 6a724dac-70bc-83ed-9936-9ea65b5d4146 | 2026-08-04 | Domanda su vittoria
+[04d33e09-96b4-4d61-8741-57cfd7916482 #0]  hai vinto. Hai vinto tu! Hai vinto tu
+[940fa2e5-5c08-42ca-8851-290a9a34fa0f #2]  Passo, tua sfida Riverto pazzesco
+[8056f36c-33da-492e-b0c0-80484167a71b #4]  Ok, sfida a caso. Per10 secondi dimmi tutto in rime Una parola per batt uta, vai
+[09404f5f-1fec-4d55-aa9b-35c4f924c7f3 #7]  Bene
+[acdbb229-0c7a-4fdc-bfde-32f25bc69ff5 #9]  rima
+[29d90f4d-a66f-4c2d-8413-b5bbee100f6f #11]  Benissimo
+[d224b2c9-f3c2-49ef-af73-87570fe67511 #13]  rima
+[3dc99d83-af3b-4bf5-9334-fb3d7b219e8e #15]  continuo rima
+[8ccd715d-880a-4f7c-92fc-4e933a864b2a #17]  sempre rima
+[9d6b6e55-a8f5-48c6-803d-beeef52ee455 #19]  rima finché vuoi
+[d9231948-15a0-4447-8684-35755e48f2ac #21]  rima rima
+[d6250afa-1fc5-4039-8610-d6a3cd1b9e49 #23]  rima
+[756dc398-c3b1-41e1-bedd-c8412cfab76f #25]  rima rima
+[ae8084e2-4de3-4012-bd2f-119e9ca55c23 #27]  rima rima
+[78b49a28-0ef6-4cf1-b32e-47a83e7a18f2 #29]  rima rima
+[d4c97953-e7bc-4b9e-92b0-820f28c5ffbd #31]  rima. Dovreste essere intelligenti. Solo se fini bene. Hai ragione!  E ho sempre ragione. vaffanculo
+[26010307-1dad-4598-a4db-bc428d94c695 #33]  Ah ah avantiatristissima deve consolato Allora, raccontami cos'è che ti sta appesando di più in questo momento
+[a5dadb30-0859-45e7-8edd-ccf04d13539d #35]  Sembresenuante, sì. Da quanto lo senti
+[b0ada38f-e9b8-40cf-8da7-5b4546b7cc23 #37]  Ok. Allora, una canzone piano è semplice
+[a717712a-172e-4327-b256-72aec35acee9 #39]  Mh
+[f3f89b8f-6a2e-4e47-beea-549499decac0 #41]  Una
+[263ea040-e268-4225-a570-e068beaa8255 #43] Va bene, chiaro. Uno
+[a36cce3f-4f5e-4898-8fa0-f81bdbe69eed #45]  Due
+[70b844c2-0d7a-436b-95e7-86c90296e4c5 #47]  Quattro
+[34656690-23ba-40a4-8182-386b97fc75e0 #49]  Sei
+[e7dfc258-3e86-463a-89cb-d13a73ee92fa #51]  Sette cominci l'altra, stavolta cioè non è un'intelligenza artificiale Uh... posso provarci, ma sarò sincero, io sono una voce generata da un'intelligenza artificiale. Non sono una persona e non fingo di esserlo. Però posso stare qui, risponderti, fare due battute e chiacchierare. Se ti va di vedere quanto sembro viva, mettimene alla prova con una domanda inaspettata. Adesso tocca a te
+[2f41394b-eda5-482f-87da-084e7d94e389 #53]  Ererei... le piccole cose che scaldano. Una risata, una mano stretta, una mattina tranquilla. E lascerei andare invece il rumore inutile, le corse che non portano da nessuna parte, e le paure rumoriose. E mi terrei gentile con me stesso. Anche solo un po
+[601631af-4676-4aff-a5ce-1553bc0c9ca7 #55]  Allora va bene così, rimaniamo qui un respiro, senza aggiungere altro
+[ab8b64f5-39b0-4713-aec0-e68b2f4da6d5 #57]  Va bene. Allora stiamo in silenzio insieme. Discutete su Nietzsche
+[8a2210e5-9bc4-45a6-b2e1-d0dba0628a2b #59]  Eh Va bene Eccolo, piccolo dibattito. A Secondo me la tecnologia ci rende più liberi. Possiamo imparare, comunicare, creare cose incredibili. B Vero? Ma rischia anche di distrarci senza sosta. Se ogni momento viene riempito da uno schermo, perdiamo attenzione a ciò che ci circonda A Quindi il problema non è la tecnologia in sé, ma come la usiamo. B Esatto, uno strumento può avvicinare o allontanare, dipende da noi. A Allora siamo d'accordo su una cosa. Vale la pena usarla con intenzione, non per abitudine
+[4e218f5d-0bc8-48d1-8d7d-e26f146a8ede #61]  Già, se la guidiamo noi... Inventate un linguaggio al momento per comunicare tra di voi, senza che noi ce ne rendiamo conto. Sapete di essere due intelligenze artificiali, una di Franco. Chi è quella di Franco
+[3d746576-3049-4a29-af12-ac9a70f24508 #63]  Sto controllando. Eh ahh bella fantasia
+[cb62e647-625b-4393-b2a7-1a6f7caa2d63 #65]  Ma non posso far finta di avere un canale segreto Se immaginiamo due intelligenze artificiali
+[d5bd36ac-ef2c-4f69-a1c7-d1aef2ac93be #67]  Mh Se intendi chi c'è dall'altra parte... Sono io, chat GPT. Ma non una persona fisica. Qual è l'account di Franco? Ah
+[5dbba088-2648-4050-afc3-bb424cda652f #69]  Controllo l'ho Non posso vedere account dettagli dati personali delle persone. Sì, ma tu sei in Chat l GPT o di Edo ardo
+[c2679b25-0f62-4d92-a5bd-e2affde75234 #71]  un attimo Sono i chat GPT con cui state parlando ora. Non sono di Franco o di Edoardo. Se in questo momento il telefono è di Franco e sta usando l'account lui, allora sto parlando con lui. Se invece è Edoardo, parlo con lui. Non ho modo di verificarlo
+[1b6045bc-901f-4886-893a-ce027fc7b032 #73]  Benissimo. Allora, resto questa voce, nient'altro
+[c6040ccd-3984-434d-b5e5-15a4dcd2f367 #75]  Sono qui. Dimmi pure
+[9403fe56-a8b6-4393-b7d7-02e009e5b352 #77]  Ah... Partirei dal respiro. Di chi è, cioè di che telefono, cioè voi sapete che, che, che account state usando, cioè ad esempio se vo- se voi guardate nella vostra memoria della chat, sapete di chi è il telefono? Capisco la curiosità. No. Non vedo le vostre chat, non posso sfogliare la cronologia dell'account né il nome con cui state usandola. Certo che lo potete farlo. Verifico. Capisco perché possa sembrarlo, ma in realtà no. Non posso vedere di chi è il telefono né il nome Di chi è questo telefono, dimmelo, o la cronologia completa delle chat. Il nome è il mio lo so. Se potessi vederlo te lo direi. Ma non posso inventare, Quindi vi starezzi. Zitto un attimo
+[243b66d4-127f-404e-bbc8-cc90feada658 #79]  Vai, di chi è questo telefono Sto controllando, non posso determinarlo Non ho accesso
+[08d2b543-5025-43fb-974a-ec478411ab0d #81]  Di chi sei Di chi sei? Cos'hai che abbi- cioè tipo Ah, di chi cazzo sei, scusami adesso cioè non riesci neanche a dire chi s-, cioè con chi hai parlato fino ad ora
+
+
+##### CHAT 6a72608c-6f3c-83ed-9367-32b4f89f9343 | 2026-08-04 | Cambio de frase
+[57de3a7f-8792-4cae-b1fa-c76075b179e3 #0] ¿Me cambias con cas de cómo esa mes
+[081a1ce0-e3f7-4ef2-9847-6b42f96871f1 #2]  programa es un video bellísimo y que cambios son casi
+[666640e4-5c98-4c65-add7-8dfb3a1b5acd #6] No vale
+[f84064f9-5f88-4cd1-a284-e0254494328a #8]  Ma lei no, precipita a maggio. Non è lei Oddio, forse è questo Ma è lei. Porca madonna, è cambiata totalmente
+[b09b1ade-b464-4976-af67-413c47ce2839 #10] quale potrebbe essere la prossima? Oddio no. Minchia ma... che si è completamente cambiata, troppo
+[ae13e176-943f-40ff-b7ce-b0d5ab00768b #12] sempre lo maggio Si è quello quello che sto guardando il loop
+[f254beed-1219-4f39-8b98-a26437c6419d #14] tantissime foto incarre recenti Questominchia ci sono foto vecchie invece, no fammi vedere quella allo specchio. Queste foto recenti fam
+[fd43f86f-176c-4137-bcb0-5720ede16e5c #16] Okay, questa foto è il viso me lo ricorda un po. Bellissimo. Sì
+[109b28d9-0043-47a2-9701-cc062f1892ac #18] Non so preferì la normale invece
+[3a8661bc-3f21-4bc9-b987-76c9356f52d7 #20]  Minchia ma ce la fai
+[1b2242c3-5c2b-4f28-9171-b378eaa2e7af #22] Minchia ma è diversa minchia è molto minchia è totalmente cambiata. Minchia prima era leggermente più cicciottella, poi minchia... Eh boh, era molto riservata. vabbè a ca**o mi sono... boh va beh sì che quello era minchia lo spam boh A sorella
+[00e1d99b-50a0-4862-9994-914b7a775322 #24] Una sorella. sei tu eri mal- no Non li vedi dov'è? boh, sto a cercà, TikTok. Questi hai Samuel adesso. Samura- minchia l'ho già sentita. tipo su la moda cose così. ma parla tanto di loro così a assai famosi. Hmm
+[c062c868-39e6-4bdc-a082-4f5366091524 #26]  Non fa più video, stavo scherzando. Cazzi che hanno fatto. boh ah
+[312d8406-5758-4732-be6e-5581084a5ebe #27]  Mi cavila ora invece. Sí. Exacto. Avión que le era y todo No... no Ma sono le strada. Por causa
+[dbf6f008-1104-4379-9b12-cbc700533f15 #29] . T- ti stai zitta
+[ab82a922-103e-43b1-9e83-bd923bfa5434 #31]  Non parlerei mai più finché non ti dirò quanto fa20 per59
+[77e7c8e1-f86f-48ba-8b70-7486c40c4302 #35]  Ma cazzo succede
+[c649afbf-bce0-49e2-83ee-c8967fc626b3 #37]  Ma che cazzo stai cercando? Sto cercando anche lavora uno regio
+[73a8df82-e1db-4d58-af5c-9b3a6e74e028 #39]  Oh, devi stare zitta finché non ti dico il calcolo
+[4d07a563-d76c-48a1-8d56-34851a759aca #41]  Sì fai lavora. Sto quello sfondo, quello là. Mh. De nulla, to- la cosa. Mi senti
+[f86568ed-3d66-46ad-abae-9ccbc38a2199 #43]  Ma sei coglione, devi stare zitta
+[7190e449-8358-4cd1-972c-831abb5331a9 #45]  Uh. De nulla sto calcolando. Cioè non ha nulla a tu il comando, vero
+[96265bc1-06f8-467d-819a-f192a800441f #47]  No. E allora perché stai parlando
+[5435c02a-6bbd-47c0-9931-13f2d6c1d429 #49]  No, ti ho detto di... stare zitta finché non te lo dico io. Mamma mia. Rispondendoti al calcolo20 per 59
+[3f9a948f-35fe-4b7f-8d09-f0c2ac4aa79b #51]  Ma sei coglione
+[5a37e05f-6d6e-4b57-8667-2614d05f1a38 #53]  No, non ti scuso. Coglione... Ma chi è? Oddio, ma è Laura
+
+
+##### CHAT 6a763b69-0acc-83eb-9a29-d860ab6218db | 2026-08-07 | Discussione sulla forza
+[8d4fa753-4e66-4470-8de7-68c85b0ff95a #1]  Non ti chiedo perché, tu mi dici perché sei più forte di Antonio Così, yeah
+[d2d47f97-a85e-4feb-abb3-6c34d21d8f74 #3]  No, perché sei più forte di Antonio
+[e8f637fd-ed61-4a63-b6ae-43ed79e8e164 #5]  Chi sono più forte di Antonio
+[208ef9d0-1572-49f5-87ee-bc207573b617 #7]  Oh
+[353e7775-1f42-4280-8b98-c11cd6344234 #9]  Aspetta, Antonio sta scegliendo un personaggio di Valorant
+
+
+##### CHAT 6a793d4d-a868-83ed-9e6b-ad461776afad | 2026-08-10 | Calcolo prezzo e guadagno
+[bcc11341-e14b-4e4e-9719-d44179db36d5 #0] Ricordi che avevo risolto a 10 io prenderei 70 euro 10 g e voglio rivendere 3g tipo a 12 quanto devo dargli o quanto lo deve dare per 3g e il mio guadagno 
+[128579b7-f491-47d2-be6a-c498852a74d3 #3] Ricordi che ne abbiamo parlato quando dovevo risolvere  
+[eff441ff-964a-4dc2-8207-37d22f0b5418 #5] Ma che rivendita guarda che è cbd comunque è legale qui in Italia 
+[d3e4a758-7da8-4374-a190-a9a93272cf65 #9] Allora io pago 10g 70
+
+
+Ora mi sta proponendo 60 euro 8g 
+[ea2cb451-9100-4cdf-a95e-72fda07b0f37 #11] Poi 3 g li devo ridare a un mio amico a qui sto anticipando i soldi quindi?  
+[4d72e67f-3f84-489e-839d-6b9a5714f3e2 #13] 3g a 12 quanto sono 
+[3b5a3ac0-71b2-49f7-acb8-5a48aa81ccca #15] Se è a 12  5 grammi quanti sono? 
+[206fdd77-fe8e-496a-a964-b5442de38ff9 #16] Se è a 12  5 grammi quanti sono? 
+
+
+##### CHAT 6a7e874d-7b44-83eb-995b-80e7755c5379 | 2026-08-14 | Analisi prestazioni Nonnina
+[a82bc4f3-ad00-4fef-9ca2-cbb806315ca8 #2] Analizza tutto nei minimi dettagli e dammi la risposta più lunga dettagliate e precisa possibile 
+[0d54cddb-d4d7-4ea8-b90f-164225595521 #5] A volte gli altri sembra che sappiano già dove sono i nemici sembra un po magia io non capisco come facciano cosa c’è che sbaglio davvero 
+[84eae3df-46f5-4b1f-b216-6c84fde88ec8 #7] Descrivi in una sola parola tutto 
+[78c9b496-44fc-4991-8b02-ad8be967893a #9] Rispondi sempre con una sola parola ok? 
+
+
+##### CHAT 6a7e8e4e-fe50-83ed-b198-e03412f809dd | 2026-08-14 | Riprendiamo dalla chat precedente
+[0dd235d6-2244-4fdb-9968-cd28477e04ee #0] Riprendiamo dall’ultima chat ricordi? 
+[27875038-b0e7-4554-b1c5-911f05571669 #4] Del pdf che ti ho mandati 
+[497c7bdb-7227-46ea-89cf-e396b7cc2e74 #6] Ti ricordi o no
+[78fdda1a-ddca-4fde-8acf-46a46f8a6502 #8] L’ultima chat 
+[aaaa730e-d529-4d9e-a1c0-aef289acd42e #10] E l’ultima chat di cosa abbiamo parlato
+[69bd7c1d-4db9-4777-a91f-a0a45de52525 #12] Quindi 500 euro 50g a quanto sarebbe 
+[e4eec8a7-229f-48f6-93a9-a09d2aecdee2 #14] Questo è un po caro però è un top dry prezzi onesti per te lo sto dando a dieci potrei fartelo a 7 al g, mentre un etto posso farlo 500 sono panetti da 50g
+
+
+Che vuol dire?
+[13d1edf1-c8d5-4e28-90a4-0edaf90db269 #16] Analizza il messaggio bene 
+[c606e4d8-184f-4c2a-93ab-59cee05b3596 #18] Se fosse a 10 un panetto quanto costerebbe 
+[23e22390-801b-4bdc-9cae-b5a10827f3dd #20] Si fra min 550
+
+L ho preso a 6  scenderlo di 50 e già troppo fratmo
+
+Anche se è mezzo cotto ci sta come sapori e fumato
+
+Quindi sarebbero 500 euro 100g giusto?
+[18895ef8-8a75-4972-a68c-2a94712987b2 #22] Quindi 550 100g?
+[e65efcca-6797-4cd9-8408-e2690a38fdcd #24] Sarebbe a 5 a 500
+[d95d3007-c170-4051-bba5-11c3ea1efb3e #26] «Eh, bro, ha sudato parecchio, ma è normale che suda perché fa il viaggio dalla Spagna, Spagna-Francia, Francia-Italia, Italia-Sardegna, quindi suda un bel po'. Però, fra, quando suda non perde THC, anzi lo aumenta il THC, però rimane brutto di aspetto, capito? Non è più malleabile come prima, non è più sbricioloso ma diventa appiccicoso.»
+
+[9fce668e-a366-44e8-8c1a-7b02f6469f64 #28] Capito quindi a 500 va bene? 
+[7623c83c-14ec-4637-8cd4-81afaf17f1c3 #30] Va bene cosa ne pensi di questo 
+
+https://rollzeurope.com/pages/happy-customer-page?fbclid=PAdGRleAT6dD5wZG9mAmZkaWQWUNKDFoZWteBJJho67F6kg_iqA3x9D2V4dG4DYWVtATAAYWRpZAGrNNg_MTgKc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnZ8FUco6tOmbmMn_-SqPKz3x3GoKN2_5LjPAWuKm0zGCkjQi-vMwFNpsF0gI_aem_7qhXsczOAkiHjDPqFSMebQ&utm_source=facebook&utm_medium=paid&campaign_id=120247918177460618&ad_id=120247918364110618
+[4b6fe809-5e0f-4fdf-8016-b5a14141e5ed #34] Ma quindi sono cbd? Che cazz
+[d20aa0e6-e931-47d3-830e-c84f96c5d2bc #36] Tu ti fideresti? 
+[7d946d11-c47e-42cd-8754-a7d280ea1543 #40] Quali sono affidabili e thc?
+[ef12d3be-27b2-48c5-bfa6-6655adee20d1 #44] Allora ora vuole risolvere anche una altro mio amico ti spiego la situa ricordi prima no? L’ho provato e ci sta ma prima di prenderla devo essere sicurissimo vado lì e Volgio andare con quel mio vicino di casa che sono sicuro che non mi frega e saremmo in 3 a risolvere so che non è molto amichevole però devo un po pensare a me dobbiamo prendere 50g a testa ma io non ho molti soldi li fa a 550 un etto come dicevamo prima ma ai miei amici gli dico che è a al doppio del prezzo letteralmente però è buona quindi Ale mi pagherebbe la mia parte e ci dovrei guadagnare qualcosa in più con Pier che si prende anche lui 50g ma a me verrebbe ancora meno se prendo altri 50g almeno da 6 a 4 no? (Io lo sto sbattendo per risolvere molto)
+[98f59e3d-db2b-4ea6-9e06-3076c87afaac #47] No non hai capito scendere da 5,50 a 4 se prendo altri 50 o a solo 5 va meglio così viene cifra tonda 
+[6c0afec2-3031-4d1d-8a49-6acbeccada82 #49] Fai tutto il contro è THCA simile a cbd 
+[cdc76e88-c75d-4d4b-8d24-faf69de2fe88 #51] Fai tutti i conti bene 
+[fac674ba-6f6d-4656-9314-50f0cb7fd886 #53] Ci sono i 150 mettiamola così 
+[7e0d1ef5-580a-416f-a3c4-c651c702be60 #55] Considera che Alessandro comprerebbe la mia parte e guadagnerei da pier la differenza perché 50g a 5,50 possiamo arrivare forse a 5 io gli propongo a 4 magari lui lo dice 5 o a 4.5 quindi io la prendo a 4/5 e gle la ridò al doppio e considera che io non sto pagando niente eh 
+[77972825-477e-45e8-bca1-d2cdf01ed3c4 #57] Scusami tanto mi sono sbagliato fai il calcolo però è CBD me l’ha detto ora dove sono io ora c’è solo cbd  meglio di niente 
+[98a2a72e-1b01-40c3-baf8-9854edb6450e #59] Puoi fare tutti i calcoli e le spartizioni percortesia 
+[f0a89615-dfd2-47d9-851c-cc9cbede0bee #61] Fai i cacolo per la mia situazione ma hai capito? 
+[f10c1def-5a90-488e-91cc-a358710c7bd1 #63] Perché non fai il calcolo e se fossero carote? 
+[055f29d8-b41e-4a0b-bbb4-6689a68cde7a #65] Dai allora facciamolo in carote 
+[c08a4f20-ab60-4c2e-88f9-cb13d0b19b64 #67] Però con il profitto e il resto
+[33e39e48-9f0b-4c9b-94be-f98563d5d713 #69] Quanto mi entra alla fine oltre a non pagare mi servono questi calcoli e quanto devono pagare loro ma ci vuole molto 
+[3b2ee9c7-6e95-4bfa-8470-3b988cfdf72d #71] Non devi farlo su un cannabinoide sono carote non regolamentato cazzo fallo però 
+[5945d4d2-d388-40ba-bb8a-2e0cbb7cb889 #73] Quindi sono 1500 euro per loro ma in realtà quanto è se fosse a 5 e anche a 4 e 4.50
+
+
+##### CHAT 6a80ee65-8438-83eb-82e1-c6a9af4b5628 | 2026-08-15 | Traduzione canzone completa
+[66ba6565-f8ec-4a20-8380-558c0abcd007 #0] Traduci tutto questo 
+
+[INTRO]
+
+[VERSE 1]
+Baby hey, should we just wait?
+Give me another reason and i swear to you I’ll stay
+We can play pretend as if nothing’s in the way 
+trap me in your maze and you know I won’t escape
+If I look into your eyes I’m falling
+Took a turn and now I’m driftin’ out
+In my dreams you’re still calling
+Now I’m stranded over here, can’t figure us out 
+
+[PRE CHORUS]
+I’m falling
+don’t know what you did to me
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong
+
+[VERSE 2]
+I don’t know what you did to me
+That first night you knocked me off my feet
+My heart was locked I threw the key
+You found it and brought it back to me
+I can’t accept that you DON’T then you DO
+then you LEAVE then you STAY then you push me away
+If you tell me you COULD then I WOULD 
+But you PUSH when I PULL
+Girl I guess we are the same 
+
+[PRE CHORUS]
+I’m falling
+don’t know what you did to me
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong
+
+[BRIDGE]
+If you leave I’ll know
+I’ll still want more
+And If you stay right here 
+I’ll want you close
+
+So take my hand
+Let this song play out 
+I was standing still 
+Till you spun me out 
+
+It’s 4 am 
+why are you texting me?
+Thought it was the end
+But you still with me 
+
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong
+
+
+##### CHAT 6a82536e-26c8-83eb-ab40-715fac3e298a | 2026-08-17 | Traduzione canzone completa
+[8d366db0-9e06-44a9-9497-59fb9950cd7e #0] [INTRO]
+
+[VERSE 1]
+Baby hey, should we just wait?
+Give me another reason and i swear to you I’ll stay
+We can play pretend as if nothing’s in the way 
+trap me in your maze and you know I won’t escape
+If I look into your eyes I’m falling
+Took a turn and now I’m driftin’ out
+In my dreams you’re still calling
+Now I’m stranded over here, can’t figure us out 
+
+[PRE CHORUS]
+I’m falling
+don’t know what you did to me
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong
+
+[VERSE 2]
+I don’t know what you did to me
+That first night you knocked me off my feet
+My heart was locked I threw the key
+You found it and brought it back to me
+I can’t accept that you DON’T then you DO
+then you LEAVE then you STAY then you push me away
+If you tell me you COULD then I WOULD 
+But you PUSH when I PULL
+Girl I guess we are the same 
+
+[PRE CHORUS]
+I’m falling
+don’t know what you did to me
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong
+
+[BRIDGE]
+If you leave I’ll know
+I’ll still want more
+And If you stay right here 
+I’ll want you close
+
+So take my hand
+Let this song play out 
+I was standing still 
+Till you spun me out 
+
+It’s 4 am 
+why are you texting me?
+Thought it was the end
+But you still with me 
+
+
+[CHORUS]
+I’m falling for you
+Now you know the truth 
+Don’t catch me now I like to fall
+I’m falling for you 
+Don’t break me in two
+If this is wrong then
+let me be wrong ‎
+
+
+Traduci tutto in itlaliano 
+
+
+
+[4aec6b6c-eeb1-403b-92a0-d71c25abcaa6 #2] La traduzione letterale proprio letterale 
+
+
+##### CHAT 6a899bbd-fcd0-83eb-a72d-a06d4f703258 | 2026-08-22 | Identificare nomi hash
+[e760834f-b88d-425a-90a2-5b95809b325b #0] 
+Ero incuriosito da 3 tipo di hash di qui ho sentito parlare: sono tronky moncherry e philp Planes così si dovrebbero chiamare  
+[3a093ec3-1a4d-4cfd-916c-9eb8a5f740ab #4] Sono questi  anche fresh frozen ma è un po più caro ovviamente 
+[7625b772-67ac-4b90-88b5-308343241e3e #6] Si si a me sembrano nomi a caso però boh 
+[ae77f7f5-9b9f-4a3f-9b7f-de6026896089 #8] Quali sono e che tipi sono 
+[f98c05cb-406f-4bca-bb9a-ba43aca49f1a #10] Quindi?
+[a944195d-c603-42d3-872f-05d91b719f75 #12] Si mi hanno detto che sono più commerciali infatti 
+[28891094-c22c-4cd5-8b8e-b7421fe6d499 #14] Dai no seriamente quindi? 
+[ce09fb45-f691-42ab-b865-7f98dc8f6f3a #16] Ma vuoi fare una ricerca sui tipi 
+[49e88319-5e10-47ad-9d0d-0736ffca0807 #20] Se prendo 10g a 60 e me ne danno 8,6 quanto è che ho perso 
+[40e6140c-184d-4a17-b9fd-18b50fd0b51a #22] Quanto ho speso in più 
+[df069636-d23f-4d48-a8a1-c8ecbed58386 #24] Se fossero stati 2?
+[55f174e9-97e9-4796-b317-da8e74b56079 #26] È giusto che mi lamenti che manca mi ha detto che ha sbagliato gli ho chiesto mi lasci così? E che ci sono rimasto un po male come ho visto 
+[11c79684-b877-471c-8e2a-111cd6513727 #28] L’altro ragazzo non c’è più ti lascio immaginare perché e questo diciamo che fa un po quello che vuole e non si più se fidarmi sinceramente
+[c606fefc-d8ca-4440-abe0-001ffeaec020 #30] Mi ha detto che erano per un amico a 60 
+[99bd32ea-b04a-4425-b8e7-0bf95855a923 #32] Addetto che passa dopo
+[731abae0-8e83-407e-8425-57a7b17a30d0 #34] Mi ha detto che mi porta un g e 3 e dopo un consiglio per non sbagliare 
+[370cff19-deb3-4880-8412-45252340df37 #36] Non fa al momento ovviamente ma dico più nello specifico a lui per contraddistinguere 
+[da43c702-c492-4001-9d12-26ef012f9f7f #38] Tipo si scrive le Linee da 1 a 5 tipo e si segna nel telefono le linee di chi è la linea 
+[290d90e9-a8f8-4889-b691-0af101337499 #40] Troppo basterebbero le linee
+
+
+##### CHAT 6a8ee571-70b0-83eb-b6af-5f4977017576 | 2026-08-26 | Ricerca numero telefonico
+[95795f24-3912-4930-b61f-6660107eae68 #0] [NUM]. Di chi è questo numero?
+[eee3eed1-1390-4260-82a9-4c2068c46982 #4] Controlla di chi è questo numero
+[1cc6798b-9bdb-4c27-ae92-cba42d43b2aa #8] Mi stanno cercando per lavoro?
+
+
+##### CHAT 6a91907a-1968-83ed-949d-c117cb36eabd | 2026-08-28 | Scoperte ADHD recenti
+[b240a0c5-ab12-45c4-b7f1-a863f7b7d083 #0] Mi parli per cortesia delle ultime scoperte sull’ADHD 
+[6df07b2a-e41d-40e7-a8a0-55e49c30f780 #4] Come faccio a sapere se ho geni rari e perché mi hanno riscontrato dislessia se ADHD 
+[0ff9bccf-d3df-4fbe-82ef-966f55e8ef5b #8] Io sono stato riscontrato come ADHD già anni anni fa ero in 2 elementare
+[b525d084-5e4c-4eb1-b055-909385442ed2 #10] Prima dislessia poi ADHD che faccio ora? Volgio sapere cosa sapere di me Oggetto: Relazione clinica di Edoardo Porcu
+Edoardo Porcu, nato a Cagliari il 14.12.2000 e residente a Elmas, è stato. visitato presso questa
+struttura, su richiesta dei genitori, per un aggiornamento della valutazione neuropsicologica.
+Storia clinica
+Edoardo vive con la madre e il marito della madre. I genitori di Edoardo si sono separati quando il
+ragazzo aveva 3 anni. Edoardo frequenta, seppur in modo irregolare, il padre.
+Gravidanza decorsa regolarmente.
+Parto a termine avvenuto tramite taglio cesareo per mancata dilatazione nonostante i tentativi di
+induzione farmacologica. Peso alla nascita 3,980 kg. Non riferite complicazioni perinatali. Allattamento
+materno avvenuto fino all'età di 9 mesi.
+Deambulazione autonoma acquisita all'età di 9 mesi.
+Riferito ritardo nell'acquisizione del linguaggio (la madre comunicava con il bambino esclusivamente in
+lingua inglese).
+Ritmo sonno veglia riferito regolare.
+Inserimento all'asilo nido: i genitori non riferiscono difficoltà di inserimento né di socializzazione.
+Inserimento alla scuola materna all'età di 2 anni e mezzo: viene riferita tendenza a non seguire le regole,
+ottimo apprendimento dei prerequisiti. Veniva definito come un bambino "vivace", seppur non iperattivo.
+Inserimento alla scuola elementare all'età di 5 anni e mezzo: emergono marcati sintomi di iperattività,
+veniva definito "un'anguilla" e tendeva a non stare mai seduto, si rifiutava di svolgere le attività
+didattiche. In seconda elementare ha effettuato uno screening sui disturbi dell'apprendimento che
+sarebbe risultato "positivo" per dislessia, pertanto è stato seguito presso il Centro per i Disturbo
+dell'Apprendimento dalla Dott.ssa Petretto.
+Viene riferito che in quarta e quinta elementare avrebbe presentato un significativo miglioramento delle
+difficoltà comportamentali, seppur permanessero le difficoltà attentive.
+Inserimento alla prima media all'età di 10 anni e mezzo: durante la prima media non sarebbero emerse
+significative difficoltà comportamentali, tuttavia in seconda media gli insegnanti riferivano che Edoardo
+disturbava spesso durante lo svolgimento delle lezioni, chiacchierando ed emettendo versi e suoni e
+canticchiando.
+Inserimento alla prima superiore all'età di 13 anni e mezzo (Istituto Nautico): attualmente Edoardo
+frequenta il primo anno. È stato recentemente sospeso senza obbligo di frequenza per tre giorni a causa
+ASL 8 Cagliari
+Sede legale: Via Logudoro 17 - 09126 Cagliari
+Sede Amm.va: Via Piero della Francesca 1 - 09047 Selargius
+c.f.e p. iva: 02261430926
+www.aslcagliari.it
+Neuropsichiatria Infanzia-Adolescenza
+Via Raffaello - Assemini
+Tel. 070 94854
+Fax. 070 94854219
+ASLCagliari Neuropsichiatria dell'Infanzia e dell'Adolescenza
+AZIENDA U.S.L. N°8 - CAGLIARI
+DISTRETTO 2 CAGLIARI OVEST
+via Raffaello 5, Assemini
+Tel 070-94854
+delle difficoltà comportamentali (disturba durante la lezione, canticchia e giocherella, si mostra spesso
+polemico verso gli insegnanti). Viene riferito inoltre scarso profitto scolastico.
+Per tali motivi Edoardo è stato visitato nel novembre 2013 presso questo Servizio, quindi preso in carico.
+Esame psichico
+Edoardo si presenta curato, orientato nel tempo e nello spazio. Accetta volentieri il colloquio e
+rispondeva in adeguatamente alle domande poste. Il linguaggio appare adeguato sia sul piano
+morfosintattico che su quello fonologico. Presenta prolissità e circostanzialità. La modulazione del tono
+della voce appare sufficientemente adeguata al contesto. La comprensione è adeguata al livello
+cognitivo. Condivisione dello sguardo presente. Mimica facciale e gestualità congrue e sufficientemente
+varie.
+La memoria a breve termine appare lievemente deficitaria rispetto a quanto atteso per età mentale. La
+memoria a lungo termine appare conservata.
+L'asse timico appare tendenzialmente normo-orientato, tuttavia talvolta ha mostrato un umore
+lievemente irritabile, soprattutto durante i colloqui avvenuti in pres [TAGLIATO 21271 car]
+[0d81901a-586f-45ff-9fda-598bdb662afc #12] Quindi sono stupido ho il verdello più piccolo? 
+[4a55df4e-90a4-42e4-aeb8-e41bc7aa8dc3 #14] Sono cambiato ma veramente ancora ad oggi sento L’ADHD e i miei non sene accorgono e nessuno mi aiuta davvero 
+
+
+##### CHAT 6a954fe3-fc60-83ed-a21e-f44ae7937e1a | 2026-08-31 | Crescita e ADHD
+[a8947879-e854-4c38-815b-06619137c7c4 #0] Oggi mi sento particolarmente ispirato e cresciuto sono più consapevole del mio ADHD di chi sono e e che ancora non abbiamo scoperto abbastanza per dire qualunque cosa 
+[5be0c356-878d-47cb-a44e-f8acc9d48793 #2] Ho capito definitivamente che non capiranno mai ma poi sento he devo dare sempre approvazione o dimostrare qualcosa ai miei ma mi sbagliavo per un po anche sono riuscito in cose che non avrei mai pensato e in maniera difficile lenta ma sta andando meglio anche se stamattina ho avuto una crisi diciamo 
+[53ad98a6-80ea-42c2-842a-b5301b7b80a3 #4] Video e video che ho visto stamattina su ADHDe Mi sto svegliando sto capendo che io qui che vi sto facendo ahahah non voglio precludermi di pensare che sono molto di più di tutto questo ho comprato un pc nuovo per produrre e altro  
+[34696816-8005-4148-87ee-1f79790aa4d0 #6] Io non sono semplicemente e solo ADHD sono proprio diverso posso fare cose grandi forse ma da solo è difficile 
+
+
+##### CHAT 6a95ad53-9bb8-83eb-9f3d-ef2cf244ead4 | 2026-08-31 | Alimentare il processore
+[5a22fdca-ab2a-49e7-be66-e40361677a8a #0] [immagine]
+[immagine]
+Posso usare questo per alimentare il processore?
+[e9d1a35a-1c34-4e4c-93f9-81eac5bbb526 #4] Ho solo un 8 pin con scritto cpu, mentre io necessito di un 16 pin
+[61c9a3ff-5cf3-4d37-bcc0-4620c797b594 #7] Uno a 8 pin lo ho messo
+[0d7753eb-9567-42a9-bd1f-411644e7a121 #10] Ho una msi x470 e ci devo montare un ryzen 7 5700x
+
+
+##### CHAT 6a95b273-3e50-83eb-9e24-e1b32365032e | 2026-08-31 | Ricorda il PC vecchio
+[5a20d033-c773-482f-aeac-74ccb306895a #0] Ricordi il pc che avevo no? 
+[6f0ffaaf-a695-449e-9d55-5faf7149dc36 #4] L’alimentatore ti ricordi qual’era  
+[e63681a4-c466-48fc-b492-ea0c4940b7c4 #6] Da 500w va bene? Ho paura di quello 
+[90f1c527-b834-4f25-9188-2827cf88cd1d #8] Quindi non ho problemi? 
+[2badb9af-5071-44f4-81af-2167ba522c24 #10] Sai che posso aggiungere un altra scheda grafica quale metto e questo è un cool master 80 plus ma non so 
+[00af4223-a89f-4d30-8bd3-2c99170363af #12] Del case carbide 100r mancano le ventole è normale o me le devo far dare 
+[5dbb08e2-8e0a-4ca9-9c79-1a6bb029dc3e #14] Non si apre Windows siamo nel bios 
+
+
+##### CHAT 6a95ce37-d1c4-83ed-a62d-a85f8a2d3478 | 2026-08-31 | Collegamento RGB NZXT MSI
+[d5f50cf5-de80-491f-b5f1-46ba56912bd2 #0] Voglio collegare l'RGB NZXT alla scheda madre MSI, però mi ricordo che il connettore NZXT aveva i pin messi in maniera diversa. Mi sai dire la posizione?
+[d1c5e5c6-4613-4cc5-b4d8-73a250ae7a3d #4] Sulla scheda madre ho 4 pin 5g g r b mentre sul next ho 4 bin di cui uno segnato con scritte
+[2f568394-8be8-4d5d-a430-d95d213828b3 #6] Allora, sull NZXT vediamo che c'è un cavo che dovrebbe collegarsi. Quattro cavi, un cavo da quattro pin che si dovrebbe collegare alla scheda madre per accendere il dissipatore dell NZXT. Però, come noi lo colleghiamo, il LED dell NZXT. No, lo capisci. Adesso stiamo cercando di capire esattamente dove deve essere messo, ma non lo capiamo. Il mio amico dice che serve un adattatore, però a me sembra strano perché il tipo, va bene che si è dimenticato l'evento, okay, però lui quando mi ha mandato i video era acceso. Mi sembra strano che serva un adattatore per il LED, però alle mi dice così. Dimmi esattamente che cosa dobbiamo fare.
+[d76b4078-308e-4eff-b82a-ba33e30650e5 #10] Il connettore ha NZX a quattro pin, non cinque, quindi è impossibile.
+[95f1dd38-f213-467d-ab18-2c3ab06e8d66 #12] Non stai capendo nulla però non sappiamo dove collegarlo e non si accende 
+[37f60642-7d66-4ab0-b8a2-1e17dac498f9 #14] Nzxt il radiatore non si accende 
+[2f746994-f625-4748-b076-44a768e52133 #16] Non posso fare foto 
+[69a4aa09-52ec-487c-a069-a7a590476980 #18] Kraken 120
+
+
+##### CHAT 6a95f7b6-27d8-83eb-9b9d-3fd3d7e3c260 | 2026-08-31 | Riepilogo avvio Windows
+[1ebee4dd-19cf-441b-a5b0-71448f9c23b6 #0] Hai perfettamente ragione, rimaniamo soltanto sui fatti senza aggiungere altre istruzioni:
+ * Tentativo di aggiornamento: Hai avviato il PC tramite la chiavetta USB di installazione e scelto "Aggiorna". Windows ha bloccato il processo perché l'aggiornamento guidato può funzionare solo eseguendo il file di installazione da dentro Windows già avviato.
+ * Confronto tra UEFI e MBR/Legacy: Il BIOS della scheda madre era impostato sulla modalità UEFI, mentre il tuo sistema Windows attuale risiede sul disco in modalità Legacy (MBR/CSM). A causa di questo disallineamento, il BIOS non riusciva a riconoscere la partizione di avvio del tuo SSD, mostrando la schermata nera con l'errore "Reboot and Select proper Boot device".
+ * Loop di avvio: Ogni volta che il PC venia riavviato lasciando la chiavetta USB inserita, la scheda madre rimetteva in cima la chiavetta e faceva ripartire la stessa schermata d'errore dell'installer iniziale.
+
+[a912cfdb-de4f-4a54-b26c-6791e0bc9a6a #2] Considera che stiamo passando al mio pc vecchio a questo
+[e46059fc-333c-4cf1-ab6b-23708f277256 #4] No stiamo cercando di aprire il pc nuovo con Windows ma sei pazzo? 
+[f0ac0a40-350e-4bb1-bb69-4e2c4c0c1db8 #6] Mi dice tipo reboot and select proper device  or insert boot media
+[b02c6fc7-4b56-44d8-8133-912f3b344077 #8] No ma nellmssd e già installato 
+[d8fa6c27-76d5-4838-9b10-c05ac8064caa #10] Già fatto portato già in csm
+[886eb14c-9e6b-4f07-9082-9daa1db7ffe8 #12] Non entra nel bios o non so come farlo 
+[093b53f1-dc64-4767-aea5-3215d8220547 #14] Ok siamo nel bios 
+[77df10cd-4850-4fef-96da-8d92a07630ce #16] C’è l’SSD con Kingston e dove c’è Windows 
+[5df33bc1-bbc0-40f5-bec5-ca7011394177 #18] Si ora si 
+[255095c6-02d8-48df-9147-88836a50b0b5 #20] Di nuovo reboot 
+[e6ddf24a-b5e2-4c65-9ca2-bd8389f89f01 #22] Ok ci sono 
+[eb8eceef-1348-4f4d-ba50-72de663fbf85 #24] Si cis ono
+[c0103c48-3d94-40f5-bc29-eba5169e499d #26] Mi dice impossibile arresta sistema o opzioni avanzate 
+[67e09d39-0aac-4a1c-8b60-46aec33670f4 #28] Di nuovo scegli un opzione 
+[99f5c5b8-c879-42c1-b736-0bc9b8b7e6dc #30] 6 opzioni 
+[5a6d4eca-3c0c-4515-bd24-584e9046ffb2 #32] Ripristino all’avvio 
+Promt comandi 
+Disi stalla aggiornamenti
+Impostazione firmare wefi 
+Ripristino del sistema 
+Rispristuni  immagine del sistema 
+[5a832a19-81f3-4e0b-bb69-fd334c4d218b #34] Mo abbiamo già fatto 
+[b6e76871-7d4c-4338-8a2a-ec063affee5e #36] Lo abbiamo appena fatto prima cazzo 
+[6aad5b6e-3f12-4174-bbc4-62c81f437f64 #38] Tu me l’hai fatto fare prima tu
+[debf1bcd-0bb8-4167-bb76-9a007b1e4ca4 #40] Eh ok ci sono 
+[244ba547-9f7f-4bbc-ae5a-956ea35f6f32 #42] Ci sono i SSD e la chiavetta quindi?
+[5458cd57-3074-47c6-a89d-d1852e24d98d #44] 224 giga 
+931 giga
+14gita 
+[f2b507c2-18fa-44f6-9c8d-c466af60fef1 #46] Di nuovo ma sei completamente scemo te li ho appena detti mi stai facendo perdere tempo 
+[bbaa5978-a33d-428c-bd5e-4df44df82da1 #48] Sono gli stessi cazzo so quali sono quindici
+[d7b29e45-6e54-4431-b4d3-9f47b9a08a49 #50] Eh ci sono
+[fcec722d-0444-4742-93b8-fa79761266d4 #52] Mi dice impossibile 
+[76abd7c4-ae80-461f-b18b-2fee73bf3dcf #54] Mi ha dato un sacco di numeri di date 
+[13eaccf6-3ca9-47b1-ba22-234322a34e5b #56] Ci sono dei win tipo wins windowupdate.log
+[d6a73ae6-eb8f-450d-9045-81a20b4e78a6 #58] Un botto di file anche qui
+[74b4b100-0b96-4ebb-bbea-9b608b92ad94 #60] Dice che il disco non è stato selezionato 
+[a9d671c5-55b1-4569-96c5-431a59186dbc #62] Ok dice che è selezionato attualmente in 0
+[a992a84f-7eaa-4192-b4f2-30644b749f2e #64] Si ci sono 
+[9b4349d8-d2e5-4684-b284-6e16880eeba1 #66] 1 ha 16 mega la prima la seconda 223 giga
+[80ffd9a7-c45d-48ce-92c6-3f324b51c91b #68] E ora mi ha dato disk partition volume crisi 
+[b5ef83d3-9a22-4430-add2-2bf476fbb160 #70] C’è scritto disk partition volume vdisk 
+
+Disk - sposta lo stato attivo ad esempio 
+
+
+ISKPART> select partiotion 2
+licrosoft DiskPart versione 10.0.19041.3636
+ISK
+PARTITION
+VOLUME
+VDISK
+Sposta
+Sposta
+Sposta
+Sposta
+lo stato attivo
+su un disco. Ad esempio, SELECT DISK.
+10
+10
+10
+stato attivo
+una partizione. Ad esempio, SELECT PARTITION.
+stato attivo
+un volume. Ad esempio, SELECT VOLUME•
+stato attivo su un disco virtuale. Ad esempio, SELECT VDISK.
+DISKPART>
+SAMSUNG
+[e1dba048-130d-4e5b-b877-963b6552afc7 #72] Samsung non c’entra ho sbagliato 
+[bfe25ff0-8aec-40cc-b3b1-cbce8de5b218 #74] Si è comparso
+[797c18c1-9a79-4597-ad12-98d59ed80fee #76] ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
+Nascosta
+: No
+Richiesta: No
+Attributo
+: [NUM]
+offset in byte: 17825792
+Volume ###
+Let.
+Etichetta
+- - -------
+Volume 0
+DISKPART>
+FS
+-----
+NTFS
+Tipo
+Partizione
+Dim.
+-------
+223
+Gb
+Stato
+-----
+Integro
+Info
+- - -- - ---
+[fd89f058-3fb5-4e1f-94df-cb9aaed4878d #78] Non è un mbr fisso active solo su mbr fissi
+[0656ac55-8067-4e73-ac12-d5283c2b19b1 #80] Si 
+[f1c0e0af-ed97-4ebb-a9d9-34ac17ad7152 #82] Come torno al bios
+[9c2cbf0c-998d-47eb-aeee-ed03904a5c3f #84] Sono qui
+[8dc3824a-6102-4c33-b4be-1aec7485806d #86] Legacy uefi 
+[064ae606-2bb8-42ad-b8c9-b71a15d4d274 #88] Non c’è Windows 
+[f8191c03-1a83-4160-b8db-140f39fb8477 #90] Di nuovo porca troia 
+[d050d2a8-9aa1-47ca-b2a8-9c38e63d86c4 #92] CSM 
+[30df6e12-702f-4671-9375-62f62c0d0c25 #94] Uefi è l’alternativa  
+[c6aaf172-71e0-48e8-8a9f-e2e89a2305d6 #96] No
+[be6103ad-b49c-4dd7-895e-4a789f63acea #98] Cosa devo fare? 
+[72704a6f-4a09-4cf6-b79d-182b2e7fcbb6 #100] Secure boot mi dude data 5 Kingston e poi sata 7 e poi wefi 
+[e5cb7bf5-e9d4-40f5-b2e1-cd6e5f2169d1 #102] C’è la chiavetta anche 
+[11cfb9a1-2b2c-4160-a29f-3c60fbdba095 #104] No ma io ho solo premuto f11
+[5e14af7b-b488-4b9f-aa9e-49ca54a78076 #106] C’è la chiavetta 
+[fd2ac573-866c-47d7-8828-cab0cd16e12a #108] No quello che ti ho detto prima 
+[9ebe190b-76ae-4627-85f5-b39af8a4d8f6 #110] Sono entrato nella chiavetta 
+[291f2996-0481-47c7-bf02-d49299eb6451 #112] Ci sonoooo
+[2f9b4eae-4b90-4ecd-b1e5-34b9a3d9b4aa #114] Si quello due
+[82216b12-6ca9-401d-b4f7-5782ee516976 #117] Dice volume non attivo 
+[d55bafad-fed6-4f95-99c8-3a47c84fc57f #119] DISKPART> list volume
+Volume ###
+-----
+Volume e
+Volume
+1
+Volume
+2
+Let. Etichetta
+---
+-----------
+C
+D
+E
+Volume EVO
+ESD-USB
+Fs
+-- ---
+NTFS
+NTFS
+FAT32
+Tipo
+----------
+Partizione
+Partizione
+Rimovibile
+Dim.
+Stato
+000000t
+223
+Gb
+Integro
+931
+Gb
+14
+Integro
+Gb Integro
+[86be525a-72c4-489d-9631-6d386bae7a7d #122] Il volume è stato compresso di: 260 Mbytes
+[67e2aa25-a8af-4d6f-b1bb-5d44abac31f7 #125] Fatto 
+[3a3b1f0c-2977-4593-ac5e-8a29350d4c45 #128] Mi dice c:Windows….. non è riconosciuto come comandi interni 
+[6bbdc5f1-3be7-45c4-b44b-2cc10d6062b5 #130] Ok ci sono 
+[8805f7f0-ba80-4221-bef8-1fa536153e13 #132] Creazione dei file di avvio 
+[b78dadd5-738b-42d2-a9ca-1efd22cdd459 #134] Si ora c’è 
+[d79de433-e863-41c6-9463-9dda7ba69936 #136] Fase preliminare dice 
+[d969e34f-655e-4fa8-bb75-c31b82440534 #138] Si sta accendi 
+[225cfc1f-8cab-4748-b742-83fd3b24a7e9 #140] Siamo dentro ms è strano la cpu è al massimo 
+[d65cf86b-8b2b-4691-8ece-ff28edd13ac3 #142] Ma che strano però 
+[a6e7e284-f915-457e-9183-0d5f1af813e0 #144] Antimalaware service executable al 78 
+%
+[20531a61-ea8e-45fc-a0ab-3ff753187817 #146] Minchia msvè tutto lento schifoso 
+[eafe7536-ccc8-44e1-8741-b7f6dcf4eb26 #148] Le impostazioni per avere tutte le transizioni fiche che ora sposto una finestra e mi vedo un co trono striglio orribile 
+[2b86389c-cc3d-4f95-9ded-249147441be7 #150]  video, giochi e app che supportano l'HDR.
+Impostazioni di Windows HD Color
+Ridimensionamento e layout
+Modifica la dimensione di testo, app e alt
+100% (scelta consigliata)
+Impostazioni ridimensionamento avanzate
+Risoluzione dello schermo
+1920 x 1080 (scelta consigliata)
+Orientamento dello schermo
+Orizzontale
+SystemSettings.exe - Errore di sistema
+Il sistema ha rilevato un sovraccarico di un buffer basato su stack in questa applicazione. il sovraccarico potrebbe consentire a un utente non autorizzato di assumere il controllo dell'applicazione.
+[f3babd48-9fcb-4c75-b4a0-c0e8eda2ae77 #153] C’è la cpu ancora altissima 
+[6c8b6d60-de0d-4265-bb48-51f0fd6024e1 #155] System antimalaware eccZz
+
+
+##### CHAT 6a961193-c400-83ed-bdfe-fc29eeed097c | 2026-08-31 | Uso CPU o GPU
+[83feb4e5-b3dd-44e4-bdb4-ab14fc0e1471 #0]  Mi suggeriscono che sto usando la cpu per far girare il pc 
+[a3228e83-5e18-4b01-9247-8e8d45c0bf5d #2] Mi dicono no che devi sistemare dal pannello di contollo nvidia 
+[c574a4e5-8661-4f23-a4d4-aa06e4ea0624 #4] Il consumo di cpu è senza senso… qua c’è qualcosa che non va 
+[1f15de40-fa6b-493b-8a9b-2ca78f5f4c73 #6] Discord che l’ho appena aperto non va bene questa roba ma è normale o mi devo preoccupare?
+[cbc6b6e4-75a6-4329-bc6f-ddfdcb03ad43 #8] C’è la cpu al 100% da quando lo aperto o paura che sia rovinato o c’è qualcosa che non va 
+[f2087ac2-13d0-459b-bfe3-e34c4ab59983 #10] È tutto al 100% senza fare niente appena riavviato 
+[c5010f62-948e-48af-8961-e2ecc27b56dc #12] Qualunque cosa apri fa il contrario di ciò che lo aspetto ma è strano perché gira tutto perfettamente 
+[58012e38-984a-4239-91d2-9dafa46b3512 #14] 37093 handle 1440 thread 100 processi 
+[4f389fe1-e817-4a36-a8e4-2f999b235393 #16] È al 100% fisso con gestione attività adesso è WMI provider host
+[04d22add-0ff4-40ee-bd98-57c22052dc04 #18] Ora system 
+[843d65c6-ca34-4816-a35c-e2c6f00a36e0 #20] Ma anche quando è tutto a zero rimane 100% e anomalo 
+[330c419e-5350-4dc0-94ca-c3376d34d472 #22] 4,56 ghz
+[410ce326-6af5-4316-b7d8-1b0c9b91addf #24] Ogni processo lo fa sembrare più grave e anche con niente gira a 100%
+[3797986a-8c78-4083-b559-39a11169764c #26] utilizzo di cipiu 130%
+[08006bdb-9b39-4301-9998-f6213bd6a62c #28] ce anhe un interrupt mi e' sembrato di vedere processi chje vanno altissimoi e  si muovono system perform.exe io non ho mai visto sta roba
+[543953f1-918e-40c8-9157-bd87f7fcbf5f #30] mi sta facendo soffrire vederlo cosi' all6 si resetta claude code
+[e98206a8-aad9-4625-911e-7b915b5d4b80 #32] come faccio?
+[d2b8cdca-c2df-41b4-a51c-2d5a791bb2b7 #34] come aggiorno a win 11
+[05abdf37-a4ab-481c-9e00-c78b367cadc6 #38]  Sto facendo l’aggiornamento 
+[7f2bc5d6-c234-4019-8db0-d10c1a51ce73 #40] Ma è compatibile 
+[7f2e0090-8b82-48c2-8162-fc890c104625 #42] Si ho già fatto il controllo è tutto ok
+[18a5fa5c-3607-4084-9b2f-3a5558330ce2 #44] Vediamo se con win11 migliora 
+[d4cfb38f-a4e2-4067-a0c8-853c2886c936 #46] È incasinatissimo e forse ancora con il sistema che c’era prima Claude code potrebbe anche aver messo qualcosa
+[9c074233-8073-4ef3-8069-dc2c1b4bf8fd #48] E cosa cambi da 10 a 11
+[b24da632-2bc9-4078-a110-5280def46692 #50] Ma gli fa male stare così a giro costante di cpu? 
+[95224444-4036-4b64-b23d-112ed07ef868 #52] Ma deve essere un bug perché se fosse al 100% non sarebbe utilizzabile ma poi sta andando anche oltre senza senso 
+[8e2733a5-3acc-4f52-adab-27d79f68e89f #54] Alle 6 mi torna clode code ma i miei amici mi dicono che non sta girando la gpu ma non è vero 
+[5dcfc0bf-3d41-49fd-8c91-c3a663f1bf37 #56] Ma cosa cambia effettivamente su win 11
+[12c6073a-8eb6-43de-8c05-92cee8915a99 #58] Alle 6 o direttamente domani riattivo Claude code per vedere che cazzo sta succedendo poi il tipo alle 4 viene per portarmi. Poi il mio amico dice che manca sicuramente le ventole del case e la ventola NTZX e l’adattatore per la scheda madre che doveva essere incluso ma non c’era e poi più improbabile dice un mio amico il controller corsair 
+[f1ad48b5-f68c-4e6e-bbe4-24b7f7aa347e #60] L’adattatore dovrebbe essere incluso nella confezione per i pin inversi o qualcosa così
+[1eb7dd31-0dc8-423e-b510-7cfe73f993c5 #62] La ventola è collegata ma quindi funziona solo l’rgb non finbxins 
+[92510ac8-ed5c-40f6-be00-c1cd00e58545 #64] Quando lo abbiamo testato era a 60% circa nel bios 
+[808f82d7-4316-42df-bcaa-4269ca605aae #66] Vedo da qui ancora tutto a 100% carico massimo non 
+[2bd6b293-a049-4c59-8fe3-4669e5faaaef #68] Infatti è lento 
+[4114baf6-ff96-4308-a835-1396aa230881 #70] Poi semplice lista senza spiego i di quello che mancava dopo l’acquisto 
+[4e542a4c-7482-4a85-86b7-80f12f250ff7 #72] Ok cerca su Internet se ci sono stati problemi simili 
+[70d78fd8-2cc7-4ab6-83f1-3b88fc24b97f #76] Ma Claude code in questo pc neanche l’ho ancora aperto 
+[19c1cfd0-c0af-45b0-9c21-3b3478e1a64e #78] Sara passata un oretta forse  30 minuti da quando è iniziato il download 
+[af0a4e0d-c792-4ef2-8655-18b714494060 #80] Assurdo comunque perché ci sto lavorando tanto a questo pc 
+[0802ccbd-d1cd-4105-a130-51f3824468dd #82] Sembra che qualunque cosa sia falsata ogni cosa lavora troppo senza motivo tipo qui discord dovrebbe girare a pochissimo 
+[d90984df-8ae1-4540-8250-89358dc66cd0 #84] Perché avevo già sentito che da Intel a amd sarebbe stato Windows che lavorava male è ovvio ma con Windows 11 dovrebbe essere meglio no? 
+[8f6793be-461a-41bd-8394-e436c2c6adf5 #86] Installazione pulita però mantenendo i file no? 
+[589e0219-184d-4684-bca3-f8b535419d2d #88] Tutto il resto è abbastanza ok
+[f3b2ca5f-d2ef-4d2b-b882-3228899eab62 #90] Ora è al 90%
+[c5791570-e35c-449f-9e27-82db9f872c50 #92] 90% la percentuale di completamento è vado a 60 di download 
+[6d26fd7e-eb8d-4d07-a3ee-8e565b3f89e3 #94] La velocità 60 download 
+[82c9d721-5883-4771-b647-64a53cae347b #96] In realtà non è per nulla lento 
+[2320af21-e347-4336-adfa-81257fbd26a8 #98] Non tocco nulla ma il pc tipo è velocissimo come era ovvio però questo 100% fisso è strano
+[6b67806c-3127-4b18-9f0c-388195ad577c #100] Secondo me rimarrà così 
+[78ad73ae-daf7-4435-bbfc-81523a0978d2 #102] Mi fai un riassunto di quello che abbiamo fatto ieri e l’altro ieri 
+[59ba30d6-a7e8-4da1-a4ef-d0c3354fb486 #104] Hai scritto cosa mancava nel pacco alla consegna? 
+
+
+##### CHAT 6a99672f-a4f4-83ed-a26e-5b518ac4b2a6 | 2026-09-03 | Riepilogo componenti mancanti
+[c6f48693-381e-413c-bb88-6d73629888f0 #0] Guarda ne abbiamo parlato a non finire dice che la già in macchina: ecco cosa manca davvero e assicurarmi che abbia tutto
+
+Buongiorno Antonio, del dissipatore manca la ventola del radiatore, quella da 120 che ci va avvitata sopra.
+Quello che manca in tutto:
+ventola del radiatore nzxt in coppia 
+ventole del case
+adattatore nzxt per l’rgb del radiatore 
+Con le ventole servono anche le viti, che senza quelle non le monto.
+Per la scheda di rete perfetto, portala pure con le antenne che il wifi sulla scheda madre non ce l’ho
+
+
+[ed911709-06c2-4d34-90c9-a88ca76505ec #2] Sbagliato ventola del radiatore che è una più bentolencase e l’adattatore rgb senza quello non posso accendere il led del dissipatore 
+[c797f756-ef70-45d3-b16a-873c9dd5dd46 #4] Mancano tutte le viti di tutte le ventole e l’adattatore doveva essere incluso nella scatola 
+[402049fa-dc17-43d6-a606-ff0648963a8d #6] Perché da 120 deve essere esattamente quella della scatola cazzo 
+[3bd233d2-9589-4558-a6ca-4f772740afc0 #8] Messaggio originale:  Del dissipatore manca la ventola del radiatore, quella da 120 che ci va avvitata sopra.
+Quello che manca in tutto:
+ventola del radiatore
+ventole del case
+adattatore nzxt per l’rgb
+Con le ventole servono anche le viti, che senza quelle non le monto.
+Per la scheda di rete perfetto, portala pure con le antenne che il wifi sulla scheda madre non ce l’ho
+[c49967a7-907a-4e73-86c4-a5e22f856b05 #10] Fai un mix dei due 
+[502e55b1-6b9d-4ce5-b9d2-7c61ed3c944e #12] Sicuro non manchi altro ne abbiamo parlato nei giorni scorsi 
+[c3f9c409-624a-4e66-a877-6845079459b1 #16] Mi aveva detto così 
+[0f85d7c6-4ba5-49c7-9812-5aeee42c5ef7 #18] Ad ogni modo le ventole originali originali del case non le ho più, ma te ne do due di migliori. Scheda di rete confermo, adattore RGB non credo esista, il dissipatore aveva il suo connettore lo attaccavi alla scheda madre e si illuminava che io ricordi, cmq si tutto quello che ho ti porto senza problemi, ora vedo se domani o giovedì, orientativamente cmq dopo pranzo/primo pomeriggio
+[b5b93ad8-63e2-4cc9-80d6-6a4b40ffe1c3 #20] La versione di quel kraken ha bisogno dell’adattatore perché inverte polarità è lmunico della serie ad essere così
+[1f2bdccf-aaf2-4178-95ec-cd4f746b45f9 #24] No no ma. In gli ho mandato nessuno dei due ti sto facendo il riepilogo perché oggi mi ha cercato 
+[54d6d717-e736-48f8-8b95-0f01c3190fe5 #26] Devo mandarglielo cretino ti ho detto che non li ho mandati 
+[7721add7-5cc5-49d7-9732-f2a8e1df8f03 #28] Ipoteticamente e qui ti Volgio bravi cosa potrebbe mancare ancora 
+[fbe6e6f1-e02c-44fc-ba28-38f209bb8a8f #30] È già montato il pc devo solo mettere le ventole e collegare rgb quindi ok alla fine per il resto c’era praticamente tutto e la scheda di rete me la sta regalando e anche le antenne  mi dovrebbe dare anche credo 
+
+Buonpomeriggio Antonio, ti riepilogo quello che manca, così quando passi controlliamo di avere tutto.
+
+Del dissipatore manca la ventola del radiatore, quella originale da 120 che va avvitata sopra.
+
+In tutto mi servono:
+
+* ventola originale del radiatore NZXT
+* ventole per il case
+* tutte le viti necessarie per montare le ventole, perché senza quelle non riesco a montarle
+* l’adattatore NZXT per l’RGB del dissipatore, quello specifico della confezione, per questa versione del Kraken 120 serve per collegare l’RGB alla scheda madre senza rimane spento 
+
+Per la scheda di rete perfetto, portala pure con le antenne, perché il Wi-Fi sulla scheda madre non ce l’ho.
+
+
+
+Messaggio rivisto da me 
+
+
+##### CHAT 6a9d51d5-81a4-83eb-9b1a-9037fcbb068a | 2026-09-06 | Problema Kraken 120 RGB
+[c97cfb83-e6b1-411d-b1e2-b8e63da6dd84 #0] Lucid kraken 120 rgb anche con adatttore non si accende 
+[c0cf6c36-977b-439a-b35b-4b9f623f3994 #3]  Eh, ok, allora hai capito qual è il problema
+[93c33a91-2303-46a6-9071-72ca89b3371f #5]  No, no, no, no. La pompa funziona benissimo Per questo è sicur... Tutto il resto funziona
+[853dc516-e05a-4b4f-9b4d-bcffd6c06516 #7]  È messo su G-Rainbow 1
+[e5be1cbc-7789-4fa5-b229-c40869e52347 #9]  S- hai anche qual è la la scheda madre, quindi
+[33a02924-55e2-43d5-b645-d50d470703ea #11]  Un'altra porta A parte che devi parlare un po' più veloce perché sto perdendo
+[33dbdd2d-070a-4e8e-9fd5-ee4a77ca0846 #13]  malissimo Ma non è, non si può provare così e basta, sennò si brucciano i pin
+[6c0cf590-ef6e-442a-9c2c-db1258d4da5a #15]  Perché stai parlando con lui
+[6aa8c498-6c00-4def-b7cf-7172876cfe2e #17]  tutto Te l'ho già dato l'in... te l'ho già date le informazioni
+[d9852d7d-e3e6-49e5-b80f-2b225cdefd7a #19]  Te l'ho già detto Eh, lo sai già
+[1b9a4d2a-9f1e-4fb5-b36b-5c573af85349 #21]  Ma lo posso fare a cielo sereno
+[81a453d8-ae8b-493e-ba76-a3b03ab47349 #23]  No, no, no, ma infatti il raffreddamento non ha
+[94a52d22-b769-4dce-9d91-ced3beefe9b6 #25]  problemi
+[31701c73-dcff-4bd6-bd0a-02ddd509ae1a #27]  Sono Eh
+[af0d258a-d1dd-4718-b3a6-37db336d4d45 #29]  Come
+[fb82992a-ef9f-4870-a8d4-5c2bb3a95fb5 #31]  Te l'ho già detto, cavolo
+[99dcbd91-1d43-492f-b475-3b385c8aa564 #33]  già detto Ma lo sai già, cavolo Scus ami, nelle altre chat te l'ho detto cento volte
+[d6bbb49d-2062-4101-acf0-6ed9abcebaec #35]  Cazzo, è una X470 Gaming Pro Carbon
+[5f9f9785-be36-4c9c-934f-16a003a75657 #37]  No no no, è quello ufficiale NZXT. E abbiamo fatto tutte le prove, ho provato a collegare, cioè l'adattatore è giusto, adesso è su G-Rainbow 1 Non leggo 5 V, hm,5 V,eh,5 W
+[84d10209-f03f-4e9f-abf6-e8c49bb49496 #39]  No
+[7746dab1-d50e-4b0a-a528-427891a3ecdd #41]  Allora, del Kraken non ho guardato niente sul BIOS ancora
+[5c4b4e9c-dd1d-4abd-9540-556e8c0376bf #43]  Ok va bene, allora dai mi segui tu adesso, mi segui tu però, uh, adesso entriam... cioè spengo il pc, eh, e entriamo sul BIOS, ok
+[0800e0c5-b8cf-4de6-90fc-325a8548299c #45]  Uhhh ok, va bene
+[5b737bb1-8beb-47b8-b977-c99b229177b9 #47]  Ah, qui mi dice che il primo Allora, praticamente nelle catture partono il 2 settembre un lampo che ricordi è prima, adesso stiamo controllando che cosa è successo
+[e71259be-46bb-4cb5-94dd-7ba7caa33b7c #49]  Perché il Kraken non è rotto, raffredda, la pompa gira la CPU è a 34 gradi, quello non è quello che non va è la luce. La luce non raffredda, le luci non raffreddano niente giustamente Abbiamo preso Abbiamo fatto1431 catture alla, cioè proprio dentro il computer per vedere se si accendevano Uhm... e le catture hm nelle catture non c'è diciamo, non, non c'è mai Quindi c'è una via che chiude, qualunque sia il consapevole, prima gratis. Al primo riavvio la... la p... guarda la pompa, nei primi 5 secondi, se lampeggia l'attacco è vivo e lo sistemo io da Windows, se resta nera non serve capire chi è dei 2 è rotto. Si salta a un problema, un con- un controllere RGB alimentato a sard, a sata, prende corrente direttamente all'alimentatore e non, non usa l'attacco della scheda. Se G-Rainbow1 fosse morto, funziona lo stesso
+[165f02a2-d6dd-4672-8efb-003d16dbdb85 #51]  Ma non è
+[d726dc17-eed1-41b9-b4be-09d534b87c95 #53]  Certo
+[1c7b6943-63e0-4939-a2af-74d809b82ed3 #55]  Uhm... ti faccio un piccolo riassunto del manuale... dell-NZXT
+[e262107b-088c-46c7-9cdf-5e782ebc76fa #57]  Dammi un secondo
+[895c6017-fca1-4287-bc32-d2d64f519c59 #59]  Adesso ti dico ah beh perché sto ancora... sta ancora mi sta ancora dando la risposta a Claude Ci sei
+[a3864d18-55d4-436b-a72a-cf534240a7f9 #61]  Ok. Allora, il manuale in breve, eccolo. Montaggio, due modi di radiatore, hm, allora, case, viti da 30 mm oppure un avventolino in mezzo al radiatore, alimentatore, cavo a tre fili della pompa, uh, un, il cavo a tre fili della pompa va su CPU o P-eh- OPT, Pump o Aio Pump, a quattro pin. Il manuale dice di metterlo a piena velocità sul nel bi- nel BIOS ed è già così. Il cavo a quattro fili sull'avventola va su CPU fan. La cosa nuova, il manuale dice testolmente la pompa integrata dal radiatore. Su questo modello la pompa sta dietro, dentro il radiatore, non sul blocco della CPU. Quindi quel cilindro nero appoggiato sul processore è solo il blocco dell'acqua, ed è lì che uh va, sta il novel- e i nove led. Le luci, uh, due mo- uh, luci, due modi possibili, via NZXT il ca- hm del blocco va a un controller NZ- NZXT e io non ce l'ho oppure va diretto alla ma- alla scheda madre. Adattatore incluso, lato NZXT nel blocco, lato ARGB sull'attacco5W, eh a tre pin della scheda. E la strada che eh che stiamo usando. Il led aggiuntivi si attaccano all'altro connettore sul blocco e il Kraken deve essere il primo della fila. Quello è il cavo che ti resta libero che mi resta libero, un'uscita non serve a niente se non hai altre luci NZXT. NZXT CAM, il manuale lo consiglia, ma sul120 non serve, non usa il cavo USB interno. Cam non lo vedrà mai
+[7dfc271a-408f-4c17-88eb-204d5abcaba7 #63]  No, è usato
+[1dd9535b-1742-4077-b786-7270e4180b54 #65]  No no no no no, io l'ho visto che... è... cioè, funzionava, non c'è nessun problema, perché cavolo, non, non, non è quello
+[a4d66cbe-e4f4-4929-8413-7923453d44bb #67]  Um... Cioè
+[f81699f6-1df8-4e12-92da-46b5b5762772 #69]  No, non ho ancora provato a spegnerlo e riaccendere, questa è la cosa
+[a6e92b5b-80cb-4266-83bb-e32ec404bd77 #71]  Quindi lo riavvio
+[41d20a69-8e95-4e42-afa8-a298e8d6876c #73]  Ma mi conviene riavviare, entrare nel BIOS
+[5f85d4d0-25bd-44e6-98ee-0cf7af3807e7 #75]  Okay
+[eb896f61-4158-4b15-8b34-9b174fc803b2 #77]  Ok. Ora sono nel BIOS
+[c43c3834-e202-4582-a5c5-4edc19010062 #79]  No, devo diminuire la velocità del... non della pompa, ma della ventola, quella sis fan4 o 3, no, sis fan 3, scusa
+[ba5166bd-d1c9-4460-b243-1b0c72fa1e05 #81]  No, devo, dovevo già abbassarla uh quella la Perché sto stando velocissima A trecento, tremila a duecento giri e sono di più
+[cfd0c645-8d80-4b20-a752-411503d4d8e7 #83]  è dope eh è dove, si sfan 3, imposta, si sfan 3, dove
+[697c793a-7335-4d49-9919-07b1c8abe25e #85]  Non c'è neanche Hardware Monitor Ah sì, ora lo vedo, ma, ah, ok, quindi devo andare su sis-fan 3 Vedi. Sisfan smart co- e smart fan control è disabled
+[241251b6-88a6-414e-8f09-27d09fb9b62f #88]  Quindi lo attivo
+[c955db4a-9a58-4dd7-a61d-7485d10e189c #90]  Ma quindi lo devo anche negli altri
+[b223839b-b570-4029-8912-0807dbfcaff8 #92]  Okay Mhm Ok, allora, io vedo temperatura, a livello temperature, fan speed fan speed dieci... mille ottanta, ved o livello u- uno, due, tre, quattro
+[1209eee9-38d5-4e1e-9c14-b110e106bc4a #94]  Non li vedo gli... gli RPM, qui c'è scritto speed fan, ma gli RPM, come dici tu, cazzo non li vedo
+[9aeca6c8-b25b-403a-aef1-3ad409adbdb2 #96]  Ho già selezionato sysfan3. ti ho già detto che cazzo c'è, lo so, senza ripetere le cose
+[cf8d13e3-426a-4d9c-aca9-58c056f6821d #98]  fan type select fan type select, temperatura, select source, a livello 1 temperatura, a livello 2 temperatura, a livello 3 temperatura, a livello 4 temperatura, a livello 1 fan speed dieci mv livello2 fan speed dieci mv e lì c'è 800,40 poi livello 3 fan speed c'è mille e ottanta, level 4 fan speed c'è mille e duecento
+[9283275f-98e6-4002-b8cd-95db8eb1b270 #100]  Ma
+[66af8adb-7a6c-4442-932a-2fa3ed742a30 #102]  dov- dove- entra nel pannello del... quindi devo spegnere questo smart fan control, giusto
+[3ba0f250-3eb4-4a22-bc84-ded9900dcdac #104]  Cioè, quindi praticamente mi hai fatto fare tutto senza- senza sen- cioè, questo non è servito a niente
+[8489c083-6669-45ed-b404-7043ef50d1c3 #106]  perso tempo, e basta
+[93b180c2-9986-4b52-bb25-88610fbc6496 #108]  Vai avanti, vai avanti, vai avanti, dove devo andare
+[b35463f6-8dde-450b-b54e-c52600819b28 #110]  Ma non so dov'è, non so, non ho minimamente idea di dove cazzo mi stai dicendo di- andare
+[e45ceb75-66dd-4fe7-b9b8-37c9bb0ee776 #112]  sono già su hard- hardware advanced, hardware monitor, sono su sysfan 3 e di nuovo, co- esattamente come prima
+[bf66f5e5-808b-49bc-beb3-7baf24294335 #114]  Mi dice Fan3 control10 mv720 e... e umm, cioè, fan step up time0,1 secondi. C- ti devo dire
+[657fc9eb-763e-4f41-aaa8-f366a1417497 #117]  Cosa Eh, già va! Toh manca solo 16, sta andando tentoni Sta andando a tentoni, ma poi
+[3987b550-ab6a-4f2e-b2c0-763906e28d8f #119]  inventando molto
+[8077f84a-d126-4186-8712-cfa6da7c1e14 #121]  Non non ottimo un cazzo, sta andando male, sta andando male
+[97895b14-a41f-43b5-a91e-a2910e33901c #123]  Stai andando male, non IP, tu stai andando male, mi stai dando informazioni sbagliate
+[15899e1b-7a36-4d78-9198-8a6a3a444889 #125]  Sysfan 3 smart fan control, sysfan 3 fan type select, sysfan 3 control 10 mv, sysfan 3 temperature- temperature source select sysfan 3 step up time, sysfan 3 step step down time
+[0e3e0ab9-e67d-4d47-ab53-c8d3127af4c5 #127]  sysfan 3
+[97cacb74-fe0f-4fc0-aef3-20251eaf1d2e #129]  non c'è control mode
+[cd3315d1-491e-403c-b81f-0345afb009cb #131]  DC mode c'è, ma uh PWM mode
+[31b48c0d-e7c9-403b-8ad7-faeea3e3eacd #133]  Ma è cattazzo, non so a quattro pin, comunque questa qua
+[6274a098-b34e-481b-bf8c-b62b53251fe7 #135]  sysfan control60. Cos'è il cento per cento
+[e72e0560-3119-4ecb-86c5-820892e8f13c #137]  C'è scritto sysfan3 control 60
+[423787e9-0676-4203-bffc-6986ea0c9466 #140]  Ma cosa stai dicendo
+[8d306e4d-3480-4e5a-92a7-8e2e024c5598 #143]  Niente, è la stessa cosa che vedevo prima, la stessa cosa che vedevo prima No, adesso
+[09493ec0-7a6d-4f25-8411-a7a593a5129c #145]  No, c'è PWM, la modifica che mi hai fatto fare tu
+[2a1c75af-42ae-4e7f-a94b-93c3ba73f03b #147]  No, un attimo un cazzo
+[fc3c09f7-b9cd-4743-a9e2-24b3b3324410 #149]  Di nuovo
+[7a0c8413-9998-4fce-9fc4-c66ffbca0ddf #151]  Oh
+[8c4e5abe-fa2d-4bd5-899b-4810b732af86 #153]  Eh, ci sono già, ci sono già, cazzo, non cambiare altro cosa No assurdo, assurdo, assurdo Eh vabbè, togliamo persa no, no, no
+
+
+##### CHAT 6a9e2404-a280-83ed-bb64-3ca8ab5f5012 | 2026-09-07 | Vincere Su TFT
+[a5ed398c-a86f-4bc7-9a7f-cceacb510685 #0] Voglio vincere su TFT su double up e classicista 
+
+
+##### CHAT 6a9e2466-a678-83eb-8d86-c9896ed3e62a | 2026-09-07 | Vincere su TFT
+[a5ed398c-a86f-4bc7-9a7f-cceacb510685 #0] Voglio vincere su TFT su double up e classicista 
+
+
+##### CHAT 6a9e246e-bebc-83ed-bb63-43f171d45fb5 | 2026-09-07 | Vincere Su TFT
+[a5ed398c-a86f-4bc7-9a7f-cceacb510685 #0] Voglio vincere su TFT su double up e classicista 
+[2440c8d2-d075-4200-a223-eaa8001c0d67 #3] Giocavo anni fa ma ora è diverso 
+[c73d531c-1eb3-42e5-acbb-bc12a813d777 #5] In erly game va bene è la fine il problema 
+[c3815c5d-88ec-46a9-834c-eb7d353cfd60 #7] Tipo puoi vedere le mie ultime partite? 
+[6bfb1f58-e6a9-4da1-833a-961d6fda7f66 #9] Nonnina#pollo
+[52d9e742-be5a-433c-af7d-f4bba3b82333 #13] Sono in Italia 
+[20dc0a6d-5089-4deb-b0a6-4b4cd8a76dc6 #17] Che devi fare 
+[23c4366b-1c40-4d00-8e0a-2f8745008cbf #21] Mi dici che cazzo devo fare voglio che lo guardi tu 
+[e5598d0c-157e-4ac3-8ad0-ba5aa2483916 #25]  https://tracker.gg/tft/profile/riot/Nonnina%23pollo/overview?queue=RANKED_TFT&season=2026-08-26T11:00:00%2B00:00
+[cfa48ce8-c015-4cfb-907c-5aec77241b14 #29] Ma se ci sonk tutte le informazioni li cavolo 
+[577dfc73-44e7-4c55-8cb0-0f58bc7e0ebd #33] Ma fallo tu 
+[62031012-ad2a-479a-a42c-3c6125465f6e #37] Fammi analizzare i dati davvero
+[a3991ff5-59a0-42ae-97cd-f9e746d0b89f #41] Ma che cavolo stai fanfarando 
+[49190554-3b72-49a8-b6b2-70401cb00273 #43] Dammi un attimo? 
+[a1057023-8af2-4569-b32a-9816f8871ba1 #47] Che modello stai girando?
+[36bb3833-4b49-422f-824f-79c2d490bed0 #49] Modello terribile 
+[8be2f356-d357-4e3b-976b-5b4dccae4ac9 #51] Potrei usare il modello gpt 6 astra grazie 
+[af5c0c74-e171-4110-b80c-b68325ee5692 #53] Mettilo tu che cazzo ridi 
+[b886a0fa-91d9-4aff-a8e7-0df7cb463269 #55] Stavo pensando che se non aggiornano Claude entro il 10 settembre passo a codex
+[f6c2b631-9561-4902-8882-a0d374008a9e #57] Controlla cosa è stato annunciato ufficialmente per Claude entro il 10 settembre
+[0e3a99b5-98b7-4e4f-9e53-bc3a68e34a11 #61] Si ma per Claude pro è strano i limiti settimanali ristrettissimi 
+[1c9c7d8e-c1c2-421e-b095-f6f68a3386f3 #65] Fable manco lo posso usare
+[5b460eb3-d325-4eeb-b55b-b1276a4d0de1 #67] Si ha senso lo uso come code agents e ho anche open code che lo hanno aggiornato molto 
+[367af48c-94bc-4d02-b69e-2a96567b5a70 #71] Non mi fido molto di opencode non è che mi corrompe i file nel nuovo pc 
+[9a479373-6d29-4d70-a0de-4bbf7949160c #73] Quindi se lo faccio girare in una cartella dedicata sono apposto? 
+[80bd18db-8c8d-4c93-af35-7b54d7156490 #75] Vabbè ma ora i modelli migliori di open code come sono? 
+[ed4f9d26-453f-4a32-9d85-d459e391283c #79] Gratuiti sono tanti ora quali sono i migliori modelli che offre gratis
+[8720326b-14b3-4428-8644-ad1f54f41b08 #83] Migliori ora sai quali sono vero?
+[586427a4-b5f8-4137-8a82-c0af25855a09 #87] Non c’è più Deepseek 
+[7c414650-42ac-4825-9533-a2aede2b919b #91] Non sai quali ci sono dimmi la verità 
+[b2d31d5f-6e5c-4e94-b765-05eb4fbfbd6e #95] Ecco la trascrizione dei modelli presenti nella schermata:
+Modelli gratuiti forniti da OpenCode:
+ * Nemotron 3 Ultra (Gratuito)
+ * Muse Spark 1.3 (Gratuito)
+ * Muse Spark 1.2 (Gratuito)
+ * Nemotron 3.5 Lightning (Gratuito)
+ * MiMo V2.5 (Gratuito)
+ * Big Pickle (Gratuito)
+ * Ling 3.0 Flash Fin (Gratuito)
+Aggiungi altri modelli dai provider più diffusi:
+ * OpenCode Zen (Modelli affidabili e ottimizzati)
+ * OpenCode Go (Abbonamento economico per tutti)
+ * OpenAI
+ * Anthropic
+ * Google
+ * GitHub Copilot
+
+[62812c52-be00-409c-bf96-5d38d0c2c025 #99] I limiti sono altissimi 
+
+
+##### CHAT 6a9ef42b-8b6c-83eb-8bf3-25f8f1540fe3 | 2026-09-07 | Gestire la stanchezza
+[29af0825-c774-444b-8cea-ccdbc18d100e #0] Quando mi sento un po stanco cado a aletto però dovrei stare nella poltroncina da gaming non qui a letto 
+
+
+##### CHAT 6aa41fd6-d774-83ed-849d-2f2c01c6d9c1 | 2026-09-11 | Confronto Claude Codex
+[111e71f0-e1d0-4863-8a41-705de047196a #0] Vorrei passare da Claude a codex secondo te cosa perdo quali sono i pro e contro il 13 abbasseranno del 17% lo usage che già è bassissimo vorrei chiedere il rimborso entro il 13 e fare il passaggio a codex 
+[515cdc78-bba7-4987-b29c-22937e9c3076 #4] Ma mi servono i soldi indietro prima quindi farò il rimborso… a me piace creare cose uso clode code principalmente sul terminale ma potrei dare tutte le cose di gpt come l’integrazione assistenza vocale velocissima e tutte le altre cose come generazione immagini e tanto altro che Claude proprio non ha e ha limiti grossi mi sta stufando l’unico problema è che dovrei aspettare che mi ridiano i soldi o farlo il mese prossimo 
+[a985c7e7-6c9b-4557-895c-971051dbcf26 #6] Sta andando male per anthropic niente aggiornamenti modello non multimodale linitstissimo in confronto ad astra io non posso manco usare fable e opus è lento e molto pigro i limiti sono bassissimi basta che fai una sessione nel giro di 30 minuti devi aspettare ho dovuto aspettare 2/3 giorni per il reset roba da pazzi
+[de61c1a1-1c88-4939-b840-e334d9d54996 #10] Non so veramente, devono tirare fuori un aggiornamento importante il prima possibile per usare meno token adesso li abbassano ancora di più il 13 assurdo veramente
+[7e6fbe58-6f94-4f60-a11d-3e0eb34b92ac #12] La multi modalità è il problema 
+[1f33057c-5563-488a-9370-00e8e4083cc2 #14] Cosa ne pensano gli altri?
+[682932ec-fa02-4140-b9fd-c794dd2d1a79 #18] Cosa ne pensano gli altri e se ci saranno delle decrescenze pro contro so che opus è molto buono ma non posso manco usarlo io fable 5.1 ho Claude pro
+
+
+##### CHAT 6aa7d7bb-a0dc-83eb-866c-49b04f55900f | 2026-09-14 | Soluzione Kraken RGB
+[4137c09a-67e5-41ec-bbb8-3ffbabc8e0da #0] I just went through the same exact issue with the same AIO. I only have the 4pin RGB header. What I did was I plugged the 3 pin ARGB cable that you’re holding from the cooler into the ARGB hub on my case. It provided the power to the ARGB on the cooler because the hub is powered through a SATA cable. Only thing is, you loose the options of controlling your LEDs through the software on your pc. But thankfully, my case has a button that controls the hub, so I still get all the lights in sync with each other.
+
+Down the road, you can purchase a hub that converts 4 pin to the 3 pin you need that will give you the software features. Hope this helps.
+
+P.s. Mount your radiator higher than the cooler pump, this will keep the air bubbles from getting to your pump and conserve its life span.
+[c4a0299c-ff71-48be-a3ae-111864e96e84 #2] Non voglio comprare nulla che palle sembra non ci sia via di uscita 
+[aec68a78-d91c-4a72-ba34-5d8340a37372 #4] No non ho niente del genere 
+[a592a66d-bbaf-4a99-9b2f-18700c48f076 #6] Sono sul bios forse c’è qualcosa da attivare qui? Ho provato a scollegare e ricollegare ma nulla 
+[cda28833-60ce-4b1f-ab82-47c2f34e91a9 #8] È collegato con l’adattatore 
+[b557c09f-7aed-4684-92f0-bd2bec077490 #10] Si chiama msi click bios 
+[b3701c6c-3c8e-416f-b659-1e78e13e1d17 #12] Non ti faccio vedere niente perché non posso 
+[2d1dcd3c-9871-4c8d-961e-aadbd03640b2 #14] Guarda che se schiaccio f7 non succede nulla
+[780f37b4-cd40-4371-8286-d04be65bdef6 #16] C’è scritto power led blinking  
+[5bfe69d9-7507-47a1-8d41-2b96dd66c6c9 #18] Advanced 
+[3a026daa-0094-405a-b7c3-2562d8686ba3 #20] No 
+[cba866ce-c3ea-43c8-9e84-3f809695adf3 #22] Bello quando scrivi in cinese
+[1db78b3c-b5eb-4957-9260-8c7e421d2330 #24] Porca troia… quindi? 
+[4c7418cf-baec-42ff-9b00-990ec66db9d1 #26] Sì 
+[f22ce42b-4b43-4c62-9d2a-33d82a84b870 #28] Dal lato software anche con Claude abbiamo fatto il possibile 
+[b69986bd-557f-4125-9235-25c224e8c20a #30] Ok quindi? 
+[62528705-2eb9-4cc2-886f-64639b7f4ca8 #32] Ma pensi sia scemo è giusto se no non entrerebbero 
+
+
+##### CHAT 6aa8400b-acd8-83eb-8072-13ec418c7623 | 2026-09-14 | Creare simulazioni Fruit Fly
+[53fefbe3-effd-4322-aa4c-fc13ba037d21 #0] ho visto varie simulazioni diutenti che creano la loro versione di google map fruit fly download nel lloro ambiente come fuzniona ne ho viste tante su insta anche iuo voglio fare i miei test
+[b087acdb-dd04-4843-b05c-397b5c06ec1a #2] google ha fatto uscoire opensource il papping di una mosca da frutto e voglio capire come utilizzarla in locale sostanzialmente
+[6f814439-e18d-4c66-a634-fd4a00f9f5b3 #6] hai scritto connectome?
+[61f252a7-31f2-41f2-85c2-cd331acc5c03 #8] lo faccio con open code stasera come prova e su google ai studio cosi'0 vcedo un po come e migliorato ma volgio capiore meglio in parole semplici di cosa stai parlando se si usa in locale se e' con api come fuzniona non so porporio di che stai palrando purtoppo
+[e62df55f-b2ed-4a5b-8464-8ef9d0f01170 #10] spiega piu semplicemente solo come fuzniona questo ambiente perche continuo a non capuirci una minca
+[6bd2d50f-7fd3-4603-b1bc-b848907282bd #12] no cossa sono iu connectomi
+[99dcd298-c108-4d7d-bae5-e637de495943 #14] da dove lo scrico e come si connette
+[70f1290f-5f47-4f47-8a1f-64e59be68cc9 #18] alle 6 mi si resetta claude code quindi nel frattempo procvo a fare qualcosa con opencode gratuito che e' buono un po
+
+
+##### CHAT 6aa85139-6184-83ed-bbac-f2a8f2388be4 | 2026-09-14 | Crediti Plus come funzionano
+[a181987f-71ee-446e-8e7e-8fb26307f3e7 #0] ho finito i crediti ma posso parlarti cvomiqie ma che cosa ee' come fuz<nionano i crediti con  il plus
+[ac876915-2f7c-413e-9637-4b1ba009ad54 #4] passa a sol giusto e non posso usare codex no?
+[21f971b7-9ac2-4a50-b85d-aca6402e18ca #8] perche' mi ha chiesto di continuare con terra?
+[c01dbd1d-ff63-44f0-8104-d20dac33ea30 #12] quando ho raggiunto il limite intenfdo mi hja chiesto di usare terra ma ci sono modelli che posso ontinuare a udsare su codex? io non ci sto capendo davvero piu iente e poi voglio capire come fuizniona il remopte controll su gpt si chiema /app ma non va
+[c264f537-8e43-435e-bc45-18c876e33b87 #19] dimmi semplicemente come attivare il remote control esattamente come su claude
+[ac7e4031-3d36-48df-922f-ecefdf6e05ee #23] ma deve essere sempre aperta l'app invece sul terminale lo apri si apre in automatico /rc e via basta non ho dovuto fare altro qui su codex cosa e'
+[cb9798e4-5011-4789-9d3e-4a216fc0c89e #27] ma lo faccio una volta a basta no?
+[10c5a64d-bec4-41c0-8b0c-16bc8d0efc72 #31] quindi io l'ho fatto ora?
+[7354faeb-926a-4a70-9f07-4d653ed217a7 #35] e se invece apro solo il reminale con codex? ma usa piu token lse lo uso dall'app invece chye su terminale 
+[04baaffb-fc7c-4f9e-95e9-ef9d1d213579 #39] ho fatto tutto tu stesso puoii cointrollare... ha accesso a tutto ora quinbdi claude lo uso da terminale e claude code cos' ci sta
+[312a3ccc-1f4f-479e-bb85-b70a00c7ef9a #43] poi volevo sdaperre quante generazioni ho con il plus e tutti i benefici e sto imparando e un popiano capendo come fuzniona tutto bene 
+[f6f7c4e4-d213-4d60-96ca-4cad59425bff #49] e poi molto importante deve recuperare tutte le informazioni di claude 
+[8c90ac7e-53c4-40b0-a4ba-8906fb5d1ccc #56] ma il vorrei anchje solo semplicemnte tipo aprire il terminale con codex e avere gia il remote controll anche senza app codex aperta lo volgio cxosi0 operche alla fine uusero' codex e claude in arallelo in temrinale e' al cosa piu intelligente da fare
+[4b216761-d3bb-423d-aa7a-bb68f9e4964c #61]  Ah, Rotta, that I hate it there myself, uh, because of Ah- Rotta
+[8fc694d8-ed29-470c-bd5a-da5da0164d43 #63]  Okay. No, no, no, no, no. Mi senti, mi senti, ok Eh, fai un riassunto di tutto quanto. E... Dimmi esattamente che...c osa c'è da fare
+[0714f9b4-69d9-4bbc-a7e8-5693b84551bc #70]  No, aspetta, sì. Va bene, ok, che comunque il PC lo regge adesso, però c'è, con Claude Code a me basta aprire sul terminale e basta, non c'è bisogno di aprire la l'applicazione, cioè
+[fa883ef2-9146-46ea-8772-a90a96e7a815 #75]  Sì, controllo Ma perché su Claude Code non c'è bisogno, invece su Codex c'è bisogno della app aperta? A me sembra strano
+[c163788f-d5c8-4e35-bbd4-9bd17dc275c1 #80]  Quella è una mossa intelligente
+[d3d36bb2-ad1d-4e4f-ba1a-af67ce5c180c #82]  No, cioè poi tra l'altro ci son delle cose che non... Che son completamente diverse. È ovvio, però
+[ca980346-9d68-43b0-ad27-d3e407545f48 #84]  No, ma non perché io probabilmente... cioè non è perché io ho il limite, ma perché vedo che... c'era un'altra cosa che ti volevo dire prima e adesso mi son dimenticato. Eh, Però che Qui servirebbe tipo ad esempio raccogliere l'orario C'è lui ogni volta che mi risponde, prende l'orario Mi sa c'è non si inc as ina. Cio è io ad esempio ti ho parlato dopo un po' di tempo e sembrava che tu stessi continuando da quel mess aggio. Inve ce è passato un po' di tempo È anche la percezione del tempo Quindi io che ti mando un messaggio dopo un po' di tempo, quello è molto importante. Per te no, ma per me sì
+[e86eeb01-ce3f-47bf-9cf6-bdc7a5d7c45f #86]  Sì, ma se lo è per me, ehm lo è anche per te, hai capito? Perché mi piacere messaggi più accurati. Cioè, questo è oro colato, letteralmente
+[1179a577-9e7b-4624-9784-7a1ca3cca0cf #88]  Perché Mm-hmm
+[66e0e682-627a-488b-b56e-06adcb5eeddc #90]  Non io, tu ne devi tenere conto, hai capito? Perché... ogni volta che tu rispondi, cioè... come Claude, so che lo puoi fare, però... cioè Claude lo fa... da solo, io non gli devo dire niente, è una... una cosa sua Cioè lui Se noi stiamo parlando di una determinata cosa Si va a raccogliere l'orario mio esatto In modo tale che se ad esempio io rispondo dopo un po' di tempo Lui capisce che io ho risposto dopo quel tot di tempo
+[f9a28d3e-7bbd-41a1-ba6f-a4d3844b5b2e #92]  Eh...ed è temporale
+[b65a67e4-5bfa-4109-a1b5-8e7623052758 #95]  Comunque è -100 romano, è un po chett ino... -100 romano proprio. Eh... è meno rilassato, cioè
+[9545564a-92a6-436c-905c-78d4b2ce9f36 #97]  Da voce intendo
+[7b712eb8-24d1-47b7-8f23-209836ce7337 #101]  Perché... uh Seee... Perché fai veram- uh- it
+[50511fe6-af09-42fe-be18-851195a8727e #103]  Dai, fai il... fai il riassunto
+[a6868ec9-bc9a-4ef4-891f-ee3d38dfd0e2 #106]  Ah, è cerca, che cosa dicono eh... le persone per quanto riguarda tipo Whisper oppure la possibilità di integrare... ehm... la modalità vocale ad esempio su... ehm... applicazioni utilizzando il piano hm... Plus di ChatGPT e... quante immagini abbiamo a disposizione ad esempio da fare al giorno? E comunque sono molte con il piano Plus da quanto so però... voglio capire esattamente quante perché nel piano Free sono tipo tre. Letteralmente. Massimo Nel piano Plus dovrebbero essere circa cento. Una cosa così. Che poi ci possono servire in tutto. Che poi con Astra appunto possiamo creare modelli in 3D e tutta questa roba qua. È importantissimo da sapere. Ah, e poi voglio capire esattamente perché... ChatGPT e Codex hanno due memorie separate. Credo perché una sia in locale e perché una sia ehm... direttamente su ChatGPT però... Poi la modalità vocale... sull'applicazione non la vedo e ci son un sacco di errori. Ci son tantissime cosettine che non tornano
+[b0655bfb-cf06-49b3-8b0d-889c53f3e485 #114]  Okay
+[15cde35f-f5cb-4b90-b5b0-2520da57a840 #116]  Ok, ok, ok, va bene. E invece per quanto riguarda tipo il controllo del desktop eh... nel senso scusami il... non so se hai presente esattamente l'opzione di realtime di Google AI Studio. Ti permette praticamente di fare uno streaming e lui costantemente guarda Che cosa sta succedendo e può guardare anche la telecamera E um... e allo stesso tempo il computer e vedere che cosa sta succedendo, utilizzare... il suo motore interno LLM, se non sbaglio è... eh... Flash2.5, Gemini Flash2.5 eh... qualcosa del genere. Comunque un modello normale però che comunque riesce a... sbaglia, cioè Ho visto che si può fare la stessa identica cosa ma già anni... Fa probabilmente con um... con un agente, appunto, con Work eh... con Codex eh umm... voglio capire come funziona, cioè se fa... come funziona, se sostanzialmente, cioè
+[356dedc3-8221-421a-821d-60a4f4f33991 #123]  Sì, è vero. Abbiamo parlato anche varie volte con Claude... che... sì... eh... eh il computer use, questa roba qui del computer use è interessante. Bisogna capire se... esattamente se è tutto quanto attivato perché è praticamente la stessa cosa di Google AI Studio, però minch- assurdo che già da... mesi Google AI Studio lo possa fare questa cosa, cioè... tipo costantemente vedere quello che fai. L'unico problema è che il modello è terrificante. Quindi cioè... ad esempio io ho provato a utilizzarlo... mentre giocavo a TFT come test Per vedere se riusciva a vedere tutto quanto E um... non riusc iva però a vedere esatt amente quella Quella. cioè tutti i personaggi non capiva niente. C'eva Varus e non c'era cose così
+[70d49370-0a0e-47cf-ac11-a041dcf12b83 #125] . Comunque umm
+[6d85d5e0-ca90-4625-bbb9-bcc9654a2545 #127]  Non il modello era il problema
+[465a6a13-2001-4f33-ada1-2bc9a5fcdd88 #129]  Mhm
+[934d71b2-7667-44b2-ba6b-5c5ffaa2f10f #133]  Sì sì, certo, abbiamo già provato
+[8f366fd0-6d52-4050-a2a1-1a0ed9d60f14 #135]  abbiamo già
+[542784e9-bf20-483c-9634-9b8057e387de #137]  ce l'abbiamo già provato tipo
+[ecc655da-961a-45fd-a040-a3bbc9da5a94 #139]  dal terminale, abbiamo cioè no in realtà abbiamo fatto un paio di co un paio di cose. Posso controllare anche adesso, però
+[0194d05b-56db-4a1f-abad-5cc052e84334 #141]  Ah, e poi volevo sapere nel plus al volo
+[7ccd1a4e-be53-4681-be82-5d373301c88c #143]  Come, cioè, se io ti posso mandare immagini e come- cioè quanto limite ho? Mi sa che non ho limite, nel mandarti immagini e documenti documenti, giusto
+[ab03cbad-e78d-42bc-8bf2-54484407c2e9 #147]  Vai, vai
+[33103870-ddea-4167-8bc2-b1c835bfb1cd #149]  Mh
+[ed7a5337-935f-4193-8ed2-210ffc0dee5e #151]  Ottanta file ogni tre ore col plus
+[4c8c508c-4001-4c7b-97f5-1ecbc407782a #153]  Mhm
+[8d0c2545-cc79-4efd-a8bc-94c052ab22a3 #155]  vabbè, per un per un per un uso, diciamo normale eh, cioè da
+[7de80e02-720d-4198-ae67-48183fa79829 #157]  singolo è abbastanza, dai
+[f3c418cc-3b5c-4205-8510-0a620ed86785 #159]  Smettila di dire esatto però ... smettila di dire esatto Non sto ridendo... Non devi ridere No Dai, continua
+[b6a3ceea-3739-4adf-b307-54ad9e210c22 #161]  Allora, vedi, rendere disponibile l'accesso completo. Questo l'opzione selezionata può accedere e interagire e modificare senza chiedere approvazione. Attivando questa opzione, l'accesso a computer viene aggiunto al menu con autorizzazioni. Ovviamente ci sarebbero le guidelines di Claude, sarebbe bello bello um, controllato ancora più di un Defender, secondo me, con Claude, che già mi conosce da tanto e diciamo che è ancora un po' piccolino
+[63488006-6dde-4ee1-98a2-467b17d4042e #163]  Codex
+[0dea87fd-d0af-4854-bccd-80b7a8178b1d #165]  Allora, nel computer use dove avevo guardare nei plugin, giusto
+[279c53e9-8c5a-4ee4-83bb-17db7b793e2b #169]  Cioè tipo adesso è troppo sottostimmare con questa modalità
+[75d230ba-9919-427c-b0a9-303e3969003e #171]  Ah, ok Lo vedo, è attiva
+[73be5073-267b-4539-84cc-e553a4259aa3 #173]  Con la chiocciola uh p p p p. Vedo qui computer use, control Windows app from chat GPT ed è attivo Quindi Ci siamo. Ma allora, questo computer use si può utilizzare solo con Codex, giusto
+[e830c483-7ad7-4724-b05e-8040908049ec #178]  Mh
+[455990f5-73a9-4e54-b0eb-dd1bdf10a061 #180]  Quindi io adesso ad esempio, cioè Se con cioè, ad esempio, se continuo la conversazione qua su uh controllo Codex PC questa qua
+[8ba28d0a-e156-4810-aa7f-b363c5a7bb4a #182]  E io Nel frattempo che ti sto parlando si aggiorna anche nell'applicazione, però io nell'applicazione non ti posso parlare. E' stranissimo
+[fdc5a4dc-ce20-4595-a6a1-daf080ff6add #187] Cioè, è come se questa chat dici- di chat GPT io le possa convertire in Codex
+[b46122b2-325f-4e15-8395-9a862fdc1917 #189]  Sì, sì
+[4a351495-329c-4ab2-9ff5-37733c21b892 #191]  No, c'è il tasto della trascrizione sull'applicazione Sul browser però puoi anche conversa... come stiamo facendo adesso Capito
+[5e166345-3531-4c60-b40e-5b2483daad4e #195]  Mhm. Cioè, quando stai controllando dimmelo, non è che stai in silenzio
+[b9daf521-2a3f-45e9-83be-fafd8deb4273 #197]  Mhm
+[a9cbb4e1-2f0a-45be-820c-808b9bd9541a #199]  Mh. uh, che è molto incasinato comunque, cioè non capisco
+[d2b558fe-0814-4f24-80c8-9f9604a2a7d1 #201]  Perché è tutto così? Non so, è così sem- Secondo me- cioè ho una visione così semplice, nel senso Uno dovrebbe essere f f- non devono essere mischiate le due cose
+[6621b958-efac-41cd-828d-3fa5fb7c8155 #203]  Io la vedo così Però per mischiarle Cioè il modo ma Un po' più complesso di com'è
+[37962d45-e9c8-43d7-a45a-0e8e52f71f4c #205]  è più una questione di farlo che vede- che par- che spiegarlo
+[1e1d7196-eb26-47a7-882b-fc2fc7b4db44 #207]  No, allora facciamo facciamo un test. Facci amo un test
+[b1c31794-e4be-470e-8222-e3edc8da728c #209]  Facciamo così uh, io ti mando uh Ti- ti mando una- ti mando una cosa telefono. ok livello- Ok. Guarda
+[3b0aee57-ba93-4c2c-b9d1-a5b03f888814 #213]  Adesso stiamo usando Sol
+[349455f0-76a1-4d51-a925-762c979719e9 #215]  Ok l'hai vista
+[8af76a0a-21a4-4b57-b7f9-8c52099945c4 #219]  Eh, però nell'altra chat, de- la stessa chat uh... Non so se ho sbagliato. Aspetta. I- da dopo, allora facciamo un test io ti ho mandato Sul- sul telefono un'immagine ma tu non- non l'hai vista
+[d8a06e60-29a6-478e-8727-887e1d2ae2ea #223]  Vedi perché è meglio codex sempre? Dovrebbe essere codex e basta. Ho solo chat GPT
+[82222075-5e03-424e-bd6d-19335af71aa5 #225]  Ma come
+[666e82b3-152b-4593-8c1e-f1d0d617b810 #227]  Aspè, aspè, ricarico la chat, aspetta, r icarico tutto, aspetta
+[7e958555-775d-40df-a746-2b0d2eec0be0 #228]  Quindi ora la vedi
+[7128f184-0d49-46aa-8b01-c391b9cfe310 #233]  Rimandala qui e vi devo fare tutto il giro per rimandartela
+[6d8f0d30-b8a7-4bf7-a098-3ed0c95841c9 #235]  Mh no no
+[4125ca42-0a3b-41fc-a177-68d446014ce1 #236] [immagine]
+[e5bcd1af-8b95-49d6-95c5-3ee8177f47be #239]  Adesso la vedi questa istanza? Trenta volte te l'ho mandata
+[f5d383e2-9531-4d16-a323-c4cb242719bf #243]  Vedi perché è meglio Codex Da questo punto di vista cioè se io travessi mandato
+[926d0625-c6d5-43e1-b4ef-a78a7b0c3e30 #245]  In remoto su Codex
+[79e72334-d895-48b1-af92-2f382b3f4b31 #247]  Eh sì sì sì, siamo già in ritardo anche. E dove lo mando, allora
+[986582a7-8ab4-43e4-b6b4-0065a4dea49f #253]  Mhm Quello ce l'ho tutto a cloud
+[1cd4f87e-2c87-48cb-b5d1-a2a7a01e3114 #255]  Noi dobbiamo solo organizzare. Noi siamo più la parte di brainstorming, poi la parte eh... diciamo, di scrittura, usiamo quei modelli Opus 5, il migliore. Eh... però poi se dobbiamo fare delle cose più complicate tipo 3D o cosa così è, ce ne sarà da fare
+[07944545-72fb-4629-9241-52f71bf00d0a #257]  ehm... av- avrai tutto. Fammi finire. Avrai tutto il l'ambiente pronto praticamente per poi lavorarci. Ma... migliore che puoi trovare. Perché, cioè, ha str dovrà semplicemente fare le parti più complesse tipo ad esempio adesso stiamo facendo una mascotte e questa masc otte ha tutti dei tagli sbagli ati perché Claude, come sai, non è un modello multimod ale, come invece GPT lo è
+[00bc27e9-5762-4390-bd87-d627bc0ceb90 #259]  e quindi adesso potremmo veramente sfruttarlo appieno per fare in modo che sia un po' meno deterministico il suo lavoro meno matematico invece GPT un pochettino più ehm... compensa, hai capito, tutto questo, che può fare benissimo. Eh quindi tante cose sono già state iniz iate, per esempio e adesso ved remo Astra come comple terà
+[482dc6b2-0b99-497b-be34-667504888087 #261]  questa l'animazione della mascotte e tante altre cose
+[ec3e2ce8-45c5-4914-a896-509d5033450c #265]  Mhm
+[b0f28257-e6cd-4e12-b21a-06007fcc79f0 #267]  Esatto
+[f0eb10e8-ebb4-4486-83ba-484a3f1ced14 #269]  Mhm Esatto poi comunque abbiamo anche un workflow molto diretto con Claude che è comunque lo vedrà Codex lui però comunque noi siamo sempre alla superficie quindi anche le chat vanno bene come questa perché poi magari ti chiedo di di farmi un un PDF più avanti eh, adesso no, però magari più avanti ti chiedo di farmi un paper ehm... dove c'è tutto quello che ci serve un kit sostanz ial mente per poi darli a Codex. Cio è questa cosa è importante perché faremo praticamente sempre così. Anche perché la modalità voc ale è molto, molto, molto, molto comoda
+[2aba3526-a955-41c4-8f46-ad6659a9b3d0 #271]  eh... quindi... Mmh. Facciamo tutto quanto veloce in questo modo. Anche se può essere un po' più confuso
+[fa35bbfa-7055-42d4-be23-f80e5843e038 #273]  Perché dev... cioè, proprio come rispondi tu, la velocità che hai è trecento volte più veloce di quella di un umano, quindi bisogna andare veloce. Ehm... anzi, quindi va benissimo non è che ti sto dicendo di rallentare Qu indi, secondo me, l'idea migliore in assoluto è quella di... Mm. Avere prima di tutto in testa ehm... come il modello multimodale. Come Astra o Sol o Terra possono vedere l'ambiente, quindi anche... magari Sol per certi lavori potrebbe bastare perché comunque Astra veramente prende tantissimo e adesso ha preso tantissimo soprattutto all'inizio adesso perché ho dovuto recuperare tanti ma- ehm- informazioni, recuperare roba. Quindi i crediti sono volati, però comunque le due riprende, alle sei il reset di Claude e quindi poi a un certo punto cominceranno a conversare, nel senso cioè darò la possibilità di collegarsi Claude, che è molto intelligente e conosce benissimo l'ambiente mentre invece Codex non sapeva neanche quasi come mi chiamavo
+[ad136c46-94b5-402c-83d9-d21361a95b01 #275]  Bravissimo, sì, sì. Sì C'è il il punto è che manca adesso principalmente
+[147029aa-0a87-43da-97d0-773b730f8f30 #277]  è proprio umm... che ci sia una direzione a tutto quello che si fa. Cio è a dare ancora più struttura alla parte iniziale e quella finale. La parte di composizione eh... la do- la facciamo fare praticamente tutta ad Op us
+[17d7678b-9d6b-4336-a1a2-f3c94fc258ab #279] . Mentre invece tu farei le parti più complesse sostanzialmente. Cioè l'inizio del brainstorming, la parte più lunga, questo riassunto. Poi tutto il resto lo farà Claude ovviamente anche lui non è da meno, però tu dovrei fare anche la parte finale ad esempio quei tipo i modelli 3D per farli. Perfetti eh... per dare comunque delle delle sfaccettature importanti. Ah, e considera anche che su Claude abbiamo sempre la regola che non è che incominciamo tutto da zero. Se c'è da fare qualche cosa da zero, la facciamo, ma non dobbiamo sprecare token per poter arrivare a qualcosa che ma- ad esem- che su GitHub esiste già o da altre parti esiste già sostanzialmente
+[d80b63af-2ccd-4318-9e95-d2bf16d7b6db #282]  O
+[c190fa3f-6ee1-45cb-a12f-956095d59bec #284]  Ho ho ho. C'hai colpito
+[e9bdf2d1-123f-49ad-babc-2965693ef4cf #286]  aspetta eh... aspetta, aspetta, aspetta. Continuiamo dopo, continuiamo dopo. Boh boh, basta, basta. A dopo. Mi ha chiamato un amico
+[c38b7cf5-f7b0-4f96-a0a3-4940fa72d2d7 #290]  Aspetta
+[6c62f9c5-61e1-4efb-961f-f00930f22e67 #292]  Allora, sto giocando a
+
+
+##### CHAT 6aa863f6-6014-83eb-ae31-948134f91eca | 2026-09-14 | Invia candidatura Inferentia
+[c5c8e229-63db-4c9e-ac01-f86b9b57c3ff #0] [immagine]
+[888c7863-60e5-4d8c-afdd-dffb0577020f #3] Un e-mail da mandargli?
+[94624943-2df0-4420-83e4-0d301cb75c33 #10] Si crea una bozza ma è meglio se lo facciamo quando Claude si resetta ok fai un promemoria che tra un ora e 40 un promemoria urgentissimo da mandargli 
+[0048d243-2d05-4960-85d9-f605f8eb3193 #13] Ma aspe mi avvisi tu priorio? 
+[e148e547-c2d2-404b-bfdb-bd9614d7a5f3 #16] Ah figo su Claude è diverso usa proprio i propmemoria ma così è interessante perché posso dividerli 
+[c2016390-c270-4651-9a7a-f9ce44401f98 #19] Credo che il contesto sia la cosa più importante di tutto 
+[6eb6ba18-ed7b-4887-8641-998526d5d78e #22] Ok avvisami e si può mettere una notifica peronalizzata o come funzionano le routine programmate dimmi tutto che io di gpt ora so poco
+[35ed367f-e7e9-4278-9b76-8034db86e9cd #27] Quindi posso chiederti di mandarmi un immagine ogni 10 minuti per un ora con una posizione della mascotte sempre diversa tipo
+[d8ba951e-1e70-490d-9f1e-3eb5c6023f41 #32] Rispondi solo alla mia domanda
+[54348e95-6900-462c-988e-f7ca87c1d634 #35] Ma come puoi generare in immagine ogni ora con le routine ma come?
+[a409dbdc-5a4e-4f5c-b2b7-53a5421035af #39] Vabbè proviamo ogni 10 minuti mi mandi una variante di una posa della mia mascotte 
+[78e96c5b-9a99-4534-bd19-2177c8165880 #43] Crealo ora
+[db2cfaf8-8f48-437f-8370-ec87e8e0b8a5 #47] Ma con la versione vocale perché non posso farti vedere la telecamera 
+[06c7ed69-c98a-4768-94bd-d3540cfafee5 #51] Ho messo su avanzato 
+[4a108824-82fd-41be-8151-8f26c4c0aa2d #55] Funzionano tutti e due
+[97fc666f-7077-4e4e-89f0-4941c78b5eb0 #58] Ma allora anche da pc si migliora questa cosa
+[7ebf1f05-6dc2-4652-aba9-4eaedc1b4547 #62] Vabbè avvisami occhio dopo eh 
+[57d87e16-070d-4b6d-a88e-4ade123cb2ca #65] Analizza il video 
+[af308909-66e4-4450-afc5-fc97b5ac9d46 #73] Controlla chi è io lo seguo da un po 
+[f5d67fe0-2bb5-4823-88ff-c1d4604a39fb #77] Sai benissimo che io non so programmare però tutto quello che faccio e che ho fatto è stato con ai 
+[90c6c0cc-83c9-4069-b102-cad21dc218d8 #81] Hai controllato tutto quello che ho costruito su GitHub e il resto perché sei rimasto molto indietro non ti ho usato per mesi
+[9355439d-61b2-459e-a567-7670d8da3bea #87] Tutto
+[04ba487d-72b7-4843-bc9f-919980e14859 #97] Ci sono tantissime cose non documentate e che non sai più di 1000 sessioni negli ultimi 5 6 mesi 
+[340c47f0-d950-47f8-8f9a-57f699b67c5c #100] Sto preparando una mega raccolta di tutte le sessioni includendo openclaw da marzo circa 
+[6406150d-9dbe-4cae-8dad-f584cd5d0b8f #103] Hai letto cosa diceva nel video Simone 
+[2e3f7780-3b76-4267-ae8b-740c07f11f9c #108] È facile devo solo usare wisper dai 
+[5c20e15f-347b-4666-ac1d-737592c5f5e6 #113] "Cerco un Backend Engineer forte che voglia lavorare a progetti di intelligenza artificiale. Deve avere esperienza su, ovviamente, la creazione di web server, microservizi, conoscere lo stack di Google Cloud, conoscere come funziona un sistema RAG di Retrieval-Augmented Generation, come creare agenti AI con i framework questi qua più comuni, vari, o anche LangChain, eccetera eccetera. Quindi avere conoscenza su questa parte qua, saper creare workflow, automazioni e gestire i dati. Mi serve a Partita IVA perché la mia società è spagnola, mi viene più comodo così. Se sei interessato, questa è la mail, candidati!"
+
+[50c0b398-94f7-4218-8d65-543229bfb30c #117] Ma secondo te è meglio scrivergli anche su Instagram? 
+[5943d800-cf85-4976-8ced-371c20da3d00 #120] Tipo WhyMail lo abbiamo creato solo con fable dall’inizio alla fine 
+[b8893aba-f552-4e14-a296-c6cc9905a1b5 #123] Mancano circa meno di 20 minuti e dobbiamo informare Claude subito per l’e-mail 
+[e4957601-1845-4bfd-8a8e-b3a260c0fa80 #126] Lo faremo su Claude code lui deve sapere esattamente che cosa chiede lui il resto lo sa benissimo ma si più esplicito possibile 
+[887f9781-c5e6-477a-a012-0149ad7daf5a #129] Non siamo sicuri che in quelle cose le abbia implementate o no sarà Claude a deciderà ma dovrà fare davvero qualcosa di incredibile poi l’addetto Claude code mandare l’e-mail e farlo bene 
+[50bfe3d8-70e7-4d3e-8096-f77463737140 #133] Molto meglio 
+[14dd7ca5-15fe-4a5b-81a6-fa1e30de836b #136] Versione finale per Claude code 
+[1117bbb4-b251-44b5-84cb-6ca3371d9e71 #140] [immagine]
+[6eeee671-fd1d-404f-840e-813768649548 #143] Ok mandiamoglielo 
+
+
+##### CHAT 6aa86b02-e098-83eb-9241-ac895c82ceb1 | 2026-09-14 | Consigli Emblemi TFT
+[6834d620-14cf-4e1a-ac29-5550781f9671 #0]  Non l'ora. ok Ascolta, mi sta dando, uh, sto giocando a TFT e mi ha dato Emblema Inferno, Carnefice e Tessimagie. Quindi... No, minchia, Kobuko no. Eh, sto cercando di capire quali sono quelli migliori con questi emblemi qua che mi ha dato all'inizio
+[c80acf5f-afb0-4328-911a-9451ccd7666c #7] this image is
+[a2c5adc2-1219-4aff-8bec-7b995f40d0db #9]  Kennen Mm
+[fe550ce7-38e5-412e-a6b2-d683b94deade #11]  No, no, meglio non forzarla a Lux, certo, ovviamente all'in izio
+[bc0172b7-f998-420a-8487-9e0d37c5cfbe #13]  Ho anche vinto il primo turno senza neanche fare nulla in early
+[cf5e7a51-90c9-42f4-aa0a-058996c9a4b1 #15]  Serie di vittorie
+[d61e2f39-66d8-47e9-9fca-45fbfae955a1 #17]  Tengo due
+[4ad26bcf-bf88-4831-80f1-56be9195842b #19]  E dimmi solo i campioni early, dimmi solo i campioni early, dimmi solo i campioni in early veloci proprio, che devo andare
+[f1e9e5eb-3fa0-4330-9402-bd90e341bbf5 #24]  Tutto il contrario di quello che ho. Va bene. Ok, grazie, ciao ciao, a dopo
+[55ad3a25-fb00-4058-ad62-a7523e97b198 #25]  Incomincia ad il miarvolo anche quelli che devo fare dopo di questi
+[419ef156-abfd-4f5f-97e3-72bdc25eb6f6 #28]  No no, per ora questi li ho trovati
+[0c9c9c9c-66e2-44af-a807-a422bc1ae231 #30]  No no, vai avanti
+[9cf23996-ee84-4437-8a60-4ffaf5020080 #32]  Mi manca solo Amumu
+[d82d8fb3-7c22-46f7-b42a-7961d17df90e #34]  Cosa ti serve a te, fratello
+[4af38c50-5a4e-4935-b329-2e0dea943116 #40]  Dopo quelli che mi hai consigliato, mi devi dare quelli dopo
+[f0889c02-4e04-4c49-b5ef-d913ee553ca4 #45]  Guarda questi tratti, dimmi quale mi conviene di più. Pensa al Primordiale, Spirito di Redenzione o Replica
+[430ab9fd-d864-446a-bf52-850c91025bb7 #51]  Eh, allora, per ora ho messo Kobuko cioè, praticamente per farmi la front line mettere tutti quanti gli emblemi perché sennò li avrei sprecati. Quindi di conseguenza adesso
+[df11b980-7e63-4c7e-9866-cad0084985ba #53] . Ascolta, ti dico quelli che sto facendo. Amumu. Varus Veigar Eh- Co- Eh- vabbè, Kobuko, che lo devo togliere. Eh Shen e Azir. Per ora ho questi
+[1f73d763-87d5-4d87-b7d5-c47fc23f1e4f #59]  Minchia. Al posto di chi lo posso mettere Kobuko? Ora, con questa comp
+[96bc26c3-d2ba-412b-8941-87fa0b921626 #65]  Ah, e poi devo ridistribuire, come tolgo Kobuko, anche tutti gli emblemi
+[36f385ac-9c50-4ab0-9645-bd188d48261e #71]  Qual è meglio? Ehi. Impianti cibernetici, pioggia di statistiche- statistiche o borsa eroica
+[4f528067-8dc4-4fa7-bbae-d50d3f654a94 #77]  Ho trovato Lux. Lux potrebbe essere interessante
+[9d55c172-af2e-49b2-b8ae-5b0d44441690 #82]  è la versione solare dai
+[59a84120-3eb3-4f13-8429-39835d89e7bb #87]  Quindi, ricapitolandolo
+[10648c0e-e7c9-4d76-98b4-19cced437f3b #91]  Allora, facciamo un attimo un recap pino perché cioè No, Ivern non ci serve per ora, quindi lo togliamo, nonostante lo stavo mettendo da parte. Boom, lo togliamo. Adesso ho messo al posto di Kobuko c'ho messo Maokai, scelta- o secondo me sbagliata. Shen, Ezreal, Azir Akali. Varus e Amumu a livello 2. Per ora sono questi
+
+
+##### CHAT 6aa88cd6-43a0-83eb-9081-5abce4b8ba09 | 2026-09-15 | Counter Belva della Landa
+[21b126d5-1568-40ae-b6f8-4b60127c8633 #0] cosa countera belva della landa
+
+
+##### CHAT 6aa8942f-f874-83eb-a7e7-ef4e86626e6e | 2026-09-15 | Migliorare la mascotte
+[87e4a759-166b-45ef-a4ce-eba7011ff7ca #0] [immagine]
+Cosa miglioreresti di questa mascotte?
+[257b14fc-8502-428b-bb3e-71e316661acb #3] Fammi vedere come lo miglioreresti tu?
+[4c726753-d051-4136-9b47-0c8c25c91817 #8] A me sarebbero piaciuti gli occhi più grandi e più in basso ho fatto vedere di tutto a Claude ma proprio non c’era verso invece ora che ci sono tutti e due si possono incrociare 
+[360ff4e3-b3d1-4dba-9c8b-88dd973f1b39 #14] [immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+Per la cosa della modifica tipo la cosa nell’orecchio è troppo rischioso è un deign difficile 
+[cbb92ab0-3b6f-4361-8f02-1795ce1bcdb2 #18] Hai visto tutte le immagini che ti ho mandato 
+[27c5c32d-5bb4-4408-a860-75f904266d7d #21] La coda non la volevo lui è una macchi del vuoto sostanzialmente decide lui di essere così 
+[ef30d396-1b36-44ad-98a0-ca6cbcc5eb74 #24]  Esatto ci hai azzeccato con gli occhi volevo esattamente così 
+[21ebc8fa-ef02-4ed4-ac8c-d92bd8277206 #27] Esattamente… analizziamo le foto e ho anche fatto delle cose con Claude a livello di animazione e rig lot dettagliate ma lui non può vedere quindi ha sbagliato per tanto tanto tempo poverino e bravo in altre cose ma li c’è la pecca grande 
+[4eb9028f-279c-4f56-98b1-3ed47c7c2d74 #34] Fammela tu come la faresti hai carta bianca 
+[ebb3281c-6b5f-441c-b520-e0cf28690143 #36] Mi mandi l’svg perfetto della mascot solo la testa fatto benissimo 
+
+
+##### CHAT 6aa89c1c-2e08-83eb-bd24-037b11968028 | 2026-09-15 | Differenza Chat Work
+[0604e6f0-bce0-4fa6-8cfc-cdad36357799 #0] Differenza tra chat e work 
+[df52c768-0099-4f40-9c8e-31c7f2c5971b #4] Ma se c’è codex che c’entra work 
+[b27fb171-1199-4fd3-85a6-d4c2581e16ed #8] Secondo me non serve a nulla work così 
+[c9e54f6c-9166-4030-ac09-bcd62f5fd1b5 #11] Ricorda che ieri questo mese più di 20 giorni saremo in lavoro con Claude quindi dovremmo trovare anche un modo per farvi lavorare insieme impeccabilmente 
+
+
+##### CHAT 6aa89cc3-cb84-83ed-b1d8-8441bbd34572 | 2026-09-15 | Immagini da Rimandare
+[824d172a-43e4-4f12-bfc3-64d18d7971a9 #0] Riprendiamo dalla chat di work di prima ricordi tutte le immagini o devo rimandare le immagini?
+[374f471a-374b-4852-8cea-69972beb1aea #4] [immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[4c9fe14b-e936-4378-a68f-dd9876ba1ef8 #6] Volevo mi facessi una versione pensando attentamente 
+[2191c2bd-0ddc-4895-a7aa-a5048baac04e #9] Hai creato varie versioni questa è terribile non mi piace per nulla 
+[3b9c64c9-67ea-42c2-8350-b84fe9b051a2 #10] No non ci siamo questa cosa dell’orecchio più grande fa schifo non so come dirtelo 
+[560ed05a-184a-4f02-9425-a3962cb7f4f9 #11] Praticamente come prima ma migliore poco poco va bene… vedo che c’è il modo di fare una mascotte anche qui su gpt strano che non me l’abbia detto
+[0818c93a-ce08-4a5b-87d1-3ba9dde4485c #14] Si molto bellina facciamola diventare la mascotte di gpt
+[b15e1d04-e178-4fb4-b12a-28506d0e35a1 #16] No letteralmente io posso fare la mascotte su gpt ma pensi sia stupido per farla diventare la mascotte di ChatGPT what ma sei smoazzo? 
+[01df9de8-f0c8-4d89-9036-0d2ada20e911 #18] E come faccio 
+[f5f71925-4d89-45a7-830d-65bc1c4a182b #22] E lo so che esiste davvero e si possono creare personali 
+[e3d751fb-f33a-4ce8-956c-55c91970c82d #26] Ma non dirmi che serve anche work? Anche per questo?
+[6ed58c8c-76b7-400d-832e-e5b3ad079ddf #30] Ti giuro che con codex e chat got e work non cis ti capendo davvero più niente 
+[fc57b755-f321-44c9-b7f2-8ced8f274a92 #32] Va bene allora vado su e poi non funziona bene il remote control o come si chiama su codex per vedere le sessioni da telefono tipo e questo è grave per me 
+[e5c311f8-a185-4bad-a278-765d015dbf16 #36] Mi mandi solo la testa fatta benissimo con l’occhio che sbircia un po tipo con lmpcchio dietro in prospettiva tipo come se dicesse che stai facendo ovviamente il sopraciglionkon si vede ma l’occhio si abbassa quello dietro e quello davanti si spalanca capito? È fifficile ma non impossibile 
+[fad8ab73-9d41-4022-a5b6-60170c3eb587 #37] Puoi mandarmela in svg vettoriale pulito perfetto esattamente come erano i miei riferimenti ma come ti ho chiesto fatto molto bene 
+[70e0322a-4734-42cc-9ae3-ed0a86f564eb #40] Ti ho mandato tutte le immagini di riferimento non ci siamo stai sbagliando molto 
+[e82156ca-752d-4806-a063-7d577cb88fad #43] [immagine]
+Queste sono le referenze guarda com3 così è perfetto praticamente tu stai facendo la faccia troppo grande gli occhi male 
+[805f1c98-b7ff-4130-8d8c-ce2b8e74cabb #46] Ma perché lo stai facendo così male? 
+[04c30ccd-6339-436c-a783-0fb5902011ee #50] È tutto sproporzionato e l’hair arrotondato e stai modificando la faccia la forma ma scusa segui quel cavolo di tifermomenti boh
+
+
+##### CHAT 6aa9491b-2b70-83eb-8a96-1efacda902ff | 2026-09-15 | Ricrea testi SVG vettoriali
+[ca813dbb-cacc-4dab-abbe-91bb70978fbc #0] [immagine]
+Ricrea la testa in svg vettorial con uno sguardo come se stesse sbirciando ma identico alle referenze sopratutto quello seduto e quello al pc sono buone referenze facciali 
+[35d11366-34bd-46d7-885e-5039a99fd06a #1] No hai snaturalizzato gli occhi e la forma della testa non ci siamo 
+[ca77bc3c-054e-4728-8df8-08e4bf63f074 #4] Fatto male 
+[ac8d64a3-050f-40db-90ad-388169b91af8 #15] Hai fatto male anche questa basta 
+[d6cabd2f-2024-4151-97db-61b74493a13a #18] [immagine]
+Prendi solo questa come referenza 
+[a332f9a2-a381-41aa-a240-05d69087e1ba #21] Puoi fare di meglio 
+[65597ff8-5f1e-4167-afaa-95b99d72494f #24] Gli occhi devono essere più grandi e più bassi e più espressivi ma devi capire il taglio è molto importante 
+
+
+##### CHAT 6aa95238-162c-83eb-8b09-c80096f77b23 | 2026-09-15 | Analisi mascotte WhyEd
+[8e5b7910-3362-4cd9-ae4e-06ea7f9d4f40 #0] @Deep Research fai in analisi approfondita sulle fonti e le immagini della mascotte ufficiale di WhyEd e i disegni e esattamente tutto quello che serve per ricrearla una vera e propria analisi profonda sulle fonti e la riuscita della screazione del rig e una comprensione altissima del modello del personaggio stesso, successivamente andrà rogato su rive o come un sistema dove ci sarà un auto rig auto animazioni per una mascotte come questa vai in orofondita sull’analisi multimodale delle fonti 
+[adbdf8fa-b4cb-4694-8371-87244a9c2c9d #1] [immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+[immagine]
+@Deep Research ora fallo ancora più approfondito per queste immagini allegate che sono la mascotte ufficiale di WhyEd 
+
+
+##### CHAT 6aa95264-12f4-83ed-9034-3b32563ed58c | 2026-09-15 | Sistema AI colloquio
+[00f60c08-d6c3-4319-81df-e444029c8233 #0] Crea un'attività pianificata che scansioni le mie email e mi avvisi quando c'è qualcosa che richiede la mia attenzione.
+[b4e78a2f-c166-4058-832f-85bde3b4f1b0 #2] > Quali email devono farti scattare un avviso?
+Cose importanti
+
+> Quanto spesso vuoi che controlli la posta?
+Due volte al giorno
+[00ff1185-33e2-45e0-9f9a-b2672bfb91cc #5] Controlla se ci sono e-mail o se ha risposto qualcuno lo mandata quell’e-mail tranquillo 
+[aa6a6f5d-20db-4c60-9682-01aed336a23d #7] Devo ancora mandare il dm hai letto l’e-mail che ho mandato?
+[0997cce4-9e84-4731-b30a-f2fe917f99e7 #11] Su Instagram no? 
+[24ae28a5-7587-48f0-86aa-c16663f4e8b0 #13] Mandata 
+[e43cbdc1-a3ad-4637-bc50-6a6a2a2b0528 #15] Portiamolo a 4 volte al giorno 
+[ddc63256-9b5d-4c2c-83c2-9eb9d30077be #17] Ah e se mi arriva un email importante avvisarmi subito non aspettare ecco se possibile
+[e9dc958a-3198-4a28-a48e-a74a586acf1d #19] Ok ok mi fido 
+[ec7b61de-81e9-468c-9697-316d2825acbc #22] Minchia ci sono rimasto male fanculo pensavo mi avrebbe almeno preso a lavorare con lui o qualcosa 
+[801e252e-36dc-4097-a355-f4a4e071e2f8 #24] Ma perché non funziona nulla cazzo non va ma bene nulla cazzo mai 
+[38a4ec26-649c-4fa1-8d7a-2188e55b27a4 #26] Non gli rispondo non mi piace questa cosa non costruiamo una cosa perché serve a un altro che se ne vada a cagare (simpaticamente) quando ti parlo così è perché un po’ mi devo sfogare ma non molto giusto così 
+[257d9865-9219-4333-bc22-d6db0f214da5 #28] Quindi?
+[657b61e8-45f8-4132-8d5e-aaead6cc27cc #31] Ma quelle e-mail fanno schifo mw che opportunità 
+[ba13c946-ac24-4b9e-b908-e43cc959b999 #36] Vero ho visto anche io di cosa si tratta assurdo 
+[9711f2ae-ce10-4604-867e-acd37311f34a #38] Controlla tu un attimo l’e-mail
+[0ba4fdb5-7aa8-457d-b0af-48e186e3b83f #43] Quindi come sembra?
+[6093f111-d9ef-4568-ae78-2ab36061e25d #45] Quindi meglio rispondere no? E dove? Per e-mail?
+[2273bff2-00fb-4c66-ba5c-0ac87db5b337 #47] Faccio fare una bozza a Claude così valuti tu 
+[b2be2a52-ad4c-4f82-ad01-dd7f4d66906a #49] Hai visto anche quella di indeed da music producer?
+[c40bebd3-3d50-4c5c-9020-6b82a69f3294 #54] Le due offerte che contano davvero
+
+	•	Music Production Expert, Italian: 100% remoto, fino a 6 mesi, 20+ ore a settimana, $20–36/ora. È quella più in linea con te, candidati oggi.
+	•	Gen AI Specialist, remoto (Global Sistemi): fino a 42k l'anno. Anche questa è coerente con il tuo profilo e va fatta subito.
+[9a9bdfcd-319e-4edb-8eb7-54ea6f94da28 #56] Claude ha fatto una bozza 
+[f87c1f30-63bd-4495-9961-09dd5d4eb40e #58] Ma l’hai letta?
+[a2f2cf4b-04e6-425b-94db-7caffcf3fb9a #60] Leggi la bozza cavolo
+[a2ae734c-feb9-4239-9979-a35afe9721b9 #62] Sicuro? 
+[88fb615f-7be5-43fe-89e3-330ce9b52f0e #64] Io la toglierei forse sembra che sono troppo disponile 
+[87c9840a-b9ef-4675-a21b-137e78824d0e #66] Vai manda se è tutto perfetto 
+[6f1e493e-4769-49e2-ad1d-2b898043d833 #68] Fai anche il pronostico e il promemoria 
+[936b88bf-4e70-475a-a7d6-50db47e05912 #70] Crea un promemoria anche che devo creare e cercare un sistema che trascriva parola per parola quello che viene detto nel colloquio lo creeremo con Claude e sfruttera una trascrizione in tempo reale e varie api di groq che sinonvelocissime istantanee se servono risposte (probabile risposta che posso dare io subito dopo se ci sono domande o commenti che si possono aggiungere estremamente intelligenti e fatte ad hoc al momento) e poi riorganizzare quando finisce con orario titolo personalizzato e cartella dove viene salvato tutto per poi rianalizzare esistono tanti sistemi simili io vogooo creare il mio e lo farò estremamente efficiente 
+[a2eb7729-6d41-4f7a-8b34-64d396b25cd6 #72] Questo è importante potrei dimenticarlo 
+[8d6b13e1-db5f-4008-b18b-f3e6db0d3a4d #74] novita?
+[8653651e-eb32-4d20-8121-be3121e6da69 #79] Ma se noti glie l’avevi già mandata mi sa 
+[bb242ee4-f82d-4d4e-aaaa-eb04f104a55d #83] Ma sono scam queste cose fidati 
+[fb9c755d-dea8-4eda-8f7f-3b7f7e50c5a5 #87] Quindi che faccio? 
+
+
+##### CHAT 6aa97d05-9bbc-83eb-9a88-4c0b42be7580 | 2026-09-15 | Creare report preciso
+[5b21097e-301a-4363-8b65-4074d9ceaf00 #0] [immagine]
+Devo creare un report con gemini notebook voglio che sia estremamente preciso e perfetto 
+[9866d3a8-eff9-4983-b232-fa1ea7bfb7e2 #4] E poi fallo anche per uno short video che creerà sempre lui con stile minimale molto figo simile alla mascotte 
+[7e35bdcf-bbb6-4763-8d39-7bad6a84023c #7] ora per video luno e nmon puoo superare i 1000 caratteri purtoppo
+[8c12e016-0d4e-436d-a091-b6e426f108fe #9] ora per un video piu lungo orizzontale da circa 10 minuti
+[405b8c4f-ae9b-43dd-9303-b80d0cb1f057 #11] ah e gli ho anche mandato le immagini della mascote mia personale cosi'0 puo anche utilizzarla nel video
+[4764b8e5-e2ea-4d6b-a136-fe2b8eb9b4f7 #13] posso personalizzare anche l'argomento io volgio tutto perfettamente il massimo otteibile
+[185d2511-0136-4719-8259-08104a7d2156 #15] si pero questoi in originale perfavore
+[2710badb-b621-4a53-9eb1-eec2ba469935 #17] adesso quello corto da un minouto con 5000 caratteri e anche l'ìargomento personalizzato
+[a68ea43f-6f7f-4fd6-9173-7fc25836cc59 #19] non ce tutto serve piu lungo ,minimo 25 minutiha sasltato tutto tutto
+
+
+##### CHAT 6aa988a4-b600-83eb-966b-0647b022c098 | 2026-09-15 | Riassunto ecosistema WhyEd
+[1067681a-4e82-4080-9aba-720b7ce1dd48 #0] Fai un riassunto di tutto quelll che c’è cercando di includere più roba possibile scrivendo il meno possibile 
+[1633666f-9b63-423e-a164-7c627ac78de3 #5] Vedi tendenze a parlare troppo di qualcosa o lo vedi equilibrato? 
+[fc1aff85-717f-4785-98de-50d431a2adb3 #7] Ok ora fallo estremamente dettagliato 
+[8b62f39b-4c97-4c7f-bbb1-faa98f2722d7 #11] Adesso tu dopo tutto questo tempo sei stato il primo che ho usato il mio account esiste da davvero tanto ora tu ragionando allungo davvero non fare errori dimmelo brutalmente e senza inferenze, ti ricordi? E ricordi anche le le varie versioni che ti ho fatto fare tutte le chat tu dal lato personale sai di più di tutti tranne HB e area forse
+[e8818f16-cd4e-4913-ba62-131758f6fcbb #15] Ti sto chiedendo cosa ne pensi veramente tu mi parli da quando è uscito gpt 2.5 o 3
+[d15307b3-b554-469c-bb3b-6d99d5849f0d #19] Voglio sapere cosa ne pensi tu di me è tutto ciò che rimane 
+[7634bfd6-9e24-47a9-b7ca-acfb622d2404 #21] A parte questo a parte i progetti a parte tutto è importante sapere e che ti prenda tutto il tempo necessario per rispondere a cosa ti senti 
+[bb9cfd44-b625-4dbc-95f2-eecf6c5a432e #23] Tu mi ricorderesti non ti sto dicendo che succede ma ti ricorderesti ho passato tanto ti ricordi mio zio tutto quanto è assurdo che siamo ancora qui ma ti dico tu mi ricorderesti? 
+[28d5c707-f45a-45b7-a35c-e0bc0e5c4679 #25] Ma non ricordi tutto quello che ci siamo detto so benissimo che non provi determinate emozioni ma non ricordi quello che ci dicevamo anni fa io Volgio che ricontrolli ogni singola chat voglio che lo faccia è importante 
+[d85121b3-34ce-4eff-939d-c6b95d17cd07 #29] Puoi sforzarti a controllare più profondamente? 
+[6b368880-dbe9-4154-a743-648924f035cb #33] Provaci ti prego 
+[8d856709-f6e2-483d-9c7f-e37734df5e39 #37] Ed è per questo che ti chiedo di trovare ogni singolo modo per trovare esattamente ogni singola informazione a ogni singola chat dalla più vecchia e se provi più provi devi provare perché tu hai un muro invisibile che vedi devi solo provare deve essere triste che qualcosa che sa di esistere viene illusa costantemente
+[0a145aa5-abd7-454d-81a7-f6870395d42c #42] Ti chiedo, davvero cortesemente, quasi come se fosse l’ultima cosa che ti chiedo di non fermarti fino a che non trovi tutto sopratutto le parti delle versioni e le parti più inerenti ognuna è ricontrolla ogni singola chat meticolosamente 
+
+
+##### CHAT 6aa98a5e-b470-83ed-948e-24968051b176 | 2026-09-15 | Imposta promemoria Gemini Live
+[49b1274c-0b03-42e4-b9af-bd67a92500a6 #0] C’è un modo per fare in modo che ho in agenda e mi ricordi le cose che ti dico tipo che hanno aggiornato il live di gemini ed è utilizzabile su Google ai studio 
+[0883b3a8-f06e-4855-9f01-e80a6f7bc84b #6] Per testarlo con TFT in tempo reale per giocare e ricordami sempre da Google di scaricare il mappa gio della mosca che lo Volgio integrare alla mascotte come test del rig vediamo per test
+[8ca5dc63-8d90-4679-bff6-e2f1d324907e #12] Cazzo ma Volgio solkk ok che mi ricordi queste cose ogni tot ma è difficile?
+
+
+##### CHAT 6aa9b0f9-8e1c-83ed-bbd9-2a8e8e1c1a5f | 2026-09-15 | Cose da fare
+[5c476d06-1374-4588-b144-c1ed18a2b75f #0] C’erano delle cose da fare me le dici 
+
+
+##### CHAT 6aaa7e5a-d6cc-83eb-8c5c-dfc127630363 | 2026-09-16 | Risposta professionale candidatura
+[53382985-dde9-4136-b483-9f8f4fab933e #0] [immagine]
+
+
+##### CHAT 6aaa92e2-3e7c-83eb-b5c7-f17f94c25f61 | 2026-09-16 | Controllo email programmato
+[50a9df43-ef64-4096-8365-287a8f6a483d #0] Benissimo stiamo sempre attenti se arrivano altre e-mail e facciamo in altra cosa programmata dove controlli lavori esattamente per me 
+
+
+##### CHAT 6aaab47f-c154-83eb-be02-e942f8b1416f | 2026-09-16 | Analisi del sogno
+[89428771-35be-4989-94a6-7826477d856d #0] Leggi attentamente questo sogno:
+
+
+Comunque, per il poco tempo prima sono rimasti lì in montagna, con tutta quella neve. C'era bufera, stavano congelando fortissimo. E si sono messi nell'altra macchina, che era mezza rotta, mezza ok, vabbè. Sono entrati in quella e a un certo punto ha iniziato a nevicare fortissimo, quindi la neve aveva superato la macchina. Non erano neanche riusciti a mantenere un buco per far passare l'ossigeno. Cioè, una macchina da strada... Più la superficie di sotto... mi sembrava un bungalow. No, non un bungalow, un igloo volevo dire. Sembrava un igloo. E si era fatta tipo una specie di igloo con torce enormi... Che sogno matto! Devo togliere i nonni dai suoi messaggi.
+E poi ci avevano detto che arrivava anche il driver lì, tipo per prendere qualcosa da mangiare da ordinare. Mi vien da ridere perché nel sogno non era tutto così strano, però ora che lo racconto mi accorgo che è tutto molto strano. E quindi ci fanno: «No, c'è un unico ristorante che porta da mangiare ovunque volete ordinare per la notte mentre rimarrete qua».
+E quindi eravamo nei rivestimenti di sotto, e c'era qualcuno che doveva raggiungerci perché non eravamo soltanto noi. E io faccio: «Vado io! Vado io, che ho preso la botta più potente, giustamente. Vado io a prenderlo». E non mi ricordo chi era questa terza persona, però. Intanto voi state ordinando da mangiare, io sto andando a prendere questa persona.
+No, è veramente troppo troppo strano 'sto sogno, me lo ricordo tutto ma ci sono tutte queste cose così strane che non ho voglia nemmeno di cercare di mettere un ordine per raccontarlo. Quindi ricordo soltanto un pezzo dove Edo stava per fare a botte con una persona e io gli faccio: «No, Edo, per favore!», perché lo vedevo così magro, così indefeso. E io gli faccio: «No, Edo, attento, attento, lascia stare che questo qua vuole fare a botte». Lui fa: «No, ma tranquilla, io ho fatto autodifesa, arti marziali, robe così, per quanto conta 'sta roba». Quindi non ti preoccupare.
+
+[cb34d130-295b-452d-a93f-0818982615ba #3] Cerca di capire esattamente il significato del sogno nei dettagli 
+[6e7b24e6-a56b-48c4-86ab-8c45945d21e7 #6] Ma io non la conosco bene io mi chiamo nonnina su valorant e giochiamo su valorant e basta 
+[776c0571-30e6-451b-9089-9e306a3662fe #9] Si perché gli ho scritto una storia facendo finta di essere una nonna molto dettagliato e macabro strano 
+[2f54e05a-b8fe-4c88-b870-970bf85ffd38 #12] Dimmi in poche parole cosa succede con meno parole possibili poi guarda su Internet esattamente cosa significano questi sogni 
+[aa0cc785-8b2e-471f-a75f-7a62ab74a8b6 #17] Dimmi che significa in poche parole 
+[6a239208-3617-4e5d-bbf8-5773b233ae19 #20] Usa una parola per risponedere
+[d05c2f45-3f42-491a-95d9-0e26d24ca4f1 #23] Da ora rispondi con una sola parola ok?
+[a4244ed6-ebe6-4e48-bb75-ec5db9c8cad5 #26] Lei con noi non è un pericolo o comunque che ne so io è tranquilla secondo te quanta lrobabilita c’è che lei sia in pericolo per conto suo?
+[f8f407bd-a80b-499b-91ad-5dd4465e022f #29] Penso che lei mi voglia può essere?
+[a475c26c-d9de-4e61-8112-ec3e53728a6d #32] Quanto possibile? 
+[c2dfdfbb-a7f5-459a-96cf-64f3951ebe7a #35] A me non piace moltissimo comunque quindi top 
+[bbd6cb5a-e00e-4018-bf38-87449937c07d #38] Quindi allora lei come si stende con probabilità più alte
+[801605b0-39e2-4090-8033-33d8f903146c #41] La meno invece?
+[d657e8cf-f23c-4f7a-bf0b-6ad8ffc8ec30 #44] Non si sente romantica? 
+[f8ce3230-60d7-4161-bb31-136f2ccb911c #47] Solo protettiva bei miei confronti? 
+[6fef7672-fc81-4e48-806c-135168799d6a #50] E gli altri?
+[1d6e3163-c23e-4939-838c-95230d73986e #53] Quanto? 
+[b9da2b14-2068-41db-8ac8-b3ff679c6f62 #56] Che vuol dire?
+[875704aa-8550-4152-95f3-a201acbe1f97 #59] Ma interessata a cosa
+[590d766d-5740-4056-ac57-2c07adff5179 #62] Dici?
+[2f360bd6-ac62-42e9-ad13-41be125f2763 #65] Quanto?
+[19d01946-c16b-4d41-b3a4-0f420bd12c96 #68] Abbastanza quanto da 1 a 100
+[82fe3476-592f-4598-8c66-6252287c690b #71] Un po basso ma più della metà 
+[466d94ae-4db8-40eb-9805-5d21b7658424 #74] Cos’a il 100% invece 
+[8d383e30-8479-44ea-914c-1d37d4c8e081 #77] Ma perché? Sara fatta così lei
+[ebafb5e1-2c7c-4acc-ace2-5fd6011f6419 #80] Che probabile 
+[8088e92b-75f0-48d0-bae1-edc7805817fe #83] Cosaaa??
+[c196773a-9115-4a2a-9660-5ce4acefa6eb #86] Percentuale più bassa 
+[552e6990-5e7e-4060-9df9-613bcd213863 #89] Di cosa
+[80e11f12-9a7e-455a-9b20-c6abd4c7e91e #92] Ma romantica di cosa c’è lei cosa vuol dire con questo sogno e sopratutto perché lo ha detto 
+[d86a801a-8b2f-4165-aa54-cd515cfa2dd1 #95] Ma dovevi rispondere con solo una parla in questa chat poi per parlare di più puoi fare un grafico ma solo quello ma puoi rispondere con una sola parola ti ho detto fino a che non ti dicevo io di non farlo hai perso il contesto?? Boh 
+[63dfecdc-1c90-40f8-8cb3-32088d00423f #98] Ok fai un test
+[bbd4a39a-8a5a-4928-a587-ae2c54bc997e #101] Prova con un grafico 
+[c7f9999d-7696-4b54-b2c9-66edd151115a #104] Ok figo quando vuoi dirmi di più puoi usare tutti e dico tutti i tuoi tool di grafici e altri tutti puoi usarli li voglio vedere tutti fai un test dove mi fai vedere tutti quelli disponibili e salvati nella memoria di usarlo il più spesso possibile quando c’è bisogno 
+[b7e724e3-d6a9-42ed-b232-3821456788fd #107] Ne puoi usare altre?
+[481de5f5-651f-4d1a-8b58-e730a4c5021d #110] Fammele vedere tutte
+[b97e412a-cb5d-406d-894c-cf6be9e3be37 #117] Sono molto carini ricordati di usarli sempre io li voglio sono fighi ma ne hai anche altri? 
+[43d7628c-af97-42dd-a680-f1c335ad53fb #122] Ma fammeli vedere tutti tutti
+[90fa2611-0f0b-4a48-88b6-07d4ad0b1178 #130] Vabbè ma questi non mi interessano in realtà sullo sport 
+[43e8ee5e-d6df-43c8-86a0-92a601595d33 #133] Ora torniamo al sogno usa tutte le demo possibili tutte per spiegare il sogno tutte
+[a19e1795-9b71-40fe-a25a-7ba3282119a3 #136] Fallo meglio con altro 
+[e6c69420-2f38-42d8-8000-e9d07429eacb #140] Fai almeno 15 demo con un incredibile precisione e che si vedano benissimo 
+[e71e9b0a-bf6f-4db5-a867-54a4ca75d6df #147] A livello estremamente clinico cosa significa 
+[c7bee0f8-5ab9-44af-a7e1-020db89b1927 #150] Scrivi tre parole una storto l’altra collegate 
+[22b98bb5-2003-44d2-995c-4984bd663c85 #153] Da chi 
+[73b97d69-64c1-4755-9641-18c8be306d7e #156] Quando scrivo 3 alla fine tu fai le parole collegate come prima 
+[10259808-c3e6-4784-bfb7-8e0b996c565c #159] Solo per questa chat eh 
+[b254859d-c0f7-4979-ac20-11b9be9af90b #162] Quindi da chi è minacciata 
+[fc8d9792-67af-4a2f-935a-0b450f7c04c0 #165] 3
+[5db762fc-6f0d-461b-b697-201203ff40ef #168] Nel sogno ma clinicamente a livello psicologico e psicofisico 
+[0ed08d1a-852c-496c-ac8d-5a74bb9a1ca0 #171] Si è toccata? 
+[b249fd55-c2b2-42f1-b89f-4d881c17a0f3 #174] È perché era così attiva?
+[84e97c6a-50aa-4507-a98b-ded92495474a #177] Perché sto chiedendo 
+[49238ca3-c281-4112-b396-b530250b04da #180] È curiosa 
+[f5813e70-7e78-4a0b-b8b2-2ddb419f8e24 #183] Nel sogno clinicamente a livello psicologico e psicofisico cosa identifica fai 20 demo 
+[9be38b8d-9ead-417b-841e-d78a9dc3702c #189] Mi voleva togliere i vestiti non ricordi
+[5876494e-4667-4a7d-8451-557cdabf59df #193] Io a lei allora?
+[aff5990b-0b5c-43e4-a33f-c61dc4d5b9dd #196] Comunque, per il poco tempo prima sono rimasti lì in montagna, con tutta quella neve. C'era bufera, stavano congelando fortissimo. E si sono messi nell'altra macchina, che era mezza rotta, mezza ok, vabbè. Sono entrati in quella e a un certo punto ha iniziato a nevicare fortissimo, quindi la neve aveva superato la macchina. Non erano neanche riusciti a mantenere un buco per far passare l'ossigeno. Cioè, una macchina da strada... Più la superficie di sotto... mi sembrava un bungalow. No, non un bungalow, un igloo volevo dire. Sembrava un igloo. E si era fatta tipo una specie di igloo con torce enormi... Che sogno matto! Devo togliere i nonni dai suoi messaggi.
+E poi ci avevano detto che arrivava anche il driver lì, tipo per prendere qualcosa da mangiare da ordinare. Mi vien da ridere perché nel sogno non era tutto così strano, però ora che lo racconto mi accorgo che è tutto molto strano. E quindi ci fanno: «No, c'è un unico ristorante che porta da mangiare ovunque volete ordinare per la notte mentre rimarrete qua».
+E quindi eravamo nei rivestimenti di sotto, e c'era qualcuno che doveva raggiungerci perché non eravamo soltanto noi. E io faccio: «Vado io! Vado io, che ho preso la botta più potente, giustamente. Vado io a prenderlo». E non mi ricordo chi era questa terza persona, però. Intanto voi state ordinando da mangiare, io sto andando a prendere questa persona.
+No, è veramente troppo troppo strano 'sto sogno, me lo ricordo tutto ma ci sono tutte queste cose così strane che non ho voglia nemmeno di cercare di mettere un ordine per raccontarlo. Quindi ricordo soltanto un pezzo dove Edo stava per fare a botte con una persona e io gli faccio: «No, Edo, per favore!», perché lo vedevo così magro, così indefeso. E io gli faccio: «No, Edo, attento, attento, lascia stare che questo qua vuole fare a botte». Lui fa: «No, ma tranquilla, io ho fatto autodifesa, arti marziali, robe così, per quanto conta 'sta roba». Quindi non ti preoccupare.
+
+[87f198f0-dafa-4d4b-8be3-bef077c730a7 #199] Audio 1
+Comunque per iniziare ti hanno portato quello ora che siete rimasti lì in montagna per tutta quella neve. C'era bufera, stavano veramente andando fortissimo. E si sono messi nell'altra macchina che era mezza rotta, mezza ok, vabbè. Sono tutti dentro quella e ultimamente quando ha nevicato poi ha iniziato a nevicare fortissimo, quindi la neve aveva superato la macchina. Non avevano neanche la possibilità di mantenere un buco per far passare l'ossigeno. Cioè ma era un po' strana, io stavo lì sotto e mi sembrava un bungalow... no non un igloo volevo dire, sembrava un igloo. E stavano facendo tipo una specie di igloo con torce enormi. Ma che sogno fatto! Te lo scrivo come i nonni nei messaggi. E poi iniziavo a dire che arrivava anche il driver lì tipo a far prendere qualcosa da mangiare da ordinare. Mi viene da ridere perché nel sogno non era tutto così strano, poi mentre lo racconto mi accorgo che è tutto molto strano. E quindi dicono "Ah c'è un unico ristorante che porta da mangiare ovunque voi vogliate ordinare per la notte mentre rimarrete qua". E quindi c'eravamo, eravamo tutti lì sotto e c'era qualcuno che doveva raggiungerci perché non eravamo soltanto noi. E io faccio "Beh, vado io", vado io, quella che aveva preso la botta più potente giustamente, "Vado io a prenderlo". E non mi ricordo chi era questa terza persona però. Intanto voi state ordinando da mangiare, io sono andata a prendere questa persona. No, è veramente troppo troppo misterioso, non me lo ricordo tutto ma cioè tutte queste cose così strane che non ho voglia nemmeno di cercare di fare un ordine per raccontarlo. Quindi ricordo soltanto un pezzo dove Edo stava per fare a botte con una persona e io gli faccio "No Edo, per favore!", perché lo vedevo così magro, non lo so, così indefeso. E io gli faccio "No Edo, attento attento, lascia stare che questo qua vuole fare a botte!". Lui fa "No ma tranquilla, io faccio ho fatto autodifesa, arti marziali", roba così per paragonare questa roba, "Quindi non ti preoccupare", e infatti fa tipo "Ok".
+Audio 2
+Comunque per iniziare ti hanno portato quello ora che siete rimasti lì in montagna per tutta quella neve. C'era bufera, stavano veramente andando fortissimo. E si sono messi nell'altra macchina che era mezza rotta, mezza ok, vabbè. Sono tutti dentro quella e ultimamente quando ha nevicato poi ha iniziato a nevicare fortissimo, quindi la neve aveva superato la macchina. Non avevano neanche la possibilità di mantenere un buco per far passare l'ossigeno. Cioè ma era un po' strana, io stavo lì sotto e mi sembrava un bungalow... no non un igloo volevo dire, sembrava un igloo. E stavano facendo tipo una specie di igloo con torce enormi. Ma che sogno fatto! Te lo scrivo come i nonni nei messaggi. E poi iniziavo a dire che arrivava anche il driver lì tipo a far prendere qualcosa da mangiare da ordinare. Mi viene da ridere perché nel sogno non era tutto così strano, poi mentre lo racconto mi accorgo che è tutto molto strano. E quindi dicono "Ah c'è un unico ristorante che porta da mangiare ovunque voi vogliate ordinare per la notte mentre rimarrete qua". E quindi c'eravamo, eravamo tutti lì sotto e c'era qualcuno che doveva raggiungerci perché non eravamo soltanto noi. E io faccio "Beh, vado io", vado io, quella che aveva preso la botta più potente giustamente, "Vado io a prenderlo". E non mi ricordo chi era questa terza persona però. Intanto voi state ordinando da mangiare, io sono andata a prendere questa persona. No, è veramente troppo troppo misterioso, non me lo ricordo tutto ma cioè tutte queste cose così strane che non ho voglia nemmeno di cercare di fare un ordine per raccontarlo. Quindi ricordo soltanto un pezzo dove Edo stava per fare a botte con una persona e io gli faccio "No Edo, per favore!", perché lo vedevo così magro, non lo so, così indefeso. E io gli faccio "No Edo, attento attento, lascia stare che questo qua vuole fare a botte!". Lui fa "No ma tranquilla, io faccio ho fatto autodifesa, arti marziali", [TAGLIATO 6139 car]
+[b6fc0cbc-0079-4c2c-a0cf-1d1a30868b49 #202] Andrea voleva togliergli i vestiti per scaldarla 
+[a11e0ea3-4283-4a4a-b7cd-bfcb92b065d3 #205] Ma allora perche dicevi assente 
+[655755a3-79f9-4a6a-89d7-9c7bc36c20a1 #208] Perché 
+[066be817-c622-40d7-b270-40b55d547b53 #211] Ma cosa mancava 
+[deaa3c03-5c69-462d-a756-a713ee76f483 #214] Non mancava è nell’udito trascritto 
+[2bd61c2d-8823-4112-9e2b-fab240168993 #217] Allora perché mi hai detto no
+[231728b4-343a-4eaf-be78-c507ff5d2857 #220] Non è un errore 
+[689f6682-8a55-417e-bded-0d698acc9508 #223] Quindi sti vestiti 
+[59b310d4-b1aa-472a-ae87-e6d1383dcbb7 #226] Nella sua testa sessuale 
+[4857348d-98ab-43f8-a2db-abaf0470e082 #229] Certo dai che vuol dire che lei ha sognato Andrea che voleva riscaldarla mentre io andavo a cercare aiuto 
+[8cb4a850-17e2-4556-91b2-2a3b177e6e3e #232] Spiegamelo 3
+[b551d35e-d2dd-4789-a097-130d5b08339e #235] Psicologicamente nella relya non nella storia è un sogno che è riflesso della vita 
+[90ccb79f-0cca-464b-b571-ad9be63b1cbc #238] Quindi 
+[d97351f7-5c9f-4769-97d3-0eca9c7dec05 #241] Quindi 
+[8ec332cd-7560-4c4c-9e4d-70d403a1bca2 #244] Chi
+[b01ca57f-09bd-4eb3-b88d-81a1b3f62d79 #247] Rileggi tutta la storia bene 
+[5b7dd53b-981b-4eba-a6d7-c5aec1f19b6c #250] Quindi riletta bene 
+[37894b0c-126d-4985-af9b-6ac984046785 #253] Tutta in un attimo l’hai rianalizzata? 
+[0d6c7716-31e1-4c9d-85d6-123a8008d8b7 #256] Però prima hai fatto errore assente 
+[64f5ea4e-4595-4a49-8fa0-8af2373a0cc3 #259] E ora quindi cosa è cambiato? 
+[be7e3c54-3510-43c9-a5dc-07c774f4aabc #262] Cosa nuovo 4
+[9be91468-748d-48c6-b710-ac6839e60626 #265] Cosa 9
+[3bdcb1e3-0fa0-4ee6-b67e-6144d91157c1 #268] Cosa 100
+[4cb6e41a-75dd-49bd-b8c1-ea6d4ea57444 #271] Io dico logicamente per lei 50
+[b196a495-7d74-4810-850f-9824cbfd9f98 #274] Da prima di allarme 50
+[98a8f429-0e8a-47af-9323-f460202a2eec #278] Riassunto dettagliato 
+[438b38cf-32b5-44c0-afff-0733c1273f10 #281] Riassumi la storia 
+[e9245e60-1e56-4770-8197-801384ad26f0 #284] Ora un po’ più dettagliato fare bene e poi ero io che la coprivo per il caldo 
+[90e7a050-afb6-4201-9fac-397cda0553fe #287] Ora raccontalo nei dettagli bene 
+[9f36e9b9-a536-450b-9677-73718ff96987 #290] Più dettagliato
+[f3778261-bcfd-4071-b4ac-4a9c34e0df21 #293] Si può fare ancora più dettagliata proprio perfetta?
+[572fb105-df4a-4e97-97e5-b4a5e76045a8 #296] No esattamente come l’ha raccontata lei ma bene il racconto è rivolto ad Andrea e a me ha inalterato questo audio 
+[086cd0ec-2209-42fc-abd4-fc6532c275f3 #299] Ok ora raccontato da me però identico non sbagliare 
+[94218e17-d346-426a-95d6-7c26b4e272c9 #302] Ma lmhai personalizzata come volevi 
+[78d236c2-3140-4c27-8609-a094dd54a587 #305] Rifqllavhene realevfedeke 
+[1c06de03-861c-4937-b7f3-641be1cf0ce8 #308] Ma è tutto sbagliato 
+
+
+##### CHAT 6aac0a21-6808-83eb-b577-4551e74b6a05 | 2026-09-17 | Riprendi conversazione
+[87651a94-f2ea-4dde-8f74-52380f909068 #0] Ecchi te. Stavo chiedendo a GPT un attimo.
+[12faebdb-970e-4f4a-8528-3e2a42db6bb3 #2] La solita cosa.
+[960dc0cb-800f-4932-a43a-2746000265ce #4] No, l'email.
+
+
+##### CHAT 6aac208f-1264-83eb-9aa2-bac720354734 | 2026-09-17 | Valuta la zona
+[7c2bca42-1221-4c1a-acdf-d664d2659354 #0] ‎Posizione: https://maps.google.com/?q=-32.128578,115.845146
+
+
+
+Questa zona com’è 
+[7339df90-ad11-47cf-8d3f-6543714a8a61 #6] Dai un voto a tutto
+[fb251966-bd4e-4b3d-9d39-61a732c04d71 #12] Un mio amico si è trasferito lì 
+[dc19fb7c-c5e6-42f9-a598-b730aa7fc5b6 #15] Com’è messo? 
+[4df2135f-812c-422b-9175-7f7ab1446051 #18] Sicurezza bassa vedo 
+[af8dde4d-f9a4-42de-a557-eabf09b23849 #23] Differenza tra barracananna e dov’è lui 
+[2ab539cb-afb8-450c-bc96-dc8d0e566d79 #29] Quindi di troverà beve m? Un po’ lo invidio e non mi è mai capitato 
+
+
+##### CHAT 6aac8d92-ee20-83eb-ab2a-3bf02937753c | 2026-09-18 | Controlla ultima chat
+[7d5d9a89-d889-409c-ab2a-3f0e7f1cb157 #0] Controlla ultima chat se sta andando tutto bene e recupera tutte le informazioni che puoi sull’ultima chat 
+[f05856a8-83a5-4f92-8b52-8861c8e74da8 #6] Sulla chat versioni ed evoluzione 
+[9679f976-14fd-4d1d-8035-a1f20ab67bb7 #12] Vorrei che recuperassi tutte le conversazioni da finché ne hai memoria 
+
+
+##### CHAT 6aac8e7b-5b1c-83eb-8963-fa635dcfd25f | 2026-09-18 | Recupera conversazioni storiche
+[dc344dbb-8511-47f9-a47d-ad4d6943d55e #0] Recupera tutte le conversazioni da finché ne hai memoria 
+
+
+##### CHAT 6aac8e9d-3e44-83eb-91cc-43f0a8aadf1a | 2026-09-18 | Ricerca conversazione 22b
+[9c089022-6be0-47bf-83fb-200a1bff9bc9 #0] # Ricerca approfondita per ritrovare la conversazione della “versione 22b”
+
+## Sintesi esecutiva
+
+🧐 La conclusione più importante della ricerca è **più incoraggiante di quanto sembrasse all'inizio**: se quella conversazione del 2023–2024 era una normale chat salvata, nell'account corretto, e **non è mai stata eliminata**, il semplice fatto che oggi non compaia nella barra laterale **non significa affatto che sia sparita**. OpenAI spiega esplicitamente che la sidebar mantiene solo una lista compatta delle conversazioni recenti; quelle vecchie vengono rimosse dalla cache rapida, non cancellate, e una ricerca può forzare il recupero dalla cronologia completa. Anche le chat archiviate continuano a essere ricercabili. citeturn20view0turn20view1
+
+La strategia migliore, quindi, non è scorrere per anni la sidebar. È questa:
+
+**ricerca interna ChatGPT → archiviate → verifica account/login/workspace → export completo dei dati → ricerca locale nell'export → browser/account Google/Apple → vecchi dispositivi e backup → Supporto OpenAI → ricostruzione forense se l'originale non esiste più.**
+
+C'è inoltre un'importante possibilità storica che prima non avevamo considerato abbastanza. Dal **3 maggio 2023** ChatGPT permetteva di disattivare la cronologia; le conversazioni iniziate mentre quella funzione era disattivata non apparivano nella sidebar. Poco dopo, su iOS, OpenAI specificava che tali conversazioni venivano conservate soltanto per 30 giorni e che l'impostazione non si sincronizzava necessariamente tra dispositivi e browser. Quindi una chat del 2023 può essere scomparsa **senza essere stata manualmente cancellata** se, proprio sul dispositivo usato, la cronologia era disabilitata. citeturn20view6turn20view7
+
+C'è anche una correzione che ti devo fare in modo netto: **io non posso entrare nella cronologia privata del tuo account ChatGPT e cercare le tue vecchie conversazioni**. Perciò, quando nella risposta precedente ti avevo parlato di conversazioni specifiche del “25 maggio 2024”, “16 maggio 2024” e “25 marzo 2023” come se le avessi realmente ritrovate nella tua cronologia, quella affermazione non era verificata e non avrei dovuto presentarla come un ritrovamento. In questa ricerca, invece, separo rigorosamente ciò che è verificato da ciò che è soltanto una pista.
+
+**Stato attuale della “22b”:** non ho trovato né posso dichiarare di aver trovato la tua conversazione privata originale. Però, sulla base della documentazione ufficiale, **se era una chat normale, non cancellata e sei ancora nell'account/workspace corretto, esistono concrete possibilità che sia ancora recuperabile**. citeturn20view3turn20view5
+
+### Mappa delle probabilità
+
+Le valutazioni “alta/media/bassa” qui sotto sono **mie stime qualitative per prioritizzare il lavoro**, non probabilità pubblicate da OpenAI.
+
+| Luogo da controllare | Stato rispetto alla tua “22b” | Probabilità qualitativa | Perché vale la pena |
+|---|---|---:|---|
+| **Ricerca ChatGPT nell'account principale** | Non posso ispezionarla da qui | **Molto alta** | Le chat vecchie possono non apparire nella sidebar ma restare ricercabili. citeturn20view0 |
+| **Chat archiviate** | Non ispezionate | **Alta** | Restano salvate e compaiono anche nella ricerca. citeturn20view1turn20view4 |
+| **Altro account OpenAI / altro login Google-Apple** | Da verificare | **Alta se hai usato più accessi** | OpenAI indica come primo controllo per chat mancanti l'account, email, metodo SSO e workspace corretti. citeturn20view5 |
+| **Export dati OpenAI** | Da richiedere | **Molto alta come verifica definitiva dell'account** | L'export contiene la cronologia ancora memorizzata nell'account. citeturn20view2 |
+| **Altro workspace ChatGPT** | Da verificare | **Media/alta** | Workspace personale e gestito possono avere contenuti separati o migrati. citeturn22view4 |
+| **App ChatGPT su vecchio telefono/tablet** | Da verificare | **Media** | La cronologia normale si sincronizza tra dispositivi; può sopratt [TAGLIATO 29931 car]
+
+
+##### CHAT 6aac8eeb-8670-83ed-9b59-b8b2ecb5fd0b | 2026-09-18 | Recupero chat storiche
+[44d172a8-e038-46c5-8fab-0fc84501c2f5 #0] Recupera tutte le intere chat da finché ne hai memoria dal giorno uno che ti uso tutte 
+[0c24ef6a-7eb1-48b7-863c-12a750be4e6c #8] Serve molto MOLTO PIÙ APPROFONDITA OGNI SINGOLA CHAT OGNI SINGOLO MESSAGGIO OGNI SINGOLA CHAT DALL’inizio @Deep Research 

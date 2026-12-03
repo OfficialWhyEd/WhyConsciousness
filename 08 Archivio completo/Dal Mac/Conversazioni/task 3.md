@@ -1,0 +1,24 @@
+# WhyCalendar Audit & Refinements Tasklist
+
+- `[x]` **Phase 1: Tauri Environment Guards & High-Fidelity Mocks**
+  - `[x]` Guard Tauri invoke calls in WindowControls.tsx
+  - `[x]` Implement browser-detection and high-fidelity offline AI parsing mock in useChat.ts
+- `[x]` **Phase 2: Enforce Border-Radius 4px Visual Standard**
+  - `[x]` Enforce 4px panel and button corners in globals.css
+  - `[x]` Fix rounded corners in TaskCard.tsx
+  - `[x]` Fix rounded corners in PomodoroWidget.tsx
+  - `[x]` Fix user bubble, input, and button roundness in ChatInterface.tsx
+  - `[x]` Fix question block and button roundness in MorningBriefPanel.tsx
+  - `[x]` Fix day block button corners in DayStream.tsx
+  - `[x]` Enforce sharp pulsing highlights and flashes in Clock.tsx
+  - `[x]` Enforce sharp top-bar and Pomodoro toggle borders in App.tsx
+- `[x]` **Phase 3: Restore Native System Cursor (Removed crosshair per user request)**
+  - `[x]` Remove custom cursor component and unmount from App.tsx
+  - `[x]` Retain native highly-responsive macOS cursor layout globally
+- `[x]` **Phase 4: Run Dev Server & Execute Visual Browser Testing**
+  - `[x]` Launch the Vite local server
+  - `[x]` Run browser subagent to visual audit, test all components, and verify spidey roaming and tracking
+  - `[x]` Record WebP walkthrough video of the premium calendar interface
+- `[x]` **Phase 5: Verification & Final Walkthrough**
+  - `[x]` Validate React production compiling via `npm run build`
+  - `[x]` Document results and final accomplishments in `walkthrough.md`

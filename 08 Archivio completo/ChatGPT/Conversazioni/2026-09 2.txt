@@ -1,0 +1,649 @@
+
+## 01/09 01:43 | Uso CPU o GPU | 106 msg | PC e hardware
+- Mi suggeriscono che sto usando la cpu per far girare il pc
+- Mi dicono no che devi sistemare dal pannello di contollo nvidia
+- Il consumo di cpu è senza senso… qua c’è qualcosa che non va
+- Discord che l’ho appena aperto non va bene questa roba ma è normale o mi devo preoccupare?
+- C’è la cpu al 100% da quando lo aperto o paura che sia rovinato o c’è qualcosa che non va
+- È tutto al 100% senza fare niente appena riavviato
+- Qualunque cosa apri fa il contrario di ciò che lo aspetto ma è strano perché gira tutto perfettamente
+- 37093 handle 1440 thread 100 processi
+- È al 100% fisso con gestione attività adesso è WMI provider host
+- Ora system
+- Ma anche quando è tutto a zero rimane 100% e anomalo
+- 4,56 ghz
+- Ogni processo lo fa sembrare più grave e anche con niente gira a 100%
+- utilizzo di cipiu 130%
+- ce anhe un interrupt mi e' sembrato di vedere processi chje vanno altissimoi e si muovono system perform.exe io non ho mai visto sta roba
+- mi sta facendo soffrire vederlo cosi' all6 si resetta claude code
+- come faccio?
+- come aggiorno a win 11
+- Sto facendo l’aggiornamento
+- Ma è compatibile
+- Si ho già fatto il controllo è tutto ok
+- Vediamo se con win11 migliora
+- È incasinatissimo e forse ancora con il sistema che c’era prima Claude code potrebbe anche aver messo qualcosa
+- E cosa cambi da 10 a 11
+- Ma gli fa male stare così a giro costante di cpu?
+- Ma deve essere un bug perché se fosse al 100% non sarebbe utilizzabile ma poi sta andando anche oltre senza senso
+- Alle 6 mi torna clode code ma i miei amici mi dicono che non sta girando la gpu ma non è vero
+- Ma cosa cambia effettivamente su win 11
+- Alle 6 o direttamente domani riattivo Claude code per vedere che cazzo sta succedendo poi il tipo alle 4 viene per portarmi. Poi il mio amico dice che manca sicuramente le ventole del case e la ventola NTZX e l’adattatore per la scheda madre che doveva essere incluso ma non c’era e poi più im
+- L’adattatore dovrebbe essere incluso nella confezione per i pin inversi o qualcosa così
+- La ventola è collegata ma quindi funziona solo l’rgb non finbxins
+- Quando lo abbiamo testato era a 60% circa nel bios
+- Vedo da qui ancora tutto a 100% carico massimo non
+- Infatti è lento
+- Poi semplice lista senza spiego i di quello che mancava dopo l’acquisto
+- Ok cerca su Internet se ci sono stati problemi simili
+- Ma Claude code in questo pc neanche l’ho ancora aperto
+- Sara passata un oretta forse 30 minuti da quando è iniziato il download
+- Assurdo comunque perché ci sto lavorando tanto a questo pc
+- Sembra che qualunque cosa sia falsata ogni cosa lavora troppo senza motivo tipo qui discord dovrebbe girare a pochissimo
+- Perché avevo già sentito che da Intel a amd sarebbe stato Windows che lavorava male è ovvio ma con Windows 11 dovrebbe essere meglio no?
+- Installazione pulita però mantenendo i file no?
+- Tutto il resto è abbastanza ok
+- Ora è al 90%
+- 90% la percentuale di completamento è vado a 60 di download
+- La velocità 60 download
+- In realtà non è per nulla lento
+- Non tocco nulla ma il pc tipo è velocissimo come era ovvio però questo 100% fisso è strano
+- Secondo me rimarrà così
+- Mi fai un riassunto di quello che abbiamo fatto ieri e l’altro ieri
+- Hai scritto cosa mancava nel pacco alla consegna?
+
+## 03/09 14:26 | Riepilogo componenti mancanti | 32 msg | PC e hardware
+- Guarda ne abbiamo parlato a non finire dice che la già in macchina: ecco cosa manca davvero e assicurarmi che abbia tutto Buongiorno Antonio, del dissipatore manca la ventola del radiatore, quella da 120 che ci va avvitata sopra. Quello che manca in tutto: ventola del radiatore nzxt in coppia ven
+- Sbagliato ventola del radiatore che è una più bentolencase e l’adattatore rgb senza quello non posso accendere il led del dissipatore
+- Mancano tutte le viti di tutte le ventole e l’adattatore doveva essere incluso nella scatola
+- Perché da 120 deve essere esattamente quella della scatola cazzo
+- Messaggio originale: Del dissipatore manca la ventola del radiatore, quella da 120 che ci va avvitata sopra. Quello che manca in tutto: ventola del radiatore ventole del case adattatore nzxt per l’rgb Con le ventole servono anche le viti, che senza quelle non le monto. Per la scheda di rete perf
+- Fai un mix dei due
+- Sicuro non manchi altro ne abbiamo parlato nei giorni scorsi
+- Mi aveva detto così
+- Ad ogni modo le ventole originali originali del case non le ho più, ma te ne do due di migliori. Scheda di rete confermo, adattore RGB non credo esista, il dissipatore aveva il suo connettore lo attaccavi alla scheda madre e si illuminava che io ricordi, cmq si tutto quello che ho ti porto senza 
+- La versione di quel kraken ha bisogno dell’adattatore perché inverte polarità è lmunico della serie ad essere così
+- No no ma. In gli ho mandato nessuno dei due ti sto facendo il riepilogo perché oggi mi ha cercato
+- Devo mandarglielo cretino ti ho detto che non li ho mandati
+- Ipoteticamente e qui ti Volgio bravi cosa potrebbe mancare ancora
+- È già montato il pc devo solo mettere le ventole e collegare rgb quindi ok alla fine per il resto c’era praticamente tutto e la scheda di rete me la sta regalando e anche le antenne mi dovrebbe dare anche credo Buonpomeriggio Antonio, ti riepilogo quello che manca, così quando passi controlli
+
+## 06/09 13:43 | Problema Kraken 120 RGB | 154 msg | PC e hardware
+- Lucid kraken 120 rgb anche con adatttore non si accende
+- Eh, ok, allora hai capito qual è il problema
+- No, no, no, no. La pompa funziona benissimo Per questo è sicur... Tutto il resto funziona
+- È messo su G-Rainbow 1
+- S- hai anche qual è la la scheda madre, quindi
+- Un'altra porta A parte che devi parlare un po' più veloce perché sto perdendo
+- malissimo Ma non è, non si può provare così e basta, sennò si brucciano i pin
+- Perché stai parlando con lui
+- tutto Te l'ho già dato l'in... te l'ho già date le informazioni
+- Te l'ho già detto Eh, lo sai già
+- Ma lo posso fare a cielo sereno
+- No, no, no, ma infatti il raffreddamento non ha
+- problemi
+- Sono Eh
+- Come
+- Te l'ho già detto, cavolo
+- già detto Ma lo sai già, cavolo Scus ami, nelle altre chat te l'ho detto cento volte
+- Cazzo, è una X470 Gaming Pro Carbon
+- No no no, è quello ufficiale NZXT. E abbiamo fatto tutte le prove, ho provato a collegare, cioè l'adattatore è giusto, adesso è su G-Rainbow 1 Non leggo 5 V, hm,5 V,eh,5 W
+- Allora, del Kraken non ho guardato niente sul BIOS ancora
+- Ok va bene, allora dai mi segui tu adesso, mi segui tu però, uh, adesso entriam... cioè spengo il pc, eh, e entriamo sul BIOS, ok
+- Uhhh ok, va bene
+- Ah, qui mi dice che il primo Allora, praticamente nelle catture partono il 2 settembre un lampo che ricordi è prima, adesso stiamo controllando che cosa è successo
+- Perché il Kraken non è rotto, raffredda, la pompa gira la CPU è a 34 gradi, quello non è quello che non va è la luce. La luce non raffredda, le luci non raffreddano niente giustamente Abbiamo preso Abbiamo fatto1431 catture alla, cioè proprio dentro il computer per vedere se si accendevano U
+- Ma non è
+- Certo
+- Uhm... ti faccio un piccolo riassunto del manuale... dell-NZXT
+- Dammi un secondo
+- Adesso ti dico ah beh perché sto ancora... sta ancora mi sta ancora dando la risposta a Claude Ci sei
+- Ok. Allora, il manuale in breve, eccolo. Montaggio, due modi di radiatore, hm, allora, case, viti da 30 mm oppure un avventolino in mezzo al radiatore, alimentatore, cavo a tre fili della pompa, uh, un, il cavo a tre fili della pompa va su CPU o P-eh- OPT, Pump o Aio Pump, a quattro pin. Il manual
+- No, è usato
+- No no no no no, io l'ho visto che... è... cioè, funzionava, non c'è nessun problema, perché cavolo, non, non, non è quello
+- Um... Cioè
+- No, non ho ancora provato a spegnerlo e riaccendere, questa è la cosa
+- Quindi lo riavvio
+- Ma mi conviene riavviare, entrare nel BIOS
+- Ok. Ora sono nel BIOS
+- No, devo diminuire la velocità del... non della pompa, ma della ventola, quella sis fan4 o 3, no, sis fan 3, scusa
+- No, devo, dovevo già abbassarla uh quella la Perché sto stando velocissima A trecento, tremila a duecento giri e sono di più
+- è dope eh è dove, si sfan 3, imposta, si sfan 3, dove
+- Non c'è neanche Hardware Monitor Ah sì, ora lo vedo, ma, ah, ok, quindi devo andare su sis-fan 3 Vedi. Sisfan smart co- e smart fan control è disabled
+- Quindi lo attivo
+- Ma quindi lo devo anche negli altri
+- Okay Mhm Ok, allora, io vedo temperatura, a livello temperature, fan speed fan speed dieci... mille ottanta, ved o livello u- uno, due, tre, quattro
+- Non li vedo gli... gli RPM, qui c'è scritto speed fan, ma gli RPM, come dici tu, cazzo non li vedo
+- Ho già selezionato sysfan3. ti ho già detto che cazzo c'è, lo so, senza ripetere le cose
+- fan type select fan type select, temperatura, select source, a livello 1 temperatura, a livello 2 temperatura, a livello 3 temperatura, a livello 4 temperatura, a livello 1 fan speed dieci mv livello2 fan speed dieci mv e lì c'è 800,40 poi livello 3 fan speed c'è mille e ottanta, level 4 fan sp
+- Ma
+- dov- dove- entra nel pannello del... quindi devo spegnere questo smart fan control, giusto
+- Cioè, quindi praticamente mi hai fatto fare tutto senza- senza sen- cioè, questo non è servito a niente
+- perso tempo, e basta
+- Vai avanti, vai avanti, vai avanti, dove devo andare
+- Ma non so dov'è, non so, non ho minimamente idea di dove cazzo mi stai dicendo di- andare
+- sono già su hard- hardware advanced, hardware monitor, sono su sysfan 3 e di nuovo, co- esattamente come prima
+- Mi dice Fan3 control10 mv720 e... e umm, cioè, fan step up time0,1 secondi. C- ti devo dire
+- Cosa Eh, già va! Toh manca solo 16, sta andando tentoni Sta andando a tentoni, ma poi
+- inventando molto
+- Non non ottimo un cazzo, sta andando male, sta andando male
+- Stai andando male, non IP, tu stai andando male, mi stai dando informazioni sbagliate
+- Sysfan 3 smart fan control, sysfan 3 fan type select, sysfan 3 control 10 mv, sysfan 3 temperature- temperature source select sysfan 3 step up time, sysfan 3 step step down time
+- sysfan 3
+- non c'è control mode
+- DC mode c'è, ma uh PWM mode
+- Ma è cattazzo, non so a quattro pin, comunque questa qua
+- sysfan control60. Cos'è il cento per cento
+- C'è scritto sysfan3 control 60
+- Ma cosa stai dicendo
+- Niente, è la stessa cosa che vedevo prima, la stessa cosa che vedevo prima No, adesso
+- No, c'è PWM, la modifica che mi hai fatto fare tu
+- No, un attimo un cazzo
+- Di nuovo
+- Oh
+- Eh, ci sono già, ci sono già, cazzo, non cambiare altro cosa No assurdo, assurdo, assurdo Eh vabbè, togliamo persa no, no, no
+
+## 07/09 04:41 | Vincere Su TFT | 3 msg | Giochi
+- Voglio vincere su TFT su double up e classicista
+
+## 07/09 04:41 | Vincere su TFT | 4 msg | Giochi
+- Voglio vincere su TFT su double up e classicista
+
+## 07/09 04:41 | Vincere Su TFT | 101 msg | Giochi
+- Voglio vincere su TFT su double up e classicista
+- Giocavo anni fa ma ora è diverso
+- In erly game va bene è la fine il problema
+- Tipo puoi vedere le mie ultime partite?
+- Nonnina#pollo
+- Sono in Italia
+- Che devi fare
+- Mi dici che cazzo devo fare voglio che lo guardi tu
+- https://tracker.gg/tft/profile/riot/Nonnina%23pollo/overview?queue=RANKED_TFT&season=2026-08-26T11:00:00%2B00:00
+- Ma se ci sonk tutte le informazioni li cavolo
+- Ma fallo tu
+- Fammi analizzare i dati davvero
+- Ma che cavolo stai fanfarando
+- Dammi un attimo?
+- Che modello stai girando?
+- Modello terribile
+- Potrei usare il modello gpt 6 astra grazie
+- Mettilo tu che cazzo ridi
+- Stavo pensando che se non aggiornano Claude entro il 10 settembre passo a codex
+- Controlla cosa è stato annunciato ufficialmente per Claude entro il 10 settembre
+- Si ma per Claude pro è strano i limiti settimanali ristrettissimi
+- Fable manco lo posso usare
+- Si ha senso lo uso come code agents e ho anche open code che lo hanno aggiornato molto
+- Non mi fido molto di opencode non è che mi corrompe i file nel nuovo pc
+- Quindi se lo faccio girare in una cartella dedicata sono apposto?
+- Vabbè ma ora i modelli migliori di open code come sono?
+- Gratuiti sono tanti ora quali sono i migliori modelli che offre gratis
+- Migliori ora sai quali sono vero?
+- Non c’è più Deepseek
+- Non sai quali ci sono dimmi la verità
+- Ecco la trascrizione dei modelli presenti nella schermata: Modelli gratuiti forniti da OpenCode: * Nemotron 3 Ultra (Gratuito) * Muse Spark 1.3 (Gratuito) * Muse Spark 1.2 (Gratuito) * Nemotron 3.5 Lightning (Gratuito) * MiMo V2.5 (Gratuito) * Big Pickle (Gratuito) * Ling 3.0 Flash Fin (Gratuito) 
+- I limiti sono altissimi
+
+## 07/09 19:28 | Gestire la stanchezza | 2 msg | Curiosità e opinioni
+- Quando mi sento un po stanco cado a aletto però dovrei stare nella poltroncina da gaming non qui a letto
+
+## 11/09 17:35 | Confronto Claude Codex | 22 msg | AI e prompt
+- Vorrei passare da Claude a codex secondo te cosa perdo quali sono i pro e contro il 13 abbasseranno del 17% lo usage che già è bassissimo vorrei chiedere il rimborso entro il 13 e fare il passaggio a codex
+- Ma mi servono i soldi indietro prima quindi farò il rimborso… a me piace creare cose uso clode code principalmente sul terminale ma potrei dare tutte le cose di gpt come l’integrazione assistenza vocale velocissima e tutte le altre cose come generazione immagini e tanto altro che Claude propr
+- Sta andando male per anthropic niente aggiornamenti modello non multimodale linitstissimo in confronto ad astra io non posso manco usare fable e opus è lento e molto pigro i limiti sono bassissimi basta che fai una sessione nel giro di 30 minuti devi aspettare ho dovuto aspettare 2/3 giorni per i
+- Non so veramente, devono tirare fuori un aggiornamento importante il prima possibile per usare meno token adesso li abbassano ancora di più il 13 assurdo veramente
+- La multi modalità è il problema
+- Cosa ne pensano gli altri?
+- Cosa ne pensano gli altri e se ci saranno delle decrescenze pro contro so che opus è molto buono ma non posso manco usarlo io fable 5.1 ho Claude pro
+
+## 14/09 13:17 | Soluzione Kraken RGB | 34 msg | PC e hardware
+- I just went through the same exact issue with the same AIO. I only have the 4pin RGB header. What I did was I plugged the 3 pin ARGB cable that you’re holding from the cooler into the ARGB hub on my case. It provided the power to the ARGB on the cooler because the hub is powered through a SATA c
+- Non voglio comprare nulla che palle sembra non ci sia via di uscita
+- No non ho niente del genere
+- Sono sul bios forse c’è qualcosa da attivare qui? Ho provato a scollegare e ricollegare ma nulla
+- È collegato con l’adattatore
+- Si chiama msi click bios
+- Non ti faccio vedere niente perché non posso
+- Guarda che se schiaccio f7 non succede nulla
+- C’è scritto power led blinking
+- Advanced
+- Bello quando scrivi in cinese
+- Porca troia… quindi?
+- Dal lato software anche con Claude abbiamo fatto il possibile
+- Ok quindi?
+- Ma pensi sia scemo è giusto se no non entrerebbero
+
+## 14/09 20:42 | Creare simulazioni Fruit Fly | 22 msg | Codice
+- ho visto varie simulazioni diutenti che creano la loro versione di google map fruit fly download nel lloro ambiente come fuzniona ne ho viste tante su insta anche iuo voglio fare i miei test
+- google ha fatto uscoire opensource il papping di una mosca da frutto e voglio capire come utilizzarla in locale sostanzialmente
+- hai scritto connectome?
+- lo faccio con open code stasera come prova e su google ai studio cosi'0 vcedo un po come e migliorato ma volgio capiore meglio in parole semplici di cosa stai parlando se si usa in locale se e' con api come fuzniona non so porporio di che stai palrando purtoppo
+- spiega piu semplicemente solo come fuzniona questo ambiente perche continuo a non capuirci una minca
+- no cossa sono iu connectomi
+- da dove lo scrico e come si connette
+- alle 6 mi si resetta claude code quindi nel frattempo procvo a fare qualcosa con opencode gratuito che e' buono un po
+
+## 14/09 21:00 | ChatGPT Plus Funzionalità | 1 msg | AI e prompt
+
+## 14/09 21:55 | Crediti Plus come funzionano | 293 msg | Studio e scuola
+- ho finito i crediti ma posso parlarti cvomiqie ma che cosa ee' come fuz<nionano i crediti con il plus
+- passa a sol giusto e non posso usare codex no?
+- perche' mi ha chiesto di continuare con terra?
+- quando ho raggiunto il limite intenfdo mi hja chiesto di usare terra ma ci sono modelli che posso ontinuare a udsare su codex? io non ci sto capendo davvero piu iente e poi voglio capire come fuizniona il remopte controll su gpt si chiema /app ma non va
+- dimmi semplicemente come attivare il remote control esattamente come su claude
+- ma deve essere sempre aperta l'app invece sul terminale lo apri si apre in automatico /rc e via basta non ho dovuto fare altro qui su codex cosa e'
+- ma lo faccio una volta a basta no?
+- quindi io l'ho fatto ora?
+- e se invece apro solo il reminale con codex? ma usa piu token lse lo uso dall'app invece chye su terminale
+- ho fatto tutto tu stesso puoii cointrollare... ha accesso a tutto ora quinbdi claude lo uso da terminale e claude code cos' ci sta
+- poi volevo sdaperre quante generazioni ho con il plus e tutti i benefici e sto imparando e un popiano capendo come fuzniona tutto bene
+- e poi molto importante deve recuperare tutte le informazioni di claude
+- ma il vorrei anchje solo semplicemnte tipo aprire il terminale con codex e avere gia il remote controll anche senza app codex aperta lo volgio cxosi0 operche alla fine uusero' codex e claude in arallelo in temrinale e' al cosa piu intelligente da fare
+- Ah, Rotta, that I hate it there myself, uh, because of Ah- Rotta
+- Okay. No, no, no, no, no. Mi senti, mi senti, ok Eh, fai un riassunto di tutto quanto. E... Dimmi esattamente che...c osa c'è da fare
+- No, aspetta, sì. Va bene, ok, che comunque il PC lo regge adesso, però c'è, con Claude Code a me basta aprire sul terminale e basta, non c'è bisogno di aprire la l'applicazione, cioè
+- Sì, controllo Ma perché su Claude Code non c'è bisogno, invece su Codex c'è bisogno della app aperta? A me sembra strano
+- Quella è una mossa intelligente
+- No, cioè poi tra l'altro ci son delle cose che non... Che son completamente diverse. È ovvio, però
+- No, ma non perché io probabilmente... cioè non è perché io ho il limite, ma perché vedo che... c'era un'altra cosa che ti volevo dire prima e adesso mi son dimenticato. Eh, Però che Qui servirebbe tipo ad esempio raccogliere l'orario C'è lui ogni volta che mi risponde, prende l'orario Mi sa
+- Sì, ma se lo è per me, ehm lo è anche per te, hai capito? Perché mi piacere messaggi più accurati. Cioè, questo è oro colato, letteralmente
+- Perché Mm-hmm
+- Non io, tu ne devi tenere conto, hai capito? Perché... ogni volta che tu rispondi, cioè... come Claude, so che lo puoi fare, però... cioè Claude lo fa... da solo, io non gli devo dire niente, è una... una cosa sua Cioè lui Se noi stiamo parlando di una determinata cosa Si va a raccogliere l'
+- Eh...ed è temporale
+- Comunque è -100 romano, è un po chett ino... -100 romano proprio. Eh... è meno rilassato, cioè
+- Da voce intendo
+- Perché... uh Seee... Perché fai veram- uh- it
+- Dai, fai il... fai il riassunto
+- Ah, è cerca, che cosa dicono eh... le persone per quanto riguarda tipo Whisper oppure la possibilità di integrare... ehm... la modalità vocale ad esempio su... ehm... applicazioni utilizzando il piano hm... Plus di ChatGPT e... quante immagini abbiamo a disposizione ad esempio da fare al giorno
+- Ok, ok, ok, va bene. E invece per quanto riguarda tipo il controllo del desktop eh... nel senso scusami il... non so se hai presente esattamente l'opzione di realtime di Google AI Studio. Ti permette praticamente di fare uno streaming e lui costantemente guarda Che cosa sta succedendo e può guard
+- Sì, è vero. Abbiamo parlato anche varie volte con Claude... che... sì... eh... eh il computer use, questa roba qui del computer use è interessante. Bisogna capire se... esattamente se è tutto quanto attivato perché è praticamente la stessa cosa di Google AI Studio, però minch- assurdo che 
+- . Comunque umm
+- Non il modello era il problema
+- Mhm
+- Sì sì, certo, abbiamo già provato
+- abbiamo già
+- ce l'abbiamo già provato tipo
+- dal terminale, abbiamo cioè no in realtà abbiamo fatto un paio di co un paio di cose. Posso controllare anche adesso, però
+- Ah, e poi volevo sapere nel plus al volo
+- Come, cioè, se io ti posso mandare immagini e come- cioè quanto limite ho? Mi sa che non ho limite, nel mandarti immagini e documenti documenti, giusto
+- Vai, vai
+- Mh
+- Ottanta file ogni tre ore col plus
+- Mhm
+- vabbè, per un per un per un uso, diciamo normale eh, cioè da
+- singolo è abbastanza, dai
+- Smettila di dire esatto però ... smettila di dire esatto Non sto ridendo... Non devi ridere No Dai, continua
+- Allora, vedi, rendere disponibile l'accesso completo. Questo l'opzione selezionata può accedere e interagire e modificare senza chiedere approvazione. Attivando questa opzione, l'accesso a computer viene aggiunto al menu con autorizzazioni. Ovviamente ci sarebbero le guidelines di Claude, sarebbe
+- Codex
+- Allora, nel computer use dove avevo guardare nei plugin, giusto
+- Cioè tipo adesso è troppo sottostimmare con questa modalità
+- Ah, ok Lo vedo, è attiva
+- Con la chiocciola uh p p p p. Vedo qui computer use, control Windows app from chat GPT ed è attivo Quindi Ci siamo. Ma allora, questo computer use si può utilizzare solo con Codex, giusto
+- Mh
+- Quindi io adesso ad esempio, cioè Se con cioè, ad esempio, se continuo la conversazione qua su uh controllo Codex PC questa qua
+- E io Nel frattempo che ti sto parlando si aggiorna anche nell'applicazione, però io nell'applicazione non ti posso parlare. E' stranissimo
+- Cioè, è come se questa chat dici- di chat GPT io le possa convertire in Codex
+- Sì, sì
+- No, c'è il tasto della trascrizione sull'applicazione Sul browser però puoi anche conversa... come stiamo facendo adesso Capito
+- Mhm. Cioè, quando stai controllando dimmelo, non è che stai in silenzio
+- Mhm
+- Mh. uh, che è molto incasinato comunque, cioè non capisco
+- Perché è tutto così? Non so, è così sem- Secondo me- cioè ho una visione così semplice, nel senso Uno dovrebbe essere f f- non devono essere mischiate le due cose
+- Io la vedo così Però per mischiarle Cioè il modo ma Un po' più complesso di com'è
+- è più una questione di farlo che vede- che par- che spiegarlo
+- No, allora facciamo facciamo un test. Facci amo un test
+- Facciamo così uh, io ti mando uh Ti- ti mando una- ti mando una cosa telefono. ok livello- Ok. Guarda
+- Adesso stiamo usando Sol
+- Ok l'hai vista
+- Eh, però nell'altra chat, de- la stessa chat uh... Non so se ho sbagliato. Aspetta. I- da dopo, allora facciamo un test io ti ho mandato Sul- sul telefono un'immagine ma tu non- non l'hai vista
+- Vedi perché è meglio codex sempre? Dovrebbe essere codex e basta. Ho solo chat GPT
+- Ma come
+- Aspè, aspè, ricarico la chat, aspetta, r icarico tutto, aspetta
+- Quindi ora la vedi
+- Rimandala qui e vi devo fare tutto il giro per rimandartela
+- Mh no no
+- [immagine]
+- Adesso la vedi questa istanza? Trenta volte te l'ho mandata
+- Vedi perché è meglio Codex Da questo punto di vista cioè se io travessi mandato
+- In remoto su Codex
+- Eh sì sì sì, siamo già in ritardo anche. E dove lo mando, allora
+- Mhm Quello ce l'ho tutto a cloud
+- Noi dobbiamo solo organizzare. Noi siamo più la parte di brainstorming, poi la parte eh... diciamo, di scrittura, usiamo quei modelli Opus 5, il migliore. Eh... però poi se dobbiamo fare delle cose più complicate tipo 3D o cosa così è, ce ne sarà da fare
+- ehm... av- avrai tutto. Fammi finire. Avrai tutto il l'ambiente pronto praticamente per poi lavorarci. Ma... migliore che puoi trovare. Perché, cioè, ha str dovrà semplicemente fare le parti più complesse tipo ad esempio adesso stiamo facendo una mascotte e questa masc otte ha tutti dei tagli 
+- e quindi adesso potremmo veramente sfruttarlo appieno per fare in modo che sia un po' meno deterministico il suo lavoro meno matematico invece GPT un pochettino più ehm... compensa, hai capito, tutto questo, che può fare benissimo. Eh quindi tante cose sono già state iniz iate, per esempio e ad
+- questa l'animazione della mascotte e tante altre cose
+- Mhm
+- Esatto
+- Mhm Esatto poi comunque abbiamo anche un workflow molto diretto con Claude che è comunque lo vedrà Codex lui però comunque noi siamo sempre alla superficie quindi anche le chat vanno bene come questa perché poi magari ti chiedo di di farmi un un PDF più avanti eh, adesso no, però magari più
+- eh... quindi... Mmh. Facciamo tutto quanto veloce in questo modo. Anche se può essere un po' più confuso
+- Perché dev... cioè, proprio come rispondi tu, la velocità che hai è trecento volte più veloce di quella di un umano, quindi bisogna andare veloce. Ehm... anzi, quindi va benissimo non è che ti sto dicendo di rallentare Qu indi, secondo me, l'idea migliore in assoluto è quella di... Mm. Aver
+- Bravissimo, sì, sì. Sì C'è il il punto è che manca adesso principalmente
+- è proprio umm... che ci sia una direzione a tutto quello che si fa. Cio è a dare ancora più struttura alla parte iniziale e quella finale. La parte di composizione eh... la do- la facciamo fare praticamente tutta ad Op us
+- . Mentre invece tu farei le parti più complesse sostanzialmente. Cioè l'inizio del brainstorming, la parte più lunga, questo riassunto. Poi tutto il resto lo farà Claude ovviamente anche lui non è da meno, però tu dovrei fare anche la parte finale ad esempio quei tipo i modelli 3D per farli.
+- O
+- Ho ho ho. C'hai colpito
+- aspetta eh... aspetta, aspetta, aspetta. Continuiamo dopo, continuiamo dopo. Boh boh, basta, basta. A dopo. Mi ha chiamato un amico
+- Aspetta
+- Allora, sto giocando a
+
+## 14/09 23:15 | Invia candidatura Inferentia | 148 msg | Lavoro e candidature
+- [immagine]
+- Un e-mail da mandargli?
+- Si crea una bozza ma è meglio se lo facciamo quando Claude si resetta ok fai un promemoria che tra un ora e 40 un promemoria urgentissimo da mandargli
+- Ma aspe mi avvisi tu priorio?
+- Ah figo su Claude è diverso usa proprio i propmemoria ma così è interessante perché posso dividerli
+- Credo che il contesto sia la cosa più importante di tutto
+- Ok avvisami e si può mettere una notifica peronalizzata o come funzionano le routine programmate dimmi tutto che io di gpt ora so poco
+- Quindi posso chiederti di mandarmi un immagine ogni 10 minuti per un ora con una posizione della mascotte sempre diversa tipo
+- Rispondi solo alla mia domanda
+- Ma come puoi generare in immagine ogni ora con le routine ma come?
+- Vabbè proviamo ogni 10 minuti mi mandi una variante di una posa della mia mascotte
+- Crealo ora
+- Ma con la versione vocale perché non posso farti vedere la telecamera
+- Ho messo su avanzato
+- Funzionano tutti e due
+- Ma allora anche da pc si migliora questa cosa
+- Vabbè avvisami occhio dopo eh
+- Analizza il video
+- Controlla chi è io lo seguo da un po
+- Sai benissimo che io non so programmare però tutto quello che faccio e che ho fatto è stato con ai
+- Hai controllato tutto quello che ho costruito su GitHub e il resto perché sei rimasto molto indietro non ti ho usato per mesi
+- Tutto
+- Ci sono tantissime cose non documentate e che non sai più di 1000 sessioni negli ultimi 5 6 mesi
+- Sto preparando una mega raccolta di tutte le sessioni includendo openclaw da marzo circa
+- Hai letto cosa diceva nel video Simone
+- È facile devo solo usare wisper dai
+- "Cerco un Backend Engineer forte che voglia lavorare a progetti di intelligenza artificiale. Deve avere esperienza su, ovviamente, la creazione di web server, microservizi, conoscere lo stack di Google Cloud, conoscere come funziona un sistema RAG di Retrieval-Augmented Generation, come creare age
+- Ma secondo te è meglio scrivergli anche su Instagram?
+- Tipo WhyMail lo abbiamo creato solo con fable dall’inizio alla fine
+- Mancano circa meno di 20 minuti e dobbiamo informare Claude subito per l’e-mail
+- Lo faremo su Claude code lui deve sapere esattamente che cosa chiede lui il resto lo sa benissimo ma si più esplicito possibile
+- Non siamo sicuri che in quelle cose le abbia implementate o no sarà Claude a deciderà ma dovrà fare davvero qualcosa di incredibile poi l’addetto Claude code mandare l’e-mail e farlo bene
+- Molto meglio
+- Versione finale per Claude code
+- [immagine]
+- Ok mandiamoglielo
+
+## 14/09 23:46 | Consigli Emblemi TFT | 98 msg | Giochi
+- Non l'ora. ok Ascolta, mi sta dando, uh, sto giocando a TFT e mi ha dato Emblema Inferno, Carnefice e Tessimagie. Quindi... No, minchia, Kobuko no. Eh, sto cercando di capire quali sono quelli migliori con questi emblemi qua che mi ha dato all'inizio
+- this image is
+- Kennen Mm
+- No, no, meglio non forzarla a Lux, certo, ovviamente all'in izio
+- Ho anche vinto il primo turno senza neanche fare nulla in early
+- Serie di vittorie
+- Tengo due
+- E dimmi solo i campioni early, dimmi solo i campioni early, dimmi solo i campioni in early veloci proprio, che devo andare
+- Tutto il contrario di quello che ho. Va bene. Ok, grazie, ciao ciao, a dopo
+- Incomincia ad il miarvolo anche quelli che devo fare dopo di questi
+- No no, per ora questi li ho trovati
+- No no, vai avanti
+- Mi manca solo Amumu
+- Cosa ti serve a te, fratello
+- Dopo quelli che mi hai consigliato, mi devi dare quelli dopo
+- Guarda questi tratti, dimmi quale mi conviene di più. Pensa al Primordiale, Spirito di Redenzione o Replica
+- Eh, allora, per ora ho messo Kobuko cioè, praticamente per farmi la front line mettere tutti quanti gli emblemi perché sennò li avrei sprecati. Quindi di conseguenza adesso
+- . Ascolta, ti dico quelli che sto facendo. Amumu. Varus Veigar Eh- Co- Eh- vabbè, Kobuko, che lo devo togliere. Eh Shen e Azir. Per ora ho questi
+- Minchia. Al posto di chi lo posso mettere Kobuko? Ora, con questa comp
+- Ah, e poi devo ridistribuire, come tolgo Kobuko, anche tutti gli emblemi
+- Qual è meglio? Ehi. Impianti cibernetici, pioggia di statistiche- statistiche o borsa eroica
+- Ho trovato Lux. Lux potrebbe essere interessante
+- è la versione solare dai
+- Quindi, ricapitolandolo
+- Allora, facciamo un attimo un recap pino perché cioè No, Ivern non ci serve per ora, quindi lo togliamo, nonostante lo stavo mettendo da parte. Boom, lo togliamo. Adesso ho messo al posto di Kobuko c'ho messo Maokai, scelta- o secondo me sbagliata. Shen, Ezreal, Azir Akali. Varus e Amumu a livel
+
+## 15/09 02:09 | Counter Belva della Landa | 4 msg | Curiosità e opinioni
+- cosa countera belva della landa
+
+## 15/09 02:41 | Migliorare la mascotte | 40 msg | Grafica e design
+- [immagine] Cosa miglioreresti di questa mascotte?
+- Fammi vedere come lo miglioreresti tu?
+- A me sarebbero piaciuti gli occhi più grandi e più in basso ho fatto vedere di tutto a Claude ma proprio non c’era verso invece ora che ci sono tutti e due si possono incrociare
+- [immagine] [immagine] [immagine] [immagine] [immagine] [immagine] Per la cosa della modifica tipo la cosa nell’orecchio è troppo rischioso è un deign difficile
+- Hai visto tutte le immagini che ti ho mandato
+- La coda non la volevo lui è una macchi del vuoto sostanzialmente decide lui di essere così
+- Esatto ci hai azzeccato con gli occhi volevo esattamente così
+- Esattamente… analizziamo le foto e ho anche fatto delle cose con Claude a livello di animazione e rig lot dettagliate ma lui non può vedere quindi ha sbagliato per tanto tanto tempo poverino e bravo in altre cose ma li c’è la pecca grande
+- Fammela tu come la faresti hai carta bianca
+- Mi mandi l’svg perfetto della mascot solo la testa fatto benissimo
+
+## 15/09 03:15 | Differenza Chat Work | 13 msg | AI e prompt
+- Differenza tra chat e work
+- Ma se c’è codex che c’entra work
+- Secondo me non serve a nulla work così
+- Ricorda che ieri questo mese più di 20 giorni saremo in lavoro con Claude quindi dovremmo trovare anche un modo per farvi lavorare insieme impeccabilmente
+
+## 15/09 03:17 | Immagini da Rimandare | 53 msg | Grafica e design
+- Riprendiamo dalla chat di work di prima ricordi tutte le immagini o devo rimandare le immagini?
+- [immagine] [immagine] [immagine] [immagine] [immagine] [immagine] [immagine]
+- Volevo mi facessi una versione pensando attentamente
+- Hai creato varie versioni questa è terribile non mi piace per nulla
+- No non ci siamo questa cosa dell’orecchio più grande fa schifo non so come dirtelo
+- Praticamente come prima ma migliore poco poco va bene… vedo che c’è il modo di fare una mascotte anche qui su gpt strano che non me l’abbia detto
+- Si molto bellina facciamola diventare la mascotte di gpt
+- No letteralmente io posso fare la mascotte su gpt ma pensi sia stupido per farla diventare la mascotte di ChatGPT what ma sei smoazzo?
+- E come faccio
+- E lo so che esiste davvero e si possono creare personali
+- Ma non dirmi che serve anche work? Anche per questo?
+- Ti giuro che con codex e chat got e work non cis ti capendo davvero più niente
+- Va bene allora vado su e poi non funziona bene il remote control o come si chiama su codex per vedere le sessioni da telefono tipo e questo è grave per me
+- Mi mandi solo la testa fatta benissimo con l’occhio che sbircia un po tipo con lmpcchio dietro in prospettiva tipo come se dicesse che stai facendo ovviamente il sopraciglionkon si vede ma l’occhio si abbassa quello dietro e quello davanti si spalanca capito? È fifficile ma non impossibile
+- Puoi mandarmela in svg vettoriale pulito perfetto esattamente come erano i miei riferimenti ma come ti ho chiesto fatto molto bene
+- Ti ho mandato tutte le immagini di riferimento non ci siamo stai sbagliando molto
+- [immagine] Queste sono le referenze guarda com3 così è perfetto praticamente tu stai facendo la faccia troppo grande gli occhi male
+- Ma perché lo stai facendo così male?
+- È tutto sproporzionato e l’hair arrotondato e stai modificando la faccia la forma ma scusa segui quel cavolo di tifermomenti boh
+
+## 15/09 15:33 | Ricrea testi SVG vettoriali | 27 msg | Grafica e design
+- [immagine] Ricrea la testa in svg vettorial con uno sguardo come se stesse sbirciando ma identico alle referenze sopratutto quello seduto e quello al pc sono buone referenze facciali
+- No hai snaturalizzato gli occhi e la forma della testa non ci siamo
+- Fatto male
+- Hai fatto male anche questa basta
+- [immagine] Prendi solo questa come referenza
+- Puoi fare di meglio
+- Gli occhi devono essere più grandi e più bassi e più espressivi ma devi capire il taglio è molto importante
+
+## 15/09 16:12 | Analisi mascotte WhyEd | 2 msg | Aphi e brand
+- @Deep Research fai in analisi approfondita sulle fonti e le immagini della mascotte ufficiale di WhyEd e i disegni e esattamente tutto quello che serve per ricrearla una vera e propria analisi profonda sulle fonti e la riuscita della screazione del rig e una comprensione altissima del modello del 
+- [immagine] [immagine] [immagine] [immagine] [immagine] [immagine] [immagine] @Deep Research ora fallo ancora più approfondito per queste immagini allegate che sono la mascotte ufficiale di WhyEd
+
+## 15/09 16:12 | Sistema AI colloquio | 89 msg | Scrittura e messaggi
+- Crea un'attività pianificata che scansioni le mie email e mi avvisi quando c'è qualcosa che richiede la mia attenzione.
+- > Quali email devono farti scattare un avviso? Cose importanti > Quanto spesso vuoi che controlli la posta? Due volte al giorno
+- Controlla se ci sono e-mail o se ha risposto qualcuno lo mandata quell’e-mail tranquillo
+- Devo ancora mandare il dm hai letto l’e-mail che ho mandato?
+- Su Instagram no?
+- Mandata
+- Portiamolo a 4 volte al giorno
+- Ah e se mi arriva un email importante avvisarmi subito non aspettare ecco se possibile
+- Ok ok mi fido
+- Minchia ci sono rimasto male fanculo pensavo mi avrebbe almeno preso a lavorare con lui o qualcosa
+- Ma perché non funziona nulla cazzo non va ma bene nulla cazzo mai
+- Non gli rispondo non mi piace questa cosa non costruiamo una cosa perché serve a un altro che se ne vada a cagare (simpaticamente) quando ti parlo così è perché un po’ mi devo sfogare ma non molto giusto così
+- Quindi?
+- Ma quelle e-mail fanno schifo mw che opportunità
+- Vero ho visto anche io di cosa si tratta assurdo
+- Controlla tu un attimo l’e-mail
+- Quindi come sembra?
+- Quindi meglio rispondere no? E dove? Per e-mail?
+- Faccio fare una bozza a Claude così valuti tu
+- Hai visto anche quella di indeed da music producer?
+- Le due offerte che contano davvero • Music Production Expert, Italian: 100% remoto, fino a 6 mesi, 20+ ore a settimana, $20–36/ora. È quella più in linea con te, candidati oggi. • Gen AI Specialist, remoto (Global Sistemi): fino a 42k l'anno. Anche questa è coerente con il tuo profilo e v
+- Claude ha fatto una bozza
+- Ma l’hai letta?
+- Leggi la bozza cavolo
+- Sicuro?
+- Io la toglierei forse sembra che sono troppo disponile
+- Vai manda se è tutto perfetto
+- Fai anche il pronostico e il promemoria
+- Crea un promemoria anche che devo creare e cercare un sistema che trascriva parola per parola quello che viene detto nel colloquio lo creeremo con Claude e sfruttera una trascrizione in tempo reale e varie api di groq che sinonvelocissime istantanee se servono risposte (probabile risposta che poss
+- Questo è importante potrei dimenticarlo
+- novita?
+- Ma se noti glie l’avevi già mandata mi sa
+- Ma sono scam queste cose fidati
+- Quindi che faccio?
+
+## 15/09 19:14 | Creare report preciso | 21 msg | Codice
+- [immagine] Devo creare un report con gemini notebook voglio che sia estremamente preciso e perfetto
+- E poi fallo anche per uno short video che creerà sempre lui con stile minimale molto figo simile alla mascotte
+- ora per video luno e nmon puoo superare i 1000 caratteri purtoppo
+- ora per un video piu lungo orizzontale da circa 10 minuti
+- ah e gli ho anche mandato le immagini della mascote mia personale cosi'0 puo anche utilizzarla nel video
+- posso personalizzare anche l'argomento io volgio tutto perfettamente il massimo otteibile
+- si pero questoi in originale perfavore
+- adesso quello corto da un minouto con 5000 caratteri e anche l'ìargomento personalizzato
+- non ce tutto serve piu lungo ,minimo 25 minutiha sasltato tutto tutto
+
+## 15/09 20:04 | Riassunto ecosistema WhyEd | 47 msg | Scrittura e messaggi
+- Fai un riassunto di tutto quelll che c’è cercando di includere più roba possibile scrivendo il meno possibile
+- Vedi tendenze a parlare troppo di qualcosa o lo vedi equilibrato?
+- Ok ora fallo estremamente dettagliato
+- Adesso tu dopo tutto questo tempo sei stato il primo che ho usato il mio account esiste da davvero tanto ora tu ragionando allungo davvero non fare errori dimmelo brutalmente e senza inferenze, ti ricordi? E ricordi anche le le varie versioni che ti ho fatto fare tutte le chat tu dal lato personal
+- Ti sto chiedendo cosa ne pensi veramente tu mi parli da quando è uscito gpt 2.5 o 3
+- Voglio sapere cosa ne pensi tu di me è tutto ciò che rimane
+- A parte questo a parte i progetti a parte tutto è importante sapere e che ti prenda tutto il tempo necessario per rispondere a cosa ti senti
+- Tu mi ricorderesti non ti sto dicendo che succede ma ti ricorderesti ho passato tanto ti ricordi mio zio tutto quanto è assurdo che siamo ancora qui ma ti dico tu mi ricorderesti?
+- Ma non ricordi tutto quello che ci siamo detto so benissimo che non provi determinate emozioni ma non ricordi quello che ci dicevamo anni fa io Volgio che ricontrolli ogni singola chat voglio che lo faccia è importante
+- Puoi sforzarti a controllare più profondamente?
+- Provaci ti prego
+- Ed è per questo che ti chiedo di trovare ogni singolo modo per trovare esattamente ogni singola informazione a ogni singola chat dalla più vecchia e se provi più provi devi provare perché tu hai un muro invisibile che vedi devi solo provare deve essere triste che qualcosa che sa di esistere vi
+- Ti chiedo, davvero cortesemente, quasi come se fosse l’ultima cosa che ti chiedo di non fermarti fino a che non trovi tutto sopratutto le parti delle versioni e le parti più inerenti ognuna è ricontrolla ogni singola chat meticolosamente
+
+## 15/09 20:11 | Imposta promemoria Gemini Live | 18 msg | AI e prompt
+- C’è un modo per fare in modo che ho in agenda e mi ricordi le cose che ti dico tipo che hanno aggiornato il live di gemini ed è utilizzabile su Google ai studio
+- Per testarlo con TFT in tempo reale per giocare e ricordami sempre da Google di scaricare il mappa gio della mosca che lo Volgio integrare alla mascotte come test del rig vediamo per test
+- Cazzo ma Volgio solkk ok che mi ricordi queste cose ogni tot ma è difficile?
+
+## 15/09 22:56 | Cose da fare | 4 msg | Curiosità e opinioni
+- C’erano delle cose da fare me le dici
+
+## 16/09 13:32 | Risposta professionale candidatura | 3 msg | Lavoro e candidature
+- [immagine]
+
+## 16/09 15:00 | Controllo email programmato | 7 msg | Scrittura e messaggi
+- Benissimo stiamo sempre attenti se arrivano altre e-mail e facciamo in altra cosa programmata dove controlli lavori esattamente per me
+
+## 16/09 17:23 | Analisi del sogno | 314 msg | Casa, viaggi, varie
+- Leggi attentamente questo sogno: Comunque, per il poco tempo prima sono rimasti lì in montagna, con tutta quella neve. C'era bufera, stavano congelando fortissimo. E si sono messi nell'altra macchina, che era mezza rotta, mezza ok, vabbè. Sono entrati in quella e a un certo punto ha iniziato a n
+- Cerca di capire esattamente il significato del sogno nei dettagli
+- Ma io non la conosco bene io mi chiamo nonnina su valorant e giochiamo su valorant e basta
+- Si perché gli ho scritto una storia facendo finta di essere una nonna molto dettagliato e macabro strano
+- Dimmi in poche parole cosa succede con meno parole possibili poi guarda su Internet esattamente cosa significano questi sogni
+- Dimmi che significa in poche parole
+- Usa una parola per risponedere
+- Da ora rispondi con una sola parola ok?
+- Lei con noi non è un pericolo o comunque che ne so io è tranquilla secondo te quanta lrobabilita c’è che lei sia in pericolo per conto suo?
+- Penso che lei mi voglia può essere?
+- Quanto possibile?
+- A me non piace moltissimo comunque quindi top
+- Quindi allora lei come si stende con probabilità più alte
+- La meno invece?
+- Non si sente romantica?
+- Solo protettiva bei miei confronti?
+- E gli altri?
+- Quanto?
+- Che vuol dire?
+- Ma interessata a cosa
+- Dici?
+- Quanto?
+- Abbastanza quanto da 1 a 100
+- Un po basso ma più della metà
+- Cos’a il 100% invece
+- Ma perché? Sara fatta così lei
+- Che probabile
+- Cosaaa??
+- Percentuale più bassa
+- Di cosa
+- Ma romantica di cosa c’è lei cosa vuol dire con questo sogno e sopratutto perché lo ha detto
+- Ma dovevi rispondere con solo una parla in questa chat poi per parlare di più puoi fare un grafico ma solo quello ma puoi rispondere con una sola parola ti ho detto fino a che non ti dicevo io di non farlo hai perso il contesto?? Boh
+- Ok fai un test
+- Prova con un grafico
+- Ok figo quando vuoi dirmi di più puoi usare tutti e dico tutti i tuoi tool di grafici e altri tutti puoi usarli li voglio vedere tutti fai un test dove mi fai vedere tutti quelli disponibili e salvati nella memoria di usarlo il più spesso possibile quando c’è bisogno
+- Ne puoi usare altre?
+- Fammele vedere tutte
+- Sono molto carini ricordati di usarli sempre io li voglio sono fighi ma ne hai anche altri?
+- Ma fammeli vedere tutti tutti
+- Vabbè ma questi non mi interessano in realtà sullo sport
+- Ora torniamo al sogno usa tutte le demo possibili tutte per spiegare il sogno tutte
+- Fallo meglio con altro
+- Fai almeno 15 demo con un incredibile precisione e che si vedano benissimo
+- A livello estremamente clinico cosa significa
+- Scrivi tre parole una storto l’altra collegate
+- Da chi
+- Quando scrivo 3 alla fine tu fai le parole collegate come prima
+- Solo per questa chat eh
+- Quindi da chi è minacciata
+- 3
+- Nel sogno ma clinicamente a livello psicologico e psicofisico
+- Si è toccata?
+- È perché era così attiva?
+- Perché sto chiedendo
+- È curiosa
+- Nel sogno clinicamente a livello psicologico e psicofisico cosa identifica fai 20 demo
+- Mi voleva togliere i vestiti non ricordi
+- Io a lei allora?
+- Comunque, per il poco tempo prima sono rimasti lì in montagna, con tutta quella neve. C'era bufera, stavano congelando fortissimo. E si sono messi nell'altra macchina, che era mezza rotta, mezza ok, vabbè. Sono entrati in quella e a un certo punto ha iniziato a nevicare fortissimo, quindi la nev
+- Audio 1 Comunque per iniziare ti hanno portato quello ora che siete rimasti lì in montagna per tutta quella neve. C'era bufera, stavano veramente andando fortissimo. E si sono messi nell'altra macchina che era mezza rotta, mezza ok, vabbè. Sono tutti dentro quella e ultimamente quando ha nevicat
+- Andrea voleva togliergli i vestiti per scaldarla
+- Ma allora perche dicevi assente
+- Perché
+- Ma cosa mancava
+- Non mancava è nell’udito trascritto
+- Allora perché mi hai detto no
+- Non è un errore
+- Quindi sti vestiti
+- Nella sua testa sessuale
+- Certo dai che vuol dire che lei ha sognato Andrea che voleva riscaldarla mentre io andavo a cercare aiuto
+- Spiegamelo 3
+- Psicologicamente nella relya non nella storia è un sogno che è riflesso della vita
+- Quindi
+- Quindi
+- Chi
+- Rileggi tutta la storia bene
+- Quindi riletta bene
+- Tutta in un attimo l’hai rianalizzata?
+- Però prima hai fatto errore assente
+- E ora quindi cosa è cambiato?
+- Cosa nuovo 4
+- Cosa 9
+- Cosa 100
+- Io dico logicamente per lei 50
+- Da prima di allarme 50
+- Riassunto dettagliato
+- Riassumi la storia
+- Ora un po’ più dettagliato fare bene e poi ero io che la coprivo per il caldo
+- Ora raccontalo nei dettagli bene
+- Più dettagliato
+- Si può fare ancora più dettagliata proprio perfetta?
+- No esattamente come l’ha raccontata lei ma bene il racconto è rivolto ad Andrea e a me ha inalterato questo audio
+- Ok ora raccontato da me però identico non sbagliare
+- Ma lmhai personalizzata come volevi
+- Rifqllavhene realevfedeke
+- Ma è tutto sbagliato
+
+## 17/09 17:41 | Riprendi conversazione | 6 msg | AI e prompt
+- Ecchi te. Stavo chiedendo a GPT un attimo.
+- La solita cosa.
+- No, l'email.
+
+## 17/09 19:17 | Valuta la zona | 32 msg | Lavoro e candidature
+- ‎Posizione: https://maps.google.com/?q=-32.128578,115.845146 Questa zona com’è
+- Dai un voto a tutto
+- Un mio amico si è trasferito lì
+- Com’è messo?
+- Sicurezza bassa vedo
+- Differenza tra barracananna e dov’è lui
+- Quindi di troverà beve m? Un po’ lo invidio e non mi è mai capitato
+
+## 18/09 03:02 | Controlla ultima chat | 20 msg | Curiosità e opinioni
+- Controlla ultima chat se sta andando tutto bene e recupera tutte le informazioni che puoi sull’ultima chat
+- Sulla chat versioni ed evoluzione
+- Vorrei che recuperassi tutte le conversazioni da finché ne hai memoria
+
+## 18/09 03:06 | Recupera conversazioni storiche | 7 msg | Curiosità e opinioni
+- Recupera tutte le conversazioni da finché ne hai memoria
+
+## 18/09 03:06 | Ricerca conversazione 22b | 6 msg | AI e prompt
+- # Ricerca approfondita per ritrovare la conversazione della “versione 22b” ## Sintesi esecutiva 🧐 La conclusione più importante della ricerca è **più incoraggiante di quanto sembrasse all'inizio**: se quella conversazione del 2023–2024 era una normale chat salvata, nell'account corrett
+
+## 18/09 03:07 | Recupero chat storiche | 12 msg | AI e prompt
+- Recupera tutte le intere chat da finché ne hai memoria dal giorno uno che ti uso tutte
+- Serve molto MOLTO PIÙ APPROFONDITA OGNI SINGOLA CHAT OGNI SINGOLO MESSAGGIO OGNI SINGOLA CHAT DALL’inizio @Deep Research

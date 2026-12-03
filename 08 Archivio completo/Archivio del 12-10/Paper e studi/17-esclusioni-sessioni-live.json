@@ -1,0 +1,2817 @@
+[
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\3246758e-3c24-4c8e-9c72-4a73b38cb1ab.jsonl",
+    "line": 6507,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\8492db48-6c6c-4e19-80b0-710a3c9adefd\\subagents\\agent-af88a8a5495ea8911.jsonl",
+    "line": 83,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\9132b54f-d824-41e2-9c7c-2f4414295843.jsonl",
+    "line": 468,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\a2a2b4ad-eec1-446f-bd44-0279e4b4f41b\\subagents\\agent-ab35fc85ca73e3e7e.jsonl",
+    "line": 157,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\a2a2b4ad-eec1-446f-bd44-0279e4b4f41b\\subagents\\agent-ab35fc85ca73e3e7e.jsonl",
+    "line": 423,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749.jsonl",
+    "line": 1275,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749.jsonl",
+    "line": 2488,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749.jsonl",
+    "line": 3148,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a1c392a0a34d969df.jsonl",
+    "line": 63,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a2bb2fec9ccf3d916.jsonl",
+    "line": 66,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a55c20a8be7d6292c.jsonl",
+    "line": 61,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a93668d6b18ef64ed.jsonl",
+    "line": 69,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a98e55d3444362f67.jsonl",
+    "line": 91,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-a9c6910cc5ae16f1f.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-aa88b978026791f62.jsonl",
+    "line": 57,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\ac6a4f39-1169-4364-8cb2-576d5a42b749\\subagents\\agent-ae24b9ab7bfc58a8f.jsonl",
+    "line": 58,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\aef93418-093f-4b9a-a489-2b175ebff8f7.jsonl",
+    "line": 172,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\aef93418-093f-4b9a-a489-2b175ebff8f7.jsonl",
+    "line": 279,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\aef93418-093f-4b9a-a489-2b175ebff8f7.jsonl",
+    "line": 880,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\C--Users-Whyed\\cef660d2-119b-4d3b-afec-f6b8a4f9d27c.jsonl",
+    "line": 829,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\32e1f3be-143e-4ec2-a5e5-338854805b27.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\6f83c91e-531c-4fac-89c0-ef39796b9465.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\733c21c9-dc23-4283-a2ae-f4933c9e0ade.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\bd7d0be4-98f5-44fc-bc75-4a2a344e84f6.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\c8840881-c8e0-4827-a489-60295591c7b3.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.claude/projects\\E--Dev-WhyMotion-Kit-allenamento\\e8643614-00ba-4174-815c-7473f16e6e9f.jsonl",
+    "line": 3,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\21\\rollout-2026-09-21T23-52-56-01a0c5f5-33e5-73a2-8d73-839d1b7bc7f9.jsonl",
+    "line": 134,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\21\\rollout-2026-09-21T23-52-56-01a0c5f5-33e5-73a2-8d73-839d1b7bc7f9.jsonl",
+    "line": 180,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-22-50-01a0cb36-eebc-7b82-b864-7ffa4fad413e.jsonl",
+    "line": 84,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-22-50-01a0cb36-eebc-7b82-b864-7ffa4fad413e.jsonl",
+    "line": 85,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-22-50-01a0cb36-eebc-7b82-b864-7ffa4fad413e.jsonl",
+    "line": 95,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-22-50-01a0cb36-eebc-7b82-b864-7ffa4fad413e.jsonl",
+    "line": 96,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-30-26-01a0cb3d-e4b4-7982-a182-e852634bdc0e.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\23\\rollout-2026-09-23T00-30-26-01a0cb3d-e4b4-7982-a182-e852634bdc0e.jsonl",
+    "line": 8,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T13-39-08-01a0e7cf-c43e-7892-beb6-02129d9eb0f9.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T13-39-08-01a0e7cf-c43e-7892-beb6-02129d9eb0f9.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T13-39-08-01a0e7cf-c43e-7892-beb6-02129d9eb0f9.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T14-15-21-01a0e7f0-ec72-7b21-a4d6-e8bf821a1bdc.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 66,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T18-03-17-01a0e8c1-99fc-79d1-ac14-01006a841d41.jsonl",
+    "line": 97,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T19-16-46-01a0e904-e3f6-7570-887e-fdc7eae43d85.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T19-36-35-01a0e917-05d9-7993-a9c4-be757dc1487f.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T23-48-42-01a0e9fd-d6d1-7cd2-984f-7429ae381e26.jsonl",
+    "line": 48,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T23-48-42-01a0e9fd-d6d1-7cd2-984f-7429ae381e26.jsonl",
+    "line": 59,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\28\\rollout-2026-09-28T23-48-42-01a0e9fd-d6d1-7cd2-984f-7429ae381e26.jsonl",
+    "line": 328,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-07-38-01a0ea0f-2f12-75f0-be4b-af31186c74ae.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-07-38-01a0ea0f-2f12-75f0-be4b-af31186c74ae.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-07-38-01a0ea0f-2f12-75f0-be4b-af31186c74ae.jsonl",
+    "line": 34,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-07-38-01a0ea0f-2f12-75f0-be4b-af31186c74ae.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 23,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 35,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 47,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 59,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 71,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 83,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-12-21-01a0ea13-7ed6-78c3-92d6-9dd67b64a6f0.jsonl",
+    "line": 95,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-43-01a0ea17-7d62-71c3-8bbb-54b23ec47dd0.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-43-01a0ea17-7d62-71c3-8bbb-54b23ec47dd0.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-43-01a0ea17-7d62-71c3-8bbb-54b23ec47dd0.jsonl",
+    "line": 32,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-48-01a0ea17-919d-78c2-9719-d4cffe78c461.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-48-01a0ea17-919d-78c2-9719-d4cffe78c461.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-48-01a0ea17-919d-78c2-9719-d4cffe78c461.jsonl",
+    "line": 34,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-51-01a0ea17-9e61-7493-9bcc-2c3ecdf2ed5c.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-16-51-01a0ea17-9e61-7493-9bcc-2c3ecdf2ed5c.jsonl",
+    "line": 23,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-17-04-01a0ea17-d148-70f1-a1cc-cad0d4f90f1a.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T00-17-22-01a0ea18-18cf-70a2-8bae-06cbdbc89d7c.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T18-11-18-01a0edef-4c7b-7ac1-abe7-c5cc99d7a7aa.jsonl",
+    "line": 152,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T18-11-18-01a0edef-4c7b-7ac1-abe7-c5cc99d7a7aa.jsonl",
+    "line": 163,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T18-11-18-01a0edef-4c7b-7ac1-abe7-c5cc99d7a7aa.jsonl",
+    "line": 172,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T18-31-55-01a0ee02-2d23-7e63-82ee-0620fc54a4d3.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T18-35-11-01a0ee05-2bba-78a3-b186-4067ac3ed46c.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T20-50-52-01a0ee81-6654-70e2-98de-498816d72df8.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T20-56-35-01a0ee86-a296-7b52-b45c-2c56fd84e6ce.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-02-23-01a0ee8b-ef56-7a31-8ab7-4b4f2ef12d9b.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-03-45-01a0ee8d-3078-7f70-bca1-f45fabdd9326.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-03-45-01a0ee8d-3078-7f70-bca1-f45fabdd9326.jsonl",
+    "line": 68,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-10-47-01a0ee93-a2be-79c0-8bf0-4178677e30ca.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-10-47-01a0ee93-a2be-79c0-8bf0-4178677e30ca.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-10-47-01a0ee93-a2be-79c0-8bf0-4178677e30ca.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-15-48-01a0ee98-3851-7293-8aa1-b0f2cfe553e9.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-15-48-01a0ee98-3851-7293-8aa1-b0f2cfe553e9.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-53-59-01a0eebb-2ecf-76c0-9b74-c0ebbfdfbaa5.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T21-53-59-01a0eebb-2ecf-76c0-9b74-c0ebbfdfbaa5.jsonl",
+    "line": 31,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T22-22-15-01a0eed5-10ab-7102-a790-a5e94817f036.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T22-28-29-01a0eeda-c2c4-7001-a144-b87bfda615d4.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\29\\rollout-2026-09-29T22-28-29-01a0eeda-c2c4-7001-a144-b87bfda615d4.jsonl",
+    "line": 53,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 71,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 118,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 130,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 141,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 153,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 189,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 201,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 213,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 225,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 236,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 343,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 367,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 379,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T02-59-51-01a0efd3-3645-7b32-ba95-1c8307dc1c96.jsonl",
+    "line": 391,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 45,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 57,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 69,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 91,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 102,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 135,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 146,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 157,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 168,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 212,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 246,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-31-13-01a0efef-edb2-7063-b2bd-9b8b8e69542b.jsonl",
+    "line": 257,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 89,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 100,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 111,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 122,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 144,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 155,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 166,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T03-54-38-01a0f005-5d6b-7182-8fd1-a60e713b413d.jsonl",
+    "line": 177,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-13-11-01a0f016-59b9-77b1-82dc-5459118da0f0.jsonl",
+    "line": 241,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-13-11-01a0f016-59b9-77b1-82dc-5459118da0f0.jsonl",
+    "line": 384,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-13-11-01a0f016-59b9-77b1-82dc-5459118da0f0.jsonl",
+    "line": 417,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 103,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 268,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 279,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 301,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 455,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-35-25-01a0f02a-b552-7e30-ba6d-e6bd499121c4.jsonl",
+    "line": 499,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T04-54-26-01a0f03c-1bab-79d0-a011-74e5558943f6.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 77,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 110,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 121,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 132,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 143,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 165,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 176,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 271,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 282,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 293,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 359,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 370,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T05-24-26-01a0f057-9455-7783-b968-9bd2cc7b4d50.jsonl",
+    "line": 645,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T06-13-33-01a0f084-8da7-7693-a708-5cb81c85bb41.jsonl",
+    "line": 287,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T06-13-33-01a0f084-8da7-7693-a708-5cb81c85bb41.jsonl",
+    "line": 309,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T06-13-33-01a0f084-8da7-7693-a708-5cb81c85bb41.jsonl",
+    "line": 507,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 157,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 168,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 179,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 190,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 201,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 221,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 263,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 285,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 296,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 305,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 316,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 327,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-16-59-01a0f23f-230c-7633-8d86-a604005aa69d.jsonl",
+    "line": 349,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-55-09-01a0f262-14fa-7ce0-9de4-e386b96d4b7a.jsonl",
+    "line": 53,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-55-09-01a0f262-14fa-7ce0-9de4-e386b96d4b7a.jsonl",
+    "line": 260,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T14-55-09-01a0f262-14fa-7ce0-9de4-e386b96d4b7a.jsonl",
+    "line": 337,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 286,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 330,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 374,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 396,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 451,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T15-52-03-01a0f296-2cc3-7300-8b9d-7588a8eb2644.jsonl",
+    "line": 495,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 77,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 83,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 116,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 204,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 215,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 226,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 237,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 259,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 270,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 281,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 292,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 314,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 325,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 347,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 380,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 413,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 424,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 435,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 444,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 455,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 464,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T16-47-45-01a0f2c9-2ccb-7340-b1ff-7ac8cc775f54.jsonl",
+    "line": 475,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T19-12-07-01a0f34d-5987-73d2-9c62-6e9b1aabeb35.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 40,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 49,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 60,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 69,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 80,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 89,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 98,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 107,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 118,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 127,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 136,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 147,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 167,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 176,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 185,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 207,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 229,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 240,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 251,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 260,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 271,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 282,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 293,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 304,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 326,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 337,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 348,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 359,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 370,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 381,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 392,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 414,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 447,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 458,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 469,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 480,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 491,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 502,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 513,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 524,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 535,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T20-13-22-01a0f385-6a80-7e31-aa20-d6a13932b9ce.jsonl",
+    "line": 546,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 42,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 51,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 60,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 69,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 78,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 89,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 100,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 111,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 122,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 133,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 197,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 208,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 241,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 252,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 365,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 431,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 442,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 451,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-07-02-01a0f3b6-8e68-7092-845d-af1c9a3ff038.jsonl",
+    "line": 462,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 42,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 64,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 104,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 115,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 126,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 146,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 157,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 168,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 199,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 223,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 263,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 272,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 319,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 328,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 357,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 366,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 377,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 419,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\09\\30\\rollout-2026-09-30T21-54-07-01a0f3e1-a782-7950-8691-488e6196c4e1.jsonl",
+    "line": 430,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 31,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 42,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 51,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 82,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 91,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 100,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 109,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 120,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 153,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 175,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 186,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 197,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 208,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 219,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 230,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 241,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 250,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 261,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 272,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 283,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 294,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 305,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 316,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 327,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 338,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 349,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 360,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-38-36-01a0f478-4186-7b32-bad6-94f4f717f1c1.jsonl",
+    "line": 371,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 64,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 84,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 95,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 106,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 128,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 150,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 238,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 260,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 271,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 282,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 293,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 359,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 370,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 381,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 392,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 403,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 414,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 425,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 447,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 458,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T00-55-08-01a0f487-640e-7651-bc3c-439563169bb0.jsonl",
+    "line": 480,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 66,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-21-03-01a0f49f-1d4b-72d2-9c26-5740d1107da3.jsonl",
+    "line": 154,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 110,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 121,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 143,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 165,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 176,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 187,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 198,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 209,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 220,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 231,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 242,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 264,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 297,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 330,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 352,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 396,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 407,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T01-34-13-01a0f4ab-2922-7b82-a1c6-d9175a158e45.jsonl",
+    "line": 451,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 181,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 214,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 236,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 247,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 258,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 269,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 280,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 291,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 302,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 335,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 357,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 368,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 379,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-10-42-01a0f5df-3bbd-77b2-99a0-a6d30b0a9936.jsonl",
+    "line": 390,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 66,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 86,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 95,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 104,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 126,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 137,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 159,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 225,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 234,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T07-43-05-01a0f5fc-e197-70f3-8c5d-e7e1c4b2a946.jsonl",
+    "line": 289,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-13-28-01a0f618-af44-7273-804a-e6c020e5e7f5.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-13-28-01a0f618-af44-7273-804a-e6c020e5e7f5.jsonl",
+    "line": 216,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-13-28-01a0f618-af44-7273-804a-e6c020e5e7f5.jsonl",
+    "line": 238,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-13-28-01a0f618-af44-7273-804a-e6c020e5e7f5.jsonl",
+    "line": 359,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-44-40-01a0f635-40b1-7192-8ff0-363d7536868b.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T08-44-40-01a0f635-40b1-7192-8ff0-363d7536868b.jsonl",
+    "line": 345,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 84,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 106,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 249,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 293,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T09-08-16-01a0f64a-dcc5-75c1-86ee-ab333901767e.jsonl",
+    "line": 508,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T14-27-31-01a0f76f-257d-7f23-9a1d-1cc2e3adfc7b.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T14-27-31-01a0f76f-257d-7f23-9a1d-1cc2e3adfc7b.jsonl",
+    "line": 64,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T15-27-46-01a0f7a6-5013-7173-8ef2-38e7ade2eb01.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T15-27-46-01a0f7a6-5013-7173-8ef2-38e7ade2eb01.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T15-27-46-01a0f7a6-5013-7173-8ef2-38e7ade2eb01.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T15-27-46-01a0f7a6-5013-7173-8ef2-38e7ade2eb01.jsonl",
+    "line": 66,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\01\\rollout-2026-10-01T15-27-46-01a0f7a6-5013-7173-8ef2-38e7ade2eb01.jsonl",
+    "line": 339,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-10-06-01a0f984-82b1-7451-a462-8655d82517ea.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-40-13-01a0f9a0-183e-7d70-a2e4-b8a600367d5d.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-57-19-01a0f9af-bf85-7a70-b5ea-b97f3d19889e.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-57-19-01a0f9af-bf85-7a70-b5ea-b97f3d19889e.jsonl",
+    "line": 141,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-57-19-01a0f9af-bf85-7a70-b5ea-b97f3d19889e.jsonl",
+    "line": 306,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-57-19-01a0f9af-bf85-7a70-b5ea-b97f3d19889e.jsonl",
+    "line": 317,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T00-57-19-01a0f9af-bf85-7a70-b5ea-b97f3d19889e.jsonl",
+    "line": 328,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T03-55-51-01a0fa53-32c6-79f3-8133-4301652bf296.jsonl",
+    "line": 183,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T03-55-51-01a0fa53-32c6-79f3-8133-4301652bf296.jsonl",
+    "line": 405,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T04-39-59-01a0fa7b-9920-7800-941a-37a124ae226c.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 73,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 85,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 143,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 167,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 190,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 202,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 237,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 249,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 260,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 284,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T14-53-05-01a0fcac-e796-7862-bfd4-405b6707eadc.jsonl",
+    "line": 320,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-11-18-01a0fcbd-981f-76e0-8863-85fcd38775e6.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 119,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 130,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 141,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 152,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 285,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 296,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 307,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-14-10-01a0fcc0-3619-7461-aaa7-dbec84b080a7.jsonl",
+    "line": 329,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T15-41-17-01a0fcd9-0bae-7ec1-a7e6-bd48cef43612.jsonl",
+    "line": 60,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T16-25-59-01a0fd01-f4e8-7d02-b0d0-7ed50b681237.jsonl",
+    "line": 301,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T16-25-59-01a0fd01-f4e8-7d02-b0d0-7ed50b681237.jsonl",
+    "line": 321,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T17-07-17-01a0fd27-c6f3-73c1-8c7c-aa04d73a57bb.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T17-07-17-01a0fd27-c6f3-73c1-8c7c-aa04d73a57bb.jsonl",
+    "line": 88,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T17-07-17-01a0fd27-c6f3-73c1-8c7c-aa04d73a57bb.jsonl",
+    "line": 99,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T17-07-17-01a0fd27-c6f3-73c1-8c7c-aa04d73a57bb.jsonl",
+    "line": 110,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T17-07-17-01a0fd27-c6f3-73c1-8c7c-aa04d73a57bb.jsonl",
+    "line": 143,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-39-20-01a0fe20-d6e5-7c01-9a90-844047731580.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 22,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 44,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 99,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T21-49-09-01a0fe29-d665-7851-9322-51f1dc717f71.jsonl",
+    "line": 121,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T22-43-35-01a0fe5b-abae-7771-8d31-8098ae8c2cfd.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\02\\rollout-2026-10-02T22-44-22-01a0fe5c-644d-7c23-895a-82989a136993.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T00-08-21-01a0fea9-4542-73d0-b039-f2e9fd6991d9.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T00-08-21-01a0fea9-4542-73d0-b039-f2e9fd6991d9.jsonl",
+    "line": 179,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T00-08-21-01a0fea9-4542-73d0-b039-f2e9fd6991d9.jsonl",
+    "line": 188,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T00-08-21-01a0fea9-4542-73d0-b039-f2e9fd6991d9.jsonl",
+    "line": 208,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T01-04-13-01a0fedc-6c3b-7ac2-bef4-dd5d3a469b34.jsonl",
+    "line": 76,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T04-49-08-01a0ffaa-566e-7323-b7e0-8c7f7b8f7c11.jsonl",
+    "line": 314,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T05-25-48-01a0ffcb-e93d-7d22-9e1b-80990c641bdb.jsonl",
+    "line": 80,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T05-36-33-01a0ffd5-c10a-76d1-8cd9-5c2de292b19a.jsonl",
+    "line": 55,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T05-55-58-01a0ffe7-87ba-75e1-9a71-8c925ca9bda1.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-38-19-01a100b3-13cb-7053-a225-aed9ae46fbe7.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 29,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 41,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 60,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 70,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 85,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 99,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 111,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 124,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 152,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 167,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 180,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 196,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-22-01a100b4-0dd9-7791-9683-5f690c90670d.jsonl",
+    "line": 209,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-37-01a100b4-47b6-7062-97a2-8f7bb7a251c0.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-37-01a100b4-47b6-7062-97a2-8f7bb7a251c0.jsonl",
+    "line": 29,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-37-01a100b4-47b6-7062-97a2-8f7bb7a251c0.jsonl",
+    "line": 41,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-37-01a100b4-47b6-7062-97a2-8f7bb7a251c0.jsonl",
+    "line": 54,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 48,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 61,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 74,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 89,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 104,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 120,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 135,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 147,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 160,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 175,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-39-52-01a100b4-8308-72f3-be2e-174bc1fe5f42.jsonl",
+    "line": 197,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T09-45-19-01a100b9-81fc-7a71-94cd-316009003766.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T13-18-23-01a1017c-900b-7b70-9d5b-4b30ad307aa8.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 25,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 37,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 49,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 62,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-33-56-01a101f8-a974-7381-b9e1-d4a27ba2b094.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-13-01a101f8-eef1-7e43-8330-c2e0ee37938f.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-13-01a101f8-eef1-7e43-8330-c2e0ee37938f.jsonl",
+    "line": 40,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-13-01a101f8-eef1-7e43-8330-c2e0ee37938f.jsonl",
+    "line": 59,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 29,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 48,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 64,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 76,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-34-30-01a101f9-3007-7ce2-96f7-eda056565499.jsonl",
+    "line": 88,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T15-35-21-01a101f9-f71d-70b1-8248-caf4f90cffc6.jsonl",
+    "line": 33,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 48,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 60,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 75,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 88,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-02-41-01a10212-fca7-71f2-985c-441c1fd1c2a4.jsonl",
+    "line": 103,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\03\\rollout-2026-10-03T16-04-06-01a10214-4a33-7460-9680-ceb08f4283c5.jsonl",
+    "line": 10,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\04\\rollout-2026-10-04T23-40-30-01a108dc-7d25-7291-9996-c22f849d5c49.jsonl",
+    "line": 99,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\07\\rollout-2026-10-07T19-11-29-01a11759-464b-7b91-bc66-3c295cd7d0d6.jsonl",
+    "line": 173,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\07\\rollout-2026-10-07T19-26-38-01a11767-2681-7ee0-8acb-496ef7d3393a.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\08\\rollout-2026-10-08T15-42-13-01a11bc0-0ca4-7672-8fbb-d486c9c136d4.jsonl",
+    "line": 279,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\10\\rollout-2026-10-10T10-14-18-01a124e0-8f41-7130-86c2-a2ce4ae12e09.jsonl",
+    "line": 30,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T15-20-12-01a12b1e-f94c-79f2-8eee-43851e080fa0.jsonl",
+    "line": 125,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 7,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 31,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 42,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 54,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 78,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 101,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 113,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 125,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 137,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 149,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 160,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 172,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 184,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 196,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 208,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 231,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 243,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 255,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  },
+  {
+    "source": "C:/Users/[utente]/.codex/sessions\\2026\\10\\11\\rollout-2026-10-11T21-27-21-01a12c6f-1ad6-7340-81ce-451f9d04549a.jsonl",
+    "line": 267,
+    "reason": "contesto automatico, valutazione o trascrizione di revisione"
+  }
+]

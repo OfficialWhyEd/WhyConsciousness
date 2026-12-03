@@ -1,0 +1,617 @@
+# Indice delle sessioni Codex
+
+609 sessioni, dal 14/09/2026 21:15.
+
+## 2026-09
+
+- **2026-09-14** — 01a0a158 — `` — 0 domande, 0 pensieri — apri
+- **2026-09-14** — 01a0a158 — `` — 0 domande, 0 pensieri — apri
+- **2026-09-14** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-6-astra` — 17 domande, 0 pensieri — apri
+- **2026-09-14** — questa e' la noistraprima sessione e dobbiamo ricavare tutte le informazioni e t — `gpt-6-astra+gpt-5.6-terra` — 5 domande, 0 pensieri — apri
+- **2026-09-14** — era piu figo su claude code ma vabbe' nmon e proprio identico — `gpt-6-astra` — 20 domande, 48 pensieri — apri
+- **2026-09-14** — The following is the Codex agent history whose request action you are assessing. — `codex-auto-review` — 14 domande, 14 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-6-astra` — 5 domande, 6 pensieri — apri
+- **2026-09-15** — The following is the Codex agent history whose request action you are assessing. — `codex-auto-review` — 19 domande, 1 pensieri — apri
+- **2026-09-15** — The following is the Codex agent history whose request action you are assessing. — `codex-auto-review` — 39 domande, 1 pensieri — apri
+- **2026-09-15** — 01a0a4a3 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-15** — The following is the Codex agent history whose request action you are assessing. — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 0 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 0 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 1 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 1 pensieri — apri
+- **2026-09-15** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6-astra` — 2 domande, 15 pensieri — apri
+- **2026-09-15** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-15** — 01a0a5f2 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-15** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-6-astra+gpt-5.6-sol` — 9 domande, 246 pensieri — apri
+- **2026-09-18** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 19 pensieri — apri
+- **2026-09-18** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 8 pensieri — apri
+- **2026-09-21** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 5 domande, 1 pensieri — apri
+- **2026-09-21** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 20 domande, 52 pensieri — apri
+- **2026-09-21** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-09-21** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 59 domande, 1 pensieri — apri
+- **2026-09-22** — cotnrolla bene anche come viuene fdatto nel modo piu popolare ma intelligenete m — `gpt-5.6-sol` — 4 domande, 1 pensieri — apri
+- **2026-09-22** — cotnrolla bene anche come viuene fdatto nel modo piu popolare ma intelligenete m — `gpt-5.6-sol` — 4 domande, 0 pensieri — apri
+- **2026-09-22** — cotnrolla bene anche come viuene fdatto nel modo piu popolare ma intelligenete m — `gpt-5.6-sol` — 4 domande, 0 pensieri — apri
+- **2026-09-22** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 8 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 2 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 3 domande, 6 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 0 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 1 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 44 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 73 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 53 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 14 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 5 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 6 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 48 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 9 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 18 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 4 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 13 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 9 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 6 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 39 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 5 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 35 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 23 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 30 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 21 domande, 8 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 20 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 5 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 4 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 5 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 3 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 41 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 16 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 20 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 36 domande, 13 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 6 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 14 domande, 7 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 32 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 32 domande, 18 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 22 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 22 domande, 13 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 1 domande, 7 pensieri — apri
+- **2026-09-23** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 12 pensieri — apri
+- **2026-09-23** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 10 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 17 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 23 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 9 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 9 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 23 domande, 13 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 3 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 5 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 19 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 6 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `gpt-5.6-sol` — 2 domande, 9 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 5 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 4 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 11 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 7 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 100 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 34 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 1 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 86 pensieri — apri
+- **2026-09-24** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-24** — <recommended_plugins> Here is a list of plugins that are available but not insta — `` — 2 domande, 24 pensieri — apri
+- **2026-09-27** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 3 domande, 8 pensieri — apri
+- **2026-09-27** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 13 domande, 42 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 7 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 18 domande, 45 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 21 domande, 1 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 32 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 3 domande, 30 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 39 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-09-28** — E dove stai guardano e la qualità dell’accuratezza dove vai a guardare qui non c — `gpt-5.6-sol` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — E dove stai guardano e la qualità dell’accuratezza dove vai a guardare qui non c — `gpt-5.6-sol` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — E dove stai guardano e la qualità dell’accuratezza dove vai a guardare qui non c — `gpt-5.6-sol` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — 01a0e536 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — 01a0e54d — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — 01a0e797 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 3 domande, 47 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 31 domande, 1 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 5 domande, 18 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 22 domande, 157 pensieri — apri
+- **2026-09-28** — ok perfetto tutta questa roba perfavore segnalo e mettila da parte che mi serve — `gpt-5.6-sol` — 1 domande, 43 pensieri — apri
+- **2026-09-28** — ok perfetto tutta questa roba perfavore segnalo e mettila da parte che mi serve — `gpt-5.6-sol` — 1 domande, 35 pensieri — apri
+- **2026-09-28** — hermes ha ache la verione per desktop — `gpt-5.6-sol` — 9 domande, 12 pensieri — apri
+- **2026-09-28** — 01a0ea17 — `gpt-5.6-sol` — 0 domande, 4 pensieri — apri
+- **2026-09-28** — 01a0ea17 — `gpt-5.6-sol` — 0 domande, 7 pensieri — apri
+- **2026-09-28** — 01a0ea17 — `gpt-5.6-sol` — 0 domande, 3 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 20 domande, 2 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 2 domande, 4 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 1 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-09-28** — 01a0e7d9 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 3 pensieri — apri
+- **2026-09-28** — 01a0e7f9 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — 01a0e7f9 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 1 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 7 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 14 domande, 117 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 10 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 8 domande, 59 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 47 domande, 26 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 2 domande, 0 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-28** — No no in locale intendevo — `gpt-5.6-sol` — 4 domande, 15 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 2 pensieri — apri
+- **2026-09-28** — No no in locale intendevo — `gpt-5.6-sol` — 4 domande, 17 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 3 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 8 pensieri — apri
+- **2026-09-28** — No no in locale intendevo — `gpt-5.6-sol` — 4 domande, 11 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 4 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 2 pensieri — apri
+- **2026-09-28** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 40 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 41 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 3 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 25 domande, 15 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 7 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 2 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 5 domande, 19 pensieri — apri
+- **2026-09-29** — 01a0ec40 — `` — 0 domande, 0 pensieri — apri
+- **2026-09-29** — 01a0ec40 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-29** — 01a0ec40 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 5 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol` — 20 domande, 89 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 29 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 15 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 9 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 11 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 6 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 12 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 3 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 3 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 11 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 2 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 1 pensieri — apri
+- **2026-09-29** — 01a0ee98 — `gpt-6.1-sol` — 0 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 34 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 1 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 15 domande, 0 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-5.6-sol+gpt-6.1-sol` — 5 domande, 14 pensieri — apri
+- **2026-09-29** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 0 pensieri — apri
+- **2026-09-29** — 01a0ef0c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-29** — 01a0ef0c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 23 domande, 85 pensieri — apri
+- **2026-09-30** — 01a0efb5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-30** — 01a0efb5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 35 domande, 20 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 34 domande, 24 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 19 domande, 15 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 39 domande, 16 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 61 domande, 30 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 15 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 1 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 20 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 61 domande, 39 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 51 domande, 30 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 53 domande, 23 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 1 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 44 domande, 26 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 54 domande, 29 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 45 domande, 29 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 1 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 52 domande, 17 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 45 domande, 19 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 25 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 43 domande, 17 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-09-30** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+## 2026-10
+
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 36 domande, 10 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 23 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 45 domande, 18 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 13 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 42 domande, 18 pensieri — apri
+- **2026-10-01** — 01a0f4ab — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 9 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 37 domande, 19 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 32 domande, 22 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 53 domande, 31 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 37 domande, 23 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 51 domande, 33 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 36 domande, 20 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 35 domande, 19 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 16 domande, 12 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 62 domande, 1 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 60 domande, 2 pensieri — apri
+- **2026-10-01** — 01a0f818 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-01** — 01a0f86b — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-01** — 01a0f86b — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-10-01** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 0 pensieri — apri
+- **2026-10-01** — 01a0f932 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-01** — 01a0f932 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 17 domande, 19 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-10-02** — 01a0f984 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 17 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 4 domande, 2 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-10-02** — 01a0f9ad — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-02** — 01a0f9ad — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 29 domande, 21 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 48 domande, 28 pensieri — apri
+- **2026-10-02** — 01a0fa1a — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 4 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 61 domande, 5 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 34 domande, 17 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 51 domande, 8 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 29 domande, 2 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 42 domande, 2 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 37 domande, 1 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 42 domande, 2 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 24 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 39 domande, 1 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 81 domande, 1 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-02** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 33 domande, 3 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 20 domande, 8 pensieri — apri
+- **2026-10-03** — 01a0ffaa — `gpt-6.1-sol` — 0 domande, 0 pensieri — apri
+- **2026-10-03** — 01a1045e — `gpt-6.1-sol` — 0 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 58 domande, 4 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 10 domande, 23 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 6 domande, 11 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 6 domande, 11 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 6 domande, 3 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 6 domande, 19 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 54 domande, 3 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 39 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 20 domande, 2 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 2 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 2 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 53 domande, 2 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 24 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 50 domande, 1 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 4 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 9 domande, 2 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 43 domande, 8 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 3 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 41 domande, 8 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 47 domande, 10 pensieri — apri
+- **2026-10-03** — 01a10169 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-03** — 01a1017c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 17 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 20 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 42 domande, 1 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 15 domande, 0 pensieri — apri
+- **2026-10-03** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-03** — 01a1021e — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-03** — 01a102eb — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a10428 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 76 domande, 7 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 58 domande, 2 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-04** — 01a1046c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-04** — 01a1046f — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a10471 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a10472 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 31 domande, 1 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104a1 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104a1 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 1 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 9 domande, 6 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104a7 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104a7 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104f1 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104f1 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a104f1 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a1062c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a1062c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a1062c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a106cc — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a106cc — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-04** — 01a106f5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a106f5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 41 domande, 2 pensieri — apri
+- **2026-10-04** — 01a10751 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — 01a10751 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 99 domande, 1 pensieri — apri
+- **2026-10-04** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 96 domande, 2 pensieri — apri
+- **2026-10-04** — 01a108e3 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 61 domande, 1 pensieri — apri
+- **2026-10-05** — 01a10952 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 15 domande, 0 pensieri — apri
+- **2026-10-05** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 28 domande, 1 pensieri — apri
+- **2026-10-05** — 01a10b74 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — 01a10c0c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — 01a10c7c — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — 01a10c95 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — 01a10d14 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-05** — 01a10d87 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol+gpt-6-luna` — 14 domande, 2 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 20 domande, 2 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 46 domande, 2 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-07** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 6 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 117 domande, 1 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 31 domande, 1 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 57 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 36 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 1 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 17 domande, 37 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 5 pensieri — apri
+- **2026-10-08** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 125 domande, 58 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-09** — 01a11dbb — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 4 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 49 domande, 26 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 71 domande, 11 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 3 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 8 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 52 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 24 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 47 domande, 1 pensieri — apri
+- **2026-10-09** — 01a120c5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 4 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 1 pensieri — apri
+- **2026-10-09** — 01a120cc — `gpt-6.1-sol` — 0 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 28 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 21 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 90 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 1 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 4 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 10 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 12 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 158 domande, 0 pensieri — apri
+- **2026-10-09** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 19 domande, 1 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 163 domande, 1 pensieri — apri
+- **2026-10-10** — 01a12357 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 29 domande, 1 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 65 domande, 2 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 41 domande, 0 pensieri — apri
+- **2026-10-10** — 01a125d4 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 2 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 46 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 13 domande, 4 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 23 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 54 domande, 3 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 67 domande, 1 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 36 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-10** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 99 domande, 0 pensieri — apri
+- **2026-10-10** — 01a127c5 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 80 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 31 domande, 2 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 34 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 8 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 3 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 5 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 1 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 21 domande, 0 pensieri — apri
+- **2026-10-11** — 01a128b8 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 0 pensieri — apri
+- **2026-10-11** — 01a12ab8 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 116 domande, 4 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 44 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 16 domande, 2 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 1 pensieri — apri
+- **2026-10-11** — 01a12b84 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — 01a12b84 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — 01a12bba — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — 01a12bba — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 13 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 35 domande, 2 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 75 domande, 3 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 9 domande, 0 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 58 domande, 1 pensieri — apri
+- **2026-10-11** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — 01a12d56 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 57 domande, 2 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 10 domande, 2 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-12** — 01a12d5b — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 1 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 46 domande, 3 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 19 domande, 1 pensieri — apri
+- **2026-10-12** — Codex, ti segnalo al volo un’altra opportunità da tenere in considerazione per q — `gpt-6.1-sol` — 1 domande, 0 pensieri — apri
+- **2026-10-12** — 01a12de3 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — Codex, ti segnalo al volo un’altra opportunità da tenere in considerazione per q — `gpt-6.1-sol` — 16 domande, 0 pensieri — apri
+- **2026-10-12** — 01a12de3 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — 01a12f23 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 10 domande, 3 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 20 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 91 domande, 1 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 15 domande, 1 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 83 domande, 1 pensieri — apri
+- **2026-10-12** — 01a13019 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 6 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 43 domande, 2 pensieri — apri
+- **2026-10-12** — 01a13041 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 46 domande, 3 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 2 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 3 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 5 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 8 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 1 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 4 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 2 pensieri — apri
+- **2026-10-12** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 2 domande, 0 pensieri — apri
+- **2026-10-12** — 01a130ba — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — 01a130e6 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-12** — 01a130e6 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 23 domande, 4 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 44 domande, 2 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 29 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 22 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 24 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13275 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 2 pensieri — apri
+- **2026-10-13** — 01a13278 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13278 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13279 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 27 domande, 1 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 9 domande, 0 pensieri — apri
+- **2026-10-13** — 01a132c7 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a1331d — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13339 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13339 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13355 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13355 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13442 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13486 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13486 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13537 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13559 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-13** — 01a13647 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-14** — 01a137e4 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-14** — 01a13968 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 4 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol` — 14 domande, 2 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-14** — 01a13b6e — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 11 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 18 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 39 domande, 2 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol+gpt-6-sol+gpt-6-luna+gpt-5.6-sol` — 20 domande, 3 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 10 domande, 1 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `` — 2 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 3 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6-luna` — 2 domande, 0 pensieri — apri
+- **2026-10-14** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6.1-sol+gpt-6-luna` — 16 domande, 2 pensieri — apri
+- **2026-10-15** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `codex-auto-review` — 7 domande, 0 pensieri — apri
+- **2026-10-15** — 01a14052 — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-15** — 01a1408a — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-15** — 01a1408f — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-16** — 01a143bc — `codex-auto-review` — 0 domande, 0 pensieri — apri
+- **2026-10-16** — # AGENTS.md instructions <INSTRUCTIONS> # Come si lavora con Whyed (Edoardo Porc — `gpt-6-luna` — 2 domande, 0 pensieri — apri
+- **2026-10-16** — 01a14691 — `codex-auto-review` — 0 domande, 0 pensieri — apri

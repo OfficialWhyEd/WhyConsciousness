@@ -1,0 +1,301 @@
+Fonte: E:\Cervello\ChatGPT\allegati\libreria\05 - Capitolo 5. Luglio 2026, Fable, WhyMail, la bici di Bike Green, e il ritorno su Windows.pdf
+
+[ | document | pagina 1]
+生態系 · W H Y E D E C O S Y S T E M 2 0 2 6
+Capitolo 5. Luglio 2026: Fable,
+WhyMail, la bici di Bike Green, e il
+ritorno su Windows
+Fonti: 215 sessioni, dal 1° al 31 luglio. 151 sono le chiamate automatiche di WhyMail (il motore
+delle candidature che usa claude --print come scrittore, controllore e giudice: "Sei Edoardo
+Porcu e scrivi UNA email di candidatura..."), 23 sono le sessioni "observer" del plugin claude-
+mem installato il 13 luglio (Claude che annota in XML quello che un'altra sessione sta facendo), e
+circa 40 sono le sessioni vere con Whyed. Le ultime 5 sono su Windows, il PC vecchio (HP p6-
+2300el del 2012, i3-3220, GTX 1050), dal 29 luglio: il Mac ha la batteria morta e si spegne da
+solo.
+Un mese con un modello in più: dal 9 giugno esiste Claude Fable 5, il modello più potente di
+Anthropic, disponibile a Whyed nel piano Pro dal 3 luglio fino al 7 luglio, poi a finestre. Whyed lo
+usa come "orchestratore" (pianifica e revisiona, Opus/Sonnet/Haiku costruiscono) e il 4 luglio gli
+chiede di scrivere il proprio testamento per il modello che verrà dopo. I limiti settimanali sono la
+cornice di tutto: "siamo all'88%", "manca un 5%", "ho raggiunto il limite con Fable", il Token
+Guardian letto da api.anthropic.com/api/oauth/usage .
+1 luglio. WhyCasinò
+01:13, 120 risposte. "Voglio creare un sito mio e per i miei amici, ispirato a 888 ma
+completamente originale, che si chiama WhyCasinò. Deve contenere tutte le slot e i giochi da live
+casinò più famosi di Evolution, che girano in tempo reale anche senza utenti connessi,
+esattamente come Stake... tutto a tema sui miei amici". 16 immagini e 5 video di riferimento: i
+meme del gruppo. Claude li trasforma in un catalogo: Far Orani (la lumaca, il gioco-bandiera
+"Crazy Orani" parodia di Crazy Time), MotorFrank Wheel (Frank/Argiam, "sono la stessa
+persona"), Argiam Lightning, Dino Estrada (il Triceratopo con la faccia di Antho), Abissi
+Bonanza, DremVibe Neon; le catchphrase del gruppo ( SPQR , PAZZESCO! , VINARK! , RICOTTATI! ,
+GALERA! , GHE-GO! ) come pop-up di vincita. Architettura: monorepo pnpm, Cloudflare Pages +
+Durable Objects per i tavoli che girano da soli, provably-fair, WhyCoins. In una notte: 50 giochi,
+lobby, classifiche, profilo con achievement, live su whycasino.pages.dev , repo pubblica, poi
+Designo con le 5 skill (bottom tab bar iPhone, rail scroll-snap). Le regole dettate quella notte: "la
+
+
+[ | document | pagina 2]
+registrazione è aperta al mondo, tutti si possono iscrivere", il popup "Aggiungi alla schermata
+Home" come fa Stake (PWA), il social ("ognuno deve poter modificare l'immagine del profilo e
+della copertina, fare post, storie, si deve vedere in tempo reale che gioco sta giocando"),
+l'economia ("se uno finisce a 0 ci sono giri gratuiti, la ruota giornaliera... deve essere
+estremamente realistico"), e la frase che ripete da mesi: "Non fare mai il tuo più grande errore:
+ricominciare da 0. Devi deployare su quello che è già stato fatto, mai smontare interi castelli e ore
+di lavoro". Le immagini: Nano Banana bloccato ("quota immagini = 0 senza billing"), Pollinations
+e FLUX.2 su Cloudflare Workers AI trovati come alternativa gratuita, memoria reference-
+image-gen-gratis , e la regola ferrea "i volti restano estremamente fedeli" (per i volti serve
+img2img). Il pomeriggio del 1°: "fatti dare un voto da taste... si onesto perché non lo sei sempre e
+mi sono rotto i coglioni che non sei onesto e vuoi darti più voti". Voto: 5,5/10, "zuppa di neon-
+arcobaleno, THE LILA BAN"; palette rifatta dark-luxury oro, 50 cover generate, ma "il vero limite
+sono le immagini stesse: AI generiche neon-viola". WhyCasinò resta lì (memoria
+project_whycasino ): la fase 2 non arriva mai.
+3-12 luglio. WhyMail: il programma per trovare lavoro
+3 luglio, 01:32-01:44. Aggiornamento di Claude Code 2.1.168 → 2.1.199 e la scoperta delle due
+installazioni (native + npm, partiva la vecchia). "perché non posso usare Fable come modello?",
+"perché io non ho Fable e tutti gli altri sì?": Claude cerca sul web e conferma che Fable 5 esiste dal
+9 giugno, sospeso da un export control order del 12 giugno e in ripristino.
+3 luglio, 11:56: il dossier e Fable. "WHYED DOSSIER.md, leggi attentamente": il censimento
+del Mac fatto il giorno prima ( PROFILO_WHYED.md , INDICE_FILE.md , la relazione clinica trovata in
+Downloads e da mettere al sicuro, 7 WhyAnalysis, gli stem di Non Chiedo Di Più). Poi il mandato:
+"COMPITO DI FABLE. Ruolo: tu PIANIFICHI e REVISIONI. Non costruisci, i sub-agenti
+costruiscono... Obiettivo: costruire WhyMail - Mission Control, una dashboard che cerca e
+gestisce lavoro per me, collegata a Gmail, aperta col comando WhyMail . Runtime: la dashboard
+gira DA SOLA su API Groq/Gemini. Tu vieni invocato solo per planning, revisione e decisioni
+dure. Non restare acceso: bruci token. Cascata di costo: Groq/Gemini → Haiku → Sonnet 5 →
+Opus 4.8 solo se indispensabile", "Onestà brutale: se un'idea è debole, sbagliata o spreca token,
+dimmelo", "il mio sogno più grande è che tenessi conto realmente del token usage attuale, sia
+quello delle 5 ore che quello settimanale". Il Token Guardian nasce quel giorno: l'endpoint
+OAuth di Anthropic, lo stesso di OpenUsage, letto ogni 5 minuti ("5h al 98% critical, reset alle
+18:10"). Fase 0: il CV master inglese ( cv-master.yaml + PDF ATS). Fase 1: server Hono + SQLite
++ React su :8425 , Knowledge Store con 55 fatti del profilo, kill switch, dry-run, comando WhyMail .
+E il passaggio di consegne: "il 7 giugno non sarà più disponibile il modello Fable, quindi al tuo
+posto ci sarà Opus 4.8... come fa un genitore con un figlio, gli tramanderai il tuo ruolo". Fable
+scrive feedback_passaggio_consegne_fable.md : le 7 regole (onestà brutale, pianificare e revisionare
+mai eseguire, il Guardian come religione, bias allo shipping, mai ricominciare da zero, mostra non
+chiedere) e la riga finale "non imitarmi, applica queste regole con la tua voce". Alla fine della
+
+
+[ | document | pagina 3]
+sessione la correzione di Whyed che cambia il progetto: "l'obiettivo è mandare più email
+automaticamente, e la dashboard serve ad agevolare ME: così com'è sembra anti-ADHD" →
+DIREZIONE_EDO.md .
+4 luglio. Fase 2 (research da RemoteOK, WeWorkRemotely, HN Who's Hiring, incolla-link; fit-
+score su Groq; Anthropic Fellows a 98/100), il loop Haiku ("quello che ha fatto ieri Haiku in
+loop mi è piaciuto... l'ho sottovalutato": spec chiusa, un commit per file, guardia sull'usage;
+memoria feedback_haiku_loop_pattern ), Fase 2b Gmail con il client OAuth riusato da
+WhyCalendar e i cinque gate (kill switch, dry-run, tetto giornaliero, approvazione per
+candidatura, PEC rifiutata dal codice per sempre), la prima bozza vera nel suo Gmail. Poi
+Fase 3 (il tailoring: template + Ammo Pack + annuncio → email) e la notte di fase 3b: "è il
+momento più importante... qualcosa che davvero può cambiare la vita a me", "io potrei
+addormentarmi, quindi tu vai avanti il più possibile senza fermarti fino al 90%". Claude (Sonnet,
+per errore) legge tutto il materiale personale per orientare il design, trova il bug del daily cap
+(contava le bozze come invii), aggiunge lo scheduler e le notifiche macOS alle 4:38 del mattino, il
+chatbot a 3 livelli (Haiku/Opus/Groq+Gemini), e Whyed: "con Opus in meno tempo abbiamo fatto
+cose molto più grandi, e con te sono lentissimo... ho seri dubbi su questo modello Fable".
+5-8 luglio: il design che non arriva. "Nell'ultima sessione ho usato Sonnet per sbaglio... tu
+Fable adesso fai in modo di riprendere la situazione", Reddit r/forhire via RSS, il voto taste senza
+sconti (Kanban 3/10, Settings 4/10 con JSON grezzo), Designo con le 5 skill in ordine (Settings a
+chip, DECIDI ORA 2.0 con fit gigante in Fraunces e mini-chat per annuncio), il badge NUOVO,
+RemoteOK filtrato ("dal feed di 100 annunci ne entrano 9, tutti sensati; prima entravano tutti e
+100, lavapiatti compreso"), 16 commit al 96% settimanale. Il 7 luglio: "siamo 2 giorni con il design
+dell'UI e tu che giri e rigiri... delusissimo, è una merda totale dopo giorni e giorni di lavoro...
+prima di te lavoravo benissimo con Opus", la chiave di 21st.dev come plugin, hallmark , 9 siti
+Awwwards come riferimento (Sakazuki, Wembi), il voto 4/10 → 7 → 8 dato da Claude e poi "il voto
+finale che hai dato non è onesto, ora voglio che fai fare a Opus il voto": Opus dà 5/10 ("la hero
+card è da 8, tutto ciò che le sta sotto è da 3, Edo ha ragione su ogni cerchio rosso"). Regola nuova
+in memoria: il voto lo dà un giudice esterno, mai chi ha fatto il lavoro
+( feedback_onesta_no_voti_gonfiati ). E la spiegazione dei token: "la sessione è UNA, infinita, da
+settimane: 323 milioni di token riletti in 2 giorni". Il 8 luglio l'orchestra a 5 modelli per le email
+(Groq estrae, Gemini strategia, Sonnet scrive, Haiku controlla in loop, Opus giudica solo su fit ≥
+90), il "Dossier verità" dai transcript ( DESIGN-VERITA.md : "nessuno stile è mai stato approvato...
+l'errore vero non era il gusto, era il metodo"), la falla LAN (server senza autenticazione sul Wi-Fi),
+i test automatici sui 4 gate (8/8).
+9-12 luglio: l'uso. "il lavoro non deve passare da qui, devo poter fare le cose da lì", la guida
+interattiva, la procedura dal telefono, "quando entriamo nel browser va fatto sempre come
+[utente] entrando con Gmail" (memoria feedback_login_[utente]_google ), la sezione
+INVIATE con le risposte. L'11 luglio: il primo invio reale (PostSilo), le 3 versioni parallele
+Sonnet/Llama/Gemini in 18 secondi ("rigenerare ci mette una vita e non cambia niente"), 119
+commit non pushati scoperti e messi al sicuro, il PATH di nvm che dall'app non trovava claude
+
+
+[ | document | pagina 4]
+(per questo Sonnet scriveva da terminale e non dall'app), il Kit candidatura nello Store, il
+portfolio bilingue su Vercel con i 12 progetti ("togli Screenpipe e Raincast, non sono progetti
+miei"), il CV a due pagine. Il 12 luglio la candidatura Anthropic Fellows con Sonnet
+nell'estensione Chrome: il form Airtable, le due "mine" (non scrivere "remoto dall'Italia"; le
+referenze), "non ho email di referenze", "siamo settimane che ci proviamo, sembra che io non
+riesca a trovare neanche un lavoro costruendo un programma per trovare lavoro". Claude: "chi
+ha visto il tuo lavoro vero non esiste, perché l'hai fatto in cameretta, senza colleghi... è la firma del
+solo-builder". Lemon.io: "SADLY, NO MATCHING ROLES RIGHT NOW". Il 13 luglio: "WhyMail
+non mi piace e non è uscito come mi aspettavo".
+12-13 luglio. Traktor, OBS, il brainstorming
+Il 12 sera: il Kontrol S4 MK1 che Traktor non vede (driver NI 2.8.0 del 2015, kext da approvare
+su Monterey), OBS che non registra l'audio del desktop (il BlackHole Bridge era stato cancellato il
+24 giugno; serve il Multi-Output con Scarlett + BlackHole).
+13 luglio, 17:06: "voglio fare un po' di brainstorming". "Non ci sto capendo più nulla,
+WhyMail non mi piace... vorrei creare qualcosa di profittevole partendo con budget 0, invece di
+andare dalle aziende a elemosinare un lavoro", "Guarda che HyperFrames non l'ho creato io.
+Miei sono solo WhyCasinò, WhyMail ecc., tutta la roba che c'è su OpenClaw", "alcuni miei amici
+hanno usato WhyChat". Claude propone tre strade (vendere skill su Gumroad; un Linktree che
+parla come te = WhyChat + WhyAllLinks; un Incredibox "brainrot" perché "106 milioni di
+giocatori"), e a "boh, non sono molto motivato" risponde: "hai un cimitero di 25 progetti finiti-
+quasi e nessuno ha mai incontrato una persona vera... la motivazione arriva da una cosa piccola
+che tocca la realtà". Poi i video di @clipfruit1 (personaggi Pixar con testa di frutto, micro-drammi
+relatable) e il progetto Frutti Brainrot: i personaggi del gruppo (Franko la lumaca, Far Orani la
+rana, Triceranthopo, "Edoardo il pazzo"), "argomenti al limite del legale per TikTok, gossip tirato,
+trash", il motore prompt→storia ("Triceranthopo scopre che la sua ragazza lo tradisce con Far
+Orani" → titolo, cast con comparsa random, 8 scene con voce narrante e prompt animazione),
+"quello che andremo a vendere è il sistema di creazione con crediti, come Higgsfield". Un testo
+esplicito incollato come storia viene rifiutato e riscritto "da esplicito a sottinteso". La verità tecnica:
+"far PARLARE i personaggi con la faccia sempre uguale, in qualità clipfruit, è la frontiera
+difficile"; MoneyPrinterTurbo, Edge-TTS, SadTalker su HuggingFace in coda. "Ma ti pago per
+cosa, per giocare?". Memoria project_frutti_brainrot_saas . Il 21 luglio la promo di Higgsfield
+(Seedance illimitato) valutata: "a pagamento, nessun free trial".
+13-27 luglio. Bike Green Reimagined: due settimane su una bici
+13 luglio, 23:19. "Ho una sfida incredibile... https://bikegreen.eu/ questo sito è penoso, voglio
+ricrearlo in Framer, React, GSAP, siti 3D dove le bici si muovono fighe... deve essere identico ma
+con tutta un'altra chiave... potrebbe portare anche un po' di denaro". Claude estrae il verde
+
+
+[ | document | pagina 5]
+ufficiale #61a229 , i loghi, 32 foto vere, le 5 sedi (Cagliari, Poetto, San Vito, Tortolì, Villasimius);
+Designo costruisce la home con la bici 3D procedurale in React Three Fiber che scende,
+esplode in exploded view e si riassembla stile pagina prodotto Apple. Le regole dettate
+subito: "le immagini devono essere vere, ci sono nel sito; AI solo per astratti, background, loghi"
+(memoria feedback_immagini_vere_non_ai ), "i componenti sono il cuore, ti ho mandato tantissime
+API per components, riusale". Poi: "ruote al contrario, pezzi a cubetto, label putride, soddisfatto a
+un 15%", e il primo blocco di sistema: il deploy su Vercel richiede il suo ok esplicito ("non
+puoi deployarlo online tu? io ho bisogno di vedere le modifiche sempre"). Stesso giorno installa
+claude-mem e task-observer.
+14-17 luglio. La catena impeccable in cascata ( document → critique → audit → typeset → colorize
+→ layout → animate → delight → bolder → harden → adapt → optimize → polish ), l'environment
+map per il metallo ("bici plastica"), i due link Vercel ("io voglio che ci sia solo un link": bikegreen-
+reimagined.vercel.app , l'alias da riagganciare a ogni deploy), Fable come agente per il multi-
+pagina (16 route, sidebar off-canvas, site.ts con 5 negozi, 6 categorie, 9 bici). Il 17 luglio, dal
+telefono: "fa schifo, è tutto bombato, non c'è gusto... la bici neanche scende", "i font usi sempre gli
+stessi per tutti i progetti", "non so se hai visto Kimi K3, è assurdo quel modello a fare landing page
+e ha gusto", e la regola nuova: "da ora in poi cerca sempre asset, icone animate in giro
+prima di fare una cosa da 0... prendere ciò che ci serve come un seme e lasciarlo
+crescere" (la "dottrina del seme", feedback_riusa_codice_esistente ). L'audit Sonnet su mobile:
+3/10, "la bici 3D su mobile non renderizza NIENTE" (readPixels a zero), pagina di 16.500 px quasi
+tutta nera. Claude ammette: "costruire da zero è la scorciatoia mascherata da bravura... non è
+stata una decisione, è stata una deriva". "Ma non lo vedi che c'è un cerchio in mezzo alle ruote?
+un'ora per una stronzata simile", "Rileggi ogni SINGOLO messaggio che ti ho mandato da
+quando abbiamo iniziato" → MESSAGGI_EDO.md (76 messaggi), REQUISITI.md con la soglia 9/10
+come criterio di "fatto".
+18-21 luglio. Le 5 skill nuove per Designo (GSAP ufficiale, Three.js, design-dna, motion-design
+LottieFiles, Genjutsu: "dovrebbero essere 10 skill totali"), le mappe dei tour con la Sardegna
+dalla costa ISTAT e la bici che percorre il tracciato (MotionPath, i km che ticchettano), il modello
+3D vero ("Carbon Frame Bike" di prefrontal cortex, CC-BY-SA, 1245 nodi, preso dal demo
+pubblico del configuratore Needle leggendo le richieste di rete; la sua esplosione olografica a 356
+canali convertita da KHR_animation_pointer con uno script scritto apposta), la camera che fa la
+dolly d'ispezione, 100dvh → 100svh (la bici "ballava" su mobile per la barra degli indirizzi), i 7
+waypoint delle rotte "in mare" corretti con un point-in-polygon e poi la spline campionata ("Giro di
+Sardegna 15,9% in mare → 0,0%"), il GLB da 4,3 a 1,9 MB, 4 ruote fantasma (Draggable) dentro il
+modello. Il voto interno passa da 7,5 a 8,3 a 8,8; Whyed dà 5. "Ci siamo più di un mese e mezzo per
+questa bici, abbiamo iniziato con Fable addirittura" (25 luglio). "30 euro spesi e passa per questa
+cosa". L'ultima causa trovata il 27 luglio: "era la telecamera, non la bici" (la dolly su desktop era
+rimasta accesa). Il 20 luglio la nota in MEMORY.md: "designo su Sonnet NON è economico (10
+skill + verifiche pesanti = 38 punti finestra in 25 min), i subagent consumano la stessa quota".
+
+
+[ | document | pagina 6]
+Regola nata qui: "ogni modifica va deployata entro il 90% della finestra così vedo il lavoro"
+( feedback_deploy_entro_90 ).
+24-27 luglio. newover, la batteria, OpenClaw
+24 luglio: newover e Giocher. "nuovo progetto ambizioso del gioco newover, sei pronto?
+...prima di iniziare a creare il gioco bisogna creare un agente di nome Giocher e dovrà essere
+addestrato guardando la playlist che ho creato". Claude: "non posso fare fine-tuning vero", ma
+scarica gli 8 video della playlist (79 minuti di game dev per principianti, art style, "style by
+necessity") con yt-dlp + Whisper, scrive 8 appunti con timestamp e il paper "Style and Systems
+by Necessity" ("la costrizione non è il nemico del look, la costrizione È il look"), poi arriva il Brief
+2.0 (fork di Capybara 2.5D engine, kawaii pixel-art, un solo anchor pack, AI Director al posto del
+World Mood Vector) e il canone di design v3. "Opus 5 è disponibile?" → no, 2.1.219, resta Opus 4.8.
+25 luglio, 12:11: il Mac muore. "il computer si spegne da solo a volte": 13 spegnimenti con
+codice SMC -128 in 7 giorni, batteria in Permanent Battery Failure con fusibile saltato, cella a
+160 mV, il Mac che gira solo sull'alimentatore da 85 W senza buffer; il circolo vizioso spegnimento
+→ Spotlight reindicizza al 460% → picco → spegnimento. "la batteria non la cambio perché ormai
+è vecchio, salviamo il salvabile". Screenpipe rimosso (crashava a ogni boot da mesi), gateway
+OpenClaw fermato (100% CPU fisso), BACKUP-CRITICO-2026-07-25.zip (Personale + SecondBrain,
+185 MB) da caricare su Drive: "se il Mac non riaccende domani, questo è tutto ciò che ti resta". "è
+quello che sto facendo con Sonnet?" → "no: l'inferenza gira sui server di Anthropic, il tuo
+processore non calcola niente del modello". Riavvii per mese: maggio 41, giugno 30, luglio 66. Il 27
+luglio OpenClaw riaggiornato (2026.6.5 → 2026.7.1) e la scoperta che Grommit girava su Opus
+credendo di usare Sonnet (il proxy claude-max-api-proxy accetta solo claude-sonnet-4/haiku-
+4/opus-4 e ripiega in silenzio su Opus).
+29-31 luglio. Windows: "è la prima sessione, come va?"
+29 luglio, 13:13. "ciao è la prima sessione come va? pronto che sistemiamo un paio di cose?",
+"prima di tutto ho bisogno di vedere sempre lo usage dei limiti, su Mac usavamo OpenUsage",
+"come ti trovi in questo ambiente?". Nascono ~/.claude/settings.json con auto mode e
+statusline.js con i limiti ufficiali ( rate_limits di Claude Code 2.1.220): Opus 5 · 5h █░░░░░ 15%
+4h39m · 7g ░░░░░░ 5% . Claude sull'ambiente: "PowerShell 5.1 è ruvido: niente &&, niente ternari...
+quando c'è testo con caratteri strani scrivo un file con Write e lo eseguo". Il mandato: "vorrei che il
+computer a parte Claude Code sia perfetto... togliere le cose che ormai non servono, conservare
+soprattutto le cose audio... OpenClaw un tempo funzionava poi si è rotto... da un momento
+all'altro prima Valorant girava benissimo ora drop frame continui", "qui è come curare un
+paziente in fin di vita ad organi vitali, sorprendimi". Le scoperte: C: al 92% (17,9 GB liberi), il
+volume in Full Repair Needed, 276 eventi NTFS in 30 giorni, i 63 GB fantasma, VALORANT
+su un Sabrent USB a 28 MB/s con 104 ms di latenza (velocità USB 2.0: "le porte USB3 non
+
+
+[ | document | pagina 7]
+funzionano però potrei mettere il disco dentro con il cavo" → spostato su SATA, 28 → 223 MB/s),
+esclusioni Defender, Game DVR spento, 16 → 4 voci di avvio, l'identità git ancora Jetty
+<[EMAIL]> , il symlink rotto .moltbot , due cartelle corrotte (ARTISOCIAL e FUNK, "fatti
+da Antigravity credo"). E chkdsk che risponde "Accesso negato" anche da amministratore: il 30
+luglio si scopre che era l'accesso alle cartelle controllato di Defender, non la sandbox; i
+danni sono 15 indici $I30 (AppData, Discord, Waves L3-16 e Nx, Adobe CEP, WinSxS), 0 KB di
+settori danneggiati, il primo record MFT corrotto del 22 luglio dopo tre Kernel-Power 41. Tre riavvii
+"a vuoto" e "ho sbagliato la previsione tre volte su tre, il tuo 95% è più accurato della mia fiducia".
+Il verdetto su Valorant: "niente è rotto, niente è rallentato: CPU al 100%, GPU al 5%, due core
+fisici del 2012 non bastano al gioco di oggi", requisiti Riot messi a confronto ("hai ragione tu: GPU
+in fascia 144 fps, RAM doppia, CPU appena sotto"), cache shader svuotata, dettagli al minimo.
+"Non posso comprare niente per un po' quindi non darmi alternative ovvie". Il desktop
+riordinato da 49 cartelle e 40 file a 9 cartelle numerate ( 01 AUDIO , 02 VIDEO , 03 GIOCHI , 04 AI
+E OPENCLAW , 05 SVILUPPO , 06 CARLO , 07 UTILITY PC , 08 DOCUMENTI , 09 DA CONTROLLARE ; Traktor e
+Ableton sciolti), icone con emoji, lo sfondo nero con il cerchio giapponese ("non so manco come si
+chiama questo stile" → Ensō, sumi-e, Ma, wabi-sabi; memoria stile-visivo-giapponese-
+minimale ), la rotazione degli sfondi 4K. E il referto per un amico ("come quello per f4u"), prima
+come artifact, poi "non fare più artefatti online privati, solo HTML personalizzato", poi "le a
+maiuscole accentate, errori da tutte le parti" (mancava <meta charset> ), rifatto col CSS di f4u. Da
+qui la memoria pc-hardware-whyed , pc-riparazione-ntfs , pc-piano-riordino , preferenze-lavoro-
+whyed .
+31 luglio, 15:36: AcapellaLab e Mixy. "riesci a trovare la versione di White Girl Wasted di
+Anna Pepe con la qualità più alta possibile... e se trovi l'acapella originale ancora meglio", "per
+separarla ho RX": Claude spiega che Music Rebalance di RX 10 è del 2022 e che i Roformer lo
+battono (913 MB di checkpoint, 45-75 minuti su un i3), "fallooooo senza sprecare cazzo di tempo,
+questo è perché la gente ha paura ad usarti". Poi: "si può mixare un brano da Claude Code? ci
+sono su GitHub cose per analizzare a fondo i mix e i mastering?", "voglio davvero che diventi
+bravissimo con il mix e mastering perché tutte queste cose ci serviranno sul plugin, e creare un
+agente che racchiuda tutte queste nozioni per sempre: l'agente lo chiameremo Mixy". Nasce
+~/.claude/agents/mixy.md ("misura, non tirare a indovinare", ricette ffmpeg per LUFS, true peak,
+crest, fase). Poi f4u FINAL DEMO di Drem: "io dovrei riuscire a guadagnarmi il lavoro da
+mastering per il brano": true peak +0,27 dBTP contro −1,0 di standard, BPM 88 corretto in 175,8
+("219 attacchi al minuto"), il paper "come Apple o Anthropic" con la morale del pezzo pop punk, la
+previsione del breakdown a 121-143 s confermata dal testo ("It's 4 AM, why you texting me?",
+"l'arrangiamento aveva indicato dove guardare prima che sapessi cosa ci fosse scritto"),
+impeccable che boccia gli occhielli sopra i titoli, il confronto v1/v2 ("peggiorato di 0,18 dB", i primi
+20 secondi identici bit per bit: "ha lavorato sulle voci e non ha toccato il resto"). E Whyed: "sono
+piacevolmente stupito che questa roba la fai molto bene... meglio della
+programmazione, questo lo fai quasi benissimo con un tocco umano". Le 9 regole
+dell'analisi seria scritte in Mixy. Alla sera Courmayeur.wav masterizzato (−14,0 LUFS, −1,0 dBTP),
+
+
+[ | document | pagina 8]
+ma SendUserFile non attivo. L'idea segnata: "una scansione di tutti gli audio, trovare tutti i pezzi
+che ho prodotto" (memoria catalogo-produzioni-whyed ).
+Cosa resta di luglio
+1. Fable come orchestratore e il testamento: per la prima volta Whyed tratta i modelli come
+una squadra con ruoli e costi, e chiede a uno di scrivere le regole per il successore. Da lì le "7
+regole" e il Token Guardian letto dall'API ufficiale, che diventa la statusline su Windows il 29
+luglio.
+2. WhyMail è finito e non gli piace: 120+ commit, Gmail vero, 8 test sui gate, 1 email inviata, 1
+candidatura ad Anthropic bloccata dalle referenze. La frase che chiude: "invece di andare dalle
+aziende a elemosinare un lavoro, qualcosa di nostro".
+3. La bici di Bike Green è il caso limite: due settimane, 4 agenti, 3 modelli, un modello 3D vero
+con 1245 nodi, e il voto di Whyed resta 5. Da qui: immagini vere sempre, la dottrina del seme, il
+giudice esterno, deploy entro il 90%, un solo link.
+4. Il Mac finisce il 25 luglio (batteria morta) e il 29 Whyed apre Claude Code su Windows: "come
+ti trovi in questo ambiente?". Le prime cose fatte lì (statusline, auto mode, riordino del desktop,
+referto per l'amico, Mixy) sono le stesse su cui lavora ancora a settembre.
+5. La svolta audio: il 31 luglio è la prima volta che dice "questo lo fai quasi benissimo". Mixy,
+AcapellaLab e il catalogo delle produzioni nascono lì.

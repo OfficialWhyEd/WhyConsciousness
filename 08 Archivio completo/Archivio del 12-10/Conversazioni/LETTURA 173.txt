@@ -1,0 +1,130 @@
+Fonte: E:\Cervello\ChatGPT\temi\codice.md
+
+[ | document | documento completo]
+# Codice
+
+_121 chat, 1788 messaggi._
+
+| Data | Chat | Msg |
+|---|---|---|
+| 04/02/2023 | [Inappropriate Request Denied](../chat/2023/02/2023-02-04_inappropriate-request-denied.md) | 6 |
+| 13/03/2023 | [Mother, beauty, and support.](../chat/2023/03/2023-03-13_mother-beauty-and-support.md) | 2 |
+| 16/03/2023 | [Buggy Burgers Bollate?](../chat/2023/03/2023-03-16_buggy-burgers-bollate.md) | 4 |
+| 21/03/2023 | [Check-in communication guidelines.](../chat/2023/03/2023-03-21_check-in-communication-guidelines.md) | 2 |
+| 25/03/2023 | [Grand Dream Advice.](../chat/2023/03/2023-03-25_grand-dream-advice.md) | 42 |
+| 01/05/2023 | [G?](../chat/2023/05/2023-05-01_g.md) | 28 |
+| 26/06/2023 | [New chat](../chat/2023/06/2023-06-26_new-chat_2.md) | 8 |
+| 02/09/2023 | [Ricevuta e Codice Tracciamento](../chat/2023/09/2023-09-02_ricevuta-e-codice-tracciamento.md) | 8 |
+| 13/09/2023 | [Tecnologie Vodafone: FTTH, FTTC, FWA](../chat/2023/09/2023-09-13_tecnologie-vodafone-ftth-fttc-fwa_2.md) | 3 |
+| 30/09/2023 | [New chat](../chat/2023/09/2023-09-30_new-chat_2.md) | 2 |
+| 03/12/2023 | [Errore Conio Moneta 2€](../chat/2023/12/2023-12-03_errore-conio-moneta-2.md) | 19 |
+| 16/12/2023 | [Passare tempo velocemente RDR](../chat/2023/12/2023-12-16_passare-tempo-velocemente-rdr.md) | 10 |
+| 22/03/2024 | [Disegna Triangolo con Python](../chat/2024/03/2024-03-22_disegna-triangolo-con-python.md) | 38 |
+| 23/04/2024 | [Arrabbiato per il telecomando](../chat/2024/04/2024-04-23_arrabbiato-per-il-telecomando.md) | 6 |
+| 10/05/2024 | [Errore 1067 - Connessione problematica](../chat/2024/05/2024-05-10_errore-1067---connessione-problematica.md) | 10 |
+| 14/05/2024 | [Automatizzare l'invio report.](../chat/2024/05/2024-05-14_automatizzare-linvio-report.md) | 6 |
+| 15/05/2024 | [Create Website: User Needs](../chat/2024/05/2024-05-15_create-website-user-needs.md) | 144 |
+| 10/06/2024 | [Webinar Conclusion: Summarizing Conversation](../chat/2024/06/2024-06-10_webinar-conclusion-summarizing-conversation.md) | 4 |
+| 19/06/2024 | [Casa dei ragazzi smarriti](../chat/2024/06/2024-06-19_casa-dei-ragazzi-smarriti.md) | 6 |
+| 20/06/2024 | [New chat](../chat/2024/06/2024-06-20_new-chat.md) | 2 |
+| 07/07/2024 | [Computer Error: Disconnected Internet](../chat/2024/07/2024-07-07_computer-error-disconnected-internet.md) | 2 |
+| 07/07/2024 | [Errore Disconnessione Inaspettata](../chat/2024/07/2024-07-07_errore-disconnessione-inaspettata.md) | 4 |
+| 20/09/2024 | [Riprendiamo la conversazione](../chat/2024/09/2024-09-20_riprendiamo-la-conversazione.md) | 10 |
+| 20/09/2024 | [Ripartenza missione Synapse](../chat/2024/09/2024-09-20_ripartenza-missione-synapse.md) | 4 |
+| 20/09/2024 | [Mission of Professor Synapse](../chat/2024/09/2024-09-20_mission-of-professor-synapse.md) | 12 |
+| 20/09/2024 | [Goal Achievement Assistance](../chat/2024/09/2024-09-20_goal-achievement-assistance.md) | 4 |
+| 20/09/2024 | [Obiettivo di assistenza esperta](../chat/2024/09/2024-09-20_obiettivo-di-assistenza-esperta.md) | 2 |
+| 20/09/2024 | [Chi siamo noi](../chat/2024/09/2024-09-20_chi-siamo-noi.md) | 14 |
+| 20/09/2024 | [Goal Achievement Support Framework](../chat/2024/09/2024-09-20_goal-achievement-support-framework.md) | 8 |
+| 20/09/2024 | [Guida all'obiettivo con CoR](../chat/2024/09/2024-09-20_guida-allobiettivo-con-cor.md) | 2 |
+| 20/09/2024 | [Simulazione IA Pallina Ostacoli](../chat/2024/09/2024-09-20_simulazione-ia-pallina-ostacoli.md) | 34 |
+| 21/09/2024 | [Ringraziamento e cortesia](../chat/2024/09/2024-09-21_ringraziamento-e-cortesia.md) | 40 |
+| 22/09/2024 | [Siti per codici giochi](../chat/2024/09/2024-09-22_siti-per-codici-giochi.md) | 34 |
+| 22/09/2024 | [Dove trovare asset Godot](../chat/2024/09/2024-09-22_dove-trovare-asset-godot.md) | 6 |
+| 22/09/2024 | [Esecuzione codice OpenAI Gym](../chat/2024/09/2024-09-22_esecuzione-codice-openai-gym.md) | 26 |
+| 23/09/2024 | [Descrizione di un gatto](../chat/2024/09/2024-09-23_descrizione-di-un-gatto.md) | 8 |
+| 24/09/2024 | [Gioco HTML Rana Spara](../chat/2024/09/2024-09-24_gioco-html-rana-spara.md) | 14 |
+| 24/09/2024 | [Intimità e Nostalgia Familiare](../chat/2024/09/2024-09-24_intimità-e-nostalgia-familiare.md) | 2 |
+| 10/11/2024 | [Creare testare app script](../chat/2024/11/2024-11-10_creare-testare-app-script.md) | 8 |
+| 20/11/2024 | [Controversia eBay Risoluzione Addebito](../chat/2024/11/2024-11-20_controversia-ebay-risoluzione-addebito.md) | 24 |
+| 24/11/2024 | [Integrare API in programma](../chat/2024/11/2024-11-24_integrare-api-in-programma.md) | 2 |
+| 24/11/2024 | [Scoperta inquietante e errore](../chat/2024/11/2024-11-24_scoperta-inquietante-e-errore.md) | 6 |
+| 26/11/2024 | [TensorFlow Modelli e Implementazione](../chat/2024/11/2024-11-26_tensorflow-modelli-e-implementazione.md) | 28 |
+| 03/12/2024 | [Analisi pacchetti Python](../chat/2024/12/2024-12-03_analisi-pacchetti-python.md) | 6 |
+| 03/12/2024 | [New chat](../chat/2024/12/2024-12-03_new-chat.md) | 2 |
+| 12/12/2024 | [Recensione distruttiva del sito](../chat/2024/12/2024-12-12_recensione-distruttiva-del-sito.md) | 2 |
+| 13/12/2024 | [Funzioni per modello](../chat/2024/12/2024-12-13_funzioni-per-modello.md) | 4 |
+| 13/12/2024 | [Uso API Google DeepMind](../chat/2024/12/2024-12-13_uso-api-google-deepmind.md) | 4 |
+| 13/12/2024 | [Condividere modello DeepMind](../chat/2024/12/2024-12-13_condividere-modello-deepmind.md) | 4 |
+| 26/12/2024 | [Problemi download Unity](../chat/2024/12/2024-12-26_problemi-download-unity.md) | 2 |
+| 26/12/2024 | [Errore SSL template progetto](../chat/2024/12/2024-12-26_errore-ssl-template-progetto.md) | 2 |
+| 27/12/2024 | [Imparare scripting Unity 6](../chat/2024/12/2024-12-27_imparare-scripting-unity-6.md) | 2 |
+| 29/12/2024 | [Cosa è LSL](../chat/2024/12/2024-12-29_cosa-è-lsl.md) | 100 |
+| 07/01/2025 | [Script movimento sprite Kekko](../chat/2025/01/2025-01-07_script-movimento-sprite-kekko.md) | 8 |
+| 25/01/2025 | [Caos creativo epico](../chat/2025/01/2025-01-25_caos-creativo-epico.md) | 2 |
+| 25/01/2025 | [Battute e barzellette improvvisate](../chat/2025/01/2025-01-25_battute-e-barzellette-improvvisate.md) | 16 |
+| 25/01/2025 | [Barzellette e battute casuali](../chat/2025/01/2025-01-25_barzellette-e-battute-casuali.md) | 49 |
+| 25/01/2025 | [Barzellette e battute online](../chat/2025/01/2025-01-25_barzellette-e-battute-online.md) | 4 |
+| 25/01/2025 | [Battute e giochi improvvisati](../chat/2025/01/2025-01-25_battute-e-giochi-improvvisati.md) | 12 |
+| 25/01/2025 | [Riassunto interazioni donatori](../chat/2025/01/2025-01-25_riassunto-interazioni-donatori.md) | 8 |
+| 25/01/2025 | [Barzellette e improvvisazioni](../chat/2025/01/2025-01-25_barzellette-e-improvvisazioni.md) | 21 |
+| 25/01/2025 | [Barzellette e donazioni](../chat/2025/01/2025-01-25_barzellette-e-donazioni.md) | 2 |
+| 11/02/2025 | [Palla in esagono rotante](../chat/2025/02/2025-02-11_palla-in-esagono-rotante.md) | 14 |
+| 11/02/2025 | [STORM Terms and Consent](../chat/2025/02/2025-02-11_storm-terms-and-consent.md) | 10 |
+| 13/02/2025 | [MCC Hook Errore Soluzione](../chat/2025/02/2025-02-13_mcc-hook-errore-soluzione.md) | 2 |
+| 13/02/2025 | [Potenza ChatGPT in Python](../chat/2025/02/2025-02-13_potenza-chatgpt-in-python.md) | 36 |
+| 18/02/2025 | [Simulazione Quantistica Avanzata](../chat/2025/02/2025-02-18_simulazione-quantistica-avanzata.md) | 2 |
+| 19/02/2025 | [Errore PUBG Soluzione](../chat/2025/02/2025-02-19_errore-pubg-soluzione.md) | 6 |
+| 25/02/2025 | [JSON Personalizzato Dettagliato](../chat/2025/02/2025-02-25_json-personalizzato-dettagliato.md) | 2 |
+| 26/02/2025 | [Sono qui per aiutarti](../chat/2025/02/2025-02-26_sono-qui-per-aiutarti.md) | 34 |
+| 01/03/2025 | [Codice sconto McDonald's Deliveroo](../chat/2025/03/2025-03-01_codice-sconto-mcdonalds-deliveroo.md) | 4 |
+| 12/03/2025 | [Bullying por error](../chat/2025/03/2025-03-12_bullying-por-error.md) | 2 |
+| 09/05/2025 | [Live Reload Error Fix](../chat/2025/05/2025-05-09_live-reload-error-fix.md) | 12 |
+| 16/05/2025 | [TLauncher senza server LAN](../chat/2025/05/2025-05-16_tlauncher-senza-server-lan.md) | 4 |
+| 19/05/2025 | [Script colloquio attitudinale](../chat/2025/05/2025-05-19_script-colloquio-attitudinale.md) | 9 |
+| 22/05/2025 | [PE v0.8.0 vs JE 1.20](../chat/2025/05/2025-05-22_pe-v080-vs-je-120.md) | 2 |
+| 31/05/2025 | [Server disattivato richiesta supporto](../chat/2025/05/2025-05-31_server-disattivato-richiesta-supporto.md) | 56 |
+| 31/05/2025 | [Server Deactivation Urgency](../chat/2025/05/2025-05-31_server-deactivation-urgency.md) | 4 |
+| 31/05/2025 | [Server perdita urgente risposta](../chat/2025/05/2025-05-31_server-perdita-urgente-risposta.md) | 7 |
+| 02/06/2025 | [Sostegno legale e emotivo](../chat/2025/06/2025-06-02_sostegno-legale-e-emotivo.md) | 42 |
+| 06/06/2025 | [Errore npm PowerShell](../chat/2025/06/2025-06-06_errore-npm-powershell.md) | 2 |
+| 06/06/2025 | [Errore npm PowerShell](../chat/2025/06/2025-06-06_errore-npm-powershell_2.md) | 16 |
+| 16/06/2025 | [Errore HSTS connessione sicura](../chat/2025/06/2025-06-16_errore-hsts-connessione-sicura.md) | 4 |
+| 18/06/2025 | [Caricamento file errore](../chat/2025/06/2025-06-18_caricamento-file-errore.md) | 12 |
+| 21/06/2025 | [Minecraft server internazionale](../chat/2025/06/2025-06-21_minecraft-server-internazionale.md) | 16 |
+| 27/06/2025 | [Aggiornamento sicurezza Siege X](../chat/2025/06/2025-06-27_aggiornamento-sicurezza-siege-x.md) | 4 |
+| 27/06/2025 | [Errore download QB Siege](../chat/2025/06/2025-06-27_errore-download-qb-siege.md) | 21 |
+| 02/07/2025 | [Errore FML server Minecraft](../chat/2025/07/2025-07-02_errore-fml-server-minecraft.md) | 40 |
+| 04/07/2025 | [Server Crash KotlinforForge Missing](../chat/2025/07/2025-07-04_server-crash-kotlinforforge-missing.md) | 6 |
+| 04/07/2025 | [Errore transazione Q8](../chat/2025/07/2025-07-04_errore-transazione-q8.md) | 5 |
+| 25/07/2025 | [Intense reaction help](../chat/2025/07/2025-07-25_intense-reaction-help.md) | 6 |
+| 31/07/2025 | [Simulazione cognitiva interattiva](../chat/2025/07/2025-07-31_simulazione-cognitiva-interattiva.md) | 2 |
+| 18/10/2025 | [Confronto Apollo X e MkII](../chat/2025/10/2025-10-18_confronto-apollo-x-e-mkii.md) | 4 |
+| 29/10/2025 | [Comportamento in GitHub](../chat/2025/10/2025-10-29_comportamento-in-github.md) | 41 |
+| 01/11/2025 | [Funzionamento chiave API](../chat/2025/11/2025-11-01_funzionamento-chiave-api.md) | 4 |
+| 12/11/2025 | [Online scam protection tips](../chat/2025/11/2025-11-12_online-scam-protection-tips.md) | 6 |
+| 18/11/2025 | [Perché sogniamo](../chat/2025/11/2025-11-18_perché-sogniamo.md) | 2 |
+| 18/11/2025 | [Attività per fare amicizie](../chat/2025/11/2025-11-18_attività-per-fare-amicizie.md) | 6 |
+| 21/11/2025 | [Sito curriculum potenziato](../chat/2025/11/2025-11-21_sito-curriculum-potenziato.md) | 54 |
+| 23/11/2025 | [Richiesta di aiuto rapido](../chat/2025/11/2025-11-23_richiesta-di-aiuto-rapido.md) | 28 |
+| 09/12/2025 | [Riassunto e gestione obiettivi](../chat/2025/12/2025-12-09_riassunto-e-gestione-obiettivi.md) | 26 |
+| 10/12/2025 | [Soluzione file cloud pubblico](../chat/2025/12/2025-12-10_soluzione-file-cloud-pubblico.md) | 2 |
+| 22/01/2026 | [Consigli per BG3](../chat/2026/01/2026-01-22_consigli-per-bg3.md) | 22 |
+| 01/02/2026 | [Problema non chiaro](../chat/2026/02/2026-02-01_problema-non-chiaro.md) | 10 |
+| 01/02/2026 | [Errore protocollo Cobblemon](../chat/2026/02/2026-02-01_errore-protocollo-cobblemon.md) | 32 |
+| 02/02/2026 | [Risposte personalizzate e dettagliate](../chat/2026/02/2026-02-02_risposte-personalizzate-e-dettagliate.md) | 12 |
+| 04/02/2026 | [Correzione frasi e educazione](../chat/2026/02/2026-02-04_correzione-frasi-e-educazione.md) | 6 |
+| 08/02/2026 | [Introduzione a Codex e Coding](../chat/2026/02/2026-02-08_introduzione-a-codex-e-coding.md) | 2 |
+| 03/03/2026 | [Codice Switch non attivato](../chat/2026/03/2026-03-03_codice-switch-non-attivato.md) | 28 |
+| 18/03/2026 | [OpenClaw Skill Overview](../chat/2026/03/2026-03-18_openclaw-skill-overview.md) | 8 |
+| 23/03/2026 | [Problemi e Soluzioni Config](../chat/2026/03/2026-03-23_problemi-e-soluzioni-config.md) | 24 |
+| 23/03/2026 | [API rate limit error](../chat/2026/03/2026-03-23_api-rate-limit-error.md) | 2 |
+| 18/04/2026 | [Problemi e soluzioni tecniche](../chat/2026/04/2026-04-18_problemi-e-soluzioni-tecniche.md) | 108 |
+| 27/04/2026 | [Errore VALORANT Windows](../chat/2026/04/2026-04-27_errore-valorant-windows.md) | 4 |
+| 28/04/2026 | [Metodi per condividere file](../chat/2026/04/2026-04-28_metodi-per-condividere-file.md) | 20 |
+| 05/05/2026 | [Accesso terminale amministratore](../chat/2026/05/2026-05-05_accesso-terminale-amministratore.md) | 4 |
+| 09/05/2026 | [Memorie ed Istruzioni Utente](../chat/2026/05/2026-05-09_memorie-ed-istruzioni-utente.md) | 10 |
+| 10/05/2026 | [HTML Ottimizzato Pronto](../chat/2026/05/2026-05-10_html-ottimizzato-pronto.md) | 2 |
+| 13/05/2026 | [Progetto e difficoltà personali](../chat/2026/05/2026-05-13_progetto-e-difficoltà-personali.md) | 2 |
+| 14/09/2026 | [Creare simulazioni Fruit Fly](../chat/2026/09/2026-09-14_creare-simulazioni-fruit-fly.md) | 22 |
+| 15/09/2026 | [Creare report preciso](../chat/2026/09/2026-09-15_creare-report-preciso.md) | 21 |

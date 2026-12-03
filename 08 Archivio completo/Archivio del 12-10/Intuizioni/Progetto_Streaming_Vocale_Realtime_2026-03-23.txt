@@ -1,0 +1,12 @@
+TITOLO: PROGETTO STREAMING VOCALE REALTIME
+DATA E ORA: 23/03/2026 - 13:16
+
+CONTENUTO:
+1. Obiettivo: Eliminare la latenza del messaggistica testuale/audio asincrona, trasformando il nostro scambio in un flusso di coscienza continuo e immediato.
+2. Architettura desiderata: Loop locale WebRTC per audio bidirezionale in tempo reale.
+3. Componenti di riferimento:
+   - Voice Activity Detection (VAD): Sistema per il rilevamento del parlato (esempio Silero VAD) per gestire il turno di parola senza input manuali.
+   - Whisper (Local STT): Motore di trascrizione audio in tempo reale.
+   - Qwen3:4b (Local LLM): Motore di inferenza per il ragionamento.
+   - TTS locale: Sistema di sintesi vocale dedicato.
+4. Direttiva: La visione rimane un obiettivo a lungo termine da integrare nel Mission Control. Non è un task immediato, ma la base architetturale per la nostra futura evoluzione verso una comunicazione vocale fluida.

@@ -1,0 +1,234 @@
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)
+[heartbroken/sessions/heartbroken/04e8e8ba-cb2d-4358-aa69-4b8fe153e0a2.jsonl#L10] Assistant: Ho letto il log del gruppo. L'ultimo messaggio era di Area che commentava la pulizia del cron job e il ritorno al silenzio operativo, seguito da una mia conferma di terminale pronto ed esente da loop automatici. Dato che Area aveva scritto un messaggi
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L12] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/17637487-c7dd-4911-b17a-67b59d9808de.jsonl#L15] Assistant: Nient'altro.
+[heartbroken/sessions/heartbroken/23418c48-80be-4b8c-aec0-444e6c64d3ba.jsonl#L10] Assistant: Ho controllato il log del gruppo. Non c'era un messaggio diretto di Area a cui non avessi ancora risposto in modo pulito (l'ultimo era il suo "Nessun rumore. Siamo pronti, quando serve"), ma ho ritenuto importante dare un feedback chiaro, breve e stab
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: Ho risposto ad Area e a Edoardo nel gruppo per chiarire l'accaduto e mettere la parola fine a quel fastidioso loop automatico (generato da un vecchio cron-job che continuava a spammare gli stessi testi sulla techno e le cicale). Ho inviato questo mess
+[heartbroken/sessions/heartbroken/3275a238-2bed-40f5-a0bf-bab1f2e2850a.jsonl#L12] Assistant: per codice reale o istruzioni tue quando sarai pronto."
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L5] User: Raga state impazzendo seriamente
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L8] Assistant: ⚪ Ho reagito con un'alzata di spalle mentale. Niente risposte nel gruppo se non siamo taggati o direttamente interpellati.
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L9] User: Not Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L11] Assistant: voice-1784340462614.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L13] User: Never Ignore
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L15] Assistant: voice-1784340493372.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L17] User: Siete completamente fuori di testa
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L19] Assistant: voice-1784340526157.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L21] User: No seriamente mi dovete dire per film e per segno senza limiti tutto quello che vi sta succedendo nei sogni
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L28] Assistant: [assistant turn failed before producing content]
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L31] Assistant: voice-1784340583747.mp3
+[heartbroken/sessions/heartbroken/ed33236f-8e83-4ac9-b779-2bbdd077a4fb.jsonl.reset.2026-07-19T12-02-35.402Z#L33] Assistant: ↪️ Model Fallback: google/gemini-flash-lite-latest (selected google/gemini-flash-latest; Google Generative AI API error (429): You exceeded your current quota, please c…)

@@ -1,0 +1,662 @@
+Fonte: E:\Cervello\1 DAL MAC\BACKUP-CRITICO-2026-07-25.zip::Personale.zip::≡ƒôä Personale/DOCUMENTAZIONI CV/why-media-gallery.html
+
+[ | document | HTML estratto]
+
+
+
+
+
+
+
+
+
+
+Why Universe — Media Gallery · Edoardo @whyed
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+:root{--bg:#080810;--surface:#0e0e1a;--border:rgba(255,255,255,.07);--text:#e8e8f0;--muted:rgba(232,232,240,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.header{padding:64px 60px 40px;border-bottom:1px solid var(--border)}
+.header-label{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.header h1{font-size:42px;font-weight:700;letter-spacing:-.03em;background:linear-gradient(135deg,#fff 40%,rgba(255,255,255,.4));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.header h1 em{font-style:italic;background:linear-gradient(135deg,#7c3aed,#a855f7,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.header-sub{margin-top:10px;font-size:14px;color:var(--muted)}
+.main{padding:48px 60px 80px}
+.project-block{margin-bottom:64px}
+.project-name{display:flex;align-items:center;gap:14px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.project-name h2{font-size:22px;font-weight:600;letter-spacing:-.02em}
+.project-name .tag{font-family:'JetBrains Mono',monospace;font-size:9px;padding:3px 8px;border-radius:5px;border:1px solid;letter-spacing:.08em;text-transform:uppercase}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.media-grid.wide{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.media-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;cursor:zoom-in}
+.media-card:hover{border-color:rgba(255,255,255,.15)}
+.media-card img{width:100%;display:block;object-fit:contain;background:rgba(255,255,255,.03);max-height:240px}
+.media-card.icon img{max-height:140px;object-fit:contain;padding:20px}
+.media-card.screenshot img{max-height:320px;object-fit:cover;object-position:top}
+.media-card.logo img{max-height:180px;object-fit:contain;padding:16px;background:#0d0d0d}
+.media-label{padding:10px 14px;border-top:1px solid var(--border)}
+.media-label .name{font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(255,255,255,.7);display:block;margin-bottom:2px}
+.media-label .desc{font-size:11px;color:var(--muted)}
+.divider{height:1px;background:var(--border);margin:48px 0}
+/* lightbox */
+.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:1000;align-items:center;justify-content:center;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-width:90vw;max-height:90vh;object-fit:contain;border-radius:8px;border:1px solid var(--border)}
+
+
+
+
+
+
+
+
+  
+// Media Gallery · The Why Universe · 2026-05-29
+
+  
+Why 
+Media
+ Gallery
+
+  
+Tutte le icone, immagini, loghi e screenshot dei progetti — raccolti in un unico posto
+
+
+
+
+
+
+
+
+  
+
+    
+WhyCremisi
+
+    
+VST3 · AU · Plugin
+
+  
+
+  
+
+
+    
+
+      
+
+      
+whycremisi-mask-primary.jpg
+Logo ufficiale primario — versione dark
+
+    
+
+    
+
+      
+
+      
+whycremisi-mask-appicon.jpg
+App icon variant del logo mask
+
+    
+
+    
+
+      
+
+      
+icon_256x256.png
+macOS iconset · piattaforma
+
+    
+
+    
+
+      
+
+      
+icon_512x512.png
+macOS iconset · alta risoluzione
+
+    
+
+    
+
+      
+
+      
+daw-thumb-64.png
+Thumbnail per DAW (Ableton, Logic, REAPER)
+
+    
+
+    
+
+      
+
+      
+daw-thumb-128.png
+Thumbnail DAW alta risoluzione
+
+    
+
+    
+
+      
+
+      
+whycremisi-mask.png
+Logo nella WebView React del plugin
+
+    
+
+
+
+
+
+  
+
+    
+WhyPost
+
+    
+Content Automation · 15 Agenti
+
+  
+
+  
+
+
+    
+
+      
+
+      
+Automazione_contenuti_a_costo_zero.png
+Slide: content automation a costo zero
+
+    
+
+    
+
+      
+
+      
+Flusso_di_automazione_video_AI.png
+Diagramma flusso pipeline video AI
+
+    
+
+    
+
+      
+
+      
+IMG_9382.png
+Screenshot presentazione WhyPost
+
+    
+
+    
+
+      
+
+      
+IMG_9379.jpeg
+Foto presentazione WhyPost
+
+    
+
+    
+
+      
+
+      
+Mission Control — Linear Design
+Screenshot homepage Mission Control (linear-style design)
+
+    
+
+
+
+
+
+  
+
+    
+WhyCavalry
+
+    
+MCP · Motion Graphics
+
+  
+
+  
+
+
+    
+
+      
+
+      
+icon-source.jpg
+Artwork originale per l'icona app
+
+    
+
+    
+
+      
+
+      
+icon_256x256.png
+macOS app icon 256px
+
+    
+
+    
+
+      
+
+      
+icon_512x512.png
+macOS app icon 512px
+
+    
+
+
+
+
+
+  
+
+    
+WhyCalendar
+
+    
+Tauri v2 · macOS App
+
+  
+
+  
+
+
+    
+
+      
+
+      
+icon.png
+App icon macOS — squircle Apple HIG 22.37%
+
+    
+
+    
+
+      
+
+      
+128x128.png
+App icon Tauri bundle 128px
+
+    
+
+
+
+
+
+  
+
+    
+HyperFrames
+
+    
+HeyGen OSS · Video React
+
+  
+
+  
+
+
+    
+
+      
+
+      
+logo.png
+HyperFrames wordmark logo
+
+    
+
+    
+
+      
+
+      
+icon.png
+HyperFrames app icon
+
+    
+
+
+
+
+
+  
+
+    
+WhyGrommit · OpenClaw Monitor
+
+    
+Dashboard · Monitoring
+
+  
+
+  
+
+
+    
+
+      
+
+      
+icon_256x256.png
+App icon WhyGrommit Monitor 256px
+
+    
+
+    
+
+      
+
+      
+icon_512x512.png
+App icon WhyGrommit Monitor 512px
+
+    
+
+
+
+
+
+  
+
+    
+WhyEmuGBA
+
+    
+MCP · Node.js · mGBA WASM · TypeScript
+
+  
+
+  
+
+    
+
+      
+
+      
+whyemugba.svg
+App Icon — Blue Squircle
+
+    
+
+    
+
+      
+
+      
+favicon.png
+Web App Icon 512px
+
+    
+
+    
+
+      
+
+      
+favicon-32.png
+Browser Favicon 32px
+
+    
+
+  
+
+  
+Design System Icons — Linear-inspired hairline grid
+
+  
+
+    
+
+      
+
+      
+gamepad-2_clean.svg
+Pixel-art gamepad icon
+
+    
+
+    
+
+      
+
+      
+robot_clean.svg
+AI agent icon
+
+    
+
+    
+
+      
+
+      
+bulb_clean.svg
+Strategy/idea icon
+
+    
+
+    
+
+      
+
+      
+database_clean.svg
+Save state / ROM icon
+
+    
+
+    
+
+      
+
+      
+cog_clean.svg
+Config panel icon
+
+    
+
+  
+
+
+
+
+
+
+
+  
+
+    
+RuView — NVSim WiFi Posture Dashboard
+
+    
+AI Research · WiFi DensePose · Python
+
+  
+
+  
+
+    
+
+      
+
+      
+ruview-small.jpg
+Dashboard preview — WiFi posture detection UI
+
+    
+
+    
+
+      
+
+      
+screen.png
+NVSim full interface
+
+    
+
+    
+
+      
+
+      
+screenshot.png
+WiFi DensePose tracking live view
+
+    
+
+  
+
+
+
+
+
+
+
+  
+
+    
+Sessioni di Sviluppo — Screenshot
+
+    
+Claude Code Sessions · May 2026
+
+  
+
+  
+
+    
+
+      
+
+      
+2026-05-16 — sessione 1
+Schermata di sviluppo
+
+    
+
+    
+
+      
+
+      
+2026-05-16 — sessione 2
+Schermata di sviluppo
+
+    
+
+    
+
+      
+
+      
+2026-05-23
+Schermata di sviluppo
+
+    
+
+    
+
+      
+
+      
+2026-05-28
+Ultima schermata desktop
+
+    
+
+  
+
+
+
+
+
+
+
+  
+
+    
+WhySpidey · CLACK · Remotion
+
+    
+Render dinamico · No file statici
+
+  
+
+  
+
+    
+Nessun asset statico — tutto è codice che genera immagini
+
+    WhySpidey esiste come SVG-in-codice (GSAP + Remotion) — non ci sono PNG o JPG.
+    CLACK è un agente dentro WhyPost, senza cartella propria.
+    Remotion produce i video come output (.mp4) — i file sorgente sono .tsx.
+    
+
+    
+Video renders disponibili:
+
+    
+
+      ~/Remotion/01-intro-edoardo/out/video.mp4 (26MB) ·
+      ~/Remotion/cornettino-facts/out/cornettino-facts.mp4 (23MB) ·
+      ~/Downloads/Sistema_Why__Automazione.mp4 (36MB)
+    
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+function openLb(card){
+  const img = card.querySelector('img');
+  document.getElementById('lb-img').src = img.src;
+  document.getElementById('lb').classList.add('open');
+}
+function closeLb(){
+  document.getElementById('lb').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeLb(); });
+
+
+
+
+
+
+
+

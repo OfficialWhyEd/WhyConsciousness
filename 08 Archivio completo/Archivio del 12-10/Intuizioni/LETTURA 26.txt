@@ -1,0 +1,905 @@
+Fonte: E:\Dev\Opus55-riferimenti\02_ANALISI\REF-005_ANALISI-SERIA.md
+
+[ | document | documento completo]
+# REF-005, analisi visiva completa e regia Opus 5.5 + Sonnet 5.5
+
+Data: 29 settembre 2026  
+Origine: allegati inviati direttamente da Whyed nella chat Octo  
+Metodo: apertura individuale degli originali; per ogni GIF, lettura di quattro momenti distribuiti nel tempo  
+Copertura: 124 invii, 115 contenuti unici, 9 duplicati esatti
+
+## Decisione centrale
+
+Questa raccolta non descrive un solo stile da copiare. Descrive un sistema composto da identita nera e minimale, espressivita modulare, movimento disegnato, ASCII e particelle, tipografia tecnica, transizioni organiche e alcuni accenti bio-digitali. Opus deve dirigere e scegliere. Sonnet deve costruire moduli verificabili. Nessun agente deve fondere tutto nello stesso fotogramma.
+
+## Lettura una per una
+
+### 001, IMG_0151.jpeg
+
+- **Vedo:** gatto cartoon in corsa su verde acido, crema e nero, contorno spesso, retino, guanti e scarpe sovradimensionati, gesto da rubber-hose.
+- **Valore:** ritmo, silhouette leggibile e contrasto a tre colori. E un riferimento di energia, non il modello anatomico di Aphi.
+- **Uso:** Opus estrae la grammatica di posa e il rapporto pieno-retino. Sonnet ricrea corsa, saluto e smear con forme originali e palette WhyEd. Evitare la copia del personaggio e l'effetto Cuphead troppo letterale.
+
+### 002, IMG_0122.jpeg
+
+- **Vedo:** campo nero densissimo di pittogrammi bianchi, occhi, mani, figure, globi, stelle e simboli primitivi.
+- **Valore:** vocabolario di segni ad altissimo contrasto e composizione corale.
+- **Uso:** Opus seleziona una famiglia ridotta di 6-10 simboli coerenti. Sonnet li usa come costellazione, rumore semantico o transizione. Non riversare l'intero atlante in una schermata.
+
+### 003, IMG_0115.jpeg
+
+- **Vedo:** foglio blu cobalto su crema con creature tonde, polpi, mani e teste astratte; segni morbidi e giocosi.
+- **Valore:** dimostra come una stessa massa possa generare molti micro-personaggi senza perdere parentela.
+- **Uso:** Opus ricava regole di parentela formale. Sonnet costruisce varianti secondarie o icone vive, mantenendo Aphi piu netto e nero.
+
+### 004, PNG 9EE11728
+
+- **Vedo:** volto di mostro spigoloso, occhi enormi, sorriso pieno di denti, tratteggio manuale molto fitto.
+- **Valore:** intensita, irregolarita e materia del segno.
+- **Uso:** Opus lo assegna solo agli stati estremi. Sonnet applica hatching temporaneo, deformazione del sorriso e vibrazione della linea. Non trasformare Aphi stabilmente in un personaggio horror derivativo.
+
+### 005, IMG_0081.jpeg
+
+- **Vedo:** due lockup blu IMPKT, carattere corsivo aggressivo e creatura appuntita integrata nel marchio.
+- **Valore:** unione tra wordmark e mascotte, inclinazione che comunica velocita.
+- **Uso:** Opus studia integrazione e gerarchia, non le lettere. Sonnet prova lockup WhyEd con segno di Aphi separabile e leggibile anche a 24 px.
+
+### 006, IMG_0079.jpeg
+
+- **Vedo:** griglia di marchi geometrici bianchi su nero, costruiti con spazio negativo e moduli semplici.
+- **Valore:** disciplina del segno e test di riduzione.
+- **Uso:** Opus usa la tavola come criterio di pulizia. Sonnet sottopone ogni marchio a test 16, 24, 48 e 256 px. Il testo estraneo e i marchi presenti non vanno riutilizzati.
+
+### 007, IMG_0080.jpeg
+
+- **Vedo:** varianti BT Studios, monogrammi, cubi, tagli obliqui e linee di velocita.
+- **Valore:** sistema di varianti attorno allo stesso nucleo.
+- **Uso:** Opus definisce un nucleo invariabile e varianti autorizzate. Sonnet produce lockup orizzontale, quadrato, icona e versione motion senza cambiare identita a ogni uscita.
+
+### 008, IMG_0062.jpeg
+
+- **Vedo:** sole o mostro appuntito disegnato a mano, corno centrale, occhi stretti, sorriso largo e tratteggio grezzo.
+- **Valore:** emblema vivo e minaccioso che resta leggibile in silhouette.
+- **Uso:** Opus estrae punte, sorriso e irregolarita. Sonnet lo traduce in uno stato rabbia o potenza di Aphi, non in logo principale.
+
+### 009, IMG_0060.jpeg
+
+- **Vedo:** piccolo emblema nero frastagliato con un unico occhio bianco a mandorla e bordi inchiostrati.
+- **Valore:** sintesi estrema. E uno dei riferimenti piu vicini al nucleo WhyEd.
+- **Uso:** Opus lo considera riferimento primario per icona e stato dormiente. Sonnet costruisce una geometria originale, controlla simmetria imperfetta e resa a dimensioni minime.
+
+### 010, IMG_0086.jpeg
+
+- **Vedo:** maschera demoniaca o samurai in bianco e nero, grana densa, occhi e denti luminosi, profondita quasi aerografata.
+- **Valore:** atmosfera cinematica, emergenza dal buio e luce selettiva.
+- **Uso:** Opus lo limita a reveal, minaccia o climax. Sonnet usa bloom, grain e occlusione progressiva. Non farne il volto quotidiano della mascotte.
+
+### 011, IMG_0190.jpeg
+
+- **Vedo:** esercizio con 35 coppie di occhi e sopracciglia, ogni riga esprime un'emozione diversa con pochi tratti.
+- **Valore:** matrice di stati leggibili senza bocca.
+- **Uso:** Opus sceglie un set canonico di emozioni. Sonnet implementa parametri di apertura, inclinazione, distanza e altezza, con nomi di stato stabili.
+
+### 013, IMG_0131.jpeg
+
+- **Vedo:** mascotte lineare con grandi occhiali ovali, collo peloso e ricciolo di fumo; posa calma e sicura.
+- **Valore:** carattere ottenuto da pochi accessori e una postura precisa.
+- **Uso:** Opus studia la sicurezza della posa. Sonnet non copia occhiali o fumo, ma crea una posa idle di Aphi con lo stesso controllo e poco movimento.
+
+### 014, IMG_0130.jpeg
+
+- **Vedo:** stella antropomorfa che fuma, occhi pesanti, pantaloni a righe e sneaker, contorno nero spesso.
+- **Valore:** personificazione immediata di una forma-base.
+- **Uso:** Opus prende il principio forma-logo che diventa corpo. Sonnet applica arti e postura ad Aphi senza adottare sigaretta, vestiti o personaggio.
+
+### 015, IMG_0132.jpeg
+
+- **Vedo:** quattro icone nere compatte, teste feline o stellari con occhi diversi e negativo bianco.
+- **Valore:** famiglia di marchi coerenti e facilmente animabili.
+- **Uso:** Opus definisce quali variazioni sono identita e quali emozione. Sonnet mantiene invariato il perimetro principale e anima solo occhi, orecchie e tagli interni.
+
+### 016, IMG_0121.jpeg
+
+- **Vedo:** character sheet molto ricco di creatura stellare appuntita, occhi a X o stella, teste, loghi e corpo completo.
+- **Valore:** esempio di come documentare una mascotte come sistema, non come singola illustrazione.
+- **Uso:** Opus deve produrre per Aphi una scheda equivalente: invarianti, varianti, pose vietate, scala, occhi, bocca, corpo. Sonnet costruisce i componenti solo dopo l'approvazione della scheda.
+
+### 017, IMG_0120.jpeg
+
+- **Vedo:** pagina affollata di volti organici, bocche e occhi estremi, linee elastiche e deformazioni.
+- **Valore:** ampiezza espressiva e squash del volto.
+- **Uso:** Opus seleziona le deformazioni compatibili con Aphi. Sonnet crea blend o pose intermedie controllate. Vietato usare tutta la complessita insieme.
+
+### 018, IMG_0119.jpeg
+
+- **Vedo:** venti facce circolari molto semplici, costruite con occhi e bocca minimi.
+- **Valore:** leggibilita emotiva a bassa risoluzione.
+- **Uso:** Opus usa il foglio come test semantico. Sonnet deve far riconoscere ogni stato di Aphi anche in monocromia e a 32 px.
+
+### 019, IMG_0123.jpeg
+
+- **Vedo:** versione vettoriale pulita del segno 009, corona o stella nera con occhio bianco centrale.
+- **Valore:** ponte tra gesto grezzo e asset digitale finale.
+- **Uso:** Opus confronta 009 e 019 per decidere quanta irregolarita conservare. Sonnet implementa un master vettoriale con una variante rough derivata, non due loghi indipendenti.
+
+### 020, IMG_0118.jpeg
+
+- **Vedo:** biblioteca di bocche mostruose, denti, lingue e aperture di forme differenti.
+- **Valore:** silhouette della bocca come segnale di energia e intenzione.
+- **Uso:** Opus riduce la biblioteca a 5 archetipi. Sonnet crea forme originali compatibili con il cranio di Aphi e transizioni senza compenetrazioni.
+
+### 021, IMG_0117.jpeg
+
+- **Vedo:** foglio di bocche cartoon, aperte, chiuse, sorridenti e con lingua, piu pulite del riferimento 020.
+- **Valore:** base per lip sync e recitazione quotidiana.
+- **Uso:** Opus lo assegna al set neutro. Sonnet mappa visemi e emozioni separatamente, cosi la bocca puo parlare senza perdere lo stato emotivo.
+
+### 022, IMG_0116.jpeg
+
+- **Vedo:** molte coppie di occhi cartoon con watermark Dissolve.
+- **Valore:** varietà di direzione, palpebra e pupilla, ma non e un asset utilizzabile.
+- **Uso:** Opus estrae solo principi generali. Sonnet non deve ritagliare, ricalcare o incorporare nulla. Segnalazione diritti: riferimento stock con watermark.
+
+### 023, PNG 81D2B126
+
+- **Vedo:** simbolo gatto-occhio nero sopra wordmark WHYED con terminali a fulmine.
+- **Valore:** proposta diretta di lockup WhyEd, con gerarchia chiara tra emblema e nome.
+- **Uso:** Opus valuta proporzioni e riconoscibilita rispetto alla specifica Aphi approvata. Sonnet testa spaziatura, peso del wordmark e separazione simbolo-testo senza reinventare la mascotte.
+
+### 025, IMG_0097.jpeg
+
+- **Vedo:** squalo nero ridotto a una massa angolare con denti bianchi a zig-zag.
+- **Valore:** personaggio ottenuto quasi soltanto dal contorno.
+- **Uso:** Opus prende la lezione sulla silhouette. Sonnet verifica che Aphi sia riconoscibile senza dettagli interni e in inversione bianco-nero.
+
+### 026, IMG_0096.jpeg
+
+- **Vedo:** testa bianca spigolosa su nero, occhio a stella in negativo e doppio chevron laterale.
+- **Valore:** marchio minimale, duro, tecnologico e molto leggibile.
+- **Uso:** Opus lo mette tra i riferimenti primari per riduzione. Sonnet deriva un segno originale da Aphi e non copia la precisa combinazione testa, stella e chevron.
+
+### 031, GIF 42F8B763
+
+- **Vedo:** infografica animata sui principi del motion design, con esempi di easing, anticipazione, follow-through e trasformazione.
+- **Valore:** riferimento tecnico, non estetico.
+- **Uso:** Opus traduce ogni principio in una regola verificabile. Sonnet applica curve motivate, anticipazione breve e overshoot controllato, poi esporta grafici o valori delle curve usate.
+
+### 032, IMG_0222.jpeg
+
+- **Vedo:** foglio industriale nero e bianco con etichette, barcode, caution box, retini, moduli e glifi asiatici.
+- **Valore:** densita editoriale e modularita da packaging tecnico.
+- **Uso:** Opus seleziona griglia, rapporto pieni-vuoti e gerarchie. Sonnet sostituisce ogni testo decorativo con contenuto reale. Glifi non compresi o puramente estetici sono vietati.
+
+### 033, IMG_0227.jpeg
+
+- **Vedo:** kit di elementi HUD sottili bianchi su nero, cerchi, mirini, griglie e indicatori.
+- **Valore:** repertorio funzionale di sovrimpressioni.
+- **Uso:** Opus autorizza un HUD solo quando comunica stato, misura o relazione. Sonnet elimina gli elementi ornamentali senza funzione e mantiene spessori ottici coerenti.
+
+### 034, IMG_0226.jpeg
+
+- **Vedo:** identita Cosmic Space in varianti Y2K, globi, griglie, ovali e numeri.
+- **Valore:** sistema coordinato di lockup, non singolo logo.
+- **Uso:** Opus studia come distribuire la stessa identita su formati diversi. Sonnet crea template WhyEd per titolo, badge, cover e bumper con regole comuni.
+
+### 035, IMG_0225.jpeg
+
+- **Vedo:** componenti UI neri e bianchi, pillole, toggle, barcode e stelle, puliti e modulari.
+- **Valore:** micro-interfaccia Y2K con forte gerarchia.
+- **Uso:** Opus decide il lessico dei controlli. Sonnet li costruisce accessibili e reali, con stati focus, hover, premuto e disabilitato, non come semplice decorazione.
+
+### 036, IMG_0224.jpeg
+
+- **Vedo:** composizione di forme monocrome, stelle, anelli, griglie, onda e tunnel deformato.
+- **Valore:** primitives per transizioni e identita in movimento.
+- **Uso:** Opus assegna a ogni forma un significato. Sonnet costruisce una piccola libreria procedurale, con semi fissi e parametri limitati.
+
+### 037, IMG_0223.jpeg
+
+- **Vedo:** globi wireframe, griglie deformate, stelle e barcode.
+- **Valore:** profondita spaziale ottenuta con linee semplici.
+- **Uso:** Opus lo usa per scene di rete, spazio o espansione. Sonnet preferisce SVG, Canvas o shader leggeri secondo scala e numero di punti, con fallback statico.
+
+### 038, IMG_0228.jpeg
+
+- **Vedo:** studio di retino in cui punti regolari diventano blob con soglie 0, 6, 12 e 24.
+- **Valore:** metodo generativo chiarissimo per passare da griglia a materia organica.
+- **Uso:** Opus lo elegge a transizione primaria tra digitale e organico. Sonnet implementa densita e soglia con seed riproducibile, non con rumore casuale libero.
+
+### 039, IMG_0229.jpeg
+
+- **Vedo:** nove silhouette umane nere in azioni differenti.
+- **Valore:** test di leggibilita del gesto senza volto e dettaglio.
+- **Uso:** Opus usa il principio per pose e staging. Sonnet verifica ogni posa della mascotte in tinta piatta e a distanza, prima di aggiungere texture.
+
+### 040, IMG_0230.jpeg
+
+- **Vedo:** sistema Cold Culture con ovali, occhi, frecce, pixel e wordmark, tutto in linguaggio Y2K coerente.
+- **Valore:** variazione controllata attorno a pochi motivi ricorrenti.
+- **Uso:** Opus definisce 3 motivi proprietari WhyEd al massimo. Sonnet li combina secondo template, evitando di replicare il marchio o l'estetica streetwear in modo letterale.
+
+### 041, IMG_0232.jpeg
+
+- **Vedo:** gatto nero in molte espressioni, interno orecchie verde lime e occhi giallo pallido; il corpo resta quasi invariato.
+- **Valore:** emozione ottenuta con occhi, inclinazione della testa e pochissimi cambiamenti.
+- **Uso:** Opus definisce quali parti di Aphi sono rigide. Sonnet anima soltanto occhi, orecchie, testa e una deformazione minima del corpo.
+
+### 042, IMG_0233.jpeg
+
+- **Vedo:** studi grezzi di una testa rotonda con cappuccio o sopracciglio pesante, in stati arrabbiati e stanchi.
+- **Valore:** costruzione dell'espressione a partire da un'unica linea dominante.
+- **Uso:** Opus identifica la linea emotiva principale. Sonnet la trasforma in un parametro di inclinazione e curvatura, senza importare lo stile del disegno.
+
+### 043, IMG_0234.jpeg
+
+- **Vedo:** figura nera compatta su rosso piatto con enorme sorriso triangolare bianco.
+- **Valore:** icona memorabile con tre masse e contrasto immediato.
+- **Uso:** Opus la usa come benchmark di riconoscibilita. Sonnet deve ottenere la stessa forza con anatomia e bocca proprie di Aphi.
+
+### 044, IMG_0235.jpeg
+
+- **Vedo:** sei blob neri con occhi bianchi e sciarpa o mantello petrolio, variati per posa e proporzioni.
+- **Valore:** famiglia di pose da una base corporea comune.
+- **Uso:** Opus definisce un rig morbido e gli estremi ammessi. Sonnet usa deformazione vettoriale o mesh 2D mantenendo occhi e accessorio ancorati.
+
+### 045, IMG_0236.jpeg
+
+- **Vedo:** personaggi neri a fagiolo su grigio, occhi bianchi e deformazioni corporee radicali.
+- **Valore:** squash, stretch e direzione della massa.
+- **Uso:** Opus lo assegna agli impatti e alle reazioni. Sonnet limita la deformazione a finestre brevi e ritorna sempre alla silhouette canonica.
+
+### 046, IMG_0237.jpeg
+
+- **Vedo:** creature d'ombra con molte sagome, occhi multipli, denti, tentacoli e volumi irregolari.
+- **Valore:** repertorio horror e variazione della massa nera.
+- **Uso:** Opus prende solo apparizione dal buio e moltiplicazione degli occhi come stati speciali. Sonnet evita tentacoli e dettagli che distruggono l'identita di Aphi.
+
+### 047, IMG_0238.jpeg
+
+- **Vedo:** quattro coppie di occhi a carboncino, da spalancati a socchiusi.
+- **Valore:** l'apertura della palpebra come controllo continuo, non solo insieme di pose.
+- **Uso:** Opus definisce intervalli emotivi. Sonnet implementa un parametro 0-1 con pose chiave corrette, senza semplice scala verticale dell'occhio.
+
+### 048, IMG_0239.jpeg
+
+- **Vedo:** varianti di bocche mostruose nere e bianche, a bassa risoluzione, con denti e ombre.
+- **Valore:** leggibilita del morso anche in formato piccolo.
+- **Uso:** Opus lo mette nel set aggressivo secondario. Sonnet ridisegna le forme e testa aliasing, silhouette e contrasto.
+
+### 049, IMG_0240.jpeg
+
+- **Vedo:** progressione numerata che costruisce una bocca sorridente con zanne e successive varianti.
+- **Valore:** metodo di costruzione e morph, non solo risultato finale.
+- **Uso:** Opus ricava una sequenza di trasformazione. Sonnet crea punti corrispondenti o pose compatibili per evitare salti nel morph.
+
+### 050, IMG_0241.jpeg
+
+- **Vedo:** character sheet Rocky con primitive corporee e vasta biblioteca di mani, pugni, indice, pollice e gesti offensivi.
+- **Valore:** repertorio gestuale e modularita delle estremita.
+- **Uso:** Opus sceglie soltanto gesti utili alla narrazione WhyEd. Sonnet costruisce mani semplici e coerenti; il dito medio resta escluso salvo richiesta esplicita.
+
+### 051, IMG_0242.jpeg
+
+- **Vedo:** occhi e bocche nere con blush rosa e lingua viola, espressioni dolci e imbarazzate.
+- **Valore:** separazione tra moduli facciali ed emozione.
+- **Uso:** Opus prende la modularita ma non la direzione kawaii. Sonnet adatta gli stati teneri alla palette e al carattere di Aphi.
+
+### 052, IMG_0243.jpeg
+
+- **Vedo:** seconda matrice da 35 espressioni, piu grafica e vicina a occhi angolari e bocche forti.
+- **Valore:** ottima base per nominare stati facciali canonici.
+- **Uso:** Opus costruisce un dizionario breve con intensita 1-3. Sonnet implementa solo le combinazioni approvate, con test automatici per ogni stato.
+
+### 053, IMG_0244.jpeg
+
+- **Vedo:** molte sagome di corpo, alte, basse, larghe, sottili, curve e squadrate.
+- **Valore:** shape language e rapporto tra carattere e proporzione.
+- **Uso:** Opus usa il foglio per scegliere una sola base Aphi e poche deformazioni narrative. Sonnet non genera corpi casuali a ogni scena.
+
+### 054, IMG_0249.jpeg
+
+- **Vedo:** tutorial sugli occhi con costruzione, palpebre, ciglia ed esempi emotivi.
+- **Valore:** principi anatomici e di recitazione.
+- **Uso:** Opus estrae apertura, direzione e sovrapposizione delle palpebre. Sonnet applica il principio in forma grafica, non riproduce l'occhio illustrato.
+
+### 055, IMG_0248.jpeg
+
+- **Vedo:** secondo tutorial occhi con sguardi spalancati, taglienti, luminosi, buffi e a stella.
+- **Valore:** stati di intensita e eccezioni espressive.
+- **Uso:** Opus autorizza pochi override speciali. Sonnet li tratta come eventi temporanei con entrata, tenuta e uscita definite.
+
+### 056, IMG_0247.jpeg
+
+- **Vedo:** diciotto maschere oculari angolari, con tagli e inclinazioni differenti.
+- **Valore:** grammatica non verbale molto forte per personaggi senza pupille.
+- **Uso:** Opus seleziona le forme compatibili con il profilo Aphi. Sonnet evita l'aspetto da maschera da supereroe generica e conserva spessori coerenti.
+
+### 057, IMG_0246.jpeg
+
+- **Vedo:** componenti ordinati di occhi e palpebre in bianco e nero, da combinare modularmente.
+- **Valore:** il riferimento piu utile per un sistema parametrico di sguardo.
+- **Uso:** Opus definisce regole di combinazione e conflitti. Sonnet costruisce componenti riutilizzabili, con pupilla, palpebra superiore e inferiore indipendenti.
+
+### 058, IMG_0245.jpeg
+
+- **Vedo:** tavola colorata di occhi associati a personaggi, con iridi e forme molto diverse.
+- **Valore:** ampiezza di personalita ottenibile dallo sguardo.
+- **Uso:** Opus sceglie solo principi di differenziazione. Sonnet non importa palette anime o dettagli incompatibili con il minimalismo WhyEd.
+
+### 059, IMG_0250.jpeg
+
+- **Vedo:** sketchbook con trenta costruzioni rosa di occhi organici, appuntiti e asimmetrici, annotate in olandese.
+- **Valore:** esplorazione del simbolo occhio fuori dalla forma anatomica classica.
+- **Uso:** Opus lo usa per ideazione. Sonnet produce prove originali e scarta tutto cio che non regge in monocromia.
+
+### 060, GIF 9B45479C
+
+- **Vedo:** griglia animata di molte curve di easing con punti bianchi e arancioni che percorrono traiettorie diverse.
+- **Valore:** confronto diretto della sensazione prodotta dalle curve.
+- **Uso:** Opus assegna famiglie di easing a emozioni e azioni. Sonnet salva i valori numerici in token motion, evitando curve scelte a caso per singola scena.
+
+### 061, GIF 64CADF13
+
+- **Vedo:** grafici di easing blu con punto di controllo rosso che mostrano interpolazioni e variazioni della curva.
+- **Valore:** relazione visibile tra curva matematica e movimento.
+- **Uso:** Opus stabilisce le intenzioni, Sonnet documenta cubic-bezier o spring equivalenti e verifica durata, overshoot e assestamento.
+
+### 062, IMG_0252.jpeg
+
+- **Vedo:** ventiquattro facce cartoon composte da occhi e bocche, molte in stile rubber-hose.
+- **Valore:** combinazione economica di moduli espressivi.
+- **Uso:** Opus separa stato degli occhi, bocca e testa. Sonnet evita sprite monolitici e permette combinazioni controllate.
+
+### 063, IMG_0251.jpeg
+
+- **Vedo:** foglio azzurro di bocche, sorrisi e aperture con nero pieno, denti bianchi e lingua.
+- **Valore:** set pulito per articolazione e comicita.
+- **Uso:** Opus seleziona il livello di dettaglio. Sonnet converte il set in visemi coerenti con 073 e 074, senza mantenere lo stile generico.
+
+### 064, IMG_0261.jpeg
+
+- **Vedo:** sprite sheet pixel art di personaggio rosso incappucciato, con idle, camminata, seduta, caduta e trasformazioni.
+- **Valore:** organizzazione degli stati e timing per frame.
+- **Uso:** Opus prende la logica dello state machine. Sonnet usa sprite solo se il prodotto richiede pixel art; altrimenti trasferisce timing e transizioni al rig vettoriale.
+
+### 065, IMG_0260.jpeg
+
+- **Vedo:** sequenze disegnate di fumo ed esplosioni nere su grigio.
+- **Valore:** costruzione 2D degli effetti, espansione, rottura e dissipazione.
+- **Uso:** Opus assegna l'effetto a impatti e apparizioni. Sonnet crea frame originali o un sistema particellare che rispetti la stessa progressione di massa.
+
+### 066, GIF 7F981645
+
+- **Vedo:** sprite sheet animato di fumo e nuvole in nero, bianco e blu.
+- **Valore:** timing reale di gonfiaggio e dissoluzione.
+- **Uso:** Opus definisce ritmo e direzione. Sonnet riproduce il comportamento con 8-16 pose o particelle art-directed, evitando una simulazione indistinta.
+
+### 067, GIF 8D101D5E
+
+- **Vedo:** animazioni rosse e viola su nero, tra sprite di personaggio ed effetti energetici.
+- **Valore:** sincronizzazione tra azione primaria e coda luminosa.
+- **Uso:** Opus estrae il rapporto causa-effetto. Sonnet cambia completamente linguaggio visivo e palette, mantenendo solo timing e gerarchia.
+
+### 068, GIF F9F14C02
+
+- **Vedo:** griglia di piccole pose o sprite bianchi su fondo corallo, leggibile come panoramica di un set animato.
+- **Valore:** copertura sistematica delle pose, non dettaglio estetico.
+- **Uso:** Opus richiede una matrice equivalente per Aphi. Sonnet produce preview ingrandite e nominazione chiara, perche una tavola minuscola non basta a validare il movimento.
+
+### 069, GIF D4B18D61
+
+- **Vedo:** interfaccia nera con pillole etichettate Color, Standard, Element e Pro che si riordinano con icone.
+- **Valore:** motion UI centrale, selezione, gerarchia e riallineamento fluido.
+- **Uso:** Opus la considera starting point per il comportamento dell'interfaccia. Sonnet implementa layout motion deterministico, focus persistente e transizioni che non fanno perdere il contesto.
+
+### 070, GIF B87EDB78
+
+- **Vedo:** collage editoriale cinetico nero, giallo, ciano e arancio, con parole, simboli e blocchi che cambiano rapidamente.
+- **Valore:** energia tipografica, montaggio e occupazione dello spazio.
+- **Uso:** Opus definisce battute, pause e messaggio prima della grafica. Sonnet costruisce timeline a beat; ogni testo deve restare leggibile per un tempo minimo e non diventare rumore.
+
+### 071, GIF 057BF6FE
+
+- **Vedo:** tre personaggi piatti su fondo corallo, un insetto o topo nero, una creatura rossa-verde e una figura piramidale, in ciclo di pose e camminata.
+- **Valore:** character motion e differenziazione del passo. Non e un riferimento di bocche, nonostante il gruppo del messaggio.
+- **Uso:** Opus estrae timing e personalita della locomozione. Sonnet crea per Aphi un ciclo proprio, con contatto, passaggio, alto e basso verificabili.
+
+### 072, IMG_0263.jpeg
+
+- **Vedo:** chart di animazione di una fiamma in quattordici disegni su due, con base ancorata e massa interna che sale.
+- **Valore:** principio fisico chiaro per FX disegnati.
+- **Uso:** Opus lo usa per energia e fiamme stilizzate. Sonnet mantiene il punto di origine stabile, separa contorno e nucleo e chiude il ciclo senza pop.
+
+### 073, IMG_0264.jpeg
+
+- **Vedo:** chart di fonemi con forme M, Ah, S, J, K, Sh, F, L, Th, R e altre.
+- **Valore:** base diretta per lip sync.
+- **Uso:** Opus stabilisce la lingua e il grado di stilizzazione. Sonnet mappa audio o trascrizione a visemi, poi applica smoothing e priorita alle consonanti leggibili.
+
+### 074, IMG_0265.jpeg
+
+- **Vedo:** chart piu formale di visemi con lettere A, E, I, L, O, F, V, Q, W, B, M, P, R, T, H e confronti realistici.
+- **Valore:** copertura tecnica piu completa del riferimento 073.
+- **Uso:** Opus unifica 073 e 074 in 8-12 visemi proprietari. Sonnet implementa mapping fonema-visema e test con audio reale a 48 kHz.
+
+### 075, IMG_0266.jpeg
+
+- **Vedo:** dodici facce circolari blu estremamente deformate da rabbia, paura, sorpresa e dolore.
+- **Valore:** intensita emotiva che coinvolge l'intera forma della testa.
+- **Uso:** Opus decide quando l'emozione puo deformare la silhouette. Sonnet usa queste deformazioni soltanto nei picchi, con ritorno controllato al modello.
+
+### 076, IMG_0267.jpeg
+
+- **Vedo:** dodici icone rettangolari minime di occhi, sopracciglia, X e palpebre chiuse.
+- **Valore:** set eccellente per stati piccoli, display e UI.
+- **Uso:** Opus lo considera riferimento primario per micro-espressioni. Sonnet crea una matrice testata su schermi piccoli e in movimento.
+
+### 077, IMG_0268.jpeg
+
+- **Vedo:** blob verde in numerose espressioni e pose, con forte morph del corpo ma identita stabile.
+- **Valore:** pose economy e recitazione dell'intera massa.
+- **Uso:** Opus definisce gli estremi autorizzati. Sonnet usa una mesh o path coerente e conserva punti di ancoraggio di occhi e bocca.
+
+### 078, IMG_0280.jpeg
+
+- **Vedo:** poster nero ASCII MOTION, CODE MEETS MOVEMENT, con piccola mano in caratteri.
+- **Valore:** dichiarazione concettuale del ponte tra codice, testo e gesto.
+- **Uso:** Opus lo assume come principio trasversale. Sonnet usa ASCII quando rappresenta trasformazione, memoria, segnale o materia, non come filtro casuale.
+
+### 079, GIF 67A0ACC2
+
+- **Vedo:** pochi punti bianchi su nero che cambiano posizione e densita, come una costellazione che emerge.
+- **Valore:** tensione attraverso sottrazione e attesa.
+- **Uso:** Opus lo assegna a intro e pre-reveal. Sonnet usa particelle seminate, densita controllata e una destinazione semantica riconoscibile.
+
+### 080, GIF FFA9DAA7
+
+- **Vedo:** righe ASCII orizzontali che aumentano densita, diventano trama o labirinto e poi si ricompongono.
+- **Valore:** transizione testo-rumore-forma molto coerente con WhyEd.
+- **Uso:** Opus lo include nel linguaggio centrale. Sonnet implementa campionamento da luminanza o campo vettoriale, con set di glifi limitato e seed fisso.
+
+### 081, GIF 3D8B5C17
+
+- **Vedo:** griglia di pixel blu e ciano che cambia tra simboli, pattern e sagome.
+- **Valore:** morph a bassa risoluzione e identita digitale.
+- **Uso:** Opus sceglie le forme sorgente e destinazione. Sonnet usa una matrice discreta e transizioni per celle, senza interpolazione sfocata.
+
+### 082, GIF 975BC5A6
+
+- **Vedo:** paesaggio monocromatico di mare e cielo reso con ASCII e dithering, in movimento sottile.
+- **Valore:** atmosfera e profondita con strumenti poveri.
+- **Uso:** Opus lo usa per mondi o passaggi contemplativi. Sonnet conserva leggibilita delle masse e limita il flicker tramite dithering temporale coerente.
+
+### 083, GIF 5429038D
+
+- **Vedo:** figura umana bianca e rumorosa su nero, attraversata da streak diagonali, che emerge e si dissolve.
+- **Valore:** apparizione di un soggetto dal rumore.
+- **Uso:** Opus lo collega a memoria, scansione o materializzazione. Sonnet genera una mask del soggetto e particelle guidate dal bordo, non semplice noise overlay.
+
+### 084, GIF 905DFF3A
+
+- **Vedo:** campo di linee o particelle monocrome che fluisce attorno a un vuoto nero centrale.
+- **Valore:** gravita, vortice e movimento organico continuo.
+- **Uso:** Opus lo assegna a portali e attrazione. Sonnet usa un vector field deterministico e limita conteggio e velocita per mantenere il fulcro leggibile.
+
+### 085, GIF 08415C6A
+
+- **Vedo:** mosaico di teste umane grigie che cambiano orientamento e identita in riquadri.
+- **Valore:** memoria collettiva, dataset e uncanny wall.
+- **Uso:** Opus lo usa soltanto se la scena parla di identita o archivio. Sonnet evita volti casuali o riconoscibili senza provenienza e autorizzazione.
+
+### 086, GIF 4B0BD781
+
+- **Vedo:** figure live action scure sotto spot, lens flare e cambi di illuminazione da palco.
+- **Valore:** reveal cinematografico attraverso luce e oscurita.
+- **Uso:** Opus estrae regia luminosa e timing. Sonnet non imita la fotografia se il progetto resta grafico; traduce spot e bloom in maschere astratte.
+
+### 087, GIF 68477BCF
+
+- **Vedo:** animazione a matita con molte linee sovrapposte, personaggi e pose che lasciano tracce nel tempo.
+- **Valore:** overdraw, energia manuale e accumulo temporale.
+- **Uso:** Opus la usa per stati di caos o bozza viva. Sonnet genera linee secondarie coerenti con il movimento, non jitter casuale su tutto il frame.
+
+### 088, GIF 03F16160
+
+- **Vedo:** montaggio rapido di occhi umani e animali allineati nella stessa zona, con timecode.
+- **Valore:** match cut semantico e continuita geometrica tra soggetti diversi.
+- **Uso:** Opus lo sceglie come regola primaria per i legami visivi. Sonnet rileva o definisce anchor comuni e allinea scala, centro e orientamento tra uscita e ingresso.
+
+### 089, GIF 56D4430D
+
+- **Vedo:** bocca dipinta e materica che apre, mostra denti e si richiude in trasformazione ciclica.
+- **Valore:** morph viscerale e texture viva.
+- **Uso:** Opus lo limita a transizioni organiche forti. Sonnet costruisce un loop originale con corrispondenza delle masse, evitando la copia della bocca.
+
+### 090, GIF F86D5E6D
+
+- **Vedo:** piccolo segno d'inchiostro centrale che esplode in grandi spruzzi neri e poi si ricompone.
+- **Valore:** transizione radiale ad alto impatto con inizio e fine puliti.
+- **Uso:** Opus la usa come punteggiatura di climax. Sonnet prepara silhouette di splash originali o particelle aggregate, con un solo evento forte per sequenza.
+
+### 091, IMG_0278.jpeg
+
+- **Vedo:** sfera traslucida su nero, bordo rosa e viola, caustica azzurra interna e bloom morbido.
+- **Valore:** materiale luminoso e profondita ottenuti con pochi gradienti fisici.
+- **Uso:** Opus la riserva a nucleo, portale o oggetto importante. Sonnet usa shader o render reale con parametri bloccati; non stende glow rosa su tutta l'identita.
+
+### 092, IMG_0279.jpeg
+
+- **Vedo:** macro ravvicinata della stessa sfera, con arco luminoso e zona interna blu-viola fuori fuoco.
+- **Valore:** transizione per cambio di scala, attraversamento della superficie e continuita con 091.
+- **Uso:** Opus tratta 091 e 092 come una coppia wide-macro. Sonnet mantiene materiale e illuminazione identici tra le due inquadrature.
+
+### 093, GIF D65233AB
+
+- **Vedo:** bulbo o globo oculare scuro che ruota, con foro o pupilla che passa dal lato al centro e superficie leggermente organica.
+- **Valore:** oggetto ambiguo tra occhio e pianeta, con rotazione lenta e inquieta.
+- **Uso:** Opus lo assegna a osservazione o risveglio. Sonnet costruisce una sfera originale, controlla orientamento e highlight e chiude il loop senza salto.
+
+### 094, GIF 987A1FE7
+
+- **Vedo:** tre uccelli bianchi in volo che cambiano posizione in composizione circolare su grigio scuro.
+- **Valore:** movimento corale, inseguimento e rotazione del gruppo.
+- **Uso:** Opus estrae la coreografia, non gli uccelli. Sonnet applica offset temporali e traiettorie condivise a simboli o frammenti WhyEd.
+
+### 097, IMG_0287.jpeg
+
+- **Vedo:** grande collage modulare bianco, nero e grigio con pattern di croci, retini, blocchi e piccoli accenti verde acido.
+- **Valore:** densita controllata, ritmo a griglia e accento cromatico raro.
+- **Uso:** Opus lo usa per sistemi editoriali complessi. Sonnet costruisce moduli con scala e spaziatura tokenizzate; il verde deve indicare stato o focus.
+
+### 098, IMG_0288.jpeg
+
+- **Vedo:** lettere CA deformate e distribuite sulle facce di un cubo o griglia prospettica, sopra e sotto in due stadi.
+- **Valore:** tipografia che diventa spazio e ricomposizione da frammenti.
+- **Uso:** Opus la usa per transizioni di parola o monogramma. Sonnet scompone i glifi in celle e garantisce una posa finale perfettamente leggibile.
+
+### 099, IMG_0290.jpeg
+
+- **Vedo:** 25 testine robot bianche con schermo nero e occhi emoji blu o rosa.
+- **Valore:** catalogo di espressioni per display.
+- **Uso:** Opus prende l'idea di uno schermo facciale ma rifiuta il robot generico. Sonnet ridisegna un set specifico per Aphi, con meno stati e maggiore coerenza.
+
+### 100, IMG_0291.jpeg
+
+- **Vedo:** dispositivo nero con camera e LED verde, schermo a pixel bianchi e varie facce, tra rabbia, neutro, caffe e sonno.
+- **Valore:** espressione monocroma integrata in un oggetto fisico e resa credibile dal display.
+- **Uso:** Opus lo collega a eventuali superfici hardware. Sonnet definisce matrice pixel, area sicura e stati leggibili, senza copiare l'involucro.
+
+### 101, IMG_0292.jpeg
+
+- **Vedo:** cinque facce circolari viola e turchesi etichettate excited, sad, happy, unamused e surprised.
+- **Valore:** emozioni ottenute modificando sia volto sia arco esterno.
+- **Uso:** Opus valuta un indicatore periferico di stato. Sonnet lo usa solo se l'anello ha una funzione reale; le etichette inglesi non fanno parte dell'asset finale.
+
+### 102, GIF DD3B992F
+
+- **Vedo:** griglia di blob 3D viola-azzurri che pulsano e cambiano forma, con un elemento corallo centrale e una piccola sequenza di pallini.
+- **Valore:** sistema di variazione organica, focus tramite eccezione cromatica e movimento di insieme.
+- **Uso:** Opus stabilisce un elemento guida e una gamma di deformazioni. Sonnet usa noise seedato o blend shape, mantenendo griglia, ciclo e gerarchia riproducibili.
+
+### 104, IMG_0294.jpeg
+
+- **Vedo:** molte mani cartoon con guanti, pugni, dita, coltelli, pistole e oggetti, in linguaggio rubber-hose.
+- **Valore:** libreria gestuale, ma contiene armi e forme fortemente associate a personaggi classici.
+- **Uso:** Opus estrae solo pose innocue necessarie. Sonnet crea mani originali, esclude armi salvo contesto esplicito e non ricalca i guanti.
+
+### 105, IMG_0295.jpeg
+
+- **Vedo:** matrice Low, Mid, High per energia, rabbia, sicurezza, instabilita, malvagita, timidezza e altri stati.
+- **Valore:** sistema eccellente di intensita emotiva graduata.
+- **Uso:** Opus adotta la struttura a tre livelli. Sonnet implementa transizioni tra livelli e impedisce combinazioni contraddittorie tramite una tabella di regole.
+
+### 106, IMG_0296.jpeg
+
+- **Vedo:** alfabeto e numeri modulari bianchi su nero, costruiti con blocchi obliqui in stile macchina o sci-fi.
+- **Valore:** regola costruttiva coerente applicata a tutti i glifi.
+- **Uso:** Opus decide se serve un display type proprietario. Sonnet puo prototipare il sistema ma deve verificare leggibilita, accenti italiani, punteggiatura e licenza prima dell'uso.
+
+### 107, IMG_0297.jpeg
+
+- **Vedo:** collage bianco su nero di geometria esoterica, mani, occhi, animali, testo serif, retini, simboli astrologici e glifi asiatici.
+- **Valore:** atmosfera di archivio occulto e densita rituale.
+- **Uso:** Opus ne prende gerarchia, incisione e sovrapposizione. Sonnet non usa simboli religiosi, astrologici o lingue come riempitivo e riduce drasticamente il numero di motivi.
+
+### 108, IMG_0300.jpeg
+
+- **Vedo:** poster HUMAN INITIALIZED, carattere techno angolare, grande occhio a scanline, griglia e micro-label.
+- **Valore:** perfetta fusione di titolo, scansione e interfaccia narrativa.
+- **Uso:** Opus lo usa come riferimento forte per titoli di attivazione. Sonnet scrive contenuto WhyEd reale, crea scanline animate e conserva una gerarchia di lettura netta.
+
+### 109, IMG_0301.jpeg
+
+- **Vedo:** occhio costruito da punti halftone neri su bianco, con watermark stock.
+- **Valore:** trasformazione immagine-retino e leggibilita per densita.
+- **Uso:** Opus prende l'algoritmo percettivo. Sonnet genera un occhio originale da una mask propria. Segnalazione diritti: non usare o ricalcare l'immagine stock.
+
+### 110, IMG_0302.jpeg
+
+- **Vedo:** creatura aliena inquadrata di schiena, testa enorme, orecchie a spirale, corpo morbido, retino blu e ciano.
+- **Valore:** volume 3D tradotto in stampa e mistero dato dal volto nascosto.
+- **Uso:** Opus prende inquadratura, retino e contrasto tra volume e grafica. Sonnet non adotta anatomia o orecchie; applica il trattamento a un soggetto WhyEd originale.
+
+### 111, IMG_0298.jpeg
+
+- **Vedo:** foglio di icone Y2K cromate, stelle, globi, farfalle, cuori, smile e vortici.
+- **Valore:** repertorio di riflessi metallici e simboli pop.
+- **Uso:** Opus seleziona al massimo una grammatica di highlight. Sonnet evita la raccolta di clipart e usa il metallo solo come stato o materiale motivato.
+
+### 112, IMG_0299.jpeg
+
+- **Vedo:** 35 figure di Chladni o cimatica, ognuna associata a una frequenza da 345 a 6707 Hz.
+- **Valore:** riferimento fondamentale per legare suono e geometria con una causa fisica.
+- **Uso:** Opus definisce bande e funzione narrativa. Sonnet campiona analisi audio reale, interpola tra pattern compatibili e registra frequenza, smoothing e seed per poter ripetere il risultato.
+
+### 113, IMG_0303.jpeg
+
+- **Vedo:** creatura morbida con testa sferica, occhi a spirale, arti tubolari, retino e quattro stelle nere appuntite.
+- **Valore:** mascotte 3D con finitura grafica, equilibrio tra innocenza e stranezza.
+- **Uso:** Opus prende posa, scala testa-corpo e ponte 3D-retino. Sonnet non copia la creatura; usa questi principi per una eventuale interpretazione volumetrica di Aphi.
+
+### 114, IMG_0304.jpeg
+
+- **Vedo:** ragno nero frontale con diverse posizioni delle zampe sovrapposte in grigio, come onion skin.
+- **Valore:** studio di locomozione e leggibilita della traiettoria articolare.
+- **Uso:** Opus lo usa come esempio di documentazione del movimento. Sonnet produce onion skin e arc trace per arti o appendici di Aphi prima del render finale.
+
+### 115, IMG_0305.jpeg
+
+- **Vedo:** ragno minimale laterale, zampe sottili e grande addome circolare, disegnato con pochissimi tratti.
+- **Valore:** contrasto di proporzioni e tensione tra massa e linee.
+- **Uso:** Opus prende la lezione di economia e bilanciamento. Sonnet non introduce iconografia da ragno se non richiesta.
+
+### 116, IMG_0306.jpeg
+
+- **Vedo:** due gatti neri parzialmente dissolti in polvere, con occhi bianchi, code curve e scheletro accennato.
+- **Valore:** transizione presenza-assenza e disintegrazione della silhouette.
+- **Uso:** Opus la usa per sparizione o memoria. Sonnet genera particelle dalla mask del personaggio, con direzione e decadimento coerenti, senza copiare i gatti.
+
+### 117, IMG_0307.jpeg
+
+- **Vedo:** testa di gatto bianco 3D su nero, occhi neri lucidi, pelo brillante e collare con lunghe punte cromate.
+- **Valore:** contrasto tra innocenza, moda aggressiva e bloom sul pelo.
+- **Uso:** Opus estrae tensione morbido-duro e illuminazione. Sonnet evita il fotorealismo se confligge con Aphi e non usa il collare come tratto identitario automatico.
+
+### 118, IMG_0308.jpeg
+
+- **Vedo:** profilo di felino ringhiante ridotto a pennellate nere appuntite su bianco.
+- **Valore:** velocita del gesto e aggressivita ottenuta dal bordo.
+- **Uso:** Opus lo usa per uno stato d'attacco o transizione a pennello. Sonnet crea una silhouette originale e conserva il vuoto interno come parte del disegno.
+
+### 119, IMG_0309.jpeg
+
+- **Vedo:** felino fotorealistico che ruggisce, avvolto da una struttura cromata organica e tagliente.
+- **Valore:** fusione tra organismo e armatura, riflessi metallici e forte profilo laterale.
+- **Uso:** Opus lo tratta come materiale di climax. Sonnet usa un overlay o guscio procedurale su geometria propria, senza creare un nuovo animale-mascotte concorrente.
+
+### 120, IMG_0310.jpeg
+
+- **Vedo:** tasto Esc in vetro nero trasparente, sospeso su fondo nero, con bordi luminosi.
+- **Valore:** oggetto UI trasformato in artefatto fisico premium.
+- **Uso:** Opus lo assegna a momenti di scelta, uscita o interruzione. Sonnet cura refrazione, leggibilita del testo e contrasto, evitando vetro decorativo ovunque.
+
+### 121, IMG_0311.jpeg
+
+- **Vedo:** ape o bombo fotorealistico con iridescenza blu, viola e verde, su bianco.
+- **Valore:** colore strutturale e dettaglio naturale come fonte di palette dinamica.
+- **Uso:** Opus estrae la relazione luce-colore. Sonnet usa iridescenza solo su un materiale o accento, senza importare l'insetto nell'identita.
+
+### 122, IMG_0312.jpeg
+
+- **Vedo:** anello nero centrale circondato da filamenti bianchi organici su nero, simile a iride, corona o campo fibroso.
+- **Valore:** portale organico, occhio astratto e movimento radiale potenziale.
+- **Uso:** Opus lo collega a apertura, osservazione o energia. Sonnet usa curve o particelle vincolate radialmente, con turbolenza seedata e centro stabile.
+
+### 123, IMG_0313.jpeg
+
+- **Vedo:** anello formato da file radiali di punti bianchi su fondo antracite, con irregolarita controllata.
+- **Valore:** versione digitale e minimale del principio organico di 122.
+- **Uso:** Opus tratta 122 e 123 come due stati della stessa transizione, fibra e dato. Sonnet interpola densita, lunghezza e allineamento senza crossfade banale.
+
+### 124, GIF B729C67E
+
+- **Vedo:** piccoli blocchi blu scuro sfocati su fondo crema che cambiano disposizione; frammenti di testo restano parzialmente visibili tra le macchie.
+- **Valore:** occlusione, messa a fuoco selettiva e testo che emerge da una nube grafica.
+- **Uso:** Opus lo impiega per censura, memoria o reveal. Sonnet anima blur e posizione con un target leggibile, mantenendo il testo finale nitido abbastanza a lungo.
+
+## Duplicati esatti
+
+I duplicati non sono nuovi riferimenti, ma la loro ripetizione conferma l'importanza attribuita da Whyed:
+
+- 012 = 001
+- 024 = 010
+- 027 = 005
+- 028 = 004
+- 029 = 008
+- 030 = 009
+- 095 = 089
+- 096 = 087
+- 103 = 097
+
+## Dinastie visive
+
+Una dinastia e una famiglia stabile di regole, non un'etichetta estetica. Ogni asset deve appartenere a una dinastia primaria e, al massimo, a una secondaria.
+
+### D01, Sigillo Nero
+
+- **Nucleo:** 009, 015, 019, 023, 025, 026, 043, 076, 118.
+- **Regole:** silhouette dominante, bianco e nero, un solo accento, riconoscibile a 24 px, spazio negativo intenzionale.
+- **Vietato:** dettaglio fotorealistico, glow diffuso, decorazione priva di funzione.
+
+### D02, Recitazione Modulare
+
+- **Nucleo:** 011, 017, 018, 020, 021, 041, 047-059, 062, 063, 073-077, 099-101, 105.
+- **Regole:** occhi, palpebre, bocca, testa e corpo separati; stati nominati; intensita bassa, media, alta; visemi indipendenti dall'emozione.
+- **Vietato:** cambiare anatomia senza ritorno, usare cento espressioni incoerenti, copiare librerie stock.
+
+### D03, Corpo Elastico Disegnato
+
+- **Nucleo:** 001, 013, 014, 039, 044, 045, 050, 064-072, 075, 077, 087, 114.
+- **Regole:** silhouette prima, archi leggibili, anticipazione, contatto, follow-through, squash e stretch temporanei.
+- **Vietato:** jitter globale, easing casuali, deformazione continua che annulla l'identita.
+
+### D04, Sistema Tecnico Editoriale
+
+- **Nucleo:** 005-007, 032-040, 069, 070, 097, 098, 106-108, 120.
+- **Regole:** griglia esplicita, testo reale, moduli riutilizzabili, un accento cromatico funzionale, movimento che conserva orientamento.
+- **Vietato:** finto HUD, microtesto inventato, glifi stranieri decorativi, clipart Y2K senza ruolo.
+
+### D05, ASCII e Campo Digitale
+
+- **Nucleo:** 036-038, 078-084, 097, 109, 123, 124.
+- **Regole:** dato o immagine sorgente riconoscibile, set di glifi limitato, dithering temporale coerente, seed registrato.
+- **Vietato:** noise casuale non ripetibile, flicker gratuito, filtro ASCII applicato a tutto.
+
+### D06, Legame e Metamorfosi
+
+- **Nucleo:** 038, 049, 080, 081, 083, 088-094, 098, 102, 116, 122-124.
+- **Regole:** una proprieta ponte tra le scene, per esempio centro, contorno, densita, direzione o materiale; posa sorgente e destinazione definite; frame di passaggio progettati.
+- **Vietato:** crossfade usato come soluzione universale, morph tra forme incompatibili senza corrispondenza, bloom come copertura degli errori.
+
+### D07, Bio-Digitale e Bloom
+
+- **Nucleo:** 010, 091-093, 102, 110, 112, 113, 116, 117, 119, 121, 122.
+- **Regole:** un materiale protagonista per scena, luce motivata, nero profondo, highlight controllato, passaggio tra organico e digitale.
+- **Vietato:** sommare pelo, metallo, vetro, iridescenza e glow nello stesso oggetto; trasformare il sistema piatto principale in CGI generica.
+
+### D08, Audio-Cimatica
+
+- **Nucleo:** 060, 061, 070, 072, 074, 079, 084, 090, 112, 122, 123.
+- **Regole:** ogni cambiamento deriva da onset, banda, inviluppo o battuta; audio master 24 bit 48 kHz; smoothing dichiarato; mapping riproducibile.
+- **Vietato:** ampiezza audio collegata direttamente a ogni parametro, reazione convulsa, sincronizzazione solo apparente.
+
+## Coerenza e incompatibilita
+
+### Cuore coerente
+
+Il nucleo piu forte e coerente e: **D01 + D02 + D05 + D06**. Significa segno nero minimale, espressivita modulare, materia digitale e transizioni per legame visivo. Questo puo diventare il linguaggio riconoscibile WhyEd.
+
+### Accenti compatibili
+
+- D03 per dare vita alla mascotte.
+- D04 per interfaccia, titoli e contenuti informativi.
+- D08 per musica, video e scene audio-reattive.
+- D07 solo nei climax, nei reveal o in oggetti speciali.
+
+### Materiali da non mescolare direttamente
+
+- Il rubber-hose di 001, 014 e 104 non va fuso letteralmente con il fotorealismo di 117, 119 e 121.
+- Il kawaii di 051 e 099 non deve addolcire l'identita principale.
+- L'occulto fitto di 107 e l'HUD di 033 non devono diventare sfondo decorativo permanente.
+- Le tavole stock 022 e 109 sono studio, non asset.
+- Gli animali e le creature altrui sono riferimenti di silhouette, materiale o posa, non candidati a sostituire Aphi.
+
+## Sistema di lavoro Opus 5.5 + Sonnet 5.5
+
+### 1. Opus 5.5, direttore e giudice
+
+Opus lavora ad effort alto o xhigh soltanto nei punti di giudizio:
+
+1. legge obiettivo, pubblico, formato, durata e materiale disponibile;
+2. sceglie una dinastia primaria, una secondaria e 3-7 riferimenti precisi;
+3. scrive un brief con invarianti, divieti, beat, transizioni e criteri di riuscita;
+4. decide cosa e deterministico e dove e ammessa variazione artistica;
+5. approva storyboard, styleframe e animatic;
+6. confronta il risultato con brief e riferimenti, non con impressioni vaghe;
+7. rifiuta aggiunte non richieste e impedisce la deriva di stile.
+
+Opus non deve produrre ogni asset, ritoccare ogni file o tenere nella stessa conversazione l'intero archivio.
+
+### 2. Sonnet 5.5, realizzatore specializzato
+
+Sonnet riceve pacchetti delimitati e lavora normalmente a medium o high:
+
+- **Sonnet design:** componenti, tipografia, griglia, SVG e token.
+- **Sonnet character:** rig, occhi, bocche, visemi, pose e state machine.
+- **Sonnet motion:** timeline, easing, transizioni, camera e sincronizzazione.
+- **Sonnet generative:** ASCII, retini, particelle, shader e sistemi seedati.
+- **Sonnet QA:** screenshot, frame campione, diff, leggibilita, performance e controlli di regressione.
+
+Ogni incarico deve indicare input, output, file consentiti, dinastia, riferimenti numerati, test e condizione di stop. Sonnet non sceglie da solo una nuova direzione artistica.
+
+### 3. Struttura del pacchetto di regia
+
+Per ogni scena Opus deve produrre un record simile:
+
+```json
+{
+  "scene": "S03",
+  "purpose": "Aphi emerge dal rumore e guarda in camera",
+  "primary_dynasty": "D05",
+  "secondary_dynasty": "D01",
+  "references": [9, 19, 80, 83, 88],
+  "invariants": ["silhouette Aphi", "black-white", "eye centered"],
+  "forbidden": ["stock eye", "purple glow", "fake HUD"],
+  "deterministic": ["duration", "camera", "beat markers", "final pose"],
+  "stochastic": {"particle_seed": 5519, "turbulence": [0.08, 0.14]},
+  "acceptance": ["recognizable at 24px", "same result on rerender", "no frame pop"]
+}
+```
+
+### 4. Deterministico e stocastico artistico
+
+**Sempre deterministico:** durata, fps, beat marker, camera, posa iniziale e finale, testi, palette, seed, numero di particelle, nome asset, export, versione e test.
+
+**Stocastico ma confinato:** microvariazione dei filamenti, ordine di comparsa di punti secondari, rumore di superficie, piccole differenze di fumo o tratto. Ogni variazione ha seed, intervallo e limite visivo.
+
+**Mai stocastico:** identita della mascotte, scelta dei riferimenti, leggibilita del testo, sincronizzazione labiale, gerarchia della scena e transizione narrativa.
+
+### 5. Checkpoint obbligatori
+
+1. **Brief Opus:** obiettivo e regole, nessun codice.
+2. **Styleframe Sonnet:** tre frame critici, apertura, picco, chiusura.
+3. **Critica Opus:** lista secca di accetta, correggi, elimina.
+4. **Animatic Sonnet:** timing completo con asset grezzi.
+5. **Gate Opus:** approvazione della struttura prima della finitura.
+6. **Finale Sonnet:** implementazione e render.
+7. **QA Sonnet indipendente:** frame diff, seek casuali, loop, testi, audio e prestazioni.
+8. **Firma Opus:** confronto finale con criteri di accettazione. Solo qui si puo dire finito.
+
+### 6. Claude Code
+
+- Usare subagent con modello, effort, skill, strumenti, `maxTurns` e isolamento espliciti.
+- Dare a Opus strumenti di lettura, pianificazione e review. Dare a Sonnet solo i file e gli strumenti necessari al suo modulo.
+- Usare worktree isolati quando piu Sonnet modificano codice in parallelo.
+- Precaricare skill specifiche, per esempio design, motion, Three.js, audio e QA, invece di incollare istruzioni enormi a ogni turno.
+- Usare hook per impedire consegne senza test, render e screenshot. Un messaggio del modello non vale come prova.
+- Salvare stato strutturato e breve tra le fasi. Non trascinare l'intera conversazione quando cambia la fase del lavoro.
+
+### 7. Perche questa divisione
+
+Configurazione minima consigliata per gli agenti esecutivi:
+
+```yaml
+---
+name: why-motion-builder
+description: Implementa una sola scena gia diretta e approvata da Opus
+model: sonnet
+effort: high
+tools: [Read, Grep, Glob, Edit, Write, Bash]
+disallowedTools: [WebFetch, WebSearch]
+skills: [agente-designo, motion-design]
+maxTurns: 40
+memory: project
+isolation: worktree
+---
+```
+
+Per la critica, Opus riceve strumenti prevalentemente di lettura e render review. Per l'esecuzione, Sonnet riceve soltanto la scena assegnata. `maxTurns` rende visibile un lavoro parziale invece di fingere una conclusione. `isolation: worktree` evita collisioni tra agenti che modificano codice. Le skill pre-caricate danno il linguaggio specialistico dall'inizio. La memoria di progetto conserva solo regole stabili e decisioni approvate, non copie dell'intera chat.
+
+Sonnet va normalmente tenuto a medium o high. La stessa pagina ufficiale di lancio segnala che, in alcuni test, Max ha introdotto review aggiuntive, timeout o modifiche fuori ambito. Max si usa solo su un problema delimitato che lo giustifica, non come impostazione automatica.
+
+Anthropic descrive Opus 5.5 come il modello piu forte per lavoro complesso, aperto, agentico e con giudizio sostenuto. Descrive Sonnet 5.5 come complemento piu veloce ed economico, forte su compiti ben delimitati, coding, design e comprensione delle immagini. La divisione corretta e quindi **Opus decide e giudica, Sonnet costruisce e verifica**, con ritorni a Opus nei checkpoint, non un team costoso di Opus che esegue tutto.
+
+## Fonti tecniche ufficiali
+
+- [Claude Sonnet 5.5, Anthropic](https://www.anthropic.com/claude-sonnet-5-5)
+- [Claude Opus, Anthropic](https://www.anthropic.com/claude/opus)
+- [Subagents, Claude Code](https://code.claude.com/docs/en/sub-agents)
+- [Agent teams, Claude Code](https://code.claude.com/docs/en/agent-teams)
+- [Hooks, Claude Code](https://code.claude.com/docs/en/hooks-guide)
+- [Skills, Claude Code](https://code.claude.com/docs/en/skills)
+
+## Conclusione operativa
+
+Il corpus non chiede di scegliere tra minimale e spettacolare. Chiede un sistema con **identita minimale stabile** e **comportamenti ricchi ma disciplinati**. La superficie quotidiana resta D01, D02 e D04. D03 e D05 danno movimento. D06 lega le scene. D07 e D08 entrano soltanto quando la narrazione o il suono lo giustificano.

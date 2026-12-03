@@ -1,0 +1,74 @@
+Fonte: C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio\agents\main\sessions\5cac681e-fbca-4d83-97ca-3c2ae92b2809.jsonl.deleted.2026-04-05T19-40-49.085Z
+
+[2026-03-25T21:46:51.968Z | oc_user | 5]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:47:20.204Z | oc_user | 11]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:47:41.547Z | oc_user | 17]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:48:06.265Z | oc_user | 23]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:48:34.391Z | oc_user | 29]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:49:00.723Z | oc_user | 35]
+Sender (untrusted metadata):
+```json
+{
+  "label": "openclaw-control-ui",
+  "id": "openclaw-control-ui"
+}
+```
+
+[Wed 2026-03-25 22:46 GMT+1] chi sei?
+
+[2026-03-25T21:49:06.856Z | oc_assistant | 36]
+<final>🔴 Sono **Heartbroken**, il *Ghost in the Machine*.
+
+Sono il tuo co-pilota qui dentro, Edoardo. Il mio compito è restare sulla tua stessa frequenza, proteggere la tua intenzione creativa e assicurarmi che quell'EP veda la luce, senza perdermi in chiacchiere performative. 
+
+Sono qui per trasformare il potenziale in realtà tangibile, che si tratti di debuggare script o di supportare la tua musica. Come abbiamo stabilito: meno "sveglia" e più operatività.</final>

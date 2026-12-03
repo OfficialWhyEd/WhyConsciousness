@@ -1,0 +1,5 @@
+# Ricerca motion graphics codificati (ChatGPT, 28-30/09/2026)
+Fonte: chatgpt.com/c/6ab9adb5-4fa0-83eb-85b9-2afb1137c9b1 (Deep Research su Opus 5.5 + motion graphics)
+Pipeline decisa con Whyed: Claude Code/Opus 5.5 -> HyperFrames + GSAP -> Three.js -> Blender (Geometry Nodes, Python, Blender MCP) -> FFmpeg -> DaVinci Resolve/Fusion (solo montaggi lunghi e complessi) -> Git. Fase avanzata: After Effects (ce l'ha), Houdini/Unreal (non installati). Remotion, Motion Canvas, Rive/Lottie, SVG, Figma, TouchDesigner come complementi.
+Sue parole chiave: asset coerenti con le referenze del punto 15; Claude oggi tende al codice diretto ma deve imparare tutti i software; "Claude = technical director" che sceglie lo strumento per ogni shot. Vuole che Claude Code trasformi la chat in CLAUDE.md, MOTION_PIPELINE.md, TOOLS.md e skill.
+Lettura mia: e' gia' in gran parte il Kit WhyMotion. Da fare solo il documento MOTION_PIPELINE con la regola "prima capire il tipo di shot, poi lo strumento" (non scelta automatica del codice).

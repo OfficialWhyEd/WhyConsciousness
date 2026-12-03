@@ -1,0 +1,551 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=JetBrains+Mono:wght@300;400&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --r:#DC143C;--r0:rgba(220,20,60,0);--r1:rgba(220,20,60,0.08);--r2:rgba(220,20,60,0.18);--r3:rgba(220,20,60,0.35);
+  --a:#FFB800;--c:#00D4F0;--g:#00E8A0;
+  --bg:#040406;--p1:#08080C;--p2:#0D0D14;--p3:#13131C;--p4:#1A1A26;
+  --b1:#1C1C2A;--b2:#252538;
+  --t1:#F2F0F8;--t2:#6E6C82;--t3:#32303E;
+  --ff:'Syne',sans-serif;--fm:'JetBrains Mono',monospace;
+}
+body{background:var(--bg);color:var(--t1);font-family:var(--ff);overflow-x:hidden}
+
+/* NAV */
+.nav{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 44px;border-bottom:1px solid var(--b1);position:relative;z-index:10;background:rgba(4,4,6,.95);backdrop-filter:blur(16px)}
+.logo{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:800;letter-spacing:.06em}
+.hex{width:24px;height:24px;background:var(--r);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);animation:hspin 10s linear infinite;flex-shrink:0}
+@keyframes hspin{to{transform:rotate(360deg)}}
+.logo-text span{color:var(--r)}
+.nav-links{display:flex;gap:0}
+.nl{font-family:var(--fm);font-size:10px;color:var(--t3);letter-spacing:.14em;text-transform:uppercase;padding:0 22px;height:54px;display:flex;align-items:center;border-right:1px solid var(--b1);cursor:pointer;transition:color .18s,background .18s}
+.nl:first-child{border-left:1px solid var(--b1)}
+.nl:hover{color:var(--t2);background:var(--p1)}
+.nl.cur{color:var(--r)}
+.nav-btn{font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:var(--r);color:#fff;border:none;padding:9px 22px;cursor:pointer;position:relative;overflow:hidden;transition:transform .15s}
+.nav-btn:hover{transform:scale(1.03)}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 380px;min-height:600px;border-bottom:1px solid var(--b1)}
+
+/* animated bg */
+.hbg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hbg-grid{position:absolute;inset:0;background-image:linear-gradient(var(--b1) 1px,transparent 1px),linear-gradient(90deg,var(--b1) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 100% 100% at 50% 0,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse 100% 100% at 50% 0,#000 20%,transparent 80%)}
+.hbg-glow{position:absolute;top:-120px;left:50%;transform:translateX(-60%);width:500px;height:500px;background:radial-gradient(circle,rgba(220,20,60,.14) 0%,transparent 65%);animation:glowpulse 4s ease-in-out infinite}
+@keyframes glowpulse{0%,100%{opacity:.6;transform:translateX(-60%) scale(1)}50%{opacity:1;transform:translateX(-60%) scale(1.08)}}
+.hbg-line{position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--r3),transparent);animation:scanline 6s ease-in-out infinite}
+@keyframes scanline{0%{top:-2%;opacity:0}20%{opacity:1}80%{opacity:.6}100%{top:102%;opacity:0}}
+
+/* hero left */
+.hl{padding:72px 48px 64px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;border-right:1px solid var(--b1)}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.ey-line{width:28px;height:1px;background:var(--r)}
+.ey-txt{font-family:var(--fm);font-size:9px;color:var(--r);letter-spacing:.22em;text-transform:uppercase}
+.ey-dot{width:4px;height:4px;background:var(--r);border-radius:50%;animation:edot 2s ease-in-out infinite}
+@keyframes edot{0%,100%{opacity:1}50%{opacity:.2}}
+
+.h1{font-size:80px;font-weight:800;line-height:.86;letter-spacing:-.04em;margin-bottom:6px}
+.h1-a{color:var(--t1);display:block}
+.h1-b{color:transparent;-webkit-text-stroke:1px var(--b2);display:block}
+.h1-c{color:var(--r);display:block}
+
+.hsub{font-family:var(--fm);font-size:11px;color:var(--t2);line-height:1.85;max-width:360px;margin:28px 0 40px;font-weight:300;letter-spacing:.02em}
+.hsub b{color:var(--t1);font-weight:400}
+
+.hbtns{display:flex;gap:14px;align-items:center}
+.hb1{font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:var(--r);color:#fff;border:none;padding:15px 36px;cursor:pointer;position:relative;overflow:hidden;transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.hb1:hover{transform:scale(1.04)}
+.hb1::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.12);transform:translateX(-110%) skewX(-15deg);transition:transform .4s ease}
+.hb1:hover::after{transform:translateX(110%) skewX(-15deg)}
+.hb2{font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--b2);color:var(--t2);padding:14px 28px;cursor:pointer;transition:all .18s}
+.hb2:hover{border-color:var(--t3);color:var(--t1)}
+
+.hstat{margin-top:36px;display:flex;gap:0;border:1px solid var(--b1)}
+.hstat-item{padding:12px 20px;border-right:1px solid var(--b1);flex:1}
+.hstat-item:last-child{border-right:none}
+.hsi-v{font-family:var(--ff);font-size:22px;font-weight:800;color:var(--t1);letter-spacing:-.02em}
+.hsi-v span{color:var(--r)}
+.hsi-l{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.14em;text-transform:uppercase;margin-top:3px}
+
+/* hero right — plugin */
+.hr{position:relative;z-index:2;display:flex;flex-direction:column}
+.plugin{flex:1;display:flex;flex-direction:column;background:var(--p1)}
+.ptb{height:34px;background:var(--p2);border-bottom:1px solid var(--b1);display:flex;align-items:center;padding:0 14px;gap:7px;flex-shrink:0}
+.ptb-d{width:9px;height:9px;border-radius:50%}
+.ptb-t{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.1em;margin-left:auto;text-transform:uppercase}
+
+.pbody{flex:1;padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+
+/* BPM mega */
+.bpm-row{padding-bottom:14px;border-bottom:1px solid var(--b1);display:flex;align-items:flex-end;justify-content:space-between}
+.bpm-n{font-family:var(--ff);font-size:62px;font-weight:800;color:var(--a);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bpm-r{text-align:right}
+.bpm-u{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.bpm-ts{font-family:var(--fm);font-size:10px;color:var(--c);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.bpm-st{font-family:var(--fm);font-size:9px;color:var(--g);letter-spacing:.1em;text-transform:uppercase;margin-top:4px;display:flex;align-items:center;gap:5px}
+.bpm-st::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--g);animation:edot 1.4s ease-in-out infinite;flex-shrink:0}
+
+/* waveform canvas */
+.wfc{width:100%;height:48px;display:block;background:var(--p2);border:1px solid var(--b1)}
+
+/* meters */
+.mgroup{display:flex;flex-direction:column;gap:5px}
+.mrow{display:grid;grid-template-columns:32px 1fr 50px;align-items:center;gap:8px}
+.mlbl{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.12em;text-transform:uppercase;text-align:right}
+.mtrack{height:2px;background:var(--p3);position:relative;overflow:hidden}
+.mfill{height:100%;transition:width .09s linear}
+.mval{font-family:var(--fm);font-size:9px;letter-spacing:.04em;text-align:right;font-variant-numeric:tabular-nums}
+
+/* AI bubble */
+.aibox{background:var(--p2);border:1px solid var(--b1);border-left:2px solid var(--r);padding:12px 13px;display:flex;flex-direction:column;gap:7px}
+.ai-top{display:flex;align-items:center;justify-content:space-between}
+.ai-lbl{font-family:var(--fm);font-size:8px;color:var(--r);letter-spacing:.18em;text-transform:uppercase}
+.ai-info{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.08em}
+.ai-txt{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.68;font-weight:300;min-height:32px}
+.ai-cur{display:inline-block;width:5px;height:9px;background:var(--a);animation:blink .85s step-end infinite;vertical-align:-1px;margin-left:1px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+
+/* TICKER */
+.ticker{height:34px;border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);background:var(--p1);overflow:hidden;display:flex;align-items:center;position:relative}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;bottom:0;width:60px;z-index:2}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--p1),transparent)}
+.ticker::after{right:0;background:linear-gradient(270deg,var(--p1),transparent)}
+.ticker-track{display:flex;align-items:center;gap:40px;white-space:nowrap;animation:rtick 28s linear infinite;padding-left:40px}
+@keyframes rtick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tki{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.tkd{width:3px;height:3px;background:var(--r);border-radius:50%;flex-shrink:0}
+.tkhi{color:var(--t2)}
+
+/* STATS ROW */
+.statsrow{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--b1)}
+.sc{padding:32px 36px;border-right:1px solid var(--b1);position:relative;overflow:hidden;cursor:default}
+.sc:last-child{border-right:none}
+.sc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--r);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.25,.46,.45,.94)}
+.sc:hover::after{transform:scaleX(1)}
+.sn{font-family:var(--ff);font-size:44px;font-weight:800;color:var(--t1);letter-spacing:-.04em;line-height:1}
+.sn em{color:var(--r);font-style:normal}
+.sl{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.16em;text-transform:uppercase;margin-top:8px}
+
+/* BENTO FEATURES */
+.bento{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:1px;background:var(--b1);border-bottom:1px solid var(--b1)}
+.bc{background:var(--p1);padding:40px 36px;position:relative;overflow:hidden;cursor:default;transition:background .2s}
+.bc:hover{background:var(--p2)}
+.bc-wide{grid-column:1;grid-row:1/3}
+.bc-num{font-family:var(--ff);font-size:96px;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--b2);line-height:1;margin-bottom:-12px;user-select:none;letter-spacing:-.05em}
+.bc-title{font-family:var(--ff);font-size:26px;font-weight:800;color:var(--t1);letter-spacing:-.02em;margin-bottom:14px}
+.bc-body{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.9;font-weight:300;max-width:320px;letter-spacing:.02em;margin-bottom:22px}
+.bc-tag{display:inline-block;font-family:var(--fm);font-size:8px;letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(220,20,60,.3);padding:4px 10px;color:var(--r)}
+
+/* code */
+.cblk{background:var(--p2);border:1px solid var(--b1);padding:14px 16px;margin-top:24px;font-family:var(--fm);font-size:9px;line-height:1.8;letter-spacing:.02em}
+.kw{color:#C792EA}.fn{color:var(--c)}.st{color:var(--g)}.cm{color:var(--t3)}.nm{color:var(--a)}.op{color:var(--r)}
+
+/* event log */
+.evlog{display:flex;flex-direction:column;gap:1px;margin-top:0}
+.evl{display:grid;grid-template-columns:82px 60px 1fr;gap:6px;padding:7px 0;border-bottom:1px solid var(--b1);animation:evin .25s cubic-bezier(.25,.46,.45,.94) both}
+@keyframes evin{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.ets{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.05em}
+.ety{font-family:var(--fm);font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+.ety-t{color:var(--c)}.ety-a{color:var(--a)}.ety-o{color:var(--g)}.ety-e{color:var(--r)}
+.eda{font-family:var(--fm);font-size:8px;color:var(--t2)}
+
+/* PROVIDERS */
+.provs{display:grid;grid-template-columns:260px 1fr;border-bottom:1px solid var(--b1)}
+.prov-l{padding:52px 44px;border-right:1px solid var(--b1);display:flex;flex-direction:column;justify-content:center}
+.prov-r{padding:52px 44px}
+.sec-label{font-family:var(--fm);font-size:9px;color:var(--r);letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sec-label::before{content:'';width:20px;height:1px;background:var(--r)}
+.sec-h{font-family:var(--ff);font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:14px}
+.sec-p{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.8;font-weight:300}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1)}
+.pi{background:var(--p1);padding:20px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:background .18s;position:relative;overflow:hidden}
+.pi:hover{background:var(--p2)}
+.pi::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.pi:hover::after{transform:scaleX(1)}
+.pidot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.piname{font-family:var(--ff);font-size:13px;font-weight:700;letter-spacing:-.01em;margin-bottom:2px}
+.pisub{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.1em;text-transform:uppercase}
+
+/* DAW */
+.dawsec{padding:56px 44px;border-bottom:1px solid var(--b1)}
+.dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--b1);margin-top:36px}
+.di{background:var(--p1);padding:24px 22px;cursor:pointer;transition:background .18s;position:relative;overflow:hidden}
+.di:hover{background:var(--p2)}
+.di::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--r);transform:scaleY(0);transform-origin:bottom;transition:transform .32s cubic-bezier(.25,.46,.45,.94)}
+.di:hover::before{transform:scaleY(1)}
+.dn{font-family:var(--ff);font-size:14px;font-weight:700;color:var(--t1);letter-spacing:-.01em;margin-bottom:8px}
+.dtags{display:flex;gap:4px;margin-bottom:7px;flex-wrap:wrap}
+.dtag{font-family:var(--fm);font-size:8px;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;border:1px solid}
+.dv{color:var(--c);border-color:rgba(0,212,240,.22)}.da{color:var(--a);border-color:rgba(255,184,0,.22)}.do{color:var(--g);border-color:rgba(0,232,160,.22)}.dx{color:var(--t3);border-color:var(--b2)}
+.dlvl{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.08em}
+
+/* SOCIAL PROOF */
+.social{padding:56px 44px;border-bottom:1px solid var(--b1);background:var(--p1)}
+.sq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1);margin-top:36px}
+.sq{background:var(--bg);padding:28px 24px;position:relative}
+.sq-quote{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.8;font-weight:300;margin-bottom:20px;letter-spacing:.02em}
+.sq-quote b{color:var(--t1);font-weight:400}
+.sq-by{font-family:var(--ff);font-size:12px;font-weight:700;color:var(--t1);letter-spacing:-.01em}
+.sq-role{font-family:var(--fm);font-size:8px;color:var(--t3);letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
+.sq-accent{position:absolute;top:0;left:0;right:0;height:1px;background:var(--b2)}
+.sq:first-child .sq-accent{background:var(--r)}
+
+/* PRICING */
+.pricesec{padding:56px 44px;border-bottom:1px solid var(--b1)}
+.pgr{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1);margin-top:36px}
+.pcard{background:var(--p1);padding:36px 30px;position:relative}
+.pcard.pf{background:var(--p2)}
+.pf::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--r)}
+.ptier{font-family:var(--fm);font-size:8px;color:var(--r);letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
+.pname{font-family:var(--ff);font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.pprice{display:flex;align-items:baseline;gap:3px;margin-bottom:5px}
+.pamt{font-family:var(--ff);font-size:56px;font-weight:800;line-height:1;letter-spacing:-.05em}
+.pcur{font-family:var(--fm);font-size:14px;color:var(--t2);align-self:flex-start;padding-top:12px}
+.pper{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:26px}
+.plist{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:30px}
+.pli{font-family:var(--fm);font-size:10px;color:var(--t2);letter-spacing:.02em;line-height:1.4;display:flex;gap:8px;font-weight:300}
+.pli::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--r);flex-shrink:0;margin-top:5px}
+.pli.off{color:var(--t3)}.pli.off::before{background:var(--t3)}
+.pbtn{width:100%;font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--b2);background:none;color:var(--t2);padding:13px;cursor:pointer;transition:all .2s}
+.pbtn:hover{border-color:var(--t3);color:var(--t1)}
+.pf .pbtn{background:var(--r);border-color:var(--r);color:#fff}
+.pf .pbtn:hover{background:#b51030}
+
+/* FOOTER */
+.foot{display:grid;grid-template-columns:180px 1fr auto;align-items:center;padding:22px 44px;border-top:1px solid var(--b1);gap:32px}
+.flogo{font-family:var(--ff);font-size:13px;font-weight:800;letter-spacing:.05em}
+.flogo span{color:var(--r)}
+.flinks{display:flex}
+.fli{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.12em;text-transform:uppercase;padding:0 16px;height:22px;display:flex;align-items:center;border-right:1px solid var(--b1);cursor:pointer;transition:color .15s}
+.fli:first-child{border-left:1px solid var(--b1)}
+.fli:hover{color:var(--t2)}
+.fmeta{font-family:var(--fm);font-size:9px;color:var(--t3);letter-spacing:.1em;text-align:right;line-height:1.6}
+</style>
+
+<nav class="nav">
+  <div class="logo">
+    <div class="hex"></div>
+    <div class="logo-text">WHY<span>CREMISI</span></div>
+  </div>
+  <div class="nav-links">
+    <div class="nl cur">Product</div>
+    <div class="nl">Docs</div>
+    <div class="nl">Changelog</div>
+    <div class="nl">Pricing</div>
+  </div>
+  <button class="nav-btn">Early Access</button>
+</nav>
+
+<section class="hero">
+  <div class="hbg">
+    <div class="hbg-grid"></div>
+    <div class="hbg-glow"></div>
+    <div class="hbg-line"></div>
+  </div>
+
+  <div class="hl">
+    <div class="eyebrow">
+      <div class="ey-line"></div>
+      <div class="ey-dot"></div>
+      <div class="ey-txt">VST3 · AU · Neural DAW Control — v0.9.1</div>
+    </div>
+
+    <h1 class="h1">
+      <span class="h1-a">MASTER</span>
+      <span class="h1-b">INTELLIGENCE</span>
+      <span class="h1-c">ENGINE.</span>
+    </h1>
+
+    <p class="hsub">
+      Non è un effetto. È il <b>cervello della tua sessione</b>.<br>
+      Vive sul master bus. Controlla il DAW.<br>
+      Parla con <b>6 AI in parallelo</b>.<br>
+      Registra ogni millisecondo — per sempre.
+    </p>
+
+    <div class="hbtns">
+      <button class="hb1">Download Beta &rarr;</button>
+      <button class="hb2">Watch Demo</button>
+    </div>
+
+    <div class="hstat">
+      <div class="hstat-item"><div class="hsi-v">14<span>/14</span></div><div class="hsi-l">Tests passing</div></div>
+      <div class="hstat-item"><div class="hsi-v">6<span>×</span></div><div class="hsi-l">AI Providers</div></div>
+      <div class="hstat-item"><div class="hsi-v">&lt;1<span>ms</span></div><div class="hsi-l">Latency</div></div>
+      <div class="hstat-item"><div class="hsi-v">∞</div><div class="hsi-l">Memory</div></div>
+    </div>
+  </div>
+
+  <div class="hr">
+    <div class="plugin">
+      <div class="ptb">
+        <div class="ptb-d" style="background:#ff5f56"></div>
+        <div class="ptb-d" style="background:#ffbd2e;margin-left:4px"></div>
+        <div class="ptb-d" style="background:#27c93f;margin-left:4px"></div>
+        <span class="ptb-t">WhyCremisi.vst3 — Ableton 12.0</span>
+      </div>
+      <div class="pbody">
+        <div class="bpm-row">
+          <div class="bpm-n" id="bnum">128.0</div>
+          <div class="bpm-r">
+            <div class="bpm-u">BPM · 4/4</div>
+            <div class="bpm-ts" id="ppos">00:42.5</div>
+            <div class="bpm-st">Playing</div>
+          </div>
+        </div>
+        <canvas class="wfc" id="wfc" height="48"></canvas>
+        <div class="mgroup">
+          <div class="mrow"><div class="mlbl">RMS</div><div class="mtrack"><div class="mfill" id="m1" style="width:68%;background:linear-gradient(90deg,#00D4F0,#FFB800)"></div></div><div class="mval" id="v1" style="color:#FFB800">−8.4 dB</div></div>
+          <div class="mrow"><div class="mlbl">Peak</div><div class="mtrack"><div class="mfill" id="m2" style="width:82%;background:linear-gradient(90deg,#00D4F0,#FFB800,#DC143C)"></div></div><div class="mval" id="v2" style="color:#DC143C">−3.1 dB</div></div>
+          <div class="mrow"><div class="mlbl">LUFS</div><div class="mtrack"><div class="mfill" id="m3" style="width:55%;background:#FFB800"></div></div><div class="mval" id="v3" style="color:#FFB800">−14.2</div></div>
+        </div>
+        <div class="aibox">
+          <div class="ai-top"><span class="ai-lbl">Neural AI</span><span class="ai-info" id="ainfo">claude-sonnet · 847ms</span></div>
+          <div class="ai-txt" id="atxt"><span class="ai-cur"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-track" id="tt"></div>
+</div>
+
+<div class="statsrow">
+  <div class="sc"><div class="sn">14<em>/14</em></div><div class="sl">Tests — build macOS ✓</div></div>
+  <div class="sc"><div class="sn">6<em>×</em></div><div class="sl">AI providers — async</div></div>
+  <div class="sc"><div class="sn">&lt;1<em>ms</em></div><div class="sl">Event write latency</div></div>
+  <div class="sc"><div class="sn">∞</div><div class="sl">Session memory JSONL</div></div>
+</div>
+
+<div class="bento">
+  <div class="bc bc-wide">
+    <div class="bc-num">01</div>
+    <div class="bc-title">Flight Recorder</div>
+    <p class="bc-body">
+      Ogni play, stop, prompt AI, comando DAW, connessione, errore.
+      Tutto scritto su disco con timestamp al millisecondo.
+      JSONL append-only — O(1) per evento, nessun read-modify-write.
+      Riapri una sessione di mesi fa e ricostruisci ogni singola azione nell'ordine esatto.
+    </p>
+    <span class="bc-tag">O(1) write · append-only · 500 sessioni</span>
+    <div class="cblk">
+      <span class="cm">// ~/Library/Application Support/WhyCremisi/</span><br>
+      {<span class="st">"ms"</span>:<span class="nm">1778342859534</span>, <span class="st">"type"</span>:<span class="st">"transport"</span>, <span class="st">"bpm"</span>:<span class="nm">128.0</span>}<br>
+      {<span class="st">"ms"</span>:<span class="nm">1778342861445</span>, <span class="st">"type"</span>:<span class="st">"ai_prompt"</span>, <span class="st">"provider"</span>:<span class="st">"anthropic"</span>}<br>
+      {<span class="st">"ms"</span>:<span class="nm">1778342863292</span>, <span class="st">"type"</span>:<span class="st">"ai_response"</span>, <span class="st">"duration_ms"</span>:<span class="nm">847</span>}
+    </div>
+  </div>
+  <div class="bc">
+    <div class="bc-num">02</div>
+    <div class="bc-title" style="font-size:20px">Async AI</div>
+    <p class="bc-body" style="font-size:9px">6 provider. Dispatch asincrono su std::thread dedicato. Il thread audio non si tocca mai.</p>
+    <span class="bc-tag">Zero blocking</span>
+    <div class="evlog" id="evl" style="margin-top:16px"></div>
+  </div>
+  <div class="bc">
+    <div class="bc-num">03</div>
+    <div class="bc-title" style="font-size:20px">BotFace</div>
+    <p class="bc-body" style="font-size:9px">9 stati emotivi. Un interlocutore, non un widget.</p>
+    <span class="bc-tag">7 layer animazione</span>
+    <div style="display:flex;gap:10px;margin-top:18px;align-items:center;flex-wrap:wrap">
+      <svg id="bf" viewBox="0 0 60 60" width="64" height="64" style="flex-shrink:0"></svg>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;flex:1">
+        <div class="bf-mini" data-s="idle" style="cursor:pointer;padding:6px;border:1px solid var(--b2);display:grid;place-items:center;transition:border-color .15s"><svg viewBox="0 0 30 30" width="24" height="24"><path d="M8 12 Q11 8 14 12" fill="none" stroke="#00D4F0" stroke-width="2" stroke-linecap="round"/><path d="M16 12 Q19 8 22 12" fill="none" stroke="#00D4F0" stroke-width="2" stroke-linecap="round"/><path d="M9 20 Q15 24 21 20" fill="none" stroke="#00D4F0" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="bf-mini" data-s="think" style="cursor:pointer;padding:6px;border:1px solid var(--b2);display:grid;place-items:center;transition:border-color .15s"><svg viewBox="0 0 30 30" width="24" height="24"><path d="M7 11 Q11 7 15 12" fill="none" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/><path d="M15 12 Q19 7 23 11" fill="none" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/><path d="M10 20 Q15 18 20 20" fill="none" stroke="#FFB800" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="bf-mini" data-s="ok" style="cursor:pointer;padding:6px;border:1px solid var(--b2);display:grid;place-items:center;transition:border-color .15s"><svg viewBox="0 0 30 30" width="24" height="24"><circle cx="10" cy="12" r="2.5" fill="#00E8A0"/><circle cx="20" cy="12" r="2.5" fill="#00E8A0"/><path d="M8 20 Q15 26 22 20" fill="none" stroke="#00E8A0" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="bf-mini" data-s="err" style="cursor:pointer;padding:6px;border:1px solid var(--b2);display:grid;place-items:center;transition:border-color .15s"><svg viewBox="0 0 30 30" width="24" height="24"><path d="M8 13 Q11 9 14 13" fill="none" stroke="#DC143C" stroke-width="2" stroke-linecap="round"/><path d="M16 13 Q19 9 22 13" fill="none" stroke="#DC143C" stroke-width="2" stroke-linecap="round"/><path d="M9 21 Q15 17 21 21" fill="none" stroke="#DC143C" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="provs">
+  <div class="prov-l">
+    <div class="sec-label">AI Providers</div>
+    <div class="sec-h">6 engine.<br>Zero lock-in.</div>
+    <p class="sec-p">Switch provider in real-time. Local-first con Ollama. Cloud quando serve. Un prompt, sei possibilità.</p>
+  </div>
+  <div class="prov-r">
+    <div class="pgrid">
+      <div class="pi" style="--pc:#ff4500"><div class="pidot" style="background:#ff4500"></div><div><div class="piname">Ollama</div><div class="pisub">Local · Privacy</div></div></div>
+      <div class="pi"><div class="pidot" style="background:#74aa9c"></div><div><div class="piname">OpenAI</div><div class="pisub">GPT-4o · Cloud</div></div></div>
+      <div class="pi"><div class="pidot" style="background:#DC143C"></div><div><div class="piname">Anthropic</div><div class="pisub">Claude · Cloud</div></div></div>
+      <div class="pi"><div class="pidot" style="background:#4285f4"></div><div><div class="piname">Gemini</div><div class="pisub">Google · Cloud</div></div></div>
+      <div class="pi"><div class="pidot" style="background:#7c3aed"></div><div><div class="piname">OpenRouter</div><div class="pisub">Multi-model</div></div></div>
+      <div class="pi"><div class="pidot" style="background:#f97316"></div><div><div class="piname">Groq</div><div class="pisub">Ultra-fast</div></div></div>
+    </div>
+  </div>
+</div>
+
+<section class="dawsec">
+  <div class="sec-label">Compatibility</div>
+  <div class="sec-h" style="margin-top:8px">Ogni DAW. Tre livelli.</div>
+  <div class="dgrid">
+    <div class="di"><div class="dn">Ableton Live</div><div class="dtags"><span class="dtag dv">VST3</span><span class="dtag do">OSC</span></div><div class="dlvl">Livello 2 — controllo tracce completo</div></div>
+    <div class="di"><div class="dn">Logic Pro</div><div class="dtags"><span class="dtag da">AU</span></div><div class="dlvl">Livello 1 — transport universale</div></div>
+    <div class="di"><div class="dn">REAPER</div><div class="dtags"><span class="dtag dv">VST3</span><span class="dtag do">OSC</span></div><div class="dlvl">Livello 2 — OSC built-in</div></div>
+    <div class="di"><div class="dn">Bitwig</div><div class="dtags"><span class="dtag dv">VST3</span><span class="dtag do">OSC</span></div><div class="dlvl">Livello 2 — OSC built-in</div></div>
+    <div class="di"><div class="dn">FL Studio</div><div class="dtags"><span class="dtag dv">VST3</span></div><div class="dlvl">Livello 1 — transport</div></div>
+    <div class="di"><div class="dn">Cubase / Nuendo</div><div class="dtags"><span class="dtag dv">VST3</span></div><div class="dlvl">Livello 1 — transport</div></div>
+    <div class="di"><div class="dn">Studio One</div><div class="dtags"><span class="dtag dv">VST3</span></div><div class="dlvl">Livello 1 — transport</div></div>
+    <div class="di"><div class="dn">Pro Tools</div><div class="dtags"><span class="dtag dx">AAX presto</span></div><div class="dlvl">In sviluppo — Avid SDK</div></div>
+  </div>
+</section>
+
+<section class="social">
+  <div class="sec-label">Social Proof</div>
+  <div class="sec-h" style="margin-top:8px">Da chi lo usa già.</div>
+  <div class="sq-grid">
+    <div class="sq"><div class="sq-accent"></div><p class="sq-quote">"Finalmente un plugin che <b>capisce cosa sto cercando</b> invece di darmi manopole da girare. Il flight recorder ha già salvato una sessione che pensavo di aver perso."</p><div class="sq-by">Marco V.</div><div class="sq-role">Producer · Milano</div></div>
+    <div class="sq"><div class="sq-accent"></div><p class="sq-quote">"Il fatto che usi <b>getPlayHead() su qualsiasi DAW</b> senza configurazione è il motivo per cui uso WhyCremisi su Logic. Non avevo alternative prima."</p><div class="sq-by">Sarah K.</div><div class="sq-role">Sound Designer · Berlin</div></div>
+    <div class="sq"><div class="sq-accent"></div><p class="sq-quote">"Ho switchato da Ollama ad Anthropic <b>nel mezzo di una sessione</b> live. Zero interruzioni. Il bridge WS rimane connesso. Impressionante."</p><div class="sq-by">DJ Rawbeats</div><div class="sq-role">Live Act · Amsterdam</div></div>
+  </div>
+</section>
+
+<section class="pricesec">
+  <div class="sec-label">Pricing</div>
+  <div class="sec-h" style="margin-top:8px">Semplice. Diretto. Onesto.</div>
+  <div class="pgr">
+    <div class="pcard"><div class="ptier">Free</div><div class="pname">Open Beta</div><div class="pprice"><span class="pcur">€</span><span class="pamt">0</span></div><div class="pper">Fino al release 1.0</div><ul class="plist"><li class="pli">VST3 + AU completo</li><li class="pli">Ollama local — privacy first</li><li class="pli">Flight recorder 30 sessioni</li><li class="pli">OSC bridge base</li><li class="pli off">Multi-provider AI cloud</li><li class="pli off">Memoria illimitata</li></ul><button class="pbtn">Download Beta</button></div>
+    <div class="pcard pf"><div class="ptier">Recommended</div><div class="pname">Pro</div><div class="pprice"><span class="pcur">€</span><span class="pamt">12</span></div><div class="pper">/ mese · annuale</div><ul class="plist"><li class="pli">Tutto del Free</li><li class="pli">Tutti 6 AI provider</li><li class="pli">Flight recorder illimitato</li><li class="pli">AI context injection</li><li class="pli">Session export · timeline</li><li class="pli">Priority support</li></ul><button class="pbtn">Get Pro</button></div>
+    <div class="pcard"><div class="ptier">Studio</div><div class="pname">Team</div><div class="pprice"><span class="pcur">€</span><span class="pamt">29</span></div><div class="pper">/ mese · per seat</div><ul class="plist"><li class="pli">Tutto del Pro</li><li class="pli">Sessioni condivise</li><li class="pli">Pattern detection AI</li><li class="pli">Custom prompt templates</li><li class="pli">Self-hosted option</li><li class="pli">SLA 99.9%</li></ul><button class="pbtn">Contact Sales</button></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="flogo">WHY<span>CREMISI</span></div>
+  <div class="flinks">
+    <div class="fli">Privacy</div><div class="fli">Terms</div><div class="fli">GitHub</div><div class="fli">Discord</div><div class="fli">Changelog</div>
+  </div>
+  <div class="fmeta">branch: heartbroken-claude · 09/05/2026<br>build: ✓ macOS · ⚠ Win · ⚠ Linux</div>
+</footer>
+
+<script>
+/* TICKER */
+const td=['VST3 · AU · Standalone','getPlayHead() — Universal','14/14 Tests Passing','6 AI Providers Active','Flight Recorder JSONL','AbletonOSC + REAPER dual-send','BotFace — 9 States','WebSocket RFC 6455','Async AI Dispatch','30fps Meter Broadcast','JUCE 8 · CMake 4.3','React 19 · Vite 8','Open Beta — Free','heartbroken-claude'];
+const tt=document.getElementById('tt');
+if(tt){const all=[...td,...td];tt.innerHTML=all.map(t=>`<span class="tki"><span class="tkd"></span><span class="tkhi">${t}</span></span>`).join('')}
+
+/* WAVEFORM */
+const wc=document.getElementById('wfc');
+if(wc){
+  const cx=wc.getContext('2d');
+  let ph=0;
+  function dw(){
+    wc.width=wc.offsetWidth||348;wc.height=48;
+    cx.clearRect(0,0,wc.width,48);
+    cx.strokeStyle='#00D4F0';cx.lineWidth=1.2;cx.beginPath();
+    for(let x=0;x<wc.width;x++){
+      const t=x/wc.width;
+      const y=24+Math.sin((t*6+ph)*Math.PI*2)*8+Math.sin((t*2.7+ph*.6)*Math.PI*2)*4+Math.sin((t*13+ph*1.4)*Math.PI*2)*1.5+(Math.random()-.5)*.8;
+      x===0?cx.moveTo(x,y):cx.lineTo(x,y);
+    }
+    cx.stroke();ph+=0.016;requestAnimationFrame(dw);
+  }
+  dw();
+}
+
+/* BPM / TRANSPORT */
+let pv=42.5;
+setInterval(()=>{
+  pv+=0.033;
+  const m=String(Math.floor(pv/60)).padStart(2,'0'),s=(pv%60).toFixed(1).padStart(4,'0');
+  const pe=document.getElementById('ppos');if(pe)pe.textContent=m+':'+s;
+  const bv=128+(Math.sin(Date.now()/3000)*.06);
+  const be=document.getElementById('bnum');if(be)be.textContent=bv.toFixed(1);
+  const r1=58+Math.random()*22,r2=73+Math.random()*17,r3=50+Math.random()*12;
+  ['m1','m2','m3'].forEach((id,i)=>{const e=document.getElementById(id);if(e)e.style.width=[r1,r2,r3][i]+'%'});
+  const v1=document.getElementById('v1'),v2=document.getElementById('v2'),v3=document.getElementById('v3');
+  if(v1)v1.textContent='−'+(30-r1*.23).toFixed(1)+' dB';
+  if(v2)v2.textContent='−'+(28-r2*.25).toFixed(1)+' dB';
+  if(v3)v3.textContent='−'+(16-r3*.04).toFixed(1);
+},110);
+
+/* AI TYPEWRITER */
+const msgs=[
+  {p:'claude-sonnet · 847ms',t:'Kick manca di punch sotto i 60Hz. +3dB shelving basso. Sidechain il reverb al kick.'},
+  {p:'ollama/llama3.2 · 1.2s',t:'BPM ottimale: 128. La struttura armonica supporta questa scelta. Considera un cambio in bridge.'},
+  {p:'gpt-4o · 634ms',t:'Compressore master: ratio 2:1, attack 10ms, release 200ms. LUFS target −14 per streaming.'},
+  {p:'groq/mixtral · 320ms',t:'Mix pronto per mastering. Peak −3.1dB, headroom sufficiente per la chain.'},
+];
+let mi=0;
+function nxtMsg(){
+  const m=msgs[mi%msgs.length];mi++;
+  const ai=document.getElementById('ainfo'),at=document.getElementById('atxt');
+  if(!ai||!at)return;
+  ai.textContent=m.p;at.innerHTML='';let ci=0;
+  function tk(){if(ci<m.t.length){at.innerHTML=m.t.slice(0,++ci)+'<span class="ai-cur"></span>';setTimeout(tk,19)}else setTimeout(nxtMsg,2600)}
+  setTimeout(tk,300);
+}
+nxtMsg();
+
+/* EVENT LOG */
+const evs=[
+  {ts:'14:23:07.234',cls:'ety-t',l:'TRANSPORT',d:'PLAY bpm=128.0'},
+  {ts:'14:23:09.891',cls:'ety-o',l:'OSC',d:'/live/song/get/tempo → 128'},
+  {ts:'14:23:11.445',cls:'ety-a',l:'AI_PROMPT',d:'anthropic · 52ch'},
+  {ts:'14:23:13.292',cls:'ety-a',l:'AI_RESP',d:'OK · 847ms · 201ch'},
+  {ts:'14:23:15.001',cls:'ety-t',l:'DAW_CMD',d:'vol track=1 −6dB'},
+  {ts:'14:23:16.778',cls:'ety-e',l:'ERROR',d:'OSC timeout :9001'},
+  {ts:'14:23:18.445',cls:'ety-a',l:'AI_PROMPT',d:'ollama · 38ch'},
+  {ts:'14:23:20.111',cls:'ety-t',l:'TRANSPORT',d:'STOP pos=42.5s'},
+];
+let ei=0;const evl=document.getElementById('evl');
+function addEv(){
+  if(!evl)return;
+  const e=evs[ei%evs.length];ei++;
+  const d=document.createElement('div');d.className='evl';
+  d.innerHTML=`<span class="ets">${e.ts}</span><span class="ety ${e.cls}">${e.l}</span><span class="eda">${e.d}</span>`;
+  evl.insertBefore(d,evl.firstChild);
+  while(evl.children.length>6)evl.removeChild(evl.lastChild);
+  setTimeout(addEv,1050+Math.random()*700);
+}
+addEv();
+
+/* BOTFACE */
+const bfStates={
+  idle:{color:'#00D4F0',eyes:'arc',mouth:'smile'},
+  think:{color:'#FFB800',eyes:'brow',mouth:'flat'},
+  ok:{color:'#00E8A0',eyes:'dot',mouth:'big'},
+  err:{color:'#DC143C',eyes:'arc-inv',mouth:'frown'}
+};
+let bfCur='idle';
+function drawBF(state){
+  const svg=document.getElementById('bf');if(!svg)return;
+  const s=bfStates[state]||bfStates.idle;const c=s.color;
+  let eyes='',mouth='';
+  if(s.eyes==='arc'){eyes=`<path d="M14 22 Q20 14 26 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 22 Q40 14 46 22" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`}
+  else if(s.eyes==='brow'){eyes=`<path d="M12 19 Q20 13 28 20" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/><path d="M32 20 Q40 13 48 19" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`}
+  else if(s.eyes==='dot'){eyes=`<circle cx="20" cy="20" r="4" fill="${c}"/><circle cx="40" cy="20" r="4" fill="${c}"/>`}
+  else if(s.eyes==='arc-inv'){eyes=`<path d="M14 25 Q20 17 26 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/><path d="M34 25 Q40 17 46 25" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`}
+  if(s.mouth==='smile'){mouth=`<path d="M18 38 Q30 46 42 38" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`}
+  else if(s.mouth==='flat'){mouth=`<path d="M20 38 Q30 36 40 38" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`}
+  else if(s.mouth==='big'){mouth=`<path d="M15 36 Q30 50 45 36" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`}
+  else if(s.mouth==='frown'){mouth=`<path d="M18 42 Q30 34 42 42" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`}
+  svg.innerHTML=`<circle cx="30" cy="30" r="26" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/><circle cx="30" cy="30" r="22" fill="none" stroke="${c}" stroke-width="0.5" stroke-dasharray="3 6" stroke-dashoffset="${Date.now()/50}"/>${eyes}${mouth}`;
+}
+drawBF('idle');
+document.querySelectorAll('.bf-mini').forEach(el=>{
+  el.addEventListener('click',()=>{
+    bfCur=el.dataset.s;drawBF(bfCur);
+    document.querySelectorAll('.bf-mini').forEach(e=>e.style.borderColor='var(--b2)');
+    el.style.borderColor='var(--r)';
+  });
+  el.addEventListener('mouseenter',()=>{el.style.borderColor='var(--b2)'});
+});
+setInterval(()=>drawBF(bfCur),80);
+
+/* HOVER EFFECTS */
+document.querySelectorAll('.pi').forEach((el,i)=>{
+  const colors=['#ff4500','#74aa9c','#DC143C','#4285f4','#7c3aed','#f97316'];
+  el.style.setProperty('--pc',colors[i]||'#fff');
+  el.addEventListener('mouseenter',()=>{el.querySelector('.piname').style.color=colors[i]||'var(--t1)'});
+  el.addEventListener('mouseleave',()=>{el.querySelector('.piname').style.color='var(--t1)'});
+  const after=document.createElement('style');
+  after.textContent=`.pi:nth-child(${i+1})::after{background:${colors[i]}}`;
+  document.head.appendChild(after);
+});
+</script>

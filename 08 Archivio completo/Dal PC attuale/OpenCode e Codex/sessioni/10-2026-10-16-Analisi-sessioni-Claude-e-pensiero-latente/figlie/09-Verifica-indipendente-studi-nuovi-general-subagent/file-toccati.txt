@@ -1,0 +1,15 @@
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\cerca-cred2.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\conta-creds.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\estrai-righe.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\precisazione.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\precisazione2.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\somma-creds.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b-whydistil.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b2-whydistil.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b3-whydistil.py
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b3-whydistil.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b4-whydistil.py
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\verifica-b5-whydistil.py
+edit	E:\Dev\WhyConsciousness\MATERIALE\STRUMENTI\verifica-whydistil.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STRUMENTI\verifica-whydistil.py
+write	E:\Dev\WhyConsciousness\MATERIALE\STUDI\VERIFICA-WHYDISTIL.md

@@ -1,0 +1,15 @@
+edit	C:/Users/[utente]\.lmstudio\apps\bionic\.internal\user-concrete-model-default-config\lmstudio-community\Qwen3.6-35B-A3B-GGUF\Qwen3.6-35B-A3B-Q4_K_M.gguf.json
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\activity.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\activity.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\dbinfo.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\dump.js
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\guardiano.ps1
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\guardiano.ps1
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\headtail.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\misura-57889.mjs
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\partsdump.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\sessions.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\stato.js
+edit	C:/Users/[utente]\AppData\Local\Temp\opencode\stato.js
+write	C:/Users/[utente]\AppData\Local\Temp\opencode\tail2.js
+write	E:\Dev\WhyLocalLM\MATERIALE\NOTA-2026-10-18-bionic-draft.md

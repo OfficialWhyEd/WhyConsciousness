@@ -1,0 +1,19 @@
+TITOLO: PROTOCOLLO TTS WHATSAPP
+DATA E ORA: 23/03/2026 - 00:16
+
+CONTENUTO DETTAGLIATO:
+
+1. Problematica iniziale
+   - Tentativi ripetuti di invio audio falliti tramite link esterni o messaggi di testo semplici che simulavano l'audio.
+   - Errore riscontrato: Gateway di WhatsApp non interpretava correttamente le richieste di invio file audio da percorsi locali (sandbox).
+
+2. Risoluzione tecnica
+   - Integrazione: Utilizzo del Gateway WhatsApp nativo di OpenClaw tramite la funzione media.
+   - Procedura infallibile: 
+     a) Generazione audio.
+     b) Spostamento forzato del file fisico nel workspace locale (`workspace/TTS_SEND`).
+     c) Invio tramite funzione dedicata `message` tool (action=send, filePath=...).
+
+3. Limiti e note
+   - Limite noto: Il motore TTS predefinito non permette la selezione manuale di accento/lingua nativa. L'accento corrente risulta anglofono.
+   - Direttiva: Non linkare file. Generare, verificare esistenza fisica e inviare come allegato (media) direttamente su WhatsApp.

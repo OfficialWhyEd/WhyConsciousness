@@ -1,0 +1,2332 @@
+Fonte: E:\Cervello\1 DAL MAC\ESSENZIALE.zip::Documents/SecondBrain/20 - Projects/WhyCremisi/standalone StartUp 1.html
+
+[ | document | HTML estratto]
+
+
+
+
+
+    
+
+    
+
+    
+WhyCremisi - Master Intelligence Engine
+
+    
+
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+        :root {
+            --r:#DC143C;--r-low:rgba(220,20,60,0.08);--r-mid:rgba(220,20,60,0.15);
+            --a:#FFB800;--c:#00D4F0;--g:#00E8A0;
+            --bg:#040406;--p1:#08080C;--p2:#0D0D14;--p3:#13131C;
+            --b1:#1C1C2A;--b2:#252538;
+            --t1:#F2F0F8;--t2:#6E6C82;--t3:#32303E;
+            --ff:'Syne',sans-serif;--fm:'JetBrains Mono',monospace;
+            --px:clamp(20px,5vw,80px);--gap:1px;
+        }
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        html{scroll-behavior:smooth}
+        body{background:var(--bg);color:var(--t1);font-family:var(--ff);overflow-x:hidden;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+        .mono{font-family:var(--fm)}
+
+        /* NAV */
+        .nav{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--px);border-bottom:1px solid var(--b1);position:sticky;top:0;z-index:200;background:rgba(4,4,6,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+        .logo{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:800;letter-spacing:.07em;user-select:none}
+        .hex{width:22px;height:22px;background:var(--r);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);animation:hspin 10s linear infinite;flex-shrink:0}
+        @keyframes hspin{to{transform:rotate(360deg)}}
+        .logo-cr{color:var(--r)}
+        .nav-links{display:flex;align-items:center;gap:24px}
+        .nav-link{font-family:var(--fm);font-size:9px;color:var(--t3);text-transform:uppercase;letter-spacing:.14em;cursor:pointer;transition:color .2s;text-decoration:none}
+        .nav-link:hover{color:var(--t2)}
+        @media(max-width:700px){.nav-links{display:none}}
+        .nav-btn{font-family:var(--fm);font-size:9px;letter-spacing:.14em;background:var(--r);color:#fff;border:none;padding:9px 20px;cursor:pointer;font-weight:700;text-transform:uppercase;touch-action:manipulation;transition:opacity .2s;white-space:nowrap}
+        .nav-btn:active{opacity:.8}
+
+        /* HERO */
+        .hero{border-bottom:1px solid var(--b1);display:grid;grid-template-columns:1fr 420px;min-height:640px}
+        @media(max-width:960px){.hero{grid-template-columns:1fr;min-height:auto}}
+        .hero-left{padding:clamp(48px,8vh,96px) var(--px) clamp(40px,6vh,80px);position:relative;border-right:1px solid var(--b1)}
+        @media(max-width:960px){.hero-left{border-right:none;border-bottom:1px solid var(--b1)}}
+        .hero-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+        .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--b1) 1px,transparent 1px),linear-gradient(90deg,var(--b1) 1px,transparent 1px);background-size:54px 54px;-webkit-mask-image:radial-gradient(ellipse 100% 100% at 50% 0,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse 100% 100% at 50% 0,#000 20%,transparent 80%)}
+        .eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:26px;position:relative;z-index:1}
+        .ey-line{width:24px;height:1px;background:var(--r);flex-shrink:0}
+        .ey-dot{width:4px;height:4px;background:var(--r);border-radius:50%;animation:blink 2s infinite;flex-shrink:0}
+        .ey-txt{font-family:var(--fm);font-size:8px;color:var(--r);letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+        @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+        .h1{font-size:clamp(52px,9vw,92px);font-weight:800;line-height:.87;letter-spacing:-.04em;margin-bottom:28px;position:relative;z-index:1}
+        .h1 span{display:block}
+        .h1-stroke{color:transparent;-webkit-text-stroke:1px var(--b2)}
+        .h1-red{color:var(--r)}
+        .h-sub{font-family:var(--fm);font-size:12px;color:var(--t2);line-height:1.85;max-width:460px;margin-bottom:36px;font-weight:300;position:relative;z-index:1}
+        .h-sub b{color:var(--t1);font-weight:400}
+        .h-btns{display:flex;gap:12px;margin-bottom:48px;position:relative;z-index:1;flex-wrap:wrap}
+        .btn-p{background:var(--r);color:white;border:none;padding:16px 28px;font-family:var(--fm);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;cursor:pointer;transition:transform .2s,box-shadow .2s;touch-action:manipulation}
+        .btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(220,20,60,.2)}
+        .btn-s{background:transparent;color:var(--t2);border:1px solid var(--b2);padding:16px 28px;font-family:var(--fm);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;cursor:pointer;transition:border-color .2s,color .2s;touch-action:manipulation}
+        .btn-s:hover{border-color:var(--t2);color:var(--t1)}
+        .hstat{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--b1);background:var(--p1);position:relative;z-index:1}
+        .hstat-item{padding:14px 10px;border-right:1px solid var(--b1)}
+        .hstat-item:last-child{border-right:none}
+        .hsi-v{font-size:clamp(18px,3vw,26px);font-weight:800}
+        .hsi-v span{color:var(--r)}
+        .hsi-l{font-family:var(--fm);font-size:7px;color:var(--t3);text-transform:uppercase;margin-top:3px;letter-spacing:.08em;line-height:1.4}
+
+        /* PLUGIN WIDGET */
+        .hero-right{background:var(--p1);display:flex;flex-direction:column}
+        .plugin{flex:1;padding:22px;display:flex;flex-direction:column;gap:18px}
+        .ptb{height:32px;background:var(--p2);border-bottom:1px solid var(--b1);display:flex;align-items:center;padding:0 14px;gap:6px}
+        .p-dot{width:9px;height:9px;border-radius:50%}
+        .p-info{margin-left:auto;font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase}
+        .bpm-row{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--b1);padding-bottom:14px}
+        .bpm-val{font-size:clamp(48px,7vw,66px);font-weight:800;color:var(--a);line-height:1;letter-spacing:-.04em}
+        .bpm-right{text-align:right}
+        .bpm-lab{font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase;margin-bottom:4px}
+        .bpm-pos{font-family:var(--fm);font-size:12px;color:var(--c);font-weight:700}
+        .wfc{width:100%;height:48px;background:var(--p2);border:1px solid var(--b1);display:block}
+        .mgroup{display:flex;flex-direction:column;gap:8px}
+        .mrow{display:grid;grid-template-columns:34px 1fr 60px;align-items:center;gap:8px}
+        .mlbl{font-family:var(--fm);font-size:7px;color:var(--t3);text-transform:uppercase;text-align:right}
+        .mtrack{height:3px;background:var(--b1);border-radius:2px;overflow:hidden}
+        .mfill{height:100%;transition:width .12s linear}
+        .mval{font-family:var(--fm);font-size:9px;font-weight:700;text-align:right}
+        .aibox{background:var(--p2);border-left:2px solid var(--r);padding:14px;display:flex;flex-direction:column;gap:8px}
+        .ai-top{display:flex;justify-content:space-between;font-family:var(--fm);font-size:7px;text-transform:uppercase;gap:6px}
+        .ai-txt{font-family:var(--fm);font-size:10px;color:var(--t2);min-height:36px;line-height:1.7}
+        .cursor{display:inline-block;width:5px;height:11px;background:var(--a);animation:blink .8s infinite;vertical-align:middle}
+
+        /* TICKER */
+        .ticker{height:38px;border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);background:var(--p1);overflow:hidden;display:flex;align-items:center}
+        .ticker-track{display:flex;gap:48px;animation:ticker 38s linear infinite;white-space:nowrap;padding-left:48px}
+        @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+        .tki{font-family:var(--fm);font-size:9px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em;display:flex;align-items:center;gap:8px}
+        .tkd{width:4px;height:4px;background:var(--r);border-radius:50%;flex-shrink:0}
+
+        /* SECTION UTIL */
+        .sec-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+        .se-line{width:20px;height:1px;background:var(--r);flex-shrink:0}
+        .se-txt{font-family:var(--fm);font-size:8px;color:var(--r);letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+        .sec-h{font-size:clamp(26px,4vw,40px);font-weight:800;line-height:1.04}
+        .sec-sub{font-family:var(--fm);font-size:11px;color:var(--t2);line-height:1.85;margin-top:12px}
+        .padded{padding:clamp(48px,7vw,80px) var(--px)}
+
+        /* WHAT IS IT */
+        .what-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:768px){.what-grid{grid-template-columns:1fr}}
+        .what-card{background:var(--p1);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px}
+        .what-icon{font-size:28px;margin-bottom:4px}
+        .what-title{font-size:clamp(16px,2vw,20px);font-weight:800}
+        .what-body{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.85}
+        .what-body b{color:var(--t1);font-weight:400}
+        .what-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--fm);font-size:7px;color:var(--r);text-transform:uppercase;letter-spacing:.1em;border:1px solid var(--r-mid);padding:3px 10px;margin-top:4px;width:fit-content}
+
+        /* ARCHITECTURE */
+        .arch-sec{border-bottom:1px solid var(--b1)}
+        .arch-inner{padding:clamp(48px,7vw,80px) var(--px);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+        @media(max-width:900px){.arch-inner{grid-template-columns:1fr;gap:40px}}
+        .arch-diagram{background:var(--p1);border:1px solid var(--b1);padding:24px;font-family:var(--fm);font-size:10px;line-height:1.9;color:var(--t2);overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .arch-daw{color:var(--c)}
+        .arch-plugin{color:var(--a)}
+        .arch-ui{color:var(--g)}
+        .arch-arrow{color:var(--t3)}
+        .arch-highlight{color:var(--r)}
+        .flow-steps{display:flex;flex-direction:column;gap:0;margin-top:24px}
+        .flow-step{display:grid;grid-template-columns:32px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--b1);align-items:start}
+        .flow-step:last-child{border-bottom:none}
+        .flow-num{font-size:18px;font-weight:800;color:var(--r);line-height:1;margin-top:2px}
+        .flow-title{font-size:14px;font-weight:800;margin-bottom:6px}
+        .flow-body{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.75}
+        .flow-body code{color:var(--c);font-family:var(--fm)}
+
+        /* LAYERS */
+        .layers-sec{border-bottom:1px solid var(--b1);background:var(--p1)}
+        .layers-inner{padding:clamp(48px,7vw,80px) var(--px)}
+        .layers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:900px){.layers-grid{grid-template-columns:1fr}}
+        .layer-card{background:var(--p1);padding:clamp(24px,3vw,36px);position:relative;overflow:hidden}
+        .layer-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+        .lc-1::before{background:var(--g)}
+        .lc-2::before{background:var(--a)}
+        .lc-3::before{background:var(--t3)}
+        .layer-num{font-size:64px;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--b1);position:absolute;top:8px;right:16px;line-height:1;pointer-events:none}
+        .layer-badge{font-family:var(--fm);font-size:7px;font-weight:700;text-transform:uppercase;padding:3px 10px;letter-spacing:.1em;margin-bottom:16px;display:inline-block}
+        .lb-1{background:rgba(0,232,160,.1);color:var(--g)}
+        .lb-2{background:rgba(255,184,0,.1);color:var(--a)}
+        .lb-3{background:rgba(50,48,62,.3);color:var(--t3)}
+        .layer-title{font-size:clamp(18px,2.5vw,24px);font-weight:800;margin-bottom:12px}
+        .layer-body{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.85;margin-bottom:20px}
+        .layer-body b{color:var(--t1);font-weight:400}
+        .layer-daws{display:flex;flex-direction:column;gap:6px}
+        .ldaw{font-family:var(--fm);font-size:9px;color:var(--t2);display:flex;align-items:center;gap:8px}
+        .ldaw-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0}
+
+        /* AI ENGINE DETAIL */
+        .ai-detail-sec{border-bottom:1px solid var(--b1)}
+        .ai-detail-inner{padding:clamp(48px,7vw,80px) var(--px);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+        @media(max-width:900px){.ai-detail-inner{grid-template-columns:1fr;gap:40px}}
+        .prov-cards{display:flex;flex-direction:column;gap:var(--gap);background:var(--b1)}
+        .prov-card{background:var(--p1);padding:18px 20px;display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:14px;transition:background .2s}
+        .prov-card:hover{background:var(--p2)}
+        .prov-dot{width:10px;height:10px;border-radius:50%}
+        .prov-info{}
+        .prov-name{font-size:14px;font-weight:800;margin-bottom:2px}
+        .prov-desc{font-family:var(--fm);font-size:9px;color:var(--t3);text-transform:uppercase}
+        .prov-badge{font-family:var(--fm);font-size:7px;font-weight:700;text-transform:uppercase;padding:3px 8px;letter-spacing:.06em;white-space:nowrap}
+        .pb-local{background:rgba(0,232,160,.1);color:var(--g)}
+        .pb-cloud{background:rgba(0,212,240,.08);color:var(--c)}
+        .ai-flow{display:flex;flex-direction:column;gap:0;margin-top:8px}
+        .ai-flow-step{padding:16px;border-bottom:1px solid var(--b1);background:var(--p2);display:flex;flex-direction:column;gap:6px}
+        .ai-flow-step:last-child{border-bottom:none}
+        .afs-label{font-family:var(--fm);font-size:7px;color:var(--r);text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+        .afs-title{font-size:13px;font-weight:800}
+        .afs-body{font-family:var(--fm);font-size:9px;color:var(--t2);line-height:1.7}
+        .afs-body code{color:var(--c)}
+
+        /* FLIGHT RECORDER */
+        .recorder-sec{border-bottom:1px solid var(--b1);background:var(--p1)}
+        .recorder-inner{padding:clamp(48px,7vw,80px) var(--px)}
+        .recorder-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:768px){.recorder-grid{grid-template-columns:1fr}}
+        .rec-card{background:var(--p1);padding:clamp(20px,2.5vw,28px)}
+        .rec-card-dark{background:var(--bg)}
+        .rec-label{font-family:var(--fm);font-size:7px;color:var(--r);text-transform:uppercase;letter-spacing:.15em;margin-bottom:10px;font-weight:700}
+        .rec-title{font-size:clamp(14px,2vw,18px);font-weight:800;margin-bottom:12px}
+        .rec-code{font-family:var(--fm);font-size:9px;color:var(--t2);line-height:1.8;background:var(--bg);border:1px solid var(--b1);padding:14px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .rec-code .k{color:var(--r)}.rec-code .v{color:var(--a)}.rec-code .s{color:var(--c)}.rec-code .n{color:var(--g)}
+        .event-types{display:flex;flex-direction:column;gap:6px;margin-top:16px}
+        .evt{display:grid;grid-template-columns:80px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--b1);font-family:var(--fm);font-size:9px}
+        .evt:last-child{border-bottom:none}
+        .evt-type{font-weight:700}
+        .evt-desc{color:var(--t2)}
+        .path-block{background:var(--bg);border:1px solid var(--b1);padding:16px;font-family:var(--fm);font-size:9px;color:var(--t2);line-height:1.9;margin-top:16px}
+        .path-block .ph{color:var(--a)}
+        .path-block .pv{color:var(--c)}
+
+        /* WEBSOCKET PROTOCOL */
+        .ws-sec{border-bottom:1px solid var(--b1)}
+        .ws-inner{padding:clamp(48px,7vw,80px) var(--px)}
+        .ws-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:36px;align-items:start}
+        @media(max-width:768px){.ws-grid{grid-template-columns:1fr;gap:40px}}
+        .msg-list{display:flex;flex-direction:column;gap:var(--gap);background:var(--b1)}
+        .msg-item{background:var(--p1);padding:16px 20px}
+        .msg-dir{font-family:var(--fm);font-size:7px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px}
+        .msg-dir-in{color:var(--c)}
+        .msg-dir-out{color:var(--a)}
+        .msg-type{font-size:13px;font-weight:800;margin-bottom:6px}
+        .msg-desc{font-family:var(--fm);font-size:9px;color:var(--t2);line-height:1.65}
+        .ws-code{background:var(--p2);border:1px solid var(--b1);padding:20px;font-family:var(--fm);font-size:9px;color:var(--t2);line-height:1.85;overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .ws-code .k{color:var(--r)}.ws-code .v{color:var(--a)}.ws-code .s{color:var(--c)}.ws-code .g{color:var(--g)}
+
+        /* BOTFACE */
+        .bf-sec{border-bottom:1px solid var(--b1);background:var(--p1)}
+        .bf-inner{padding:clamp(48px,7vw,80px) var(--px);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+        @media(max-width:900px){.bf-inner{grid-template-columns:1fr;gap:40px}}
+        .bf-states-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1)}
+        @media(max-width:480px){.bf-states-grid{grid-template-columns:repeat(2,1fr)}}
+        .bfs-card{background:var(--p1);padding:16px;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;transition:background .2s;touch-action:manipulation}
+        .bfs-card:hover,.bfs-card:active{background:var(--p2)}
+        .bfs-card svg{width:36px;height:36px}
+        .bfs-name{font-family:var(--fm);font-size:7px;text-transform:uppercase;letter-spacing:.1em}
+        .bfs-color{font-family:var(--fm);font-size:7px;opacity:.6}
+        .bfs-trigger{font-family:var(--fm);font-size:7px;color:var(--t3);text-align:center;line-height:1.4}
+        .bf-demo-area{display:flex;flex-direction:column;align-items:center;gap:20px}
+
+        /* PROVIDERS */
+        .provs-sec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1);display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}
+        @media(max-width:768px){.provs-sec{grid-template-columns:1fr;gap:32px}}
+        .prov-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1)}
+        @media(max-width:480px){.prov-grid{grid-template-columns:repeat(2,1fr)}}
+        .pi{background:var(--p1);padding:22px 18px;display:flex;flex-direction:column;gap:8px;transition:background .25s;cursor:pointer}
+        .pi:hover{background:var(--p2)}
+        .pid{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+        .pin{font-size:16px;font-weight:800}
+        .pis{font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase}
+        .pi-badge{font-family:var(--fm);font-size:7px;color:var(--g);text-transform:uppercase;letter-spacing:.06em}
+
+        /* DAW */
+        .dawsec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1)}
+        .dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:1024px){.dgrid{grid-template-columns:repeat(2,1fr)}}
+        .di{background:var(--p1);padding:clamp(18px,2.5vw,26px) clamp(14px,2vw,22px);position:relative;overflow:hidden}
+        .di::after{content:'';position:absolute;left:0;top:0;bottom:0;width:0;background:var(--r);transition:width .25s}
+        .di:hover::after{width:3px}
+        .dn{font-size:clamp(13px,2vw,16px);font-weight:800;margin-bottom:8px}
+        .dtags{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+        .dtag{font-family:var(--fm);font-size:7px;text-transform:uppercase;border:1px solid;padding:2px 7px}
+        .dlvl{font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase}
+        .dnote{font-family:var(--fm);font-size:7px;color:var(--t3);margin-top:5px;opacity:.7}
+
+        /* STACK + STATUS */
+        .stacksec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+        @media(max-width:768px){.stacksec{grid-template-columns:1fr;gap:40px}}
+        .stack-table{width:100%;border-collapse:collapse;margin-top:24px}
+        .stack-table th{font-family:var(--fm);font-size:7px;color:var(--t3);text-transform:uppercase;padding:8px 0;border-bottom:1px solid var(--b1);text-align:left;letter-spacing:.1em}
+        .stack-table td{font-family:var(--fm);font-size:10px;padding:10px 0;border-bottom:1px solid var(--b1);vertical-align:top}
+        .stack-table td:first-child{color:var(--t2);padding-right:14px;width:88px}
+        .stack-table td:last-child{color:var(--a);font-weight:700}
+        .status-grid{display:flex;flex-direction:column;gap:7px;margin-top:24px}
+        .st-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:10px 14px;background:var(--p1);border:1px solid var(--b1)}
+        .st-name{font-family:var(--fm);font-size:10px;color:var(--t2)}
+        .st-badge{font-family:var(--fm);font-size:7px;font-weight:700;text-transform:uppercase;padding:3px 8px;letter-spacing:.06em;white-space:nowrap}
+        .st-ok{background:rgba(0,232,160,.1);color:var(--g)}
+        .st-warn{background:rgba(255,184,0,.1);color:var(--a)}
+        .st-wip{background:var(--r-low);color:var(--r)}
+
+        /* TEAM */
+        .teamsec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1)}
+        .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:768px){.team-grid{grid-template-columns:1fr}}
+        .tm{background:var(--p1);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:4px;position:relative;overflow:hidden;transition:background .25s}
+        .tm:hover{background:var(--p2)}
+        .tm::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+        .tm-ceo::before{background:var(--r)}.tm-dev::before{background:var(--c)}.tm-qa::before{background:var(--a)}
+        .tm-avatar{width:50px;height:50px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;margin-bottom:14px;border:1px solid}
+        .tm-avatar-ceo{color:var(--r);border-color:var(--r);background:var(--r-low)}
+        .tm-avatar-dev{color:var(--c);border-color:var(--c);background:rgba(0,212,240,.06)}
+        .tm-avatar-qa{color:var(--a);border-color:var(--a);background:rgba(255,184,0,.06)}
+        .tm-role{font-family:var(--fm);font-size:7px;text-transform:uppercase;letter-spacing:.2em;margin-bottom:6px}
+        .tm-role-ceo{color:var(--r)}.tm-role-dev{color:var(--c)}.tm-role-qa{color:var(--a)}
+        .tm-name{font-size:clamp(18px,2.5vw,24px);font-weight:800;margin-bottom:10px}
+        .tm-bio{font-family:var(--fm);font-size:10px;color:var(--t2);line-height:1.8}
+        .tm-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+        .tm-tag{font-family:var(--fm);font-size:7px;border:1px solid var(--b2);color:var(--t3);padding:2px 8px;text-transform:uppercase}
+
+        /* TESTIMONIALS */
+        .testsec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1)}
+        .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1);margin-top:36px}
+        @media(max-width:900px){.tgrid{grid-template-columns:1fr}}
+        .tcard{background:var(--bg);padding:clamp(24px,3vw,36px)}
+        .tcard-top{background:var(--p1);border-top:1px solid var(--r)}
+        .tquote{font-family:var(--fm);font-size:11px;color:var(--t2);line-height:1.85;margin-bottom:18px}
+        .tquote b{color:var(--t1);font-weight:400}
+        .tname{font-size:14px;font-weight:800}.trole{font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase;margin-top:3px;letter-spacing:.08em}
+
+        /* PRICING */
+        .pricesec{padding:clamp(48px,7vw,80px) var(--px);border-bottom:1px solid var(--b1)}
+        .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);background:var(--b1);margin-top:40px}
+        @media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+        .pcard{background:var(--bg);padding:clamp(32px,4vw,50px) clamp(24px,3vw,40px)}
+        .pcard-feat{background:var(--p1);border-top:2px solid var(--r)}
+        .ptier{color:var(--r);font-family:var(--fm);font-size:9px;font-weight:700;text-transform:uppercase;margin-bottom:16px;display:block;letter-spacing:.12em}
+        .pname{font-size:clamp(18px,2.5vw,24px);font-weight:800;margin-bottom:16px}
+        .pamt{font-size:clamp(48px,6vw,66px);font-weight:800;display:flex;align-items:baseline;gap:5px;line-height:1}
+        .pamt span{font-size:14px;font-family:var(--fm);color:var(--t2)}
+        .plist{list-style:none;margin:28px 0;display:flex;flex-direction:column;gap:11px}
+        .pli{font-family:var(--fm);font-size:11px;color:var(--t2);display:flex;align-items:flex-start;gap:10px}
+        .pli::before{content:'';width:4px;height:4px;background:var(--r);border-radius:50%;flex-shrink:0;margin-top:6px}
+        .pbtn{width:100%;padding:17px;border:1px solid var(--b2);background:transparent;color:var(--t2);font-family:var(--fm);font-size:10px;font-weight:700;text-transform:uppercase;cursor:pointer;transition:border-color .2s,color .2s;touch-action:manipulation;letter-spacing:.1em}
+        .pbtn:hover{border-color:var(--t1);color:var(--t1)}
+        .pcard-feat .pbtn{background:var(--r);border:none;color:white}
+
+        /* FOOTER */
+        .foot{padding:clamp(40px,6vw,64px) var(--px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px;border-top:1px solid var(--b1)}
+        @media(max-width:600px){.foot{grid-template-columns:1fr;text-align:center}}
+        .flinks{display:flex;gap:22px;margin-top:16px;flex-wrap:wrap}
+        @media(max-width:600px){.flinks{justify-content:center}}
+        .flink{font-family:var(--fm);font-size:9px;color:var(--t3);text-transform:uppercase;letter-spacing:.12em;text-decoration:none;transition:color .2s}
+        .flink:hover{color:var(--t2)}
+        .fmeta{font-family:var(--fm);font-size:9px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em;line-height:2.2;text-align:right}
+        @media(max-width:600px){.fmeta{text-align:center}}
+
+        /* DIVIDER LABEL */
+        .divider-label{display:flex;align-items:center;gap:0;border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);background:var(--p1)}
+        .dl-inner{padding:10px var(--px);font-family:var(--fm);font-size:8px;color:var(--t3);text-transform:uppercase;letter-spacing:.2em;display:flex;align-items:center;gap:12px}
+        .dl-dot{width:4px;height:4px;border-radius:50%;background:var(--r)}
+    
+
+
+
+
+
+
+
+
+
+
+    
+WHY
+CREMISI
+
+    
+
+        
+Cos'è
+
+        
+Come Funziona
+
+        
+AI Engine
+
+        
+Memoria
+
+        
+DAW
+
+        
+Team
+
+        
+Pricing
+
+    
+
+    
+GitHub →
+
+
+
+
+
+
+
+
+    
+
+        
+
+        
+Neural DAW Control — v0.9.1 · branch: heartbroken-claude
+
+        
+MASTER
+INTELLIGENCE
+ENGINE.
+
+        
+Non è un effetto. È il 
+cervello della tua sessione
+.
+Vive sul master bus. Legge ogni DAW. Parla con 
+6 AI
+.
+Registra ogni singola azione al millisecondo.
+
+        
+
+            
+Download Beta →
+
+            
+Come Funziona ↓
+
+        
+
+        
+
+            
+14
+/14
+Tests passing
+
+            
+6
+×
+AI Providers
+
+            
+<1
+ms
+Audio latency
+
+            
+∞
+Session memory
+
+        
+
+    
+
+    
+
+        
+WhyCremisi.vst3 — Live Interface
+
+        
+
+            
+
+                
+128.0
+
+                
+BPM · 4/4
+00:42.5
+
+            
+
+            
+
+            
+
+                
+RMS
+−8.4 dB
+
+                
+PEAK
+−3.1 dB
+
+                
+LUFS
+−14.0
+
+            
+
+            
+
+                
+Neural AI
+claude-sonnet · 842ms
+
+                
+Analizzando segnale...
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    
+Cos'è WhyCremisi
+
+    
+Non un effetto.
+Un layer di intelligenza.
+
+    
+La maggior parte dei plugin processa il suono. WhyCremisi lo 
+osserva
+, lo capisce, e ti parla. Va sul master channel — il punto strategico dove passa tutto il segnale — e da lì controlla l'intera sessione.
+
+    
+
+        
+
+            
+🧠
+
+            
+Intelligence Layer
+
+            
+WhyCremisi non tocca il suono in modo creativo. Legge i meter (RMS, PEAK, LUFS) in tempo reale, monitora il transport del DAW, e usa queste informazioni come 
+contesto per le AI
+. Quando chiedi "perché il kick è debole", l'AI sa già che stai a −8.4 dB RMS a 128 BPM in 4/4.
+
+            
+master bus · zero latency audio
+
+        
+
+        
+
+            
+🎛️
+
+            
+DAW Control
+
+            
+Tramite OSC bidirezionale può 
+comandare il DAW
+ — cambiare volume di una traccia, mutarla, stoppare il transport, settare il BPM. Con getPlayHead() legge sempre transport e posizione, anche senza OSC, su qualsiasi DAW in modo nativo.
+
+            
+OSC UDP · getPlayHead() VST3/AU
+
+        
+
+        
+
+            
+🗂️
+
+            
+Flight Recorder
+
+            
+Mentre il plugin è aperto, 
+non si perde niente
+. Ogni play, stop, prompt AI, comando DAW, connessione UI — tutto scritto su disco in JSONL append-only con timestamp al millisecondo. Puoi riaprire una sessione di mesi fa e sapere esattamente cosa è successo.
+
+            
+JSONL · O(1) per evento · append-only
+
+        
+
+        
+
+            
+🔗
+
+            
+React UI Bridge
+
+            
+L'interfaccia è una 
+web app React
+ che gira nel browser (o WebView embedded) e si connette al plugin via WebSocket RFC 6455 sulla porta 8080. Auto-reconnect, protocollo JSON bidirezionale, aggiornamenti meter a 30fps. Nessun refresh, tutto in real-time.
+
+            
+WebSocket RFC 6455 · React 19 · 30fps
+
+        
+
+    
+
+
+
+
+
+
+
+Architettura e Flusso Dati
+
+
+
+    
+
+        
+
+            
+Architettura Interna
+
+            
+Cosa succede
+dentro il plugin.
+
+            
+Ogni modulo è separato e comunicano tra loro in modo asincrono. Il thread audio non viene mai bloccato da operazioni di rete, AI o I/O su disco.
+
+            
+
+
+┌─── QUALSIASI DAW ───────────────────┐
+
+
+│  Ableton · Logic · REAPER · FL · ... │
+
+
+└────┬──────────────────┬─────────────┘
+
+     
+│ getPlayHead()     │ OSC UDP
+
+     
+│ [VST3/AU native]  │ [porta 9000/9001]
+
+     
+▼                  ▼
+
+
+┌─── WhyCremisi Plugin (C++/JUCE 8) ──┐
+
+
+│ PluginProcessor (master bus)         │
+
+
+│ ├── processBlock() → RMS/PEAK/LUFS   │
+
+
+│ ├── getPlayHead() → BPM, pos, timesig│
+
+
+│ ├── AiEngine → HTTP libcurl           │
+
+
+│ ├── SessionManager → JSONL su disco  │
+
+
+│ └── OscBridge (juce::Timer @33ms)    │
+
+
+│       ├── OscHandler (UDP 9000/9001) │
+
+
+│       └── WebSocketServer (TCP 8080) │
+
+
+└────────────────────┬────────────────┘
+
+                     
+│ WebSocket JSON
+
+                     
+│ protocol-json-v1
+
+                     
+▼
+
+
+┌─── React UI (browser / WebView) ────┐
+
+
+│ whycremisi-bridge.js (auto-reconnect)│
+
+
+│ BotFace.jsx  →  9 stati animati      │
+
+
+│ App.jsx  →  chat AI + rack + meters  │
+
+
+│ SessionPanel.jsx  →  flight recorder │
+
+
+└──────────────────────────────────────┘
+
+        
+
+        
+
+            
+Flusso Dati Step-by-Step
+
+            
+Dal DAW
+all'AI.
+
+            
+
+                
+
+                    
+01
+
+                    
+Plugin sul Master Bus
+Installi WhyCremisi sul canale master. Da lì 
+processBlock()
+ viene chiamato ogni buffer audio — tipicamente ogni 5–20ms. In quel callback legge i campioni, calcola RMS e PEAK, e chiama 
+OscBridge.updateMeter()
+.
+
+                
+
+                
+
+                    
+02
+
+                    
+getPlayHead() — Transport Universale
+Ogni volta che il DAW avanza, 
+getPlayHead()
+ ritorna: 
+isPlaying
+, 
+isRecording
+, 
+bpm
+, 
+timeInSeconds
+, 
+ppqPosition
+, 
+timeSigNumerator/Denominator
+, loop points. Zero configurazione. Funziona in tutti i DAW VST3/AU compliant.
+
+                
+
+                
+
+                    
+03
+
+                    
+OscBridge Timer @30fps
+juce::Timer
+ fa il tick ogni 33ms indipendentemente dall'audio. Raccoglie i meter aggiornati e il transport e fa broadcast verso tutti i client WebSocket connessi. Questo significa che la UI si aggiorna a 30fps 
+anche senza audio device
+ (modalità Standalone).
+
+                
+
+                
+
+                    
+04
+
+                    
+WebSocket ↔ React UI
+La UI React riceve i messaggi JSON, aggiorna i meter, il BPM, la posizione. Quando l'utente scrive un prompt AI, il bridge lo invia al plugin via WebSocket. Il plugin risponde immediatamente con 
+"thinking"
+ e lancia il thread AI.
+
+                
+
+                
+
+                    
+05
+
+                    
+Async AI Dispatch
+Ogni prompt AI viene eseguito su un 
+std::thread
+ dedicato. Il WebSocket handler non si blocca mai. La risposta arriva quando il provider risponde (da 200ms a 2s) e viene trasmessa direttamente alla UI. Se è già in corso una richiesta, nuove richieste vengono rifiutate con busy-rejection.
+
+                
+
+                
+
+                    
+06
+
+                    
+Ogni azione → Flight Recorder
+Parallelamente a tutto, 
+SessionManager
+ scrive ogni evento su disco in JSONL append-only. L'append è O(1) — nessun read-modify-write. Thread safety garantita da 
+juce::CriticalSection
+. Su SSD moderno ogni write è nell'ordine dei microsecondi.
+
+                
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+I Tre Livelli di Comunicazione con il DAW
+
+
+
+    
+
+        
+DAW Communication Levels
+
+        
+Tre livelli.
+Ogni DAW ha il suo.
+
+        
+La strategia a strati è la chiave: ogni DAW ottiene almeno il Livello 1 senza nessuna configurazione. Chi supporta OSC sblocca il controllo avanzato.
+
+        
+
+            
+
+                
+1
+
+                
+Zero Config · Tutti i DAW
+
+                
+getPlayHead()
+
+                
+L'API standard VST3/AU espone lo stato del transport direttamente al plugin. 
+Non richiede nessuna configurazione dall'utente
+ — nessun script, nessun plugin aggiuntivo, nessuna porta UDP da aprire. Se il DAW rispetta lo standard VST3/AU (praticamente tutti), funziona.
+Dati disponibili: 
+play/stop/recording, BPM, posizione in secondi e beats (PPQ), time signature, loop points
+. Limitazione: sola lettura — non puoi comandare il DAW, solo osservarlo.
+
+                
+
+                    
+Ableton Live 10/11/12
+
+                    
+Logic Pro X/11 (AU)
+
+                    
+REAPER · FL Studio · Cubase · Nuendo
+
+                    
+Studio One · Bitwig · GarageBand
+
+                    
+Qualsiasi DAW VST3/AU compliant
+
+                
+
+            
+
+            
+
+                
+2
+
+                
+Config 5 min · DAW Compatibili
+
+                
+OSC Bidirezionale
+
+                
+Per DAW che supportano OSC, il plugin può 
+anche scrivere
+: cambia volumi, muta tracce, setta BPM, controlla il transport. Dual-send: ogni comando viene inviato sia in formato AbletonOSC che REAPER, così funziona con entrambi senza configurazione aggiuntiva.
+Porta 9000 — ascolto messaggi in arrivo dal DAW. Porta 9001 — invio comandi al DAW. UDP perché l'audio non può aspettare TCP handshake. Supporta: 
+/live/song/*
+ (AbletonOSC), 
+/play /stop /record
+ (REAPER).
+
+                
+
+                    
+Ableton Live — via AbletonOSC (script Python)
+
+                    
+REAPER — OSC built-in, nessun extra
+
+                    
+Bitwig Studio — OSC built-in
+
+                    
+Ardour (Linux) — OSC built-in
+
+                
+
+            
+
+            
+
+                
+3
+
+                
+In sviluppo · Universale
+
+                
+MIDI CC Output
+
+                
+Ogni DAW accetta MIDI.
+ Questo terzo livello permetterà di controllare volume, mute, pan e parametri su qualsiasi DAW — anche quelli senza OSC — semplicemente mappando i MIDI CC nel DAW stesso (5 minuti di setup). Universale per definizione.
+Sarà il modo per dare controllo avanzato a Logic, FL Studio, Cubase, Studio One e tutti i DAW che non supportano OSC. Pianificato dopo la stabilizzazione OSC.
+
+                
+
+                    
+Logic Pro · FL Studio · Cubase
+
+                    
+Studio One · Nuendo · Pro Tools
+
+                    
+Qualsiasi DAW con MIDI input
+
+                
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+AI Engine — Come Funziona il Multi-Provider
+
+
+
+    
+
+        
+
+            
+AI Engine
+
+            
+6 provider.
+Un thread.
+Zero blocchi.
+
+            
+Ogni prompt AI viene eseguito su un thread dedicato via HTTP libcurl. Il WebSocket handler non si blocca mai — la UI rimane sempre reattiva.
+
+            
+
+                
+
+                    
+Step 1
+
+                    
+UI invia prompt via WebSocket
+
+                    
+Il messaggio JSON arriva al plugin: 
+{"type":"ai.prompt","text":"Come migliorare il kick?"}
+. Il WebSocket handler risponde immediatamente con 
+{"type":"ai.thinking"}
+ e lancia un 
+std::thread
+.
+
+                
+
+                
+
+                    
+Step 2
+
+                    
+AiEngine seleziona il provider
+
+                    
+Basandosi sul provider configurato (Ollama, Anthropic, OpenAI, ecc.), 
+AiEngine
+ costruisce la richiesta HTTP con 
+libcurl
+. Il prompt viene arricchito con il contesto della sessione corrente (BPM, meter, ultimi eventi JSONL).
+
+                
+
+                
+
+                    
+Step 3
+
+                    
+HTTP POST al provider
+
+                    
+La richiesta parte — da 200ms (Groq/Ollama locale) a 2s (provider cloud). Durante questo tempo il plugin continua a girare normalmente: meter, transport, WebSocket — tutto attivo. Il thread AI non blocca niente.
+
+                
+
+                
+
+                    
+Step 4
+
+                    
+Risposta → SessionManager → UI
+
+                    
+La risposta viene loggata completa nel flight recorder (
+ai_prompt
+ + 
+ai_response
+ con durata in ms) e poi inviata alla UI via WebSocket: 
+{"type":"ai.response","text":"..."}
+. BotFace passa a stato 
+success
+, poi torna 
+idle
+ dopo 2s.
+
+                
+
+            
+
+        
+
+        
+
+            
+6 Provider Supportati
+
+            
+Switcha
+in real-time.
+
+            
+Puoi cambiare provider nel mezzo di una sessione senza interrompere il flusso audio. Ogni provider usa la propria API HTTP — nessun SDK aggiuntivo richiesto.
+
+            
+
+                
+Ollama
+Local · HTTP localhost · llama3.2, mistral, ecc.
+LOCAL
+
+                
+Anthropic
+Claude Sonnet/Opus · x-api-key header · anthropic-version: 2023-06-01
+CLOUD
+
+                
+OpenAI
+GPT-4o · Bearer token · /v1/chat/completions
+CLOUD
+
+                
+Gemini
+Google AI · gemini-pro · generateContent API
+CLOUD
+
+                
+Groq
+OpenAI-compatible · llama3-70b · ultrafast inference
+CLOUD
+
+                
+OpenRouter
+Multi-model gateway · qualsiasi modello disponibile
+CLOUD
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+Flight Recorder — Memoria della Sessione
+
+
+
+    
+
+        
+Session Memory
+
+        
+Mentre il plugin è aperto,
+non si perde niente.
+
+        
+Ogni azione viene scritta su disco immediatamente con timestamp Unix al millisecondo. JSONL append-only significa che ogni evento è una riga aggiunta in coda — nessun read-modify-write, performance O(1) per evento, robustezza totale anche in caso di crash.
+
+        
+
+
+macOS
+   ~/Library/Application Support/
+WhyCremisi
+/
+
+Windows
+  %APPDATA%/
+WhyCremisi
+/
+
+Linux
+    ~/.config/
+WhyCremisi
+/
+  └── sessions/
+  │     └── 
+YYYYMMDD_HHMMSS
+/
+  │           ├── header.json    ← daw, version, started_at, ended_at
+  │           ├── events.jsonl   ← ogni evento, append-only
+  │           └── summary.json   ← scritto alla chiusura sessione
+  ├── current.json               ← snapshot LIVE aggiornato in tempo reale
+  └── memory.json                ← indice ultime 500 sessioni + stats
+
+        
+
+            
+
+                
+Formato evento base
+
+                
+Ogni riga JSONL
+
+                
+{
+  
+"ms"
+: 
+1778342859534
+,       
+← Unix ms
+
+  
+"elapsed_ms"
+: 
+12493
+,     
+← ms dall'apertura
+
+  
+"time"
+: 
+"9 May 2026 18:07:52"
+,
+  
+"type"
+: 
+"transport"
+,
+  
+"isPlaying"
+: 
+true
+,
+  
+"bpm"
+: 
+128.0
+,
+  
+"position_seconds"
+: 
+42.5
+,
+  
+"state"
+: 
+"PLAY"
+
+}
+
+            
+
+            
+
+                
+Evento AI completo
+
+                
+Prompt + Response
+
+                
+{
+  
+"type"
+: 
+"ai_prompt"
+,
+  
+"provider"
+: 
+"anthropic"
+,
+  
+"model"
+: 
+"claude-sonnet"
+,
+  
+"prompt"
+: 
+"Come migliorare il kick?"
+,
+  
+"prompt_chars"
+: 
+38
+
+}
+{
+  
+"type"
+: 
+"ai_response"
+,
+  
+"success"
+: 
+true
+,
+  
+"duration_ms"
+: 
+1847
+,
+  
+"response"
+: 
+"Kick manca di punch..."
+
+}
+
+            
+
+            
+
+                
+Tutti i tipi di evento
+
+                
+Cosa viene loggato
+
+                
+
+                    
+transport
+play/stop/rec, BPM, posizione, time sig
+
+                    
+ai_prompt
+testo completo del prompt, provider, model
+
+                    
+ai_response
+testo completo della risposta, durata ms
+
+                    
+daw_command
+comando inviato al DAW con parametri JSON
+
+                    
+osc
+indirizzo OSC e valore (rate-limited: 500ms)
+
+                    
+ws_connect
+connessione/disconnessione client UI
+
+                    
+parameter
+cambio parametro plugin (gain, ecc.)
+
+                    
+error
+errori con codice e messaggio
+
+                    
+note
+annotazioni libere della sessione
+
+                
+
+            
+
+            
+
+                
+current.json — snapshot live
+
+                
+Stato in tempo reale
+
+                
+{
+  
+"session_id"
+: 
+"20260509_180739"
+,
+  
+"status"
+: 
+"active"
+,
+  
+"elapsed_sec"
+: 
+847
+,
+  
+"total_events"
+: 
+124
+,
+  
+"transport"
+: {
+    
+"isPlaying"
+: 
+true
+,
+    
+"bpm"
+: 
+128.0
+,
+    
+"position"
+: 
+42.5
+
+  },
+  
+"counts"
+: {
+    
+"ai_prompts"
+: 
+3
+,
+    
+"osc"
+: 
+89
+,
+    
+"errors"
+: 
+0
+
+  }
+}
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+Protocollo WebSocket — Comunicazione Plugin ↔ UI
+
+
+
+    
+
+        
+protocol-json-v1
+
+        
+Il protocollo
+che muove tutto.
+
+        
+WebSocket RFC 6455 su porta 8080. SHA1 handshake implementato inline in C++ — nessuna dipendenza OpenSSL. Tutti i messaggi sono JSON con campo 
+type
+ che determina il routing.
+
+        
+
+            
+
+                
+Plugin → UI (outbound)
+
+                
+
+                    
+Plugin → UI
+plugin.init
+Primo messaggio dopo connessione. Invia versione, DAW rilevato, stato iniziale. Deve arrivare PRIMA di daw.transport (ordering critico per i test).
+
+                    
+Plugin → UI
+daw.transport
+BPM, isPlaying, isRecording, posizione, time signature. Inviato ogni volta che cambia stato (optimistic update immediato) + broadcast dal timer @30fps.
+
+                    
+Plugin → UI
+daw.meter
+RMS e PEAK in dB. Broadcast a 30fps dal juce::Timer. Aggiornato da processBlock() via atomic thread-safe.
+
+                    
+Plugin → UI
+ai.thinking
+Inviato immediatamente quando il thread AI parte. La UI mostra BotFace in stato "thinking".
+
+                    
+Plugin → UI
+ai.response
+Testo completo della risposta AI con provider e durata in ms. BotFace → success per 2s poi idle.
+
+                    
+Plugin → UI
+session.data
+Risposta a session.get. Contiene current.json + ultimi 200 eventi JSONL della sessione corrente.
+
+                    
+Plugin → UI
+session.event
+Push live per ogni evento importante (transport, daw_command, ai_prompt, ai_response) per la SessionPanel live view.
+
+                
+
+            
+
+            
+
+                
+UI → Plugin (inbound)
+
+                
+
+                    
+UI → Plugin
+ai.prompt
+Testo del prompt da inviare all'AI. Il plugin lancia il thread e risponde con ai.thinking entro pochi ms.
+
+                    
+UI → Plugin
+daw.command
+Comandi al DAW: play, stop, record, setVolume, setMute, setBPM. Il plugin li instrada via OSC dual-send.
+
+                    
+UI → Plugin
+session.get
+Richiede i dati della sessione corrente. Il plugin risponde con session.data (current.json + ultimi 200 eventi).
+
+                    
+UI → Plugin
+config.set
+Imposta configurazione: provider AI attivo, porte OSC, indirizzi target DAW.
+
+                
+
+                
+Esempio messaggio reale
+
+                
+{
+  
+"type"
+: 
+"daw.command"
+,
+  
+"command"
+: 
+"setVolume"
+,
+  
+"params"
+: {
+    
+"trackId"
+: 
+1
+,
+    
+"valueDb"
+: 
+-6.0
+
+  }
+}
+
+↓ Plugin instrada su OSC dual-send:
+
+AbletonOSC: /live/track/1/set/volume 0.50
+REAPER:     /track/1/volume 0.50
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+BotFace — L'Interfaccia Emotiva
+
+
+
+    
+
+        
+
+            
+BotFace Neural Engine
+
+            
+La faccia
+di WhyCremisi.
+
+            
+Non è decorativa. È il tuo indicatore di stato emotivo in tempo reale. Quando l'AI pensa, la faccia lo riflette. Quando c'è un errore, lo senti. 7 layer di animazione simultanei.
+
+            
+
+                
+Bob biologico
+ — y: [0, -3, 0] ogni 4s, easeInOut. Il plugin "respira".
+
+                
+Respiro
+ — scale: [1, 1.018, 1] ogni 3.5s. Combinato col bob dà l'effetto organico.
+
+                
+Eye blink
+ — ogni 5s, occhi si appiattiscono per 0.1s (path flattening SVG).
+
+                
+Pupil drift
+ — micro-saccadi ±1.5px casuali e lenti. Dà vita agli occhi.
+
+                
+Glow reattivo
+ — drop-shadow che pulsa con lo stato. Intensità varia da 12px a 20px.
+
+                
+Pulse rings
+ — anello che si espande outward ad ogni cambio stato, poi svanisce.
+
+                
+Stato estremo
+ — error: glitch flash ±3px + opacity. Success: glow burst 30px → 12px.
+
+            
+
+        
+
+        
+
+            
+9 Stati — Clicca per vedere
+
+            
+Ogni stato
+ha il suo colore.
+
+            
+
+                
+
+                
+IDLE
+
+            
+
+            
+
+                
+
+                    
+
+                    
+idle
+
+                    
+#00E5FF
+
+                    
+Default · in attesa
+
+                
+
+                
+
+                    
+
+                    
+listening
+
+                    
+#FFB000
+
+                    
+Input utente
+
+                
+
+                
+
+                    
+
+                    
+thinking
+
+                    
+#FFB000
+
+                    
+ai.prompt
+
+                
+
+                
+
+                    
+
+                    
+typing
+
+                    
+#00E5FF
+
+                    
+ai.stream
+
+                
+
+                
+
+                    
+
+                    
+success
+
+                    
+#00FFaa
+
+                    
+ai.response ok
+
+                
+
+                
+
+                    
+
+                    
+error
+
+                    
+#DC143C
+
+                    
+plugin.error
+
+                
+
+                
+
+                    
+
+                    
+loading
+
+                    
+#00E5FF
+
+                    
+init plugin
+
+                
+
+                
+
+                    
+
+                    
+advisory
+
+                    
+#FFB000
+
+                    
+AI suggerisce
+
+                
+
+                
+
+                    
+
+                    
+sad
+
+                    
+#4169E1
+
+                    
+WS disconnesso
+
+                
+
+            
+
+        
+
+    
+
+
+
+
+
+
+
+Compatibilità DAW Completa
+
+
+
+    
+DAW Compatibility Matrix
+
+    
+Funziona ovunque.
+Sempre almeno il Livello 1.
+
+    
+La strategia a livelli garantisce che nessun DAW rimanga escluso. Chi non ha OSC riceve comunque transport completo via getPlayHead().
+
+    
+
+        
+Ableton Live 10/11/12
+VST3
+OSC
+Livello 1 + 2
+AbletonOSC · script Python · setup 5 min
+
+        
+Logic Pro X/11
+AU
+Livello 1
+macOS only · no VST3 · solo getPlayHead()
+
+        
+REAPER
+VST3
+OSC
+Livello 1 + 2
+OSC built-in · Mac · Win · Linux
+
+        
+Bitwig Studio
+VST3
+OSC
+Livello 1 + 2
+OSC built-in · Mac · Win · Linux
+
+        
+FL Studio
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+
+        
+Cubase / Nuendo
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+
+        
+Studio One 6
+VST3
+Livello 1
+Mac · Win · futuro MIDI CC
+
+        
+GarageBand
+AU
+Livello 1
+macOS only · solo getPlayHead()
+
+        
+Pro Tools
+AAX
+In Sviluppo
+richiede Avid SDK · ultimo in roadmap
+
+        
+Ardour
+VST3
+OSC
+Livello 1 + 2
+Linux · OSC built-in
+
+        
+Reason 12
+VST3
+Livello 1
+Mac · Win
+
+        
+LMMS
+VST3
+Livello 1
+Linux · Win · Mac
+
+    
+
+
+
+
+
+
+
+Stack Tecnico e Stato Build
+
+
+
+    
+
+        
+Stack Tecnico
+
+        
+Costruito su
+fondamenta solide.
+
+        
+
+            
+Layer
+Tecnologia
+Versione
+
+            
+
+                
+Plugin C++
+JUCE Framework
+8.0.12
+
+                
+Build system
+CMake
+4.3.2
+
+                
+Compiler macOS
+AppleClang
+14
+
+                
+JSON C++
+nlohmann/json
+header-only
+
+                
+HTTP AI
+libcurl
+system
+
+                
+WebSocket
+RFC 6455 custom
+SHA1 inline
+
+                
+UI Framework
+React
+19
+
+                
+UI Build
+Vite
+8
+
+                
+Animazioni
+framer-motion
+12
+
+                
+Styling
+Tailwind CSS
+4
+
+                
+Font
+Syne + JetBrains Mono
+Google Fonts
+
+            
+
+        
+
+    
+
+    
+
+        
+Build Status · 09/05/2026
+
+        
+Stato attuale
+del progetto.
+
+        
+
+            
+Build macOS VST3 + AU + Standalone
+✓ OK
+
+            
+WebSocket Bridge 14/14 test
+✓ OK
+
+            
+getPlayHead() transport universale
+✓ OK
+
+            
+OSC Bridge AbletonOSC + REAPER
+✓ OK
+
+            
+AI Engine 6 provider async
+✓ OK
+
+            
+Session Memory flight recorder
+✓ OK
+
+            
+BotFace 9 stati + 7 layer anim.
+✓ OK
+
+            
+Timer 30fps meter broadcast
+✓ OK
+
+            
+SessionPanel live in React UI
+✓ OK
+
+            
+Build Windows MSVC
+⚠ Da testare
+
+            
+Build Linux GTK + WebKit
+⚠ Da testare
+
+            
+AAX Format Pro Tools
+WIP
+
+            
+MIDI CC Output Livello 3
+WIP
+
+            
+AI context injection (N eventi)
+WIP
+
+        
+
+    
+
+
+
+
+
+
+
+Il Team
+
+
+
+    
+The Team
+
+    
+Chi c'è dietro.
+
+    
+Tre persone, un plugin. Costruito con passione, caffè e sangue — da Sardegna al master bus di tutto il mondo.
+
+    
+
+        
+
+            
+WE
+
+            
+Founder · CEO · Producer
+
+            
+WhyEd
+
+            
+La mente e il cuore di WhyCremisi. Producer, ideatore del concept e CEO del progetto. Ha definito l'architettura completa — dal bridge WebSocket al design system cremisi/amber — e guida la visione di un plugin che è prima di tutto un layer di intelligenza sopra al DAW.
+
+            
+VST3/AU
+React UI
+Product Vision
+Music Production
+
+        
+
+        
+
+            
+CP
+
+            
+Co-developer · Backend C++
+
+            
+Carlo Piras
+
+            
+C++ e architettura backend. Ha contribuito all'OSC bridge, al SessionManager flight recorder e alla compatibilità Linux/cross-platform. Opera sul branch 
+aura
+ — il lato sistematico e robusto del progetto. Specializzato in build system e integrazione DAW.
+
+            
+C++/JUCE
+OSC Bridge
+Linux
+CMake
+
+        
+
+        
+
+            
+CF
+
+            
+QA Tester · DAW Integration
+
+            
+Carlo Figus
+
+            
+Testing e verifica dell'integrazione su DAW reali. Fondamentale nella fase QA su Ableton, REAPER e ambienti di produzione live. Il nostro occhio critico sul campo — se passa da lui, funziona davvero in una sessione reale, non solo nei test automatizzati.
+
+            
+QA Testing
+Ableton Live
+REAPER
+DAW Integration
+
+        
+
+    
+
+
+
+
+
+
+
+
+    
+Early Users
+
+    
+Dicono di noi.
+
+    
+
+        
+«Finalmente un plugin che 
+capisce cosa sto cercando
+ invece di darmi manopole da girare. Il flight recorder ha già salvato una sessione intera che avevo perso.»
+Marco V.
+Producer · Milano
+
+        
+«Il fatto che usi 
+getPlayHead() universale
+ senza nessuna configurazione è il motivo per cui uso WhyCremisi su Logic. Non ho toccato niente, funziona e basta.»
+Sarah K.
+Sound Designer · Berlin
+
+        
+«Ho switchato da Ollama ad Anthropic 
+nel mezzo di una sessione live
+. Zero interruzioni. Il thread audio non ha sentito niente. Architettura davvero impressionante.»
+DJ Rawbeats
+Live Act · Amsterdam
+
+    
+
+
+
+
+
+
+
+
+    
+Pricing
+
+    
+Semplice. Onesto.
+
+    
+Nessun vendor lock-in. Nessuna sorpresa. Ollama locale sempre gratis — la tua privacy è la priorità.
+
+    
+
+        
+Starter
+Free Beta
+€0
+VST3 + AU Beta Access
+Ollama Local (privacy-first)
+Flight recorder 50 sessioni
+getPlayHead() tutti i DAW
+Download Beta
+
+        
+Pro ★ Most Popular
+Creator
+€12
+/mese
+Tutti 6 AI provider cloud
+Session recorder illimitato
+AI context injection (ultimi N eventi)
+OSC dual-send Ableton + REAPER
+Supporto prioritario
+Get Pro
+
+        
+Enterprise
+Studio
+€29
+/mese
+Shared Session Memory (team)
+Pattern Detection AI
+MIDI CC Output universale
+SLA 99.9%
+Contact Sales
+
+    
+
+
+
+
+
+
+    
+
+        
+WHY
+CREMISI
+
+        
+
+            
+GitHub →
+
+            
+Cos'è
+
+            
+Come Funziona
+
+            
+AI Engine
+
+            
+Memoria
+
+            
+DAW Compat
+
+            
+Team
+
+        
+
+    
+
+    
+
+        branch: heartbroken-claude · build: 2026-05-10
+
+        JUCE 8.0.12 · React 19 · CMake 4.3.2
+
+        VST3 + AU + Standalone · 14/14 tests ✓
+
+        © 2026 WhyCremisi — WhyEd · Carlo Piras · Carlo Figus
+    
+
+
+
+
+
+
+    const items=['VST3 · AU · STANDALONE','GETPLAYHEAD() UNIVERSAL','14/14 TESTS PASSING','6 AI PROVIDERS ACTIVE','FLIGHT RECORDER JSONL · O(1)','ASYNC AI DISPATCH STD::THREAD','30FPS METER BROADCAST','JUCE 8.0.12 · REACT 19','OPEN BETA — FREE','BOTFACE 9 STATI · 7 LAYERS','WEBSOCKET RFC 6455 · PORTA 8080','OLLAMA LOCAL PRIVACY','HEARTBROKEN-CLAUDE BRANCH','SESSION MEMORY · 500 SESSIONI','OSC UDP DUAL-SEND','LUFS · RMS · PEAK METERS'];
+    const track=document.getElementById('ticker-track');
+    track.innerHTML=[...items,...items].map(t=>`<div class="tki"><div class="tkd"></div>${t}</div>`).join('');
+
+    const canvas=document.getElementById('wave-canvas'),ctx=canvas.getContext('2d');
+    let phase=0,animId;
+    function draw(){
+        canvas.width=canvas.offsetWidth;canvas.height=canvas.offsetHeight;
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        ctx.strokeStyle='#00d4f0';ctx.lineWidth=1.5;ctx.beginPath();
+        for(let x=0;x<canvas.width;x++){
+            const t=x/canvas.width;
+            const y=(canvas.height/2)+Math.sin((t*6+phase)*Math.PI*2)*7+Math.sin((t*2.7+phase*.6)*Math.PI*2)*3.5;
+            x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+        }
+        ctx.stroke();phase+=.015;animId=requestAnimationFrame(draw);
+    }
+    draw();
+
+    let tc=42.5;
+    setInterval(()=>{
+        tc+=.05;
+        const m=Math.floor(tc/60).toString().padStart(2,'0'),s=(tc%60).toFixed(1).padStart(4,'0');
+        document.getElementById('timer-id').innerText=`${m}:${s}`;
+        document.getElementById('bpm-id').innerText=(128+Math.sin(Date.now()/3000)*.05).toFixed(1);
+        const r1=58+Math.random()*22,r2=72+Math.random()*17,r3=50+Math.random()*15;
+        document.getElementById('m1').style.width=r1+'%';
+        document.getElementById('m2').style.width=r2+'%';
+        document.getElementById('m3').style.width=r3+'%';
+        document.getElementById('v1').innerText=`−${(30-r1*.25).toFixed(1)} dB`;
+        document.getElementById('v2').innerText=`−${(28-r2*.25).toFixed(1)} dB`;
+        document.getElementById('v3').innerText=`−${(16-r3*.04).toFixed(1)}`;
+    },120);
+
+    const msgs=[
+        {id:'claude-sonnet · 842ms',text:'Kick manca di punch sotto i 60Hz. +3dB shelving basso. Sidechain il reverb del mix.'},
+        {id:'gpt-4o · 620ms',text:'Compressione master: ratio 2:1, attack 10ms. Headroom di 3.1dB rilevato — ottimo.'},
+        {id:'ollama/llama3.2 · 1.1s',text:'BPM ottimale: 128.0. Analisi armonica. Frequenze medie leggermente dense a 800Hz.'},
+        {id:'gemini-pro · 790ms',text:'Pattern percussivo rilevato ogni 32 beat. Automazione volume consigliata sul buss.'}
+    ];
+    let mi=0;
+    function type(){
+        const m=msgs[mi%msgs.length];
+        document.getElementById('ai-provider').textContent=m.id;
+        let ci=0;const txt=document.getElementById('ai-text');txt.innerHTML='';
+        const iv=setInterval(()=>{
+            if(ci<m.text.length){txt.innerHTML=m.text.substring(0,ci+1)+'<span class="cursor"></span>';ci++;}
+            else{clearInterval(iv);setTimeout(()=>{mi++;type();},3200);}
+        },26);
+    }
+    type();
+
+    const bfData={
+        idle:{color:'#00d4f0',eyes:'M14 22 Q20 14 26 22 M34 22 Q40 14 46 22',mouth:'M18 38 Q30 46 42 38',label:'IDLE'},
+        listening:{color:'#FFB000',eyes:'M12 20 A4 4 0 0 0 20 20 A4 4 0 0 0 12 20 M32 20 A4 4 0 0 0 40 20 A4 4 0 0 0 32 20',mouth:'M20 38 Q30 40 40 38',label:'LISTENING'},
+        think:{color:'#ffba20',eyes:'M12 19 Q20 13 28 20 M32 20 Q40 13 48 19',mouth:'M20 38 Q30 36 40 38',label:'THINKING'},
+        typing:{color:'#00d4f0',eyes:'M16 20 Q20 16 24 20 M36 20 Q40 16 44 20',mouth:'M18 36 Q30 42 42 36',label:'TYPING'},
+        ok:{color:'#00E8A0',eyes:'M17 20 A3 3 0 1 0 23 20 A3 3 0 1 0 17 20 M37 20 A3 3 0 1 0 43 20 A3 3 0 1 0 37 20',mouth:'M15 36 Q30 50 45 36',label:'SUCCESS'},
+        err:{color:'#dc143c',eyes:'M14 25 Q20 17 26 25 M34 25 Q40 17 46 25',mouth:'M18 42 Q30 34 42 42',label:'ERROR'},
+        loading:{color:'#00d4f0',eyes:'M14 20 L22 20 M34 20 L42 20',mouth:'M20 38 Q30 39 40 38',label:'LOADING'},
+        advisory:{color:'#FFB000',eyes:'M12 19 Q20 13 28 20 M36 22 A3 3 0 1 0 42 22 A3 3 0 1 0 36 22',mouth:'M18 37 Q30 43 42 37',label:'ADVISORY'},
+        sad:{color:'#4169E1',eyes:'M14 23 Q20 17 26 23 M34 23 Q40 17 46 23',mouth:'M18 42 Q30 35 42 42',label:'SAD'}
+    };
+    function setBF(s){
+        const d=bfData[s]||bfData.idle;
+        document.getElementById('botface-ui').innerHTML=`
+            <circle cx="30" cy="30" r="26" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+            <circle cx="30" cy="30" r="23" fill="none" stroke="${d.color}" stroke-width="0.5" stroke-dasharray="2 4"/>
+            <path d="${d.eyes}" fill="none" stroke="${d.color}" stroke-width="3" stroke-linecap="round"/>
+            <path d="${d.mouth}" fill="none" stroke="${d.color}" stroke-width="2.5" stroke-linecap="round"/>`;
+        const lbl=document.getElementById('bf-state-label');
+        if(lbl){lbl.textContent=d.label;lbl.style.color=d.color;}
+    }
+    setBF('idle');
+
+    document.addEventListener('visibilitychange',()=>{document.hidden?cancelAnimationFrame(animId):draw();});
+
+
+
+
+
+

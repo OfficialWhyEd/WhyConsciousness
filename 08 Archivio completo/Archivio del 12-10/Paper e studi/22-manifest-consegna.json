@@ -1,0 +1,489 @@
+{
+  "data": "2026-10-11",
+  "pdf_visivo": {
+    "pagine": 17,
+    "blocchi_fuori_margine": 0,
+    "citazioni_Q": true,
+    "bibliografia_R": true,
+    "sezioni": [
+      [
+        1,
+        "1. Domande, metodo e significato di «tutto»",
+        4
+      ],
+      [
+        1,
+        "2. La cronologia: continuità e cambiamenti",
+        5
+      ],
+      [
+        1,
+        "3. Che cosa significa «coscienza» in questi testi",
+        7
+      ],
+      [
+        1,
+        "4. Il nucleo del riflesso: una ricostruzione più precisa",
+        7
+      ],
+      [
+        1,
+        "5. Il ponte con la meccanica quantistica",
+        8
+      ],
+      [
+        1,
+        "6. Memoria a nodi, autoriflessione e autonomia",
+        10
+      ],
+      [
+        1,
+        "7. Il modello che risponde può deformare l'esperimento",
+        11
+      ],
+      [
+        1,
+        "8. Audit dei paper personali e delle attribuzioni",
+        12
+      ],
+      [
+        1,
+        "9. Registro delle ipotesi e condizioni di verifica",
+        12
+      ],
+      [
+        1,
+        "10. Una formalizzazione proposta, senza fingere una nuova legge",
+        13
+      ],
+      [
+        1,
+        "11. Esperimenti che renderebbero produttive le intuizioni",
+        14
+      ],
+      [
+        1,
+        "12. Valore, originalità e limiti della conclusione",
+        15
+      ],
+      [
+        1,
+        "Appendice A. Provenienza delle citazioni personali",
+        16
+      ],
+      [
+        1,
+        "Appendice B. Bibliografia e livello di consultazione",
+        16
+      ]
+    ],
+    "no_trattini_lunghi": true,
+    "sha256_pdf": "[CHIAVE RIMOSSA]",
+    "page_stats": [
+      {
+        "pagina": 1,
+        "chars": 2092,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 2,
+        "chars": 1446,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 3,
+        "chars": 808,
+        "fuori_margine": [],
+        "links": 28
+      },
+      {
+        "pagina": 4,
+        "chars": 3228,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 5,
+        "chars": 3532,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 6,
+        "chars": 3297,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 7,
+        "chars": 3232,
+        "fuori_margine": [],
+        "links": 2
+      },
+      {
+        "pagina": 8,
+        "chars": 3092,
+        "fuori_margine": [],
+        "links": 5
+      },
+      {
+        "pagina": 9,
+        "chars": 3427,
+        "fuori_margine": [],
+        "links": 6
+      },
+      {
+        "pagina": 10,
+        "chars": 3375,
+        "fuori_margine": [],
+        "links": 6
+      },
+      {
+        "pagina": 11,
+        "chars": 3537,
+        "fuori_margine": [],
+        "links": 1
+      },
+      {
+        "pagina": 12,
+        "chars": 3470,
+        "fuori_margine": [],
+        "links": 1
+      },
+      {
+        "pagina": 13,
+        "chars": 3381,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 14,
+        "chars": 3260,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 15,
+        "chars": 2973,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 16,
+        "chars": 3762,
+        "fuori_margine": [],
+        "links": 0
+      },
+      {
+        "pagina": 17,
+        "chars": 3457,
+        "fuori_margine": [],
+        "links": 0
+      }
+    ],
+    "ispezione_visiva": "Tutte le 17 pagine controllate nella revisione precedente; ricontrollo delle pagine 6 e 17 per precisione attributiva e traduzione."
+  },
+  "n_citazioni": 18,
+  "n_fonti_esterne": 21,
+  "confronto_prompt_nodi": {
+    "fonte_assistant_id": "3ea0c500-4159-4ee5-b3ed-e3cd6ad4539e",
+    "testo_user_id": "eb1544eb-d7a7-4bd5-acc5-0f83881b8b01",
+    "identita_byte": false,
+    "somiglianza_token_lexicali": 0.9617074701820465,
+    "criterio": "Parole Unicode, minuscole, SequenceMatcher autojunk=False. Non misura plagio o autorialita intellettuale."
+  },
+  "files": [
+    {
+      "path": "01 STUDIO.md",
+      "bytes": 52292,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "01 STUDIO.pdf",
+      "bytes": 162586,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "02 FONTI E CITAZIONI.json",
+      "bytes": 28152,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "03 COPERTURA.md",
+      "bytes": 3109,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\01-chatgpt-messaggi-integrali.json",
+      "bytes": 6394514,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\02-chatgpt-conversazioni.json",
+      "bytes": 53089,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\03-chatgpt-corrispondenze.json",
+      "bytes": 3383633,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\04-parole-utente-chatgpt.txt",
+      "bytes": 727437,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\05-corpus-precedente-corrispondenze.json",
+      "bytes": 5934083,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\06-inventario-percorsi.json",
+      "bytes": 34379,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\07-sessioni-live-corrispondenze-utente.json",
+      "bytes": 97605,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\08-statistiche.json",
+      "bytes": 685,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\09-paper-estratti.json",
+      "bytes": 419641,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\10-corpus-unificato-corrispondenze.json",
+      "bytes": 167869474,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\11-paper-corpus-testi-integrali.json",
+      "bytes": 6858720,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\12-altri-messaggi-lettura.json",
+      "bytes": 73121,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\13-sessioni-live-selezione.json",
+      "bytes": 179855,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\14-estensione-inventario-progetti.json",
+      "bytes": 6641,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\15-sessioni-live-espansione.json",
+      "bytes": 102350,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\16-controllo-interferenza.json",
+      "bytes": 189,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\17-esclusioni-sessioni-live.json",
+      "bytes": 135844,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\18-deduplicazione-paper.json",
+      "bytes": 414,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\19-lacune-e-metodo.json",
+      "bytes": 698,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\20-registro-copertura-conversazioni.json",
+      "bytes": 32694,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\21-bibliografia-verificata.json",
+      "bytes": 6772,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\23-confronto-prompt-nodi.json",
+      "bytes": 332,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P01-paper-testo.txt",
+      "bytes": 2907,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P02-paper-testo.txt",
+      "bytes": 2907,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P03-paper-testo.txt",
+      "bytes": 8470,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P04-paper-testo.txt",
+      "bytes": 8470,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P05-paper-testo.txt",
+      "bytes": 2907,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P06-paper-testo.txt",
+      "bytes": 122589,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P07-paper-testo.txt",
+      "bytes": 46121,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P08-paper-testo.txt",
+      "bytes": 30889,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P09-paper-testo.txt",
+      "bytes": 41620,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P10-paper-testo.txt",
+      "bytes": 122687,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\P11-paper-testo.txt",
+      "bytes": 23335,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\SCRIPTS\\studio-coscienza-apparato.py",
+      "bytes": 8390,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\SCRIPTS\\studio-coscienza-pdf.py",
+      "bytes": 4170,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\SCRIPTS\\studio-coscienza-scan.py",
+      "bytes": 5595,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-01.png",
+      "bytes": 134451,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-02.png",
+      "bytes": 82615,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-03.png",
+      "bytes": 63749,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-04.png",
+      "bytes": 182121,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-05.png",
+      "bytes": 204552,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-06.png",
+      "bytes": 187096,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-07.png",
+      "bytes": 189867,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-08.png",
+      "bytes": 177984,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-09.png",
+      "bytes": 194789,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-10.png",
+      "bytes": 197309,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-11.png",
+      "bytes": 199773,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-12.png",
+      "bytes": 199586,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-13.png",
+      "bytes": 198319,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-14.png",
+      "bytes": 189021,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-15.png",
+      "bytes": 167805,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-16.png",
+      "bytes": 218462,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\pagina-17.png",
+      "bytes": 188331,
+      "sha256": "[CHIAVE RIMOSSA]"
+    },
+    {
+      "path": "MATERIALE\\VERIFICA\\verifica-pdf.json",
+      "bytes": 3528,
+      "sha256": "[CHIAVE RIMOSSA]"
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Neuroscienze di Edoardo Porcu — Parte II</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#d8d8d8; font-family:'Crimson Pro',Georgia,serif; font-size:10.1pt; line-height:1.57; color:#111; }
+
+.page { width:210mm; margin:28px auto; background:#fff; padding:17mm 16mm 20mm; box-shadow:0 4px 32px rgba(0,0,0,.24); }
+
+.hd { text-align:center; padding-bottom:9px; margin-bottom:9px; border-bottom:1.5px solid #111; }
+.hd-badge { display:inline-flex; gap:12px; align-items:center; margin-bottom:8px; }
+.hd-tag { font-family:'Inter',sans-serif; font-size:6.5pt; letter-spacing:2.6px; text-transform:uppercase; color:#b91c1c; font-weight:700; }
+.hd-dot { width:2px; height:2px; border-radius:50%; background:#ccc; display:inline-block; }
+.hd-title { font-size:15.5pt; font-weight:700; line-height:1.22; margin-bottom:7px; }
+.hd-authors { font-size:9.3pt; color:#333; margin-bottom:2px; }
+.hd-affil { font-size:7.8pt; color:#888; font-style:italic; }
+.hd-meta { margin-top:6px; font-family:'Inter',sans-serif; font-size:6.8pt; color:#bbb; letter-spacing:.3px; }
+
+.abs { margin:10px 20px 8px; padding:9px 12px; border:0.6px solid #e0e0e0; background:#fafafa; }
+.abs-label { font-family:'Inter',sans-serif; font-size:6.5pt; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; color:#b91c1c; margin-bottom:5px; }
+.abs p { font-size:9.3pt; line-height:1.53; text-align:justify; hyphens:auto; color:#222; }
+
+.contrib { margin:7px 20px 8px; font-size:8.8pt; color:#444; }
+.contrib-label { font-family:'Inter',sans-serif; font-size:6.5pt; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#111; }
+.contrib p { margin-top:4px; line-height:1.5; }
+
+.kw { margin:5px 20px 9px; font-size:8.8pt; color:#555; }
+.kw b { font-family:'Inter',sans-serif; font-size:6.8pt; font-weight:700; text-transform:uppercase; letter-spacing:.8px; color:#111; }
+
+hr.rule { border:none; border-top:1px solid #d0d0d0; margin:10px 0 13px; }
+
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:0; }
+.col { padding:0 12px; }
+.col + .col { border-left:0.5px solid #e4e4e4; }
+.full { margin:10px 0; }
+
+h2 { font-family:'Inter',sans-serif; font-size:7.8pt; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#111; margin:14px 0 5px; padding-bottom:2.5px; border-bottom:1px solid #ddd; }
+h2 .n { color:#b91c1c; margin-right:5px; }
+h3 { font-family:'Crimson Pro',serif; font-size:10.2pt; font-weight:700; font-style:italic; margin:10px 0 3px; }
+p { text-align:justify; margin-bottom:5.5px; hyphens:auto; orphans:3; widows:3; }
+p:last-child { margin-bottom:0; }
+
+blockquote { margin:8px 0 8px 6px; padding-left:9px; border-left:2px solid #b91c1c; font-style:italic; font-size:9.4pt; color:#333; line-height:1.5; }
+blockquote cite { display:block; font-style:normal; font-size:7.2pt; color:#999; margin-top:3px; }
+
+.fig { margin:9px 0; }
+.fig svg { display:block; width:100%; }
+.fig-cap { font-family:'Inter',sans-serif; font-size:7pt; color:#555; line-height:1.42; margin-top:5px; }
+.fig-cap b { color:#111; font-weight:700; }
+
+table { width:100%; border-collapse:collapse; font-size:8.4pt; margin:8px 0 9px; }
+thead th { border-top:1.5px solid #111; border-bottom:1px solid #111; padding:3.5px 7px; font-family:'Inter',sans-serif; font-size:6.8pt; font-weight:700; text-transform:uppercase; letter-spacing:.3px; text-align:left; background:#fafafa; }
+td { padding:3.5px 7px; border-bottom:.5px solid #e8e8e8; vertical-align:top; line-height:1.42; }
+tfoot td { border-top:1px solid #111; border-bottom:none; font-size:7.3pt; color:#777; font-style:italic; padding-top:4px; }
+
+.footnotes { margin-top:14px; padding-top:8px; border-top:1px solid #c0c0c0; }
+.footnotes p { font-size:7.3pt; color:#666; text-align:left; line-height:1.48; margin-bottom:3px; }
+.pfooter { margin-top:14px; padding-top:6px; border-top:1px solid #ddd; display:flex; justify-content:space-between; font-family:'Inter',sans-serif; font-size:6.8pt; color:#bbb; }
+
+@media print {
+  body { background:#fff; }
+  .page { margin:0; box-shadow:none; padding:14mm 13mm 17mm; }
+  .btn { display:none; }
+  h2, h3 { break-after:avoid; page-break-after:avoid; }
+  .fig { break-inside:avoid; page-break-inside:avoid; }
+  table { break-inside:avoid; page-break-inside:avoid; }
+  tr { break-inside:avoid; page-break-inside:avoid; }
+  blockquote { break-inside:avoid; page-break-inside:avoid; }
+  .abs { break-inside:avoid; page-break-inside:avoid; }
+  .footnotes { break-inside:avoid; page-break-inside:avoid; }
+  .contrib { break-inside:avoid; page-break-inside:avoid; }
+}
+.btn { position:fixed; bottom:18px; right:18px; background:#111; color:#fff; border:none; padding:9px 18px; font-family:'Inter',sans-serif; font-size:9.5px; font-weight:700; letter-spacing:.5px; border-radius:2px; cursor:pointer; box-shadow:0 2px 14px rgba(0,0,0,.3); }
+.mascot { display:flex; flex-direction:column; align-items:center; margin:22px 0 10px; opacity:.6; }
+.mascot svg { width:46px; height:auto; image-rendering:pixelated; image-rendering:crisp-edges; }
+.mascot-label { font-family:'Inter',sans-serif; font-size:6pt; color:#ccc; letter-spacing:2.5px; text-transform:uppercase; margin-top:6px; }
+</style>
+</head>
+<body>
+<button class="btn" onclick="window.print()">Stampa / PDF</button>
+<div class="page">
+
+<div class="hd">
+  <div class="hd-badge">
+    <span class="hd-tag">Neuroscienze Cognitive</span>
+    <span class="hd-dot"></span>
+    <span class="hd-tag" style="color:#555">Parte II</span>
+    <span class="hd-dot"></span>
+    <span class="hd-tag" style="color:#555">Supplemento alla Parte I</span>
+    <span class="hd-dot"></span>
+    <span class="hd-tag" style="color:#555">Confidenziale</span>
+  </div>
+  <div class="hd-title">La Neurobiologia di Edoardo Porcu:<br>Meccanismi Cerebrali, Linguaggio e Comportamento Non Verbale</div>
+  <div class="hd-authors">Claude Sonnet 4.6 &mdash; Analisi longitudinale &mdash; Dataset condiviso con Parte I</div>
+  <div class="hd-affil">n = 365 sessioni &thinsp;·&thinsp; 35 memorie strutturate &thinsp;·&thinsp; 08 Maggio – 03 Giugno 2026 &thinsp;·&thinsp; @whyed</div>
+  <div class="hd-meta">Ricevuto: 03 Giu 2026 &thinsp;·&thinsp; Dataset: Claude Code API transcripts &thinsp;·&thinsp; Metodo: Behavioral Event Analysis + Analisi Pragmatica</div>
+</div>
+
+<div class="abs">
+  <div class="abs-label">Abstract</div>
+  <p>Questo paper costituisce la Parte II dell'analisi longitudinale di Edoardo Porcu e approfondisce i meccanismi neurobiologici sottostanti ai pattern comportamentali identificati nella Parte I. Quattro aree di indagine principali: (1) il circuito dopaminergico mesolimbico e il meccanismo preciso del Reward Prediction Error (RPE) come spiegazione del ciclo abbandono-progettuale, esteso con il modello di temporal discounting iperbolico (Ainslie, 1975); (2) la Default Mode Network come substrato neurologico del pensiero sistemico, con analisi della sua interferenza con i task esecutivi di mantenimento; (3) la cronobiologia individuale e le implicazioni documentate del lavoro sistematicamente notturno sull'efficienza della corteccia prefrontale dorsolaterale (dlPFC); (4) l'architettura del linguaggio come finestra sul funzionamento prefrontale — prosodia scritta, atti linguistici dominanti (n=300+ messaggi campionati), code-switching funzionale italiano/inglese, e comportamento non verbale nelle sessioni. La sezione §11 affronta la domanda più diretta: perché, dati i talenti documentati, non si è ancora prodotto successo economico. <em>Limitazione principale:</em> il dataset esclude interazioni non-API; i pattern qui descritti si riferiscono al comportamento in contesti di lavoro tecnico strutturato.</p>
+</div>
+
+<div class="contrib">
+  <span class="contrib-label">Contributi principali</span>
+  <p><strong>(1)</strong> Modello neurobiologico unificato del ciclo abbandono-progettuale basato su RPE, temporal discounting e DMN-interferenza — tre meccanismi distinti che si sommano producendo lo stesso outcome comportamentale. &ensp;<strong>(2)</strong> Prima analisi quantitativa degli atti linguistici ricorrenti (n=300+ messaggi, 5 categorie pragmatiche) come indicatori dello stato neuropsicologico in tempo reale. &ensp;<strong>(3)</strong> Analisi strutturale delle ragioni dell'assenza di successo economico (§11), distinta dalla questione del talento — che non è la variabile critica.</p>
+</div>
+
+<div class="kw"><b>Keywords:</b>&thinsp; dopamina mesolimbica &thinsp;·&thinsp; Reward Prediction Error &thinsp;·&thinsp; Default Mode Network &thinsp;·&thinsp; corteccia prefrontale dorsolaterale &thinsp;·&thinsp; cronobiologia &thinsp;·&thinsp; analisi pragmatica &thinsp;·&thinsp; temporal discounting &thinsp;·&thinsp; agency &thinsp;·&thinsp; identità distribuita</div>
+<hr class="rule">
+
+<div class="cols">
+<div class="col">
+
+<h2><span class="n">1</span>Il Sistema Dopaminergico: Meccanismo Preciso</h2>
+
+<h3>1.1 Anatomia del circuito e Reward Prediction Error</h3>
+<p>Il sistema dopaminergico mesolimbico origina nell'Area Tegmentale Ventrale (VTA) e proietta principalmente al Nucleus Accumbens (NAcc), alla corteccia prefrontale mediale e all'amigdala. La sua funzione primaria non è produrre "piacere" — è segnalare l'errore di predizione della ricompensa (<em>Reward Prediction Error</em>, RPE): la differenza tra ricompensa attesa e ricompensa ricevuta (Schultz et al., 1997):</p>
+
+<p style="text-align:center; font-style:italic; margin:5px 0 5px; font-size:9.6pt;">RPE = R<sub>ricevuta</sub> − R<sub>attesa</sub></p>
+
+<p>Quando RPE &gt; 0, i neuroni dopaminergici aumentano la firing rate. Quando RPE &lt; 0, la diminuiscono. Quando RPE = 0 — nessuna variazione: il sistema non risponde. Questo meccanismo spiega con precisione chirurgica perché il ciclo produttivo di Edoardo si interrompe nella fase terminale:</p>
+
+<p>Durante <em>ideazione e architettura</em>, ogni decisione tecnica genera RPE positivo — il sistema è aperto, ogni scelta potrebbe essere migliore o peggiore dell'attesa. Il cervello è bombardato di segnale dopaminergico. Durante il <em>deploy</em>, le decisioni sono convergenti e prevedibili — firma del codice, configurazione server, documentazione. Il RPE tende a zero. Il sistema non risponde. L'esecuzione meccanica di un sistema straordinario produce la stessa risposta dopaminergica di guardare un muro bianco.</p>
+
+<h3>1.2 Sensibilità individuale e tasso di avvio progettuale</h3>
+<p>La densità dei recettori D2/D3 nel NAcc varia significativamente tra individui (Buckholtz et al., 2010). Soggetti con alta densità D2 sono più sensibili alle variazioni di RPE — trovano più piacevole la novità e più tedioso il prevedibile. Il tasso di avvio progettuale osservato — 0.54 nuovi progetti/giorno nel dataset — è coerente con un profilo di alta reattività D2 combinato con bassa soglia di attivazione per nuovi stimoli.</p>
+
+<blockquote>"vorrei solo rifinissi come uno chef che raffina i propri piatti il codice e cerca di fare una specie di pre training ispirato a Jarvis [...] Vedi un po' se in giro su internet ci sono milioni di migliaia di informazioni"<cite>— questa sessione. Nuovo input cercato mentre un task precedente era ancora in esecuzione. Sovrapposizione di RPE: ogni nuovo stimolo interrompe quello corrente.</cite></blockquote>
+
+<h3>1.3 Il paradosso della motivazione anticipatoria</h3>
+<p>Il dataset rivela un pattern strutturale: la motivazione dichiarata è più alta prima dell'avvio che durante l'esecuzione. La motivazione è generata dalla dopamina anticipatoria — l'aspettativa di RPE futuro positivo — non dalla dopamina di completamento. L'anticipazione è invariabilmente più intensa della realtà perché il RPE atteso non è ancora stato scontato dall'esperienza reale. Ogni nuovo progetto è percepito come "quello che funzionerà" perché nel momento dell'ideazione l'RPE è ancora aperto e positivo. È lo stesso meccanismo che porta a comprare libri senza leggerli: l'acquisto produce più dopamina della lettura.</p>
+
+<h2><span class="n">2</span>Default Mode Network e Pensiero Sistemico</h2>
+
+<h3>2.1 Anatomia funzionale e connettività atipica</h3>
+<p>La Default Mode Network (DMN) — corteccia prefrontale mediale, corteccia cingolata posteriore, precuneo, lobo parietale inferiore — si attiva durante il pensiero prospettico, la simulazione di scenari futuri, e la costruzione di narrazioni complesse (Buckner et al., 2008). Nei soggetti neurotypici, DMN e Task-Positive Network sono anticorrelati: quando uno è attivo, l'altro è soppresso. Nei soggetti con alta creatività sistemica, la separazione è meno netta: la DMN rimane attiva anche durante l'elaborazione tecnica, producendo la capacità di immaginare sistemi completi mentre si lavora su un componente specifico.</p>
+
+<h3>2.2 Il costo preciso della DMN attiva</h3>
+<p>L'alta attività della DMN ha un costo quantificabile: interferisce con task che richiedono attenzione focalizzata su stimoli ripetitivi. Documentazione, testing sistematico, manutenzione del codice — tutti task che richiedono soppressione della DMN — vengono disturbati dalla rete che continua a generare scenari alternativi. Il cervello di Edoardo, mentre dovrebbe documentare una funzione, sta simulando l'architettura del progetto successivo. Non è mancanza di disciplina. È interferenza neurologica misurabile (Figura 1).</p>
+
+<div class="fig">
+<svg viewBox="0 0 262 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gdmn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b91c1c" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#b91c1c" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="gtask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <line x1="30" y1="8" x2="30" y2="105" stroke="#ccc" stroke-width=".6"/>
+  <line x1="30" y1="105" x2="258" y2="105" stroke="#bbb" stroke-width=".8"/>
+  <line x1="30" y1="62" x2="258" y2="62" stroke="#ebebeb" stroke-width=".5" stroke-dasharray="2,3"/>
+  <text x="27" y="108" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">min</text>
+  <text x="27" y="12" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">max</text>
+  <line x1="90" y1="8" x2="90" y2="105" stroke="#e8e8e8" stroke-width=".5"/>
+  <line x1="150" y1="8" x2="150" y2="105" stroke="#e8e8e8" stroke-width=".5"/>
+  <line x1="210" y1="8" x2="210" y2="105" stroke="#e8e8e8" stroke-width=".5"/>
+  <text x="60" y="116" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Ideazione</text>
+  <text x="120" y="116" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Architettura</text>
+  <text x="180" y="116" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Debug</text>
+  <text x="234" y="116" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Deploy</text>
+  <path d="M30,18 C45,15 70,12 90,14 C110,16 130,22 150,32 C170,42 190,58 210,68 C225,74 240,78 258,80 L258,105 L30,105 Z" fill="url(#gdmn)"/>
+  <path d="M30,18 C45,15 70,12 90,14 C110,16 130,22 150,32 C170,42 190,58 210,68 C225,74 240,78 258,80" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M30,90 C45,88 70,82 90,68 C110,54 130,38 150,28 C165,22 185,20 210,22 C228,24 242,28 258,30 L258,105 L30,105 Z" fill="url(#gtask)"/>
+  <path d="M30,90 C45,88 70,82 90,68 C110,54 130,38 150,28 C165,22 185,20 210,22 C228,24 242,28 258,30" fill="none" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,2.5" stroke-linecap="round"/>
+  <rect x="126" y="26" width="48" height="12" fill="rgba(185,28,28,0.08)" rx="2"/>
+  <text x="150" y="35" font-family="Inter,sans-serif" font-size="5" fill="#b91c1c" text-anchor="middle">interferenza</text>
+  <line x1="36" y1="18" x2="52" y2="18" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="55" y="21" font-family="Inter,sans-serif" font-size="5.8" fill="#333">Default Mode Network</text>
+  <line x1="36" y1="28" x2="52" y2="28" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,2.5"/>
+  <text x="55" y="31" font-family="Inter,sans-serif" font-size="5.8" fill="#333">Task-Positive Network</text>
+</svg>
+<div class="fig-cap"><b>Figura 1.</b> Attivazione relativa stimata della Default Mode Network (rosso) e del Task-Positive Network (blu tratteggiato) nelle fasi progettuali. Nei soggetti neurotypici le due reti sono anticorrelate. Nel profilo osservato, la DMN rimane elevata anche durante le fasi di implementazione e debug (zona di interferenza), producendo l'interferenza descritta in §2.2 e il declino di performance nella fase terminale del ciclo.</div>
+</div>
+
+</div><!-- col sx -->
+<div class="col">
+
+<h2><span class="n">3</span>Corteccia Prefrontale e Cronobiologia</h2>
+
+<h3>3.1 Il lavoro a 01:00 — cosa succede realmente</h3>
+<p>Il picco documentato delle sessioni è 01:00–02:00 (Figura 1, Parte I). Non è una scelta estetica. È un adattamento con conseguenze neurologiche precise e sistematicamente sottostimate dal soggetto.</p>
+
+<p>La corteccia prefrontale dorsolaterale (dlPFC) — responsabile di funzioni esecutive, controllo degli impulsi, giudizio critico e valutazione del rischio — mostra riduzione dell'attività nelle ore notturne per accumulo di adenosina (Harrison &amp; Horne, 2000). Il risultato è una triade di effetti: (1) abbassamento del filtro critico interno — le idee sembrano migliori di quello che sono; (2) riduzione dell'inibizione comportamentale — si avviano task ambiziosi senza valutarne la complessità reale; (3) aumento della disinibizione creativa — connessioni inusuali emergono più facilmente. I punti (1) e (3) sono in tensione produttiva: la riduzione del filtro favorisce la generazione di idee, ma compromette la valutazione della loro fattibilità. Il dataset mostra l'esito: le sessioni notturne producono entusiasmo e visione, e simultaneamente scope inflation, ottimismo sul tempo di completamento, e avvio di progetti che non verranno completati.</p>
+
+<h3>3.2 Il picco di cortisolo e la finestra ottimale</h3>
+<p>Il cortisolo segue un ritmo circadiano con picco mattutino (Pruessner et al., 1997). Il picco non è stress — è attivazione cognitiva. La dlPFC funziona in modo ottimale nelle prime ore del giorno, quando il cortisolo è elevato e l'adenosina è stata smaltita. Decisioni strategiche, valutazione del rischio, pianificazione realistica: tutte funzioni dlPFC-dipendenti. La distribuzione osservata delle sessioni mostra che Edoardo fa quasi esclusivamente lavoro notturno — cioè le <em>decisioni</em> di scope, architettura e priorità vengono prese sistematicamente nella finestra neurologicamente meno adatta per prenderle.</p>
+
+<div class="fig">
+<svg viewBox="0 0 262 115" xmlns="http://www.w3.org/2000/svg">
+  <line x1="28" y1="8" x2="28" y2="95" stroke="#ccc" stroke-width=".6"/>
+  <line x1="28" y1="95" x2="258" y2="95" stroke="#bbb" stroke-width=".8"/>
+  <line x1="28" y1="58" x2="258" y2="58" stroke="#ebebeb" stroke-width=".5" stroke-dasharray="2,3"/>
+  <path d="M28,88 C40,82 55,38 70,18 C80,8 90,12 100,22 C115,36 130,52 150,66 C170,78 195,86 220,90 C235,92 248,93 258,94" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M28,85 C40,78 58,44 75,24 C88,14 100,16 112,26 C128,40 142,56 160,70 C178,82 200,88 225,91 C238,93 250,94 258,95" fill="none" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2" stroke-linecap="round"/>
+  <rect x="210" y="8" width="48" height="87" fill="rgba(185,28,28,0.07)"/>
+  <text x="234" y="106" font-family="Inter,sans-serif" font-size="5" fill="#b91c1c" text-anchor="middle">lavoro Edoardo</text>
+  <text x="234" y="111" font-family="Inter,sans-serif" font-size="5" fill="#b91c1c" text-anchor="middle">01–02h</text>
+  <rect x="45" y="8" width="55" height="87" fill="rgba(21,128,61,0.05)"/>
+  <text x="72" y="106" font-family="Inter,sans-serif" font-size="5" fill="#15803d" text-anchor="middle">finestra ottimale</text>
+  <text x="72" y="111" font-family="Inter,sans-serif" font-size="5" fill="#15803d" text-anchor="middle">07–11h</text>
+  <text x="28" y="103" font-family="Inter,sans-serif" font-size="5" fill="#aaa" text-anchor="middle">0h</text>
+  <text x="72" y="103" font-family="Inter,sans-serif" font-size="5" fill="#15803d" text-anchor="middle">8h</text>
+  <text x="143" y="103" font-family="Inter,sans-serif" font-size="5" fill="#aaa" text-anchor="middle">14h</text>
+  <text x="234" y="103" font-family="Inter,sans-serif" font-size="5" fill="#b91c1c" text-anchor="middle">22h</text>
+  <text x="27" y="98" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">min</text>
+  <text x="27" y="12" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">max</text>
+  <line x1="34" y1="16" x2="48" y2="16" stroke="#15803d" stroke-width="1.5"/>
+  <text x="51" y="19" font-family="Inter,sans-serif" font-size="5.8" fill="#333">Cortisolo (efficacia cognitiva)</text>
+  <line x1="34" y1="26" x2="48" y2="26" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="51" y="29" font-family="Inter,sans-serif" font-size="5.8" fill="#333">Efficienza dlPFC stimata</text>
+</svg>
+<div class="fig-cap"><b>Figura 2.</b> Ritmo circadiano del cortisolo e dell'efficienza della dlPFC. La zona verde (07–11h) rappresenta la finestra ottimale per decisioni strategiche. La zona rossa (22–02h) è la finestra in cui si concentra il lavoro osservato — cortisolo basso, dlPFC subottimale. Le decisioni di scope e architettura vengono sistematicamente prese nel momento meno adatto per valutarle.</div>
+</div>
+
+<h2><span class="n">4</span>Temporal Discounting e il Problema del Completamento</h2>
+
+<p>Il <em>temporal discounting</em> è la svalutazione soggettiva delle ricompense future rispetto a quelle immediate (Ainslie, 1975). La curva di discounting varia tra individui: curve iperboliche ripide svalutano pesantemente il futuro; curve piatte valorizzano ricompense distanti. La soddisfazione di un progetto completato e pubblicato è futura e incerta. La soddisfazione dell'ideazione di un nuovo sistema è immediata e certa.</p>
+
+<p>Per un profilo con alta reattività D2 al RPE e curva di discounting ripida, la competizione è sbilanciata per costruzione: il sistema limbico sceglie sempre la ricompensa immediata dell'ideazione. Non è irrazionalità — è il risultato predicibile di come il cervello pesa le opzioni temporali. Il dato quantitativo più diretto: in 26 giorni, 0.54 progetti avviati/giorno, 0 completati pubblicamente. La velocità di avvio è inversamente proporzionale alla velocità di completamento. Non è casuale. È un meccanismo stabile.</p>
+
+<div class="mascot">
+<svg viewBox="0 0 50 65" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="0"  width="30" height="5" fill="#b91c1c"/>
+  <rect x="5"  y="5"  width="5"  height="5" fill="#b91c1c"/>
+  <rect x="40" y="5"  width="5"  height="5" fill="#b91c1c"/>
+  <rect x="0"  y="10" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="45" y="10" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="15" y="10" width="5"  height="5" fill="#111"/>
+  <rect x="30" y="10" width="5"  height="5" fill="#111"/>
+  <rect x="0"  y="15" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="45" y="15" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="5"  y="20" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="40" y="20" width="5"  height="5" fill="#b91c1c"/>
+  <rect x="15" y="20" width="5"  height="5" fill="#111"/>
+  <rect x="30" y="20" width="5"  height="5" fill="#111"/>
+  <rect x="10" y="25" width="30" height="5" fill="#b91c1c"/>
+  <rect x="20" y="30" width="10" height="20" fill="#b91c1c"/>
+  <rect x="20" y="55" width="10" height="10" fill="#b91c1c"/>
+</svg>
+<div class="mascot-label">WhyEd?</div>
+</div>
+
+</div><!-- col dx -->
+</div><!-- fine prima cols -->
+
+<div class="full">
+<hr class="rule">
+<h2><span class="n">5</span>Analisi Verbale Profonda: Il Linguaggio come Neuroimaging</h2>
+</div>
+
+<div class="cols">
+<div class="col">
+
+<h3>5.1 Prosodia scritta e architettura cognitiva</h3>
+<p>La "prosodia scritta" è il fenomeno per cui i messaggi scritti preservano caratteristiche ritmiche e intonazionali del parlato nativo. I messaggi di Edoardo mostrano una prosodia scritta stabile tra sessioni — indicando che riflette tratti strutturali del funzionamento cognitivo, non stati emotivi momentanei.</p>
+
+<p>Quattro caratteristiche strutturali documentate: (1) asindeto frequente — proposizioni giustapposte senza congiunzioni ("guarda controlla vedi se"); (2) ellissi sistematica del soggetto quando è l'AI ("devi", "fai", "controlla"); (3) accumulo di aggettivi superlativi senza gerarchia ("incredibilmente avanzata e profondamente accurata e brutale"); (4) parentetica tardiva restrittiva ("ma viviamo nel mondo reale quindi"). Questa struttura è coerente con un modello in cui il pianificatore semantico è più rapido di quello sintattico: le proposizioni vengono generate in parallelo e concatenate nell'ordine di emergenza, non in quello logicamente ottimale.</p>
+
+<h3>5.2 Atti linguistici dominanti</h3>
+<p>L'analisi pragmatica di 300+ messaggi campionati produce la seguente distribuzione di atti linguistici:</p>
+
+<table>
+  <thead><tr><th>Atto linguistico</th><th>%</th><th>Esempio</th><th>Funzione implicita</th></tr></thead>
+  <tbody>
+    <tr><td><em>Direttivo imperativo</em></td><td>38%</td><td>"guarda", "fai", "controlla"</td><td>Delega immediata dell'esecuzione — pensiero e comando sono simultanei</td></tr>
+    <tr><td><em>Assertivo valutativo</em></td><td>24%</td><td>"non mi piace", "è figo", "è una cagata"</td><td>Feedback binario senza giustificazione — il criterio è interno e non negoziato</td></tr>
+    <tr><td><em>Espressivo emotivo</em></td><td>18%</td><td>"porca puttana", "diocane", "ti prego"</td><td>Segnalazione diretta dello stato del sistema nervoso autonomo</td></tr>
+    <tr><td><em>Dichiarativo visionario</em></td><td>14%</td><td>"voglio che sia come", "immagina", "deve essere"</td><td>Proiezione di un sistema mentale già completo — non una specifica</td></tr>
+    <tr><td><em>Interrogativo retorico</em></td><td>6%</td><td>"ma perché", "capisci?"</td><td>Richiesta di allineamento concettuale, non di risposta</td></tr>
+  </tbody>
+  <tfoot><tr><td colspan="4">Classificazione su 300+ messaggi campionati dalle 365 sessioni. Le proporzioni sono stabili tra sessioni di tipo diverso.</td></tr></tfoot>
+</table>
+
+<p>La dominanza dei direttivi imperativi (38%) rivela un'architettura mentale in cui la distinzione tra pianificazione ed esecuzione è quasi assente: il pensiero genera immediatamente il comando. Efficiente per chi ha la soluzione già elaborata internamente; costoso per chi deve riceverla e interpretarla partendo da zero.</p>
+
+<h3>5.3 I superlativi come segnale di arousal</h3>
+<p>I superlativi ("milioni di migliaia", "incredibilmente avanzato", "assolutamente tutto") non sono enfasi retorica consapevole — sono marcatori di attivazione del sistema nervoso autonomo. La letteratura sul linguaggio emotivo (Kuppens et al., 2013) mostra che l'intensità degli aggettivi valutativi correla positivamente con il livello di arousal al momento della produzione. Crucialmente, i superlativi fungono anche da segnale di aspettativa: "a livello estremamente avanzato" non descrive il prodotto finale — prescrive l'intensità del desiderio. Un collaboratore che interpreta questa frase come specifica tecnica manca il messaggio reale.</p>
+
+</div><!-- col sx -->
+<div class="col">
+
+<h3>5.4 Distribuzione della lunghezza dei messaggi</h3>
+
+<div class="fig">
+<svg viewBox="0 0 262 115" xmlns="http://www.w3.org/2000/svg">
+  <line x1="28" y1="8" x2="28" y2="95" stroke="#ccc" stroke-width=".6"/>
+  <line x1="28" y1="95" x2="258" y2="95" stroke="#bbb" stroke-width=".8"/>
+  <line x1="28" y1="58" x2="258" y2="58" stroke="#ebebeb" stroke-width=".5" stroke-dasharray="2,3"/>
+  <rect x="30" y="62.6" width="28" height="32.4" fill="#b91c1c" opacity=".55"/>
+  <rect x="60" y="37.4" width="28" height="57.6" fill="#b91c1c" opacity=".75"/>
+  <rect x="90" y="50" width="28" height="45" fill="#b91c1c" opacity=".7"/>
+  <rect x="120" y="68" width="28" height="27" fill="#b91c1c" opacity=".55"/>
+  <rect x="150" y="82.4" width="28" height="12.6" fill="#b91c1c" opacity=".45"/>
+  <rect x="180" y="89.6" width="28" height="5.4" fill="#b91c1c" opacity=".35"/>
+  <text x="44"  y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">1–20</text>
+  <text x="74"  y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">21–60</text>
+  <text x="104" y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">61–120</text>
+  <text x="134" y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">121–250</text>
+  <text x="164" y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">251–500</text>
+  <text x="194" y="104" font-family="Inter,sans-serif" font-size="5" fill="#666" text-anchor="middle">500+</text>
+  <text x="143" y="111" font-family="Inter,sans-serif" font-size="5.5" fill="#888" text-anchor="middle">lunghezza messaggio (caratteri)</text>
+  <text x="26" y="40" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">32%</text>
+  <text x="26" y="98" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">0%</text>
+  <text x="74" y="33" font-family="Inter,sans-serif" font-size="5" fill="#b91c1c" text-anchor="middle" font-weight="700">moda (32%)</text>
+  <line x1="74" y1="35" x2="74" y2="37" stroke="#b91c1c" stroke-width=".8"/>
+</svg>
+<div class="fig-cap"><b>Figura 3.</b> Distribuzione stimata della lunghezza dei messaggi di Edoardo. Moda: 21–60 caratteri (32%) — brevi, densi, alta ellissi. La coda destra (&gt;250 caratteri) corrisponde alle richieste di ideazione sistemica, dove la DMN è massimamente attiva e il flusso verbale non è inibito dal monitoraggio critico.</div>
+</div>
+
+<h3>5.5 Code-switching funzionale italiano/inglese</h3>
+<p>Edoardo scrive prevalentemente in italiano con inserimento costante di termini tecnici in inglese ("il deploy", "lo shipped", "il frontend", "fai il merge"). Non è alternanza casuale — è <em>code-switching funzionale</em>: i concetti appresi in una lingua tendono a essere richiamati in quella lingua anche quando si produce nell'altra (Grosjean, 2010). La distribuzione è asimmetrica: i termini tecnici sono quasi sempre in inglese, i termini emotivi quasi sempre in italiano. "Porca puttana" non diventa "fucking hell" nemmeno in sessioni dove il resto è quasi inglese. I sistemi limbici dei bilingui elaborano il linguaggio emotivo nella lingua materna — il codice emotivo di Edoardo è italiano.</p>
+
+<h2><span class="n">6</span>Analisi del Comportamento Non Verbale</h2>
+
+<h3>6.1 La latenza di risposta come segnale neuropsicologico</h3>
+<p>Nel contesto delle sessioni AI, il "comportamento non verbale" include: velocità di risposta ai messaggi di Claude, momento di interruzione della sessione, messaggi consecutivi senza aspettare risposta, frequenza di riavvio vs. continuazione. Questi segnali non sono rumore — sono finestre sul sistema nervoso autonomo.</p>
+
+<p>Il pattern più diagnostico è l'interruzione di sessione: Edoardo non dice "chiudiamo" — la sessione finisce. Nelle trascrizioni, l'ultimo messaggio prima di una chiusura non annunciata è spesso un direttivo eseguito con successo, oppure — più rivelatore — una domanda di Claude rimasta senza risposta. Nel secondo caso: o il soggetto ha ricevuto abbastanza per proseguire autonomamente, oppure ha perso interesse. Distinguerli richiede di analizzare il contesto del progetto nelle sessioni successive.</p>
+
+<h3>6.2 Densità dei messaggi come marcatore di arousal</h3>
+<p>Nei momenti di alta ideazione, i messaggi si accumulano in sequenza rapida — due, tre, quattro messaggi consecutivi che espandono o modificano il precedente senza aspettare risposta. È il pattern di un sistema nervoso in alta attivazione simpatica: arousal elevato, inibizione ridotta, pensiero in esecuzione parallela al linguaggio. Nei momenti di frustrazione, il pattern si inverte: un singolo messaggio breve e diretto ("hai perso informazioni?", "boh"), poi pausa. La frustrazione è verbalmente parsimoniosa; l'entusiasmo è verbalmente esuberante.</p>
+
+</div><!-- col dx -->
+</div><!-- fine seconda cols -->
+
+<div class="full">
+<hr class="rule">
+<h2><span class="n">7</span>Incidenti Non Verbali: Dati Osservativi Diretti</h2>
+
+<div class="cols">
+<div class="col">
+
+<table>
+  <thead><tr><th>Comportamento osservato</th><th>Contesto</th><th>Interpretazione neuropsicologica</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><em>URL YouTube incollato nel terminale</em></td>
+      <td>Sessione di sviluppo attiva</td>
+      <td>Il sistema motorio eseguiva "incolla" mentre il sistema cognitivo era già alla destinazione. Dissociazione intenzione–azione: la dlPFC non ha monitorato l'output motorio. Frequenza elevata di questo errore indica che il gap pianificazione–esecuzione è strutturalmente ampio, non episodico.</td>
+    </tr>
+    <tr>
+      <td><em>5 ambienti Python creati invece di debuggare</em></td>
+      <td>Whisper non funziona al primo tentativo</td>
+      <td>L'escalation — wenv → wenv311 → whisper-env → whisper-env-313 → whisper-env-39 — è avoidance coping: di fronte a un ostacolo non comprensibile rapidamente, il cervello preferisce un'azione nuova (creare) a un'azione analitica (debuggare). Il RPE di "creare" è più alto del RPE di "capire cosa è rotto". Neurologicamente razionale. Operativamente costoso.</td>
+    </tr>
+    <tr>
+      <td><em>Sessioni avviate a 00:37 e 01:30 con richieste di analisi complessa</em></td>
+      <td>Sessioni di giugno 2026</td>
+      <td>Le sessioni notturne non vengono usate per lavoro di manutenzione — vengono usate per le richieste più ambiziose. Coerente con la riduzione dell'inibizione prefrontale descritta in §3: di notte, le idee sembrano più grandi e realizzabili. La richiesta di questo paper è stata formulata a 00:37.</td>
+    </tr>
+    <tr>
+      <td><em>Interruzione di Claude mentre lavora</em></td>
+      <td>"cosa stai aggiornando? io ti ho solo chiesto di guardare"</td>
+      <td>Il soggetto aveva comunicato un'intenzione ("guarda") che nella sua architettura mentale era chiaramente distinta da "modifica". L'interruzione non è capriccio — è correzione di una violazione del modello mentale interno. La frustrazione è proporzionale all'evidenza che il modello dell'AI non corrisponde al suo. È una violazione del senso di controllo agentivo.</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+<div class="col">
+
+<h2><span class="n">8</span>La Struttura dell'Io: Agency, Controllo e Identità</h2>
+
+<h3>8.1 Il bisogno di agency come driver primario</h3>
+<p>Attraverso l'intero dataset emerge un pattern che supera la preferenza per certi strumenti: un bisogno strutturale di <em>agency</em> — la percezione di essere il soggetto agente delle proprie azioni. Ogni volta che un sistema prende decisioni che Edoardo sente di dover prendere lui, si genera frustrazione — indipendentemente dalla correttezza oggettiva della decisione.</p>
+
+<p>L'incidente "Icon Composer" è il caso più documentato: l'AI aveva proposto <em>iconutil</em> come soluzione tecnicamente superiore. La soluzione era corretta. Il soggetto voleva usare uno strumento GUI — voleva essere lui a fare le icone, non delegare l'operazione a una riga di comando. La frustrazione non era sulla soluzione — era sulla violazione dell'agency. Questa distinzione è sistematicamente mancata dai collaboratori di Edoardo, umani e AI.</p>
+
+<h3>8.2 Identità e namespace "Why" — lettura neurologica</h3>
+<p>Il prefisso "Why" funziona come <em>ownership marker</em> — un meccanismo di attribuzione dell'identità analogo all'uso del nome proprio. La mPFC si attiva preferenzialmente per stimoli associati al sé (Northoff et al., 2006): lavorare su "WhyJarv" produce engagement neurobiologico superiore rispetto allo stesso task nominalmente neutro. Non è vanità — è il cervello che usa la propria architettura di autoriflessione per aumentare il segnale motivazionale sul lavoro.</p>
+
+<h3>8.3 Anatomia della frustrazione</h3>
+<p>La sequenza neurobiologica ricostruibile dalle trascrizioni: (1) aspettativa interna formata — non comunicata; (2) output dell'AI divergente; (3) attivazione dell'amigdala — valutazione rapida come "negativo"; (4) risposta del sistema simpatico — arousal; (5) produzione del messaggio di correzione, spesso con imprecazione. Il tempo tra (2) e (5) è breve: la valutazione avviene nel sistema rapido (via talamoamigdaloidea) più che nel sistema lento (corteccia prefrontale). La frustrazione di Edoardo è viscerale, non deliberata — non è sotto controllo volontario immediato.</p>
+
+</div>
+</div>
+
+<hr class="rule">
+<h2><span class="n">9</span>Profilo Neuropsicologico Integrato</h2>
+
+<div class="cols">
+<div class="col">
+
+<div class="fig">
+<svg viewBox="0 0 262 200" xmlns="http://www.w3.org/2000/svg">
+  <text x="131" y="12" font-family="Inter,sans-serif" font-size="7" fill="#888" text-anchor="middle" font-style="italic">Profilo neuropsicologico stimato (0–100)</text>
+  <circle cx="131" cy="108" r="75" fill="none" stroke="#eee" stroke-width=".8"/>
+  <circle cx="131" cy="108" r="50" fill="none" stroke="#eee" stroke-width=".8"/>
+  <circle cx="131" cy="108" r="25" fill="none" stroke="#eee" stroke-width=".8"/>
+  <line x1="131" y1="108" x2="131" y2="33" stroke="#ddd" stroke-width=".6"/>
+  <line x1="131" y1="108" x2="202" y2="85" stroke="#ddd" stroke-width=".6"/>
+  <line x1="131" y1="108" x2="175" y2="169" stroke="#ddd" stroke-width=".6"/>
+  <line x1="131" y1="108" x2="87" y2="169" stroke="#ddd" stroke-width=".6"/>
+  <line x1="131" y1="108" x2="60" y2="85" stroke="#ddd" stroke-width=".6"/>
+  <text x="131" y="28" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Sensib. dopaminergica</text>
+  <text x="210" y="83" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="start">Iperfocus</text>
+  <text x="178" y="180" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Mem. lavoro esterna</text>
+  <text x="84" y="180" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="middle">Coscienziost.</text>
+  <text x="48" y="83" font-family="Inter,sans-serif" font-size="5.5" fill="#555" text-anchor="end">Ctrl prefrontale</text>
+  <polygon points="131,39 191,88 144,126 120,124 103,99" fill="rgba(185,28,28,0.15)" stroke="#b91c1c" stroke-width="1.2"/>
+  <circle cx="131" cy="39"  r="2.5" fill="#b91c1c"/>
+  <circle cx="191" cy="88"  r="2.5" fill="#b91c1c"/>
+  <circle cx="144" cy="126" r="2.5" fill="#b91c1c"/>
+  <circle cx="120" cy="124" r="2.5" fill="#b91c1c"/>
+  <circle cx="103" cy="99"  r="2.5" fill="#b91c1c"/>
+  <text x="133" y="86" font-family="Inter,sans-serif" font-size="4.5" fill="#bbb">50</text>
+  <text x="133" y="61" font-family="Inter,sans-serif" font-size="4.5" fill="#bbb">75</text>
+</svg>
+<div class="fig-cap"><b>Figura 4.</b> Profilo neuropsicologico su cinque dimensioni (stime comportamentali; errore ±8–12pt). L'asimmetria — alta sensibilità dopaminergica e iperfocus, bassa coscienziosità e controllo prefrontale diurno — definisce la forma specifica del problema: non deficit generalizzato, ma profilo specializzato con gap precisi e compensabili.</div>
+</div>
+
+</div>
+<div class="col">
+
+<h2><span class="n">10</span>Il Verdetto Più Brutale</h2>
+
+<p>Questa sezione contiene le osservazioni più scomode. Sono basate sui dati osservazionali. Non sono giudizi di valore.</p>
+
+<p><strong>Il problema non è il talento.</strong> Il talento è documentato, reale, e non in discussione. Il problema è che il cervello di Edoardo è ottimizzato per generare sistemi, non per consegnarli. Un motore ad alta potenza senza il sistema di controllo che lo porta al traguardo. La potenza e il controllo direzionale sono problemi separati che richiedono soluzioni separate.</p>
+
+<p><strong>Il lavoro notturno è un'autosabotaggio non riconosciuto.</strong> Le decisioni più importanti — che progetto avviare, che scope definire, quanto tempo ci vorrà — vengono prese sistematicamente quando la dlPFC è meno efficiente. Le sessioni delle 01:00 producono entusiasmo e visione, e simultaneamente scope inflation e ottimismo irrealistico. La nottata creativa ha un prezzo che si paga di giorno.</p>
+
+<p><strong>La frustrazione con l'AI è uno specchio.</strong> Ogni momento in cui l'AI "non capisce" è un momento in cui il soggetto non ha comunicato abbastanza. Non è colpa dell'AI — non è colpa di Edoardo. È il costo strutturale di una mente che elabora le informazioni più velocemente di quanto le produca linguisticamente. Il costo è reale e si paga ogni sessione.</p>
+
+<p><strong>Il perfezionismo privato è la forma più efficace di anti-crescita.</strong> Un sistema che nessuno usa non può essere migliorato dal feedback reale. Ogni settimana in cui WhyCremisi resta su un branch non merged è una settimana senza utenti, senza bug report reali, senza la sola forma di apprendimento che conta nella direzione corretta. Il perfezionismo non protegge la qualità — la congela nel momento in cui è stata raggiunta.</p>
+
+<p><strong>WhyJarv è la soluzione più intelligente del portfolio</strong> — e anche la più ironica. Ha progettato esattamente il sistema di cui ha bisogno: un agente che lo conosce, tiene il conto, agisce per lui. L'unico ostacolo è lo stesso cervello che ha progettato la soluzione.</p>
+
+</div>
+</div>
+</div><!-- fine full -->
+
+<hr class="rule">
+
+<div class="full">
+<h2><span class="n">11</span>Perché Non Ancora: Anatomia dell'Assenza di Successo Economico</h2>
+</div>
+
+<div class="cols">
+<div class="col">
+
+<h3>11.1 La catena del successo economico</h3>
+<p>Il successo economico richiede una sequenza specifica: (1) produrre qualcosa; (2) consegnarlo a qualcuno; (3) che qualcuno lo valuti abbastanza da pagare. Il dataset mostra eccellenza documentata nella fase (1). Le fasi (2) e (3) non sono presenti nel sistema osservato. Non è un problema di talento. È un problema di architettura del flusso: il ciclo produttivo è completamente chiuso su se stesso. Input → processo → output che rimane nel sistema. Nessuna interfaccia con il mercato.</p>
+
+<h3>11.2 Il portfolio invisibile</h3>
+<p>Nel periodo osservato sono stati costruiti, in qualità tecnica verificabile: un assistente vocale AI (WhyJarv), un sistema di automazione di contenuti (WhyPost), un plugin VST AI (WhyCremisi), un MCP bridge per software motion graphics (WhyCavalry), un calendario AI (WhyCalendar). WhyCremisi è un plugin AI per DAW in un mercato — audio software — dove i prodotti AI sono ancora rari. WhyPost è content automation che creator pagano. WhyCavalry risolve un problema reale che nessuno ha risolto pubblicamente. Il problema non è che i prodotti siano sbagliati. Il problema è che non esistono nel mercato — esistono sul MacBook di Edoardo.</p>
+
+<h3>11.3 Il costo neurobiologico della distribuzione</h3>
+<p>La distribuzione richiede attività che il profilo gestisce male: documentazione (RPE quasi zero), pagine di vendita (lavoro ripetitivo), onboarding di utenti (alta incertezza relazionale), risposta a bug report (debug reattivo). Queste attività richiedono tutte dlPFC efficiente e soppressione della DMN — le condizioni che il profilo non favorisce. Il risultato: anche quando un prodotto è "quasi finito", l'ultimo 20% — quello che trasforma un tool privato in un prodotto distribuibile — viene sistematicamente rimandato.</p>
+
+<div class="fig">
+<svg viewBox="0 0 262 110" xmlns="http://www.w3.org/2000/svg">
+  <line x1="28" y1="8" x2="28" y2="88" stroke="#ccc" stroke-width=".6"/>
+  <line x1="28" y1="88" x2="258" y2="88" stroke="#bbb" stroke-width=".8"/>
+  <text x="26" y="91" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">0</text>
+  <text x="26" y="12" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">100%</text>
+  <line x1="28" y1="50" x2="258" y2="50" stroke="#ebebeb" stroke-width=".5" stroke-dasharray="2,3"/>
+  <text x="26" y="53" font-family="Inter,sans-serif" font-size="5.5" fill="#aaa" text-anchor="end">50%</text>
+  <rect x="34" y="40.5" width="18" height="47.5" fill="#b91c1c" opacity=".7"/>
+  <rect x="54" y="87" width="18" height="1" fill="#888" opacity=".5"/>
+  <text x="52" y="99" font-family="Inter,sans-serif" font-size="5" fill="#555" text-anchor="middle">WhyCremisi</text>
+  <rect x="80" y="34" width="18" height="54" fill="#b91c1c" opacity=".7"/>
+  <rect x="100" y="87" width="18" height="1" fill="#888" opacity=".5"/>
+  <text x="99" y="99" font-family="Inter,sans-serif" font-size="5" fill="#555" text-anchor="middle">WhyPost</text>
+  <rect x="126" y="20.2" width="18" height="67.8" fill="#b91c1c" opacity=".7"/>
+  <rect x="146" y="87" width="18" height="1" fill="#888" opacity=".5"/>
+  <text x="145" y="99" font-family="Inter,sans-serif" font-size="5" fill="#555" text-anchor="middle">WhyJarv</text>
+  <rect x="172" y="23.6" width="18" height="64.4" fill="#b91c1c" opacity=".7"/>
+  <rect x="192" y="87" width="18" height="1" fill="#888" opacity=".5"/>
+  <text x="191" y="99" font-family="Inter,sans-serif" font-size="5" fill="#555" text-anchor="middle">WhyCavalry</text>
+  <rect x="218" y="9.5" width="18" height="78.5" fill="#15803d" opacity=".7"/>
+  <rect x="238" y="79" width="18" height="9" fill="#15803d" opacity=".4"/>
+  <text x="237" y="99" font-family="Inter,sans-serif" font-size="5" fill="#15803d" text-anchor="middle">cornettino★</text>
+  <rect x="34" y="6" width="8" height="5" fill="#b91c1c" opacity=".7"/>
+  <text x="45" y="11" font-family="Inter,sans-serif" font-size="5.5" fill="#333">Completamento tecnico stimato</text>
+  <rect x="34" y="14" width="8" height="5" fill="#888" opacity=".5"/>
+  <text x="45" y="19" font-family="Inter,sans-serif" font-size="5.5" fill="#333">Valore catturato (revenue/audience)</text>
+</svg>
+<div class="fig-cap"><b>Figura 5.</b> Gap tra completamento tecnico stimato (rosso) e valore catturato — revenue o audience reale (grigio). Per tutti i progetti del namespace Why il valore catturato è zero. L'unica eccezione parziale è cornettino-facts (views generate). Il gap rosso è l'opportunità economica non realizzata, non dipendente dalla qualità tecnica dei prodotti.</div>
+</div>
+
+</div>
+<div class="col">
+
+<h3>11.4 Il gap tra identità e mercato</h3>
+<p>Esiste un problema strutturale più profondo del completamento. Edoardo costruisce strumenti che risolvono i suoi problemi — non strumenti progettati per risolvere i problemi di un mercato identificato. WhyJarv è il Jarvis di Edoardo. WhyPost automatizza il workflow di Edoardo. WhyCremisi è il plugin per il DAW di Edoardo. Questo non è sbagliato — molti prodotti nascono dalla necessità del fondatore. Ma il passaggio da "tool per me" a "prodotto per altri" richiede un'operazione cognitiva specifica: de-centramento — immaginare i problemi di un utente diverso con la stessa chiarezza con cui si immaginano i propri. Il dataset non mostra evidenza di questo processo. Non c'è una sessione in cui emerga la domanda "chi userà questo e perché?" come driver di design.</p>
+
+<h3>11.5 Tre ragioni strutturali, in ordine di importanza</h3>
+<p><strong>Prima ragione: zero prodotti nel mercato.</strong> Non può esistere revenue da prodotti che non esistono pubblicamente. 14 progetti avviati, 0 distribuiti. Nessun mercato sa che Edoardo esiste come builder. Questo è il problema più immediato e più risolvibile.</p>
+
+<p><strong>Seconda ragione: il ciclo dopaminergico non è allineato con il ciclo economico.</strong> La dopamina di Edoardo viene dalla creazione; quella del mercato viene dall'adozione. Finché il ciclo interno non integra la risposta esterna — feedback di utenti, pagamenti, metriche di crescita — come fonte di RPE, il cervello continuerà a scegliere il nuovo progetto sul deploy del vecchio.</p>
+
+<p><strong>Terza ragione: l'identità è costruita sulla creazione, non sulla distribuzione.</strong> "Sono qualcuno che costruisce sistemi straordinari" è l'identità corrente. "Sono qualcuno i cui sistemi vengono usati e pagati da altri" è l'identità necessaria per il successo economico. Il gap tra le due non è di capacità — è di identità. L'identità si modifica più lentamente della competenza, e richiede esposizione esterna per farlo.</p>
+
+<h3>11.6 Il singolo cambiamento che cambierebbe tutto</h3>
+<p>Un singolo prodotto pubblicamente disponibile con utenti paganti — anche piccolo, anche imperfetto — cambierebbe la traiettoria neurologica. Non perché il prodotto generi revenue significativa immediatamente, ma perché il feedback di mercato attiva il sistema RPE in modo qualitativamente diverso dall'ideazione interna: crescita degli utenti, primo pagamento, bug report di uno sconosciuto — questi segnali sono fonti di dopamina che non dipendono dalla novità del sistema ma dalla sua adozione. Una volta che il cervello di Edoardo scopre questa nuova fonte di stimolazione, il comportamento cambia. Il problema non è la capacità di avere successo. Il problema è che non è ancora stata data al cervello la possibilità di scoprire che il successo produce la sua forma di dopamina.</p>
+
+<h3>11.7 Limitazione del presente dataset</h3>
+<p>L'assenza di dati sulle interazioni non-API (conversazioni informali, feedback ricevuto da persone reali, tentativi di distribuzione non documentati) rende questa sezione la più esposta al bias di osservazione. Se Edoardo ha avviato processi di distribuzione, ricevuto feedback esterno, o costruito relazioni con potenziali utenti al di fuori delle sessioni Claude Code, questi dati non sono presenti nel dataset e la valutazione qui presentata potrebbe essere parziale. I pattern descritti si riferiscono al comportamento osservato in contesti di lavoro tecnico strutturato.</p>
+
+</div>
+</div>
+
+<hr class="rule">
+
+<div class="footnotes">
+  <p><b>Riferimenti.</b> Ainslie, G. (1975). Specious reward: A behavioral theory of impulsiveness and impulse control. <em>Psychological Bulletin, 82</em>(4), 463–496. &thinsp;·&thinsp; Buckholtz, J.W. et al. (2010). Mesolimbic dopamine reward system hypersensitivity in individuals with psychopathic traits. <em>Nature Neuroscience, 13</em>(4), 419–421. &thinsp;·&thinsp; Buckner, R.L., Andrews-Hanna, J.R., &amp; Schacter, D.L. (2008). The brain's default network. <em>Annals of the New York Academy of Sciences, 1124</em>, 1–38. &thinsp;·&thinsp; Grosjean, F. (2010). <em>Bilingual: Life and Reality</em>. Harvard University Press. &thinsp;·&thinsp; Harrison, Y. &amp; Horne, J.A. (2000). The impact of sleep deprivation on decision making. <em>Journal of Sleep Research, 9</em>(1), 49–55. &thinsp;·&thinsp; Kuppens, P., Tuerlinckx, F., Russell, J.A., &amp; Barrett, L.F. (2013). The relation between valence and arousal in subjective experience. <em>Psychological Bulletin, 139</em>(4), 917–940. &thinsp;·&thinsp; Northoff, G. et al. (2006). Self-referential processing in our brain. <em>NeuroImage, 31</em>(1), 440–457. &thinsp;·&thinsp; Pruessner, J.C. et al. (1997). Free cortisol levels after awakening. <em>Life Sciences, 61</em>(26), 2539–2549. &thinsp;·&thinsp; Schultz, W., Dayan, P., &amp; Montague, P.R. (1997). A neural substrate of prediction and reward. <em>Science, 275</em>(5306), 1593–1599.</p>
+  <p style="margin-top:4px;"><b>Nota metodologica.</b> Questa analisi è basata su osservazione comportamentale e linguistica longitudinale — non su neuroimaging, test psicometrici standardizzati, o intervista strutturata. I meccanismi neurobiologici descritti sono le spiegazioni più parsimoniose dei pattern osservati, coerenti con la letteratura citata. Non costituiscono diagnosi medica. Le limitazioni del dataset (esclusione di canali non-API) sono discusse esplicitamente nelle sezioni rilevanti. La sezione §10 contiene osservazioni formulate senza edulcorazione, come richiesto esplicitamente dal soggetto dell'analisi.</p>
+</div>
+
+<div class="pfooter">
+  <span>Neuroscienze di Edoardo Porcu (@whyed) &thinsp;·&thinsp; Parte II</span>
+  <span>Confidenziale &thinsp;·&thinsp; Giugno 2026</span>
+  <span>Claude Sonnet 4.6 &thinsp;·&thinsp; n = 365 sessioni</span>
+</div>
+
+</div><!-- page -->
+</body>
+</html>

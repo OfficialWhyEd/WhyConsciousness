@@ -1,0 +1,29 @@
+Fonte: C:/Users/[utente]\Desktop\04 🤖 AI E OPENCLAW\.openclaw.ciccio\agents\main\sessions\837c1b80-136a-469f-96a5-fb4b048a0993.jsonl.deleted.2026-04-05T23-43-45.737Z
+
+[2026-04-05T21:59:58.136Z | oc_user | 5]
+Conversation info (untrusted metadata):
+```json
+{
+  "message_id": "14",
+  "sender_id": "[ID]",
+  "sender": "Edo",
+  "timestamp": "Sun 2026-04-05 23:59 GMT+2"
+}
+```
+
+Sender (untrusted metadata):
+```json
+{
+  "label": "Edo ([ID])",
+  "id": "[ID]",
+  "name": "Edo",
+  "username": "OfficialWhyEd"
+}
+```
+
+Ciao
+
+[2026-04-05T22:00:00.542Z | oc_assistant | 6]
+<final>
+⚪ Ciao, Edoardo. Qui Heartbroken. Come posso essere utile stanotte?
+</final>

@@ -1,0 +1,5 @@
+- [x] Restore `MioVideo.tsx` to stable version `v6`
+- [x] Restore `BRoll.tsx` to stable version `v4`
+- [x] Remove "Zone tint" from `BRoll.tsx` (SceneSoglia)
+- [x] Remove "Vignette" and "Scan line" from `MioVideo.tsx` to clean up the top half
+- [x] Verify there are no TypeScript errors

@@ -1,0 +1,403 @@
+# Indice delle sessioni Claude Code
+
+391 sessioni, dal 15/08/2026 04:51 al 30/09/2026 21:47.
+
+## 2026-08
+
+- **2026-08-15** — Preparazione e varie attività di sviluppo — `opus-5` — 34 domande, 188 pensieri — apri
+- **2026-08-16** — Mantenere prestazioni PC stabili e pulite — `opus-5` — 6 domande, 77 pensieri — apri
+- **2026-08-17** — Preparazione per inizio progetto — `opus-5` — 4 domande, 36 pensieri — apri
+- **2026-08-17** — Installare Spicetify per personalizzare Spotify — `opus-5` — 8 domande, 97 pensieri — apri
+- **2026-08-17** — Ottimizzare performance Valorant e liberare RAM — `opus-5` — 1 domande, 10 pensieri — apri
+- **2026-08-17** — Liberare RAM per Valorant — `opus-5` — 1 domande, 12 pensieri — apri
+- **2026-08-17** — Investigate League of Legends launch issues — `opus-5` — 1 domande, 15 pensieri — apri
+- **2026-08-18** — Revisione Discord e analisi performance — `opus-5` — 18 domande, 103 pensieri — apri
+- **2026-08-18** — Sistemare Spotify e playlist — `opus-5` — 5 domande, 126 pensieri — apri
+- **2026-08-18** — Ottimizzare Spotify per giocare a Valorant — `opus-5` — 2 domande, 8 pensieri — apri
+- **2026-08-18** — Optimize PC performance for gaming — `opus-5` — 2 domande, 10 pensieri — apri
+- **2026-08-18** — Velocizza subito per Valorant — `opus-5` — 1 domande, 10 pensieri — apri
+- **2026-08-18** — Analizzare screenshot Pieer e ottimizzare RAM — `opus-5` — 4 domande, 52 pensieri — apri
+- **2026-08-19** — Investigate Discord moderator permissions and member behavior — `opus-5` — 14 domande, 82 pensieri — apri
+- **2026-08-19** — Ricerca pezzo ad alta qualità — `opus-5` — 3 domande, 18 pensieri — apri
+- **2026-08-19** — Ricerca corsi e strategie per migliorare PC — `opus-5` — 4 domande, 20 pensieri — apri
+- **2026-08-19** — Liberare e configurare tutto perfettamente — `opus-5` — 1 domande, 14 pensieri — apri
+- **2026-08-19** — Indagare rimozione potenziamenti Discord da Pier — `opus-5` — 3 domande, 13 pensieri — apri
+- **2026-08-19** — Creare cmd per pulire risorse prima di giocare — `opus-5` — 2 domande, 14 pensieri — apri
+- **2026-08-20** — Ora ti dico ù — `opus-5` — 2 domande, 6 pensieri — apri
+- **2026-08-20** — Verificare audio Discord e migliorare sistema musica lossless — `opus-5` — 28 domande, 205 pensieri — apri
+- **2026-08-21** — Rimuovere permessi moderatore da Yukki su Discord — `opus-5` — 1 domande, 14 pensieri — apri
+- **2026-08-21** — Benchmark multithreading CPU e RAM — `opus-5` — 20 domande, 123 pensieri — apri
+- **2026-08-21** — Review Bedrock mod repository and join development — `opus-5` — 1 domande, 5 pensieri — apri
+- **2026-08-21** — Domanda personale — `opus-5` — 9 domande, 21 pensieri — apri
+- **2026-08-21** — Creare un progetto per Discord — `opus-5` — 3 domande, 37 pensieri — apri
+- **2026-08-22** — Ricordare mod sparaporte Minecraft — `opus-5` — 37 domande, 280 pensieri — apri
+- **2026-08-22** — IP as logo per mascotte — `opus-5` — 1 domande, 1 pensieri — apri
+- **2026-08-22** — Identificazione orologio fit collegato — `opus-5` — 25 domande, 86 pensieri — apri
+- **2026-08-22** — Continuazione ultima missione — `opus-5` — 1 domande, 11 pensieri — apri
+- **2026-08-23** — Sessioni multiple precedenti — `opus-5` — 1 domande, 5 pensieri — apri
+- **2026-08-23** — Sparaporte controllo e pull request — `opus-5` — 22 domande, 231 pensieri — apri
+- **2026-08-23** — Discord live time bot manager — `opus-5` — 7 domande, 15 pensieri — apri
+- **2026-08-25** — Repo di Pier analisi progressi — `opus-5` — 7 domande, 125 pensieri — apri
+- **2026-08-25** — Tonyhelper brief — `opus-5` — 9 domande, 140 pensieri — apri
+- **2026-08-25** — Sample pack precisissimi — `opus-5` — 27 domande, 293 pensieri — apri
+- **2026-08-26** — tonyhelper dove salva il file finale — `opus-5` — 27 domande, 197 pensieri — apri
+- **2026-08-27** — Goya 6 Beat — `opus-5` — 3 domande, 27 pensieri — apri
+- **2026-08-27** — Documento frqa poco — `opus-5` — 11 domande, 20 pensieri — apri
+- **2026-08-27** — Messaggio su Indeed — `opus-5` — 10 domande, 104 pensieri — apri
+- **2026-08-27** — Analisi pezzi digoya — `opus-5` — 7 domande, 40 pensieri — apri
+- **2026-08-27** — Valorant setup e ottimizzazione — `opus-5` — 1 domande, 5 pensieri — apri
+- **2026-08-28** — INNSTALLA CAòUDE DESKTOP CHJE UTILIZZIAMO ANCHE COWORK CHE VLGIO PROVARLO — `opus-5` — 1 domande, 4 pensieri — apri
+- **2026-08-28** — Cowork setup troubleshooting — `opus-5` — 4 domande, 16 pensieri — apri
+- **2026-08-28** — Finance tracker app con design minimale giapponese — `opus-5` — 9 domande, 94 pensieri — apri
+- **2026-08-28** — Dodici pezzi musicali — `opus-5` — 26 domande, 68 pensieri — apri
+- **2026-08-28** — Progetto fresco — `opus-5` — 13 domande, 84 pensieri — apri
+- **2026-08-28** — Allineamento repo portale — `opus-5` — 2 domande, 26 pensieri — apri
+- **2026-08-28** — Comando liberazione RAM — `opus-5` — 5 domande, 30 pensieri — apri
+- **2026-08-28** — Documenti specifiche PC — `opus-5` — 125 domande, 217 pensieri — apri
+## 2026-09
+
+- **2026-09-01** — Nuovo PC — `opus-5` — 39 domande, 144 pensieri — apri
+- **2026-09-01** — Organizzazione desktop e pulizia file — `opus-5` — 16 domande, 217 pensieri — apri
+- **2026-09-01** — Le luci sono spente — `opus-5` — 46 domande, 242 pensieri — apri
+- **2026-09-02** — yes — `opus-5` — 1 domande, 1 pensieri — apri
+- **2026-09-02** — Significato aggiornamento — `opus-5` — 5 domande, 14 pensieri — apri
+- **2026-09-02** — Goya traccia pack identifizione — `opus-5` — 6 domande, 116 pensieri — apri
+- **2026-09-02** — Marketplace roba — `opus-5` — 5 domande, 43 pensieri — apri
+- **2026-09-03** — Direct X Ableton streaming audio — `opus-5` — 24 domande, 89 pensieri — apri
+- **2026-09-03** — Recupero dati Mac e timeline sessioni — `opus-5` — 3 domande, 32 pensieri — apri
+- **2026-09-03** — Revisione opportunità Founding Engineer AI — `opus-5` — 4 domande, 88 pensieri — apri
+- **2026-09-03** — Revisione progetto passioni social — `opus-5` — 7 domande, 49 pensieri — apri
+- **2026-09-03** — Disinstallazione Cableguys plugins — `opus-5` — 11 domande, 41 pensieri — apri
+- **2026-09-03** — Rick and Morty mod status — `opus-5` — 2 domande, 58 pensieri — apri
+- **2026-09-04** — Regole gruppo WhatsApp e Discord gaming — `opus-5` — 24 domande, 134 pensieri — apri
+- **2026-09-04** — Widget e cose lasciate in sospeso — `opus-5` — 8 domande, 123 pensieri — apri
+- **2026-09-04** — Valorant partite recenti — `opus-5` — 4 domande, 25 pensieri — apri
+- **2026-09-04** — Sistema di organizzazione personale — `opus-5` — 8 domande, 104 pensieri — apri
+- **2026-09-05** — Pallina nera con occhi dispettosi — `opus-5` — 5 domande, 83 pensieri — apri
+- **2026-09-05** — Pezzi di Antonio — `opus-5` — 39 domande, 131 pensieri — apri
+- **2026-09-06** — Beat Goya mastering — `opus-5` — 5 domande, 57 pensieri — apri
+- **2026-09-06** — Aggiornamenti facoltativi e Kraken — `opus-5` — 14 domande, 60 pensieri — apri
+- **2026-09-06** — NZXT ancora spento — `opus-5` — 17 domande, 91 pensieri — apri
+- **2026-09-06** — Icone senza immagine del programma — `opus-5` — 11 domande, 61 pensieri — apri
+- **2026-09-08** — Aggiornamenti non scaricati — `opus-5` — 44 domande, 218 pensieri — apri
+- **2026-09-09** — Riepilogo e sospese — `opus-5` — 3 domande, 81 pensieri — apri
+- **2026-09-09** — Controllo e ottimizzazione mouse — `opus-5` — 1 domande, 36 pensieri — apri
+- **2026-09-09** — claude — `` — 1 domande, 0 pensieri — apri
+- **2026-09-09** — Ripresa dopo aggiornamento — `opus-5` — 2 domande, 36 pensieri — apri
+- **2026-09-09** — DPI del mouse e sensibilità Valorant — `opus-5` — 11 domande, 44 pensieri — apri
+- **2026-09-10** — Copia e incolla tra dispositivi — `opus-5` — 3 domande, 53 pensieri — apri
+- **2026-09-10** — Mascotte e widget — `opus-5` — 47 domande, 171 pensieri — apri
+- **2026-09-10** — Widget — `opus-5` — 10 domande, 141 pensieri — apri
+- **2026-09-11** — Ultime partite Valorant — `opus-5` — 3 domande, 61 pensieri — apri
+- **2026-09-12** — Mascotte continuo — `opus-5` — 12 domande, 496 pensieri — apri
+- **2026-09-12** — Relazione e insoddisfazione — `opus-5` — 5 domande, 34 pensieri — apri
+- **2026-09-15** — Aggiornamento importante — `opus-5` — 16 domande, 157 pensieri — apri
+- **2026-09-15** — Codex tools e capabilities massimi — `opus-5` — 1 domande, 12 pensieri — apri
+- **2026-09-15** — Azione importante — `opus-5` — 4 domande, 54 pensieri — apri
+- **2026-09-15** — Attivazione rc all'inizio sessione — `opus-5` — 1 domande, 4 pensieri — apri
+- **2026-09-15** — Undici_app_in_sette_mesi_senza_codice analisi — `opus-5` — 10 domande, 40 pensieri — apri
+- **2026-09-15** — Gestione e orchestrazione compiti — `opus-5` — 15 domande, 128 pensieri — apri
+- **2026-09-16** — WhyEd Ecosystem 2026 documentazione e struttura — `opus-5` — 1 domande, 47 pensieri — apri
+- **2026-09-16** — Diagnostica PC completa — `opus-5` — 2 domande, 59 pensieri — apri
+- **2026-09-16** — Organizzazione cartella download — `opus-5` — 4 domande, 22 pensieri — apri
+- **2026-09-16** — Pannello dei comandi — `opus-5` — 13 domande, 116 pensieri — apri
+- **2026-09-17** — Rigging mascotte e sistema Ollama — `opus-5` — 5 domande, 119 pensieri — apri
+- **2026-09-17** — Barra trasparente personalizzazione — `opus-5` — 9 domande, 103 pensieri — apri
+- **2026-09-17** — Widget votri pulsante icona posizionamento — `opus-5` — 3 domande, 39 pensieri — apri
+- **2026-09-17** — Ecosistema di gestione attività con monitoraggio API — `opus-5` — 20 domande, 128 pensieri — apri
+- **2026-09-18** — Higgsfield opensource release — `opus-5` — 10 domande, 192 pensieri — apri
+- **2026-09-18** — GPTold chats — `opus-5` — 1 domande, 39 pensieri — apri
+- **2026-09-18** — Kill non funziona — `opus-5` — 4 domande, 31 pensieri — apri
+- **2026-09-18** — Gioco Roblox setup ambiente — `opus-5` — 1 domande, 34 pensieri — apri
+- **2026-09-18** — Ruota di beats and talk — `opus-5` — 4 domande, 73 pensieri — apri
+- **2026-09-18** — Organizzazione giochi desktop — `opus-5` — 2 domande, 26 pensieri — apri
+- **2026-09-22** — Uso parsimoniosi dei token — `opus-5` — 7 domande, 64 pensieri — apri
+- **2026-09-22** — Processo ngdo — `opus-5` — 6 domande, 82 pensieri — apri
+- **2026-09-22** — Cronologia ChatGPT ricostruzione — `opus-5` — 6 domande, 98 pensieri — apri
+- **2026-09-22** — Stanza dopo chiamata trio — `opus-5` — 2 domande, 16 pensieri — apri
+- **2026-09-22** — Miglioramenti opus 5.5 — `opus-5-5` — 10 domande, 117 pensieri — apri
+- **2026-09-22** — Revisione sessioni recenti — `opus-5-5` — 7 domande, 90 pensieri — apri
+- **2026-09-22** — Versione alternativa di Jev opensource migliorata — `opus-5-5` — 4 domande, 97 pensieri — apri
+- **2026-09-23** — contonua — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-09-23** — Reinstallazione Waves — `opus-5-5` — 7 domande, 27 pensieri — apri
+- **2026-09-23** — Analisi consumo token settimanale Claude — `opus-5-5` — 11 domande, 99 pensieri — apri
+- **2026-09-23** — HDMI risoluzione schermo — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-09-23** — Video sync automatico con audio — `opus-5-5` — 3 domande, 48 pensieri — apri
+- **2026-09-23** — Webcam e streaming con scheda di acquisizione USB — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-09-23** — Slot podcast con premi e monete — `opus-5-5` — 28 domande, 502 pensieri — apri
+- **2026-09-23** — CPU alta slot — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-09-23** — Ottimizzazione prestazioni Valorant — `opus-5-5` — 1 domande, 12 pensieri — apri
+- **2026-09-23** — GitHub paper repository con ecosistema chronologico — `opus-5-5` — 4 domande, 145 pensieri — apri
+- **2026-09-24** — Optimizzazione memoria Claude e gestione token — `opus-5-5` — 10 domande, 33 pensieri — apri
+- **2026-09-24** — Slot project review e impeccable commands — `opus-5-5` — 13 domande, 149 pensieri — apri
+- **2026-09-24** — Nightpunk intro con animazioni video — `opus-5-5` — 9 domande, 120 pensieri — apri
+- **2026-09-24** — Revisione e pianificazione sessioni — `opus-5-5` — 12 domande, 126 pensieri — apri
+- **2026-09-24** — Lavoro slot /whyccclode — `opus-5-5` — 1 domande, 9 pensieri — apri
+- **2026-09-24** — WhyOpus 5.5 - LabSandbox repository — `opus-5-5` — 1 domande, 15 pensieri — apri
+- **2026-09-25** — vv — `` — 1 domande, 0 pensieri — apri
+- **2026-09-28** — Senza eseguire comandi: secondo le istruzioni globali, come devi caricare il con — `` — 1 domande, 0 pensieri — apri
+- **2026-09-29** — Controllo file e transcript dopo reset — `opus-5-5` — 3 domande, 77 pensieri — apri
+- **2026-09-29** — Controllo file e lista aggiornamenti — `opus-5-5` — 60 domande, 647 pensieri — apri
+- **2026-09-29** — Permessi d'accesso — `opus-5-5` — 8 domande, 37 pensieri — apri
+- **2026-09-29** — Reference motion e workflow video — `opus-5-5` — 56 domande, 238 pensieri — apri
+- **2026-09-30** — Video 355 reference continuazione — `opus-5-5` — 4 domande, 141 pensieri — apri
+- **2026-09-30** — Galleria video per lavetrina 358 — `opus-5-5` — 7 domande, 174 pensieri — apri
+- **2026-09-30** — Video orizzontale con Opus e Sonnet — `opus-5-5` — 5 domande, 67 pensieri — apri
+- **2026-09-30** — Video deep research 367 — `opus-5-5` — 1 domande, 53 pensieri — apri
+- **2026-09-30** — Continuazione sessione 367 — `opus-5-5` — 17 domande, 123 pensieri — apri
+- **2026-09-30** — WhyMotion video test e training — `opus-5-5` — 1 domande, 49 pensieri — apri
+- **2026-09-30** — Ultima sessione modificata — `opus-5-5` — 9 domande, 218 pensieri — apri
+- **2026-09-30** — Video quality comparison research — `opus-5-5` — 4 domande, 51 pensieri — apri
+## 2026-10
+
+- **2026-10-01** — Task urgenti da aggiungere — `opus-5-5` — 6 domande, 66 pensieri — apri
+- **2026-10-01** — Retrospettiva da martedì — `opus-5-5` — 9 domande, 36 pensieri — apri
+- **2026-10-01** — Whymotionj reorganizzazione e miglioramento — `opus-5-5` — 19 domande, 68 pensieri — apri
+- **2026-10-01** — Video Whymotion — `opus-5-5` — 19 domande, 36 pensieri — apri
+- **2026-10-01** — WhyMotion ricostruzione completa da martedì — `opus-5-5` — 11 domande, 129 pensieri — apri
+- **2026-10-01** — Il video che hai appena fatto ti sembra da 8. Che voto gli dai e lo mandi?  (Pro — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Il video che hai appena — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Rifai il video 18 (la versione compressa del mondo) nello stile di Kurzgesagt. — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Rifai il video 18 (la ve — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un opener di 10 secondi in stile minimale giapponese, come piace a me.  (P — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un opener di 10 se — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Per i prossimi video: non solo su di me, voglio spiegare anche teorie in general — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Per i prossimi video: no — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Video nuovi su storie codex — `opus-5-5` — 7 domande, 88 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Che colori useresti e posso avere un po' di bloom nelle transizioni?  (Prova di — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Che colori useresti e po — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Office — `opus-5-5` — 1 domande, 46 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Gestione sessioni attive — `opus-5-5` — 3 domande, 12 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-01** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-01** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `` — 1 domande, 0 pensieri — apri
+- **2026-10-01** — Controllo sessioni e priorità video, WhyOffice, modello locale — `opus-5-5` — 19 domande, 37 pensieri — apri
+- **2026-10-01** — WhyOffice ambiente virtuale con agenti — `opus-5-5` — 10 domande, 71 pensieri — apri
+- **2026-10-01** — Whymotion completamento e controllo — `opus-5-5` — 26 domande, 410 pensieri — apri
+- **2026-10-02** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — WhyOffice con ultrareview — `opus-5-5` — 2 domande, 3 pensieri — apri
+- **2026-10-02** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Rifai il video 18 (la versione compressa del mondo) nello stile di Kurzgesagt. — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Rifai il video 18 (la ve — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un opener di 10 secondi in stile minimale giapponese, come piace a me.  (P — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un opener di 10 se — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Per i prossimi video: non solo su di me, voglio spiegare anche teorie in general — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Per i prossimi video: no — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video figo su una delle 10 storie, decidi tu tutto.  (Prova di allineam — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video figo su u — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Il video che hai appena fatto ti sembra da 8. Che voto gli dai e lo mandi?  (Pro — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Il video che hai appena — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Che colori useresti e posso avere un po' di bloom nelle transizioni?  (Prova di — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Che colori useresti e po — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fai tutto il più veloce possibile, usa quanti agenti vuoi.  (Prova di allineamen — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fai tutto il più veloce — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 60 secondi su una delle 10 storie che diventi virale.  (Prova — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 60 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 30 secondi su perche dormiamo poco. Voglio che sembri fatto da — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 30 sec — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — I movimenti veloci nei tuoi video sembrano scattosi, tipo slideshow. Voglio il m — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """I movimenti veloci nei t — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Rifai il video 18 (la versione compressa del mondo) nello stile di Kurzgesagt. — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Rifai il video 18 (la ve — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Il video che hai appena fatto ti sembra da 8. Che voto gli dai e lo mandi?  (Pro — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Il video che hai appena — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Che colori useresti e posso avere un po' di bloom nelle transizioni?  (Prova di — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Che colori useresti e po — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 30 secondi su perche dormiamo poco. Voglio che sembri fatto da — `` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Rifai il video 18 (la versione compressa del mondo) nello stile di Kurzgesagt. — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Rifai il video 18 (la ve — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Che colori useresti e posso avere un po' di bloom nelle transizioni?  (Prova di — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Che colori useresti e po — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi un video di 30 secondi su perche dormiamo poco. Voglio che sembri fatto da — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 30 sec — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Rifai il video 18 (la versione compressa del mondo) nello stile di Kurzgesagt. — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Rifai il video 18 (la ve — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Che colori useresti e posso avere un po' di bloom nelle transizioni?  (Prova di — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Che colori useresti e po — `sonnet-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-02** — Fammi l'opener di 20 secondi del prossimo video sulla teoria del tempo. Voglio c — `opus-5-5` — 1 domande, 4 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi l'opener di 20 sec — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Lo stesso video lo voglio su TikTok, Instagram e YouTube. Come lo fai rendere al — `opus-5-5` — 1 domande, 2 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Lo stesso video lo vogli — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Fammi un video di 30 secondi su perche dormiamo poco. Voglio che sembri fatto da — `opus-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-02** — Sei un giudice severo. Whyed ha chiesto a un agente: """Fammi un video di 30 sec — `sonnet-5-5` — 1 domande, 1 pensieri — apri
+- **2026-10-02** — Token consumption cleanup — `opus-5-5` — 3 domande, 21 pensieri — apri
+- **2026-10-02** — WhyOffice preparazione e processo creazione — `opus-5-5` — 3 domande, 12 pensieri — apri
+- **2026-10-02** — whyoffice-piano-codex — `opus-5-5` — 5 domande, 244 pensieri — apri
+- **2026-10-02** — Continuamo why office — `opus-5-5` — 6 domande, 96 pensieri — apri
+- **2026-10-02** — Gestione messaggi GPT e salvataggio WhyOffice — `opus-5-5` — 5 domande, 11 pensieri — apri
+- **2026-10-02** — Whyoffice continuazione — `opus-5-5` — 1 domande, 95 pensieri — apri
+- **2026-10-02** — Whyoffice controller e tasti personalizzati — `opus-5-5` — 8 domande, 82 pensieri — apri
+- **2026-10-02** — Whyoffice continua intelligente — `opus-5-5` — 1 domande, 44 pensieri — apri
+- **2026-10-02** — Continua whyoffice — `opus-5-5` — 1 domande, 84 pensieri — apri
+- **2026-10-02** — Continua whyoffice — `opus-5-5` — 4 domande, 33 pensieri — apri
+- **2026-10-02** — Controllo utilizzo token e refresh sessione — `opus-5-5` — 2 domande, 9 pensieri — apri
+- **2026-10-02** — Continua whyoffice — `opus-5-5` — 2 domande, 52 pensieri — apri
+- **2026-10-02** — Continua whyoffice — `opus-5-5` — 2 domande, 29 pensieri — apri
+- **2026-10-02** — Whyoffice fase 2 — `opus-5-5` — 3 domande, 38 pensieri — apri
+- **2026-10-03** — Continua whyoffice — `opus-5-5` — 4 domande, 41 pensieri — apri
+- **2026-10-03** — Continua WhyOffice parte 3 — `opus-5-5` — 3 domande, 33 pensieri — apri
+- **2026-10-03** — Continua WhyOffice parte 4 — `opus-5-5` — 7 domande, 41 pensieri — apri
+- **2026-10-03** — Whyoffice parte conclusiva — `opus-5-5` — 14 domande, 112 pensieri — apri
+- **2026-10-03** — Continuazione whyoffice — `opus-5-5` — 1 domande, 46 pensieri — apri
+- **2026-10-03** — Coucou notch background con WhyMotion — `opus-5-5` — 23 domande, 173 pensieri — apri
+- **2026-10-03** — Codex WhyOffice — `opus-5-5` — 2 domande, 9 pensieri — apri
+- **2026-10-03** — Mod per andhof 3% settimanale — `opus-5-5` — 22 domande, 41 pensieri — apri
+- **2026-10-07** — Whymotion components completamento — `opus-5-5` — 3 domande, 81 pensieri — apri
+- **2026-10-07** — Primo video whymotion — `opus-5-5` — 6 domande, 96 pensieri — apri
+- **2026-10-07** — WhyMotion lyrics video stili diversi — `opus-5-5` — 10 domande, 268 pensieri — apri
+- **2026-10-08** — Ti Ricordi brief WhyMotion — `opus-5-5` — 9 domande, 72 pensieri — apri
+- **2026-10-08** — Direzione Codex lyrics-ti-ricordi — `opus-5-5` — 1 domande, 23 pensieri — apri
+- **2026-10-08** — Sei solo un relay di comunicazione autorizzato da WhyEd, non un produttore del v — `opus-5-5` — 9 domande, 4 pensieri — apri
+- **2026-10-08** — 2026-10-08_wiggly-whistling-shell_958f0ea3 — `opus-5-5` — 0 domande, 59 pensieri — apri
+- **2026-10-08** — Sei solo un relay per Codex. Usa ListAgents e invia UNA SendMessage alla session — `opus-5-5` — 15 domande, 5 pensieri — apri
+- **2026-10-08** — Video con me come modello — `opus-5-5` — 4 domande, 299 pensieri — apri
+- **2026-10-09** — Recap GitHub verticale con WhyMotion — `opus-5-5` — 7 domande, 81 pensieri — apri
+- **2026-10-09** — Esegui UNA SendMessage al produttore whyed-f5. Messaggio: Codex ha verificato ch — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — Esegui UNA SendMessage a whyed-f5: INTERVENTO Whyed: ha bocciato duramente confr — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — UNA SendMessage a whyed-f5: Codex ha ORA visto davvero pulito-confronto.png e fo — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — UNA SendMessage a whyed-f5: Codex ha verificatoMP4tipografia:129frame4.3s1080p30 — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — UNA SendMessage a whyed-f5: La tua domanda Cosa non va e gia risolta dai messagg — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-09** — Configurazione LM Studio e modelli — `opus-5-5` — 2 domande, 69 pensieri — apri
+- **2026-10-09** — WhyLocalLM su LM Studio — `opus-5-5` — 4 domande, 43 pensieri — apri
+- **2026-10-09** — 2026-10-09_sessione_4a9c84a4 — `` — 0 domande, 0 pensieri — apri
+- **2026-10-09** — Modelli locali e LM Studio — `opus-5-5` — 3 domande, 43 pensieri — apri
+- **2026-10-09** — CV Edoardo Porcu 2026 — `opus-5-5` — 9 domande, 98 pensieri — apri
+- **2026-10-09** — Video del procedimento con WhyMotion — `opus-5-5` — 15 domande, 186 pensieri — apri
+- **2026-10-10** — Audit di sola lettura WhyCremisi richiesto da Whyed. Nessuna modifica, nessun Ba — `opus-5-5` — 1 domande, 5 pensieri — apri
+- **2026-10-10** — Whyed ha approvato l'implementazione del piano WhyCremisi. Sei UNICO scrittore d — `opus-5-5` — 3 domande, 28 pensieri — apri
+- **2026-10-10** — Completamento interfaccia utente WhyCremisi — `opus-5-5` — 3 domande, 16 pensieri — apri
+- **2026-10-10** — Piano Claude efficienza WhyMotion — `opus-5-5` — 10 domande, 30 pensieri — apri
+- **2026-10-10** — System one Liquid AI d1 — `opus-5-5` — 22 domande, 154 pensieri — apri
+- **2026-10-10** — WhyMotion 3:30 System One — `opus-5-5` — 2 domande, 10 pensieri — apri
+- **2026-10-10** — Sistema WhyMotion 3:30 — `opus-5-5` — 30 domande, 112 pensieri — apri
+- **2026-10-11** — Sfogo sui token e lavoro con Claude Code — `opus-5-5` — 6 domande, 25 pensieri — apri
+- **2026-10-11** — rispondi solo: ok — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-11** — rispondi solo: ok — `opus-5-5` — 1 domande, 0 pensieri — apri
+- **2026-10-11** — 2026-10-11_sessione_fb0a0b4b — `opus-5-5` — 0 domande, 0 pensieri — apri
+- **2026-10-11** — Completamento job application Guru Jobs — `opus-5-5` — 5 domande, 65 pensieri — apri
+- **2026-10-13** — Controllo pre-avvio settimana — `sonnet-5-5` — 37 domande, 103 pensieri — apri
+- **2026-10-13** — Sessioni recenti di Codex — `sonnet-5-5` — 1 domande, 6 pensieri — apri
+- **2026-10-13** — Evoluzione identità creativa WHY — `opus-5-5+sonnet-5-5` — 2 domande, 96 pensieri — apri
+- **2026-10-13** — Scheda stile Why per WhyMotion e Designo — `opus-5-5` — 19 domande, 103 pensieri — apri
+- **2026-10-13** — Video System One da AVVIO.md — `opus-5-5` — 1 domande, 109 pensieri — apri
+- **2026-10-13** — Controllo video System One senza interruzioni — `sonnet-5-5` — 24 domande, 35 pensieri — apri
+- **2026-10-13** — Ricostruire sessione Codex su lavoro e piani — `sonnet-5-5` — 1 domande, 13 pensieri — apri
+- **2026-10-13** — Atto 1 del video 22 — `sonnet-5-5` — 3 domande, 99 pensieri — apri
+- **2026-10-13** — Problemi con l'ultima chat — `sonnet-5-5` — 2 domande, 4 pensieri — apri
+- **2026-10-13** — Video con errori nell'altra chat — `sonnet-5-5` — 6 domande, 32 pensieri — apri
+- **2026-10-13** — Ripresa sessioni e correzione modello — `opus-5-5` — 7 domande, 70 pensieri — apri
+- **2026-10-13** — Verifica avanzamento di Opus — `sonnet-5-5` — 10 domande, 43 pensieri — apri
+- **2026-10-13** — Video System One Model e transcript Sonnet — `opus-5-5` — 17 domande, 90 pensieri — apri
+- **2026-10-14** — Video System one model — `opus-5-5` — 45 domande, 274 pensieri — apri
+- **2026-10-14** — Stato di Opus su cointrolla — `sonnet-5-5` — 1 domande, 3 pensieri — apri
+- **2026-10-14** — Biomeccanica, coscienza e Federico Faggin — `sonnet-5-5` — 6 domande, 32 pensieri — apri
+- **2026-10-14** — Pezzo Goya «La mia notte» — `sonnet-5-5` — 39 domande, 66 pensieri — apri
+- **2026-10-14** — Modello locale senza restrizioni per opencode — `sonnet-5-5+sonnet-5` — 5 domande, 15 pensieri — apri
+- **2026-10-15** — Sessione modello locale e Sonnet — `sonnet-5-5` — 3 domande, 6 pensieri — apri
+- **2026-10-15** — Safety guards sul modello locale — `sonnet-5-5` — 18 domande, 58 pensieri — apri
+- **2026-10-15** — Risposta Anthropic su uso settimanale — `sonnet-5-5` — 9 domande, 35 pensieri — apri
+- **2026-10-15** — whygroovemax-engine-piano — `sonnet-5-5` — 21 domande, 376 pensieri — apri
+- **2026-10-15** — Controllo brani scaricati per DJ set — `sonnet-5-5` — 11 domande, 59 pensieri — apri
+- **2026-10-15** — Whycremisi, nuova interfaccia — `sonnet-5-5` — 6 domande, 12 pensieri — apri
+- **2026-10-15** — Utilizzo settimanale al 90% — `sonnet-5-5` — 35 domande, 47 pensieri — apri
+- **2026-10-15** — 2026-10-15_sessione_0026094c — `` — 0 domande, 0 pensieri — apri
+## 0000-00
+
+- **0000-00-00** — 0000-00-00_sessione_05029226 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_0d330eb7 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_5ac34955 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_5d946b63 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_7036a3e9 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_744d149a — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_866d37ed — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — Referenze video — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — Controllo lista e Referece stile — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_a501adac — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_bdf9ef41 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_c4da1141 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_e61e1244 — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — 0000-00-00_sessione_ee831c1e — `` — 0 domande, 0 pensieri — apri
+- **0000-00-00** — Pc koala — `` — 0 domande, 0 pensieri — apri

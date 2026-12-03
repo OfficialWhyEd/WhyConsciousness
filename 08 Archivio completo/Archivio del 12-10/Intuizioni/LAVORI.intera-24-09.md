@@ -1,0 +1,228 @@
+# I lavori di Whyed
+
+_Lista comandata da lui dalla pagina `E:/Lavori` (APRI LAVORI.cmd). Aggiornata il 24/09/2026, 16:33:40._
+_Regola: si lavora su DA FARE ORA. PIU' AVANTI non si propone. LASCIA STARE non si nomina piu'._
+
+## DA FARE ORA
+- **Slot: ricerca su GitHub e internet, poi redesign con Designo** - Detto il 23/09 sera: il design e' orrido, usare Designo con le sue skill; migliorare tutto il sistema ma non alla cieca: guardarsi intorno su GitHub e internet per meccanismi specifici che amplificano la slot
+- **Slot: voto al design con impeccable e taste-skill, poi miglioramento intelligente** - Detto il 23/09 sera: prima il voto (critica con le skill impeccable e taste), poi migliorare tutto con criterio; far fare qualcosa di fatto bene anche a GPT. Crediti Claude quasi finiti: si riprende dopo circa 5 ore
+- **Slot: bonus come Pirots 4 e 5, con scelta dei giri gratis** - Detto il 23/09 notte: sistema dei bonus rifatto benissimo e divertente come Pirots 4 e 5; a volte scelta tipo 10 giri medi, 5 piu forti, 15 piu leggeri; tutto a tema, con tante immagini dedicate (se ne possono fare moltissime)
+- **Aphi nella slot: collo attaccato bene, niente taglio visibile** - Detto il 23/09 notte con foto: quando Aphi muove la testa si vede il taglio fatto male fra collo e corpo; ritagliare il collo e collegarlo come si deve
+
+### SUBITO DOPO
+- **Mixboard chiude il 28/09: salvare i dati**  _(SCADE IL 28/09)_ - Mail Google del 21/09: Mixboard viene chiuso il 28/09/2026. Se ha board o contenuti, esportarli prima
+- **Recuperare TUTTE le sue canzoni: Audius alta qualita, Spotify, SoundCloud, cartella storica sul PC** - Detto il 24/09: ne ha tantissime, per anni sempre nella stessa cartella; scaricare tutto da Audius in alta qualita, censire Spotify e SoundCloud, recuperare ogni traccia prodotta
+- **Paper: repo GitHub completa** - Detto il 23/09: Creare un repository GitHub del paper, rimuovendo dati personali, includere le repo dell'ecosistema Why, aggiungere un buon README e mostrare il percorso da GPT a Codex (guardiano, importanza 5)
+- **GitHub: rileggere tutte le sessioni degli ultimi 4 mesi e rifare ogni repo perfetta** - Detto il 24/09: leggere ogni trascrizione (122 sessioni) per capire cosa manca e cosa fa davvero ogni repo; ogni repo strutturata e leggibile; poi pulizia storia e pubblicazione
+- **Slot: monete accanto al nome in chat** - Detto il 23/09 notte: le monete di chi e' online accanto al nome di ogni messaggio in chat, o almeno sull'ultimo che manda
+- **Controllare risposte mancanti** - Detto il 23/09: Verificare se hanno risposto e segnalare le mancanze (guardiano, importanza 5)
+- **Ripristinare uso token precedente** - Detto il 23/09: Riportare l'uso come era prima per non prosciugare il limite settimanale (guardiano, importanza 5)
+- **GitHub: inventario completo di tutti i sistemi fatti nei mesi, nomi Why, agenti WhyXAgent, ordine** - Detto il 24/09: mancano tantissime cose fatte nei mesi; prima Why, WhyEcosystem primo a vedersi; agenti col nome WhyNomeAgent (es. WhyVallyAgent); controllare nomi e ordine
+- **Slot: icone rifatte pulite (molte scontornate male)** - Detto il 23/09 sera: molte icone sono scontornate male, il risultato e' molto mediocre; rifarle bene e giudicarle con taste-skill e impeccable. GPT le sta rifacendo una per una con trasparenza vera in slot-web/assets/icone-v2
+- **Anthropic: risposta sui limiti che finiscono subito** - Mail mandata il 23/09 a support@anthropic.com: costo per messaggio triplicato da agosto (51k contro 161k), 49 messaggi = 41% settimana. Aspettare risposta e leggerla io
+- **Fruit Fly Lab: risolvere avvio server** - Detto il 22/09: server del Fruit Fly Lab non avvia, errore exit 1, da sistemare (guardiano, importanza 4)
+- **Controllare fallimento download GPT‑OSS 20B** - Detto il 23/09: Verificare perché il comando di download di GPT‑OSS 20B è fallito (guardiano, importanza 4)
+- **Spiegare runtime** - Detto il 23/09: Quando tornerà, spiegare passo passo come usare il runtime (guardiano, importanza 4)
+- **Solo: scegliere il master fra le 3 versioni**  _(DOMANI: deciso il 22/09 sera, ascolti i 3 master e scegli)_ - Fatte il 22/09 dalla sua Versione 10 in E:/Goya/LAVORO/SOLO/6 MASTER: forte, forte con piu' corpo sui bassi, morbido. Serve il suo orecchio. Poi il master vero si rifa' DOPO la voce di Goya
+- **iPhone: backup completo sul PC, poi liberare spazio**  _(da iniziare, prima del telefono pieno)_ - Dal 19-22/09: Claude organizza il trasferimento completo dell'iPhone sul PC (foto e video originali, file) PRIMA di cancellare qualsiasi cosa. Poi si libera spazio sul telefono
+- **Aphi desktop pet in Godot: rig vero e cammina sul desktop**  _(logica mappata, manca costruirla in Godot)_ - Detto il 17-18/09: stile Shimeji, cammina sulle finestre, si arrampica, reagisce a quello che scrive. Logica mappata in E:/Dev/Mascotte/ref/OMAGOTCHI-COSA-PRENDERE.md. Ordine: overlay trasparente che segue la finestra attiva, poi stati con le pose pronte, poi drag e caduta, poi musica, poi reazione a cio' che scrive. Rig: cercare strumenti gia' fatti, pelle sopra le ossa come Brawl Stars, comandabile; il collo ancora non va. Va nella sessione Aphi
+- **Aphi grafica: corpo scontornato male e coda del video**  _(da rifare pulito)_ - Detto il 18/09: rig/pose/base.png ha il bordo seghettato, va rifatto pulito (base per il model sheet: fronte, tre quarti, profilo, retro). Nel video generato la coda e' brutta, va sistemata
+
+### IN CODA
+- **WhatsApp senza Chrome**  _(riaperta: si resetta e non funziona bene)_ - Riaperta il 22/09 dal suo commento: "in teoria fatto ma si resetta e manco funziona bene". Va reso stabile: WhatsApp da riga di comando senza Chrome, che resti collegato
+  > in teoria fatto am si resetta e manco funziona bene
+
+### SUBITO DOPO
+- **Candidature: 2 posizioni audio AI remote (Inferentia chiusa)**  _(le 2 mail ci sono, manca candidarsi)_ - Inferentia: candidatura INVIATA il 15/09 a [EMAIL], Simone ha risposto la sera stessa (feedback: servono sistemi reali con traffico, affidabilita, monitoraggio, costi), lui ha replicato il 16/09. Chiusa. RESTANO: trovate da GPT il 21-22/09: Music Producer / AI Evaluation (remoto Italia, contractor, 26 dollari/ora) e The AI Training Company Italian Expert Audio AI (remoto, fino a 36 dollari/ora). Mail Task Update "Lavori per Edoardo" in Gmail. Candidarsi
+- **Cervello ChatGPT: leggere TUTTO per intero e conservare ogni intuizione**  _(in corso in un altra sessione)_ - Detto il 22/09 sera: analizzare tutto e conservare tutto. FATTO: (1) CONTROLLO.md, ogni file dello ZIP e ogni tipo di contenuto con lo stato; recuperati 936 pensieri del modello, 15.601 fonti web, 22 automazioni, 285 audio, 4 report in .md. (2) IDEE.md, filone quantica/stocastico/coscienza letto per intero (27 chat). (3) MUSICA.md, WhyEd come progetto musicale letto per intero (328 chat): discografia SAY I'M DIFFERENT 2022, listini prezzi, Fabric London via Midi Music Company, Next Studio Project con Carlo Figus, SPA By WhyEd = antenato di WhyCremisi. PROSSIMI GRUPPI in LETTURA.md: identita', codice, lavoro, salute Dentro anche: analizzare e conservare le conversazioni su fisica quantistica e sistemi stocastici (154).
+- **Cervello GPT: il grande paper stile Apple**  _(mai iniziato, dopo il cronologico)_ - Chiesto il 22/09 alle 19:07: un grande paper professionale in stile Apple con tutto il materiale di E:/Cervello/ChatGPT, in ordine cronologico, con il commento di Claude. Mai iniziato: prima si sta finendo il cronologico dettagliato
+- **Protesi mentale: quello che manca**  _(TOCCA A TE: attivare l hook in /hooks)_ - Fatta il 17-18/09 in E:/Lavori/protesi (README dentro). MANCA: 1) l'hook lo attivi tu in /hooks (UserPromptSubmit -> node E:/Lavori/protesi/registro.js); 2) WhyCalendar (GitHub OfficialWhyEd) da sistemare e riassociare, senza fretta; 3) scrematura di pagina web e WhyPanel vecchi. Detto il 22/09: le voci in lista sono troppe, il sistema deve scremare e togliere i doppioni da solo
+- **iWhy: allenarlo e farlo funzionare come hashtag goal**  _(profilo pronto, va allenato)_ - iWhy = lui che da' le istruzioni a Claude (/iwhy <direzione>, profilo in E:/Lavori/protesi/iwhy). Detto il 18/09: deve attivarsi come un hashtag goal personalizzato, non rispondere da solo. PROSSIMO: allenare sulle coppie neutre e su come da' le istruzioni; lui corregge i messaggi nel registro
+- **Aphi: vita continua e cervello via API**  _(da portare in Godot)_ - Detto il 15-17/09: vive sempre nello stesso punto, simulazione continua anche a PC chiuso (prima in locale, poi GitHub se serve). Non dimenticare le API gia' scritte per personalita' e movimenti (cervello stocastico, Groq/Gemini, AphiBrain/AphiChat in rig/aphi-core.js): vanno portate in Godot
+- **Google Flow: 50 crediti al giorno per i video di Aphi**  _(5 video gratis al giorno, non usati)_ - Trovato il 18/09: flow.google.com col suo account, 50 crediti Flow al giorno senza abbonamento (non si accumulano). Veo 3.1 Lite 10 crediti = 5 video al giorno; Omni Flash 720p 7-15 crediti. Sezione Personaggi per tenere Aphi uguale. Usarli TUTTI ogni giorno su Aphelios. Postilla sua: guardare anche i crediti video separati dentro Gemini
+
+### IN CODA
+- **Cartella GIOCHI: sistemare le icone**  _(interrotto dal limite il 18/09)_ - Chiesto il 18/09 alle 20:06: tutte le icone dei 47 collegamenti in 03 GIOCHI giuste, senza rompere i percorsi. Interrotto dal limite settimanale al primo controllo
+- **Personalizzazione Windows: scegliere dal piano**  _(TOCCA A TE: tocca Voglio nel piano)_ - Piano del 17/09 con 14 cose in 3 livelli: https://claude.ai/artifact/Ey2F6mNyQ5233fvp2aVNE3 . Lui tocca Voglio su quelle che gli piacciono, poi io le metto in lista in ordine
+- **Windhawk: verificare che resti attivo**  _(controllo veloce)_ - Detto il 17/09: capire se Windhawk deve restare aperto in background perche' la barra trasparente funzioni
+- **WhyWidget: exe vero e design rifinito**  _(script che gira, manca l exe vero)_ - Ora e' uno script PowerShell in E:/Lavori/widget; l'exe compilato e' della versione sbagliata, va rifatto. Design: bellino ma all'inizio, va rifinito tutto. Detto da lui sulla voce vecchia: al widget va accoppiata la mascotte (Aphi)
+- **RAM usata senza motivo**  _(TOCCA A TE: decidere cosa togliere dall avvio)_ - Detto il 16/09: 16 GB usati a riposo. DIAGNOSI del 18/09 (prova iWhy): 11 GB veri con Valorant aperto (processi 8 + driver 2,7), 21 GB sono standby cache di Windows, non usati. Da decidere lui: togliere dall'avvio Medal (275 MB), Opera GX, Lively, Voicemod, Epic. Niente toccato
+- **Gioco su Roblox: crearlo insieme**  _(TOCCA A TE: il login in Studio)_ - Ambiente pronto dal 18/09 (E:/Dev/Roblox, Studio su E:). Manca solo il suo login in Studio e attivare l'MCP. Quando vuole, si parte dall'idea del gioco
+- **Sicurezza: API key, dati sensibili, IP nei paper**  _(da iniziare)_ - 1) API key sparse fra sessioni, progetti e backup: portachiavi unico (E:/Chiavi). 2) Scan chiavi, password e dati personali nei backup del Mac e del vecchio Windows. 3) L'IP di casa sta in 5 file del paper Storia di WhyEd e nel corpus di Codex, piu' nomi veri e prezzi: togliere prima del repo pubblico
+- **WhyEd Ecosystem 2026: paper, repo, sito e la storia completa**  _(paper scritti, mancano repo e sito)_ - Sistemare i paper (errori, fatti, ampliare, mai togliere), repo GitHub con README, sito con guida passo passo da marzo, dentro video e audio del podcast NotebookLM. Codex legge i paper e verifica la copertura. Sua nota: farsi fare un GRANDISSIMO recap biografico leggendo OGNI sessione in ordine cronologico, ogni singolo passaggio dall'inizio. Dalla chat GPT del 15/09: report NotebookLM preciso (ruolo editor forense, fonti, cronologia), short 9:16 di 15-20 s con Aphelios (prompt sotto i 1000 caratteri) e video orizzontale da 10 minuti stile mini-documentario; le reference della mascotte caricate in NotebookLM hanno priorita assoluta
+- **iPad 9: Apple Pencil e salute batteria**  _(Apple Pencil trovata a 28 euro a Cagliari)_ - Dal 19/09 ha un iPad 9a gen. GPT cerca Apple Pencil 1a gen usata a Cagliari (trovata a 28 euro su Subito). Controllare cicli batteria da Impostazioni > Analisi > log Analytics
+- **After Effects e Premiere: installer, MCP gratuiti, imparare**  _(da cercare gli MCP giusti)_ - 1) Trovare gli installer (AE e altri). 2) NON l'MCP di Higgsfield: esistono MCP gratuiti che fanno motion graphics in AE e altri per Premiere, cercarli e provarli per Aphelios. 3) Claude impara Premiere e AE; chiedere a GPT cosa sa fare e prendere il meglio
+- **Video del processo con OpenScreen**  _(da provare)_ - Detto il 17/09 notte: Claude si registra con OpenScreen (fa lui montaggio, zoom e ha il suo editor). Per presentazioni e per far vedere un intero processo, testi con font belli
+- **Modello locale: installazione e prestazioni di Qwen**  _(da capire i 6 minuti)_ - Da Google Tasks: controllare come installare il modello in locale e qual e' quello giusto. Il test con Qwen ha impiegato 6 minuti per rispondere
+- **Test Gemini Live con TFT in tempo reale**  _(da provare mentre giochi)_ - Da Google Tasks: provare Gemini Live su Google AI Studio mentre gioca a TFT, per vedere come funziona in tempo reale durante la partita
+- **Copia sul telefono, incolla sul PC**  _(da fare)_ - Come l'Universal Clipboard Apple: appunti condivisi iPhone-Windows senza il giro da WhatsApp. Il ponte c'e' gia' in WhyWidget (porta 8787): da verificare
+- **Aphi come logo: Discord, GitHub, progetti**  _(da fare)_ - Il personaggio che ti rappresenta: logo, Discord, GitHub, progetti. Il 15/09 su GPT ha scelto una versione carina come mascotte del workflow GPT (chat Immagini da Rimandare)
+- **Caricare i PDF dei file su Google Drive**  _(da verificare se gia fatto)_ - Detto il 15/09 alle 16:24: 'Mandami tutti i file in pdf in una cartella su Google Drive così li carico veloce'. Messa dalla rianalisi; da verificare se e' gia' stato fatto
+- **Ghost Session: proporsi su Discord**  _(da fare)_ - Programma per produrre musica con amici. Offrirsi per lo sviluppo del programma e dei plugin
+- **Codex in parallelo fino al 14 ottobre**  _(promemoria, non un lavoro: attivo fino al 14/10)_ - GPT Plus + Claude Pro insieme. Codex CLI in prova: alcune cose piacciono, altre no. Remote control su Codex va malissimo. Attenzione: due AI sullo stesso PC
+- **Libro: io che parlo a me stesso, come uno specchio** - Detto il 22/09: un libro dove lui parla a se stesso come uno specchio, con una storia realistica che affronta tutto quello che e' successo (base: E:/Cervello/ChatGPT RICOSTRUZIONE, CRONOLOGICO, IDEE). Molto intelligente, lo faremo
+- **Opus 5.5: corto animato con musica + schizzo interattivo, su cose nostre** - Visti il 23/09 sul post claudeai: 1) corto animato e musicato (formica e anguria di kevin_t_ngo) 2) schizzo a matita che diventa interattivo (catapulta: tiri il braccio e parte la palla). Li facciamo TUTTI E DUE su un tema nostro. Strumento: HyperFrames, ora completamente open source
+- **HyperFrames open source: installarlo sul PC Windows** - Detto il 23/09: HyperFrames ora e' completamente open source. Qui ci sono solo le skill, il programma non e' installato. Serve per il corto animato e lo schizzo interattivo (voce 166)
+- **Waves: reinstallarli puliti** - 23/09: Claude ha disinstallato tutto Waves Ultimate V17 (9 GB, shell 17.1 e 17.2 doppie). Impostazioni salvate in E:/Backup/Waves-prima-di-reinstallare-2026-09-23. Ora li reinstalla lui
+- **Discord: streammare la scheda di acquisizione** - 23/09: Switch e PS3 dalla scheda di acquisizione su Discord, insieme alla webcam. Non riesce a far vedere tutte e due. Andare piano
+- **Slot: scegliere i sample del premio** - Slot online su beats-and-talk-slot.vercel.app dal 23/09. Manca: WhyEd sceglie i sample del pack premio (5.000 monete), poi metto il link in data.js. I codici BT-xxxx dei premi arrivano in DM. QR del video: piu' avanti
+- **Slot: azzerare i dati di prova prima di lanciarla nel video** - Nel database ci sono ~30 account di prova fatti da Claude il 23/09. Prima del lancio: POST /api/admin/azzera con conferma AZZERA (chiave in E:/Chiavi/bt-slot-admin.txt)
+- **Slot: nomi, entrate e accessi a prova di errore; reazioni emoji in sala con piu ordine** - Detto il 23/09 sera: attenzione massima a nomi, registrazione e accessi; le emoji che vedono tutti in multiplayer sono fantastiche ma serve piu ordine e fatto molto meglio; Aphi da migliorare piano piano
+- **Slot: le idee di WhyCasino portate qui (achievement, missioni, codici promo, profili, app sul telefono)** - Detto il 23/09 sera: tutto quello che pensavamo per WhyCasino ma piu complesso e fatto bene. Dalla memoria project_whycasino: achievement che restano, missioni giornaliere, codici promozionali creati da lui nel pannello admin, profili con foto e copertina, vincite condivise, app installabile (Aggiungi a Home con tutorial), economia che non lascia mai a zero
+- **Slot: monete dei giocatori in tempo reale, chat ed emote a schermo ancora piu forti** - Detto il 23/09 notte: chat assurda, le emote a schermo sono geniali; far vedere le monete attuali di chi gioca in tempo reale senza rovinare la parte alta e il resto
+- **Design: rimuovere scritte giapponesi** - Detto il 23/09: Non voglio più scritte giapponesi nei design, stile minimale senza caratteri; valutare alternativa per avere l'app su telefono e aggiungere link alla home (guardiano, importanza 4)
+- **Slot: i bot giocano davvero con monete vere** - Detto il 23/09 notte: gli agenti devono giocare davvero e far girare l'economia della slot (conto, saldo, classifica, tornei)
+- **WhyCasino: conti sicuri e meccaniche server** - Eseguire COMPITO-CODEX.md nel worktree codex-server, prove locali e REPORT-SERVER.md
+- **Bot chat con memoria, sogni, relazioni e conto reale** - Eseguire integralmente COMPITO-CODEX.md nel worktree codex-bot, con prove finte e REPORT-BOT.md
+- **Slot: livello e profilo personalizzabile per ogni utente, fatto benissimo come WhyChat e WhyMail** - Detto il 23/09 notte: ogni utente ha un livello e un profilo personalizzabile (foto, copertina, colori, statistiche), tutto fatto benissimo, come in WhyChat, WhyMail e gli altri progetti
+- **Slot: cose atipiche e interattive dalle nostre repo (BeatCut dentro)** - Detto il 24/09: mischiare tutto quello che abbiamo su GitHub, cose fighe e interattive tipo BeatCut dentro la slot
+- **Aggiungere BeatCut nella Slot** - Detto il 24/09: Integrare BeatCut (WhyBeatCut) come elemento interattivo nella slot, con audio e bonus (guardiano, importanza 4)
+- **Recuperare canzoni da Audius, Spotify, SoundCloud** - Detto il 24/09: Scaricare tutte le canzoni di WhyEd da Audius ad alta qualità, Spotify e SoundCloud. (guardiano, importanza 4)
+- **Recuperare tracce dal PC** - Detto il 24/09: Recuperare tutte le tracce prodotte da WhyEd dalla cartella sul PC. (guardiano, importanza 4)
+- **Slot: animazioni e micro animazioni dai 3 video di riferimento** - Detto il 24/09 mattina: basarsi su come sono fatti quei video (assurdi); prima un test veloce, poi se va si usano tutti e 3 i metodi
+- **Opus 5.5: lavori con Aphi che raccontano la sua storia e il WhyEcosystem** - Detto il 24/09: i sistemi che Opus 5.5 fa bene (laboratorio interattivo, video motion design, storia animata disegnata in JavaScript, gioco che si genera) usati con Aphi per raccontare la sua storia e il WhyEd Ecosystem. Base: post technology su Instagram + video Anthropic youtu.be/EIgXfrdsaew. Lui manda altre foto
+- **Unity: plugin ufficiale Claude Code** - Visto il 24/09 sul post unitytechnologies: plugin ufficiale Unity per Claude Code uscito. Capire cosa fa e se serve per Aphi o il gioco
+- **Anthropic: capire demo presentata** - Detto il 24/09: Voglio capire meglio la demo di Anthropic che ho visto (guardiano, importanza 4)
+- **Foto: analisi rapida con Codex** - Detto il 24/09: Analizza al volo le foto che ti mando usando Codex (guardiano, importanza 4)
+- **Slot: design professionale, NON cartoon, seguendo i due voti (3,8 e 4/3)** - Detto il 24/09: i voti sono la cosa importante. VOTO.md dice prototipo cartoon; VOTO2 dice manca una regia, niente punto focale, tutto uguale, niente livelli. Rifare la scena attorno a GIRA, livelli distinti, colore che guida, zoom e tasti 44px
+- **Slot: togliere i pezzi di beat sotto le voci** - Detto il 24/09: idea fallimentare, si scontrano con la musica del player. Tornare alle voci pulite (commit ebfd82a/6f5663b) senza accompagnamento
+- **Slot: player che funziona male e stile terribile** - Detto il 24/09: il player funziona male ed e' brutto. Prima capire cosa non va provandolo come lui (telefono e iPad), poi rifarlo
+
+## PIU' AVANTI
+- **Fruit Fly Lab: continuare da dove ha lasciato Codex**  _(Codex ha fatto meta, riprendo io da fase 3)_ - E:/Dev/FruitFly. Codex ha fatto fase 1 (motore FlyGym a proprietario unico) e fase 2 (server LAN con token + interfaccia 3D mobile). Mancano: fase 3 archivio immutabile (SQLite + MCAP + Parquet + SHA-256, nessuna cancellazione automatica), fase 4 prova vera da iPhone/iPad sul Wi-Fi, fase 5 campagne ed esperimenti illimitati, fase 6 connectome. Piano: docs/superpowers/plans. Test veloci con Claude in Chrome + browser Codex, senza doppioni. 02-cammina.py non si tocca
+- **JEV: Open-Jev in locale, baseline fatta, migliorarlo**  _(la inizi ora in una sessione nuova)_ - E:/Dev/Open-Jev installato e testato: CPU 95-116 ms, 31 test passati, 2 falliti, accuratezza insufficiente. Controllare bene il modello, modificarlo e mischiarlo con altri open source (anche il progetto di Simone Rizzo). Prima baseline, poi benchmark e miglioramenti verificati
+- **Goya NGDO: il secondo del flautino** - Ascolta il file e dimmi a che secondo si sente da solo
+- **Podcast: test tecnico con Simo** - Weekend 5-7 settembre, 2 ore
+- **Autostep: registrare il video** - Obbligatorio per la candidatura, lo devi fare tu
+- **LaunchFamily: recuperare il link** - Chiedilo all'amico che ti ha mandato le offerte
+- **Candidatura RAI** - Il promemoria era per oggi
+- **Memoria Mac + Windows su GitHub** - File arrivati, manca togliere i dati sensibili e caricare
+- **Goya: gli altri 11 beat** - NGDO e' il primo, Funky congelata
+- **Telecamera AI: sonno e sorveglianza** - Con l'orologio collegato, modello piccolo in locale
+- **Mascotte: altre pose e animazione** - Stile Ollama, stesso personaggio
+- **Sito del corso di Alessandro** - Deciso da te: dopo WhyZen
+- **Luci: finirle come le hai chieste** - Mai ferme, effetti random, a ritmo di musica e voce, desktop uguale
+- **WhyCremisi: i tool AI che mentono** - 12 su 17 dicono di aver fatto e non fanno niente
+- **Drem: la risposta sul prossimo lavoro** - O dentro o fuori, in amicizia
+- **Catalogo delle tue produzioni** - 62 pezzi recuperati in E:/AUDIO/01 MIE PRODUZIONI, 37 da confermare ascoltandoli
+- **Discord Live Time: finire il riordino** - Canali, ruoli e il bot
+- **Ponte Discord verso il gruppo WhatsApp** - Avvisa il gruppo quando si apre una stanza vocale
+- **Orologio: metterci un firmware tuo** - Via filo SWS, sempre il dump prima
+- **Minecraft: Assemini e Cagliari** - Elmas e' gia' fatta 1:1
+- **Certificazione Anthropic** - La via decisa al posto del corso che non esiste
+- **WhyWidget su GitHub, pubblico** - Il widget da desktop: repo pubblico con README e immagini
+- **Kraken: capire perche' il PC non lo vede** - Certo: Windows non vede nessun NZXT (nessun VID 1E71), per questo display e LED sono spenti. Da capire se e' il cavo, l'attacco o il modello. Il raffreddamento funziona lo stesso
+- **Mouse nuovo: questo e' fermo a 125 Hz** - Misurato: e' USB low-speed, tetto fisico 125 Hz. Nessun software puo' cambiarlo, serve sostituirlo
+- **Aphi: cervello AI con Groq o Gemini** - Piu' avanti: una chiave API che lo fa muovere da solo con predizione stocastica, non deterministica
+- **Aphi: memoria e reinforcement learning** - Memoria personale di ogni Aphelios, movimenti che migliorano nel tempo, guarda dove vanno gli occhi
+- **Aphi: versione femmina** - Stesso personaggio, versione femmina
+- **Fruit fly e Aphi** - Usare il test del connectome per comportamento, rig e animazioni della mascotte
+- **Aphi: modello 3D, rig e animazioni** - Modello corretto, auto-rig, animazioni. Proporzioni, occhi e testa fedelissime alle reference. Parti difficili a GPT 6 Astra
+- **Aphi 3D: animazioni dettagliate per tutto** - Detto il 15/09 notte: il rig 3D servira' per fare animazioni specifiche e dettagliate per ogni cosa. Step by step, dopo il modello base
+- **Aphi 3D: animazione stile Brawl Stars** - Detto il 15/09 notte: studiare come sono animati i personaggi di Brawl Stars (squash e stretch, pose forti, ritmo) e portarlo nel rig 3D
+- **Aphi: il suo tratto unico** - Detto il 15/09 notte: vuole aggiungergli un tratto estremamente unico, piu' avanti, quando il corpo base funziona come personaggio plain
+- **Giochi fermi su E: da decidere** - Baldur's Gate 3 156 GB fermo da gennaio, No Man's Sky 13, Hearthstone 12, Fortnite 39, Sword of the Stars 4. E: ha 78 GB liberi
+- **Micro scatto nei giochi ogni tanto** - Detto il 16/09 sera: ogni tanto, molto raramente, si blocca per un millisecondo. Il resto perfetto. Nei giochi il limite e' spesso la scheda video
+- **Aphi: rig vero in Rive via MCP** - Deciso il 17/09: Rive desktop + MCP ufficiale, io costruisco stati e animazioni dentro l'editor come Ollama. Serve il suo login
+- **After Effects comandato da Claude: MCP di Higgsfield** - Detto il 18/09: github.com/higgsfield-ai/fnf-local-pluging-bridge-mcp (MIT, gratis, senza account). MCP locale per After Effects e Blender. Serve per il lavoro Imparare Premiere e After Effects
+- **JEV nostro: versione addestrata su Claude in Chrome, giochi e test** - Detto il 22/09: una versione alternativa di Open-Jev migliorata e addestrata sul nostro uso (decisioni di Claude in Chrome), su giochi e test intelligenti. E' velocissimo, ci fa volare
+- **Quadro anche fuori casa: Tailscale** - Deciso da lui il 23/09 sera: il quadro resta solo in casa, niente Tailscale per ora. Se un giorno lo vuole fuori casa: Tailscale e' installato ma scollegato, serve il suo login, poi tailscale serve 4180 (HTTPS) e si puo' anche usare offline
+
+## LASCIA STARE
+- **WhyZen: mettere dentro i movimenti veri** - La fase 1 gira gia' su E:/Dev/WhyZen
+- **TonyHelper 1.0.2** - Salvataggio progressivo, cosi' un crash non fa ricominciare
+- **Wallpaper sincronizzato con le luci** - La scheda madre sullo sfondo che si illumina uguale
+
+## FATTO
+- **Slot: musica dei bonus sua (elettronica veloce, album), poi torna il player** - Detto il 24/09: nei bonus musica piu' emozionante, roba sua esclusiva (album, elettronica veloce); a fine bonus riparte la musica normale del player
+- **Slot: nuove voci da Nuova registrazione 4.m4a, tagliate e mixate benissimo** - Detto il 24/09: file in Downloads, quelle fatte da lui; ogni frase tagliata perfetta, effetti giusti, messa nel punto giusto della slot
+- **Slot: tutto reagisce alla musica (Aphi, tasti, luci a ritmo)** - Detto il 24/09: design che reagisce all'audio, Aphi e i tasti vanno a tempo, si capisce che cambia l'atmosfera nei bonus
+- **Risolvere distorsione alta nel beat Solo** - Fatto il 22/09: la distorsione era del limiter di Claude, 3 master rifatti a -10 LUFS senza alterazione udibile
+- **Slot: colonna sonora con i beat veri di WhyEd e Doc Beats (Simo), player fatto bene** - Detto il 23/09 sera: i suoni sono fighi; aggiungere parti di beat fatti da lui (solo quelli sicuramente suoi), scegliere i migliori come colonna sonora, player bellissimo col titolo del beat, firmati WhyEd; quelli di Simo firmati Doc Beats (Simo manda un suo remix)
+- **Beats and Talk: la SLOT delle sfide, livello Pirots 5**  _(studio e base pronti, manca la slot vera)_ - Deciso il 18/09: il pezzo principale e' una slot VERA come Pirots 5 (simboli sui rulli, la combinazione decide la sfida, monete all'inizio, ogni tiro costa, monete finite entra la ruota come scatter). Asset PNG trasparenti da GPT e Gemini, stile minimale suo, rig di animazione semplice, suoni. La ruota resta solo come scatter: SVG pulito, stile giapponese, senza scritte. Base: E:/Podcast/01_Identita/ruota (slot.html, PROSSIMO.md) + studio di Codex SLOT-MECCANICHE.md, sfide-scremate.json (48 tenute), SCREMATURA.md. Lui non ha altro da spiegare: pensa tutto Claude
+- **Goya SOLO: stems come NGDO, in una sessione a parte** - Detto il 22/09: stessa identica procedura fatta per NGDO (memoria goya-ngdo-stato) sul brano Solo per Goya: separare le tracce e rifare la melodia. Lo fa lui in un'altra sessione Claude
+- **Goya NGDO: scegliere l'acapella** - 5 versioni pronte, mi serve quale preferisci
+- **Podcast: scegliere il nome** - Entro il 7 settembre
+- **WhyPanel: il widget Centro di Controllo** - 4 tasti: riprendi sessione, ultime 3, agenti, promemoria
+- **La lista la tiene Claude** - Segno io cosa e' fatto, tu pensi solo a cosa vuoi
+- **Liberare il disco C:** - Sono rimasti 11 GB. Windows.old occupa 38 GB e non serve piu'
+- **Widget: posizione e misura definitive** - Ora e' attaccato al bordo sinistro. Da decidere con lui: quanto alto, quanto largo, se a tutta colonna
+- **Goya: dividere in stems domani con Claude Code** - Domani, fare su un brano di Goya la stessa divisione in stems gia fatta per NGDO. Importante.
+- **Colloquio Credit Collector su Teams: rispondere** - Mail del 17/09 vista da Claude su Gmail: hanno risposto alla candidatura Credit Collector smart working, invito a colloquio conoscitivo di gruppo su Microsoft Teams. Da leggere e decidere
+- **Ore 06:00: continuare Fruit Fly Lab con Claude Code** - Handoff completo da Codex a Claude Code. Tenere sempre attivo il guardiano token; reset Codex previsto circa 04:50, sessione Claude dalle 06:00.
+- **Goya: dirgli da dove viene il beat di NGDO** - L'originale e' HKT di TI LK, uscito nel 2025: serve la licenza dell'editore
+- **Pezzi di Antonio: controllo e montaggio** - Ne ha portati molti, foto in arrivo, vanno montati bene
+- **Bluetooth: collegare il cavetto della Wi-Fi** - Il cavo a 4 fili va sul 9 pin a due file (JUSB1/JUSB2). Il WiFi gia' funziona
+- **NGDO: scegliere la versione del master** - 3 versioni in E:/Goya/LAVORO/NGDO/6 MASTER, ascolta forte e morbido
+- **Liberare il disco E:** - Restano 9,7 GB su 931. C: e' a posto (40 GB), ora e' E: il problema
+- **RGB del Kraken: manca corrente ai LED** - La scheda manda tutto (16 stili, risposta 0) ma i 9 LED restano neri: da provare un altro ARGB su JRAINBOW1 per capire se e' l'adattatore o l'attacco
+- **Ableton: crash con i plugin Waves** - Ableton riparato e riaperto. Waves V17 ha 2 shell doppie (17.1 spostata in quarantena) e mancano Waves Central e le licenze
+- **WhyWidget: farne un programma vero** - Ora e' uno script che apre PowerShell. Deve diventare un .exe con la sua icona nella barra, come Focusrite
+  > questo va accopiata la mascotte
+- **Liberare E: la seconda parte** - Fatto il grosso (da 9 a 55 GB). Restano da decidere insieme: giochi fermi da 6 mesi 183 GB, installer di roba gia' installata 12,5 GB, resto del salvataggio vecchio 31,8 GB
+- **BIOS: attivare A-XMP per la RAM** - TPM e Secure Boot sono GIA' attivi, verificato. Resta solo A-XMP: la RAM gira sotto le sue capacita'
+- **Misurare il DPI vero del mouse** - Il mouse ha 4 stage. Serve per capire la sensibilita' Valorant (0,22) contro l'1,25 dato dal finder
+- **Widget: sempre modificabile da lui** - Pannello impostazioni dentro il widget: misura, lato, sezioni, quante righe. Niente codice da toccare
+- **Widget: batteria dei dispositivi** - Batteria di mouse, cuffie e roba Bluetooth collegata, dentro il widget
+- **Widget: le sessioni si devono aprire come le apre lui** - Cliccare una sessione deve dare la stessa cosa di quando la apre lui a mano. Vale anche per la sessione nuova
+- **Widget: icone animate** - Per lui e' la cosa piu importante di tutto il widget
+- **Widget: rimettere lo stile che gli piaceva** - Ha detto che gli piaceva l ultima versione e io ho cambiato il layout. Le novita restano, lo stile torna quello
+- **Widget: architettura come i widget iPhone** - Studiare WidgetKit e rifare il widget con la stessa logica: tessere di misure diverse, dati a scadenza, e lui sceglie quali mettere
+- **Controller PS4: configurazione DS4Windows** - HidHide non nascondeva niente, ViGEmBus aveva 5 device fantasma, e il profilo aveva la zona morta a 114
+- **Valorant: referto 05, il primo colpo** - Paper sulle 18 partite dopo il 15/08 e la risposta sull'Aim Lab, in E:/ValorantStats/paper
+- **Valorant: paper Aim Lab** - Referto separato sui risultati di Aim Lab e i miglioramenti giorno per giorno
+- **Aphi: il cubo dove vive** - Stanza in prospettiva, vuota all'inizio: si muove, si siede, riceve oggetti. Dentro i comandi del rig e la barra per parlarci. Stile Pou ma minimal
+- **Aphi: camminare, correre, sedersi** - Rig articolato stile Pixar: tutto collegato, niente tagli visibili
+- **Aphi: stanza, pose a figura intera** - Saluta, piange e innamorato sono a mezzo busto e nella stanza galleggiano: chiedere a Gemini le versioni intere
+- **Codex: collegare il telefono al remote control** - Demone avviato il 15/09. Serve il codice di abbinamento nell app ChatGPT. Se scade: codex remote-control pair
+- **Codex: usare solo il terminale** - Scrivi codex e basta. Le schede Chat e Work dell app servono a loro, non a te. L app resta aperta solo per il telefono
+- **Il paper biografico: la storia di WhyEd** - Tutta la storia da OpenClaw (18 marzo) a oggi, passaggio per passaggio. Base: il corpus di Codex + le memorie di Claude. In lavorazione in E:/Paper/Storia di WhyEd
+- **Remote Control sempre acceso** - Fatto il 15/09: remoteControlAtStartup true in settings.json, ogni sessione parte gia' con /rc. Se manca vedi la memoria remote-control-sempre-acceso
+- **Connectome della fruit fly in locale** - Scaricarlo, provarlo e farlo girare sul PC. All'inizio solo esperimento
+- **Claude + Codex: il workflow** - Codex entra senza ricominciare da zero e senza doppioni di lavoro o token. Claude conosce gia' l'ambiente
+- **Pulizia profonda e diagnosi del PC** - Detto il 16/09: cosa gira inutile (dirglielo prima), salute del PC, poi liberare spazio
+- **Cartella Download: ordine maniacale** - Solo Download: installer, immagini, musica ecc. ognuno nella sua cartella
+- **Finestra nera che appare e sparisce** - Detto il 16/09: ogni tanto si apre un prompt dei comandi e si chiude, anche in game. Nessun task pianificato la apre: sospetto sessioni Claude o Codex in sottofondo
+- **Wi-Fi non funziona** - Detto il 16/09: anche se va via cavo deve funzionare tutto. Driver Intel AX200 si resetta
+- **Disco E: riordino serio e pulizia** - Detto il 17/09 notte: organizzare bene tutto il disco E, pulita seria, prima la struttura poi si sposta
+- **Icone del Desktop con Aphi (IP as logo)** - Detto il 17/09 notte: una piccola mascotte diversa per ogni cartella del Desktop. L'ultima volta era scadente e confuso: stavolta ordine pulito e OGNI icona deve funzionare, verificata una per una
+- **Aphi rig: idle e petting perfetti** - Detto il 17/09 notte: concentrarsi su idle e petting; attenzione ai tagli sulle braccia e sulle gambine (niente cuciture visibili). Niente nuovi pezzi tagliati e ruotati
+- **Aphi: provare da telefono** - Detto il 17/09: prima della prossima versione vuole vedere il rig Godot dal telefono (export web + link)
+- **Barra di Windows: trasparente e personalizzata** - Detto il 17/09: la barra sotto trasparente, piu' cosa si puo' cambiare (misura, icone, posizione)
+- **Cursore del mouse personalizzato** - Detto il 17/09 notte: cursore custom, magari animato o con Aphi. Deve restare preciso per Valorant
+- **Higgsfield open source: capire cosa ci apre** - Detto il 18/09: CLI e SDK sono MIT su GitHub (higgsfield-ai/cli, 40+ modelli: immagini, video, 3D rig, audio, Soul character). I modelli restano sui loro server, servono crediti. Da valutare per Aphi, video e podcast
+- **Aphi desktop pet: studiare Omagotchi di Higgsfield** - Detto il 18/09: github.com/higgsfield-ai/omagotchi (MIT). Personaggio 8 bit che cammina sulle finestre, dorme, balla, si nutre. Sprite sheet da una foto. E' per Linux Omarchy: prendere logica e prompt, portarli su Windows col rig di Aphi
+- **Giro completo delle generazioni gratis: sito Higgsfield e Gemini** - Detto il 18/09 notte: dopo l'API, fare un giro manuale in Chrome sul sito higgsfield.ai (free left per video di ogni tipo) e su Gemini (un tot di video al giorno). Usarli al massimo, tutto gratis, tutto su Aphelios
+- **Monitoraggio dei limiti di utilizzo dei token** - Esiste dal 16/09: ~/.claude/scripts/guardiano.js controlla le quote di Claude e Codex (quote.json, statusline). Parole sue del 16/09: 'La cosa piu' importante e' il guardian che controlla costantemente i token'
+- **Scrematura E:/Lavori fatta il 18/09** - Spostati in E:/Lavori/_vecchio: APRI LAVORI.cmd e WHYPANEL.cmd (superati da widget e protesi). server.js e pagine restano: sono il motore del widget e la vista dal telefono. Vedi _vecchio/PERCHE.md
+- **Gioco su Roblox: preparare l'ambiente** - Detto il 18/09: Roblox Studio su E:, tutto pronto per creare il gioco insieme a Claude quando vuole
+- **Desktop: cartella GIOCHI con tutti i giochi** - Fatto il 18/09 sera: 47 collegamenti verificati uno per uno (Riot, Steam, Epic, E:/Games, giochi piccoli, backup). Sfondo nero: era crashato il player di Lively, riavviato
+- **Recuperare replay dei due game persi su Valorant** - Detto il 18/09: Trovare un modo per recuperare i replay integrali dei due game in cui ha fatto la penta kill e che il sistema non ha registrato. (rianalisi, importanza 5) | Spostata dal guardiano il 20/09, prova: "li ho scrivato quei 2 game che on ha scaricato"
+- **Solo per Goya: separare le tracce e rifare la melodia** - Da Google Tasks il 22/09: come NGDO, stems del brano Solo per Goya e melodia rifatta
+- **Cronologia ChatGPT: ricostruire tutte le chat dallo ZIP** - FATTO il 22/09, versione completa: E:/Cervello/ChatGPT (leggere DOCUMENTAZIONE.md). 3.004 chat, 39.525 messaggi (36.106 filo principale + 3.419 versioni alternative), 593 allegati salvati, 102 chat vocali, dal 06/01/2023 al 18/09/2026. Dentro: STORIA, TIMELINE, TEMI (20), INDICE, EXTRA (gruppo, condivise, feedback, libreria, modelli), VERIFICA (10 controlli su 10), chat/ un .md per chat con allegati linkati, chat.db, script/rifai_tutto.py. export/ e' l'originale: mai nel contesto
+- **Riorganizzare idee** - Detto il 22/09: Continuare a riorganizzare le idee non ancora comunicate (guardiano, importanza 4)
+- **Solo: melodia rifatta con Suno** - Detto il 22/09: come l'ultima volta, la melodia la rifa' lui con Suno, la piu' particolare e simile possibile. Pronto in E:/Goya/LAVORO/SOLO/7 SUNO: 5 file da caricare + PROMPT SUNO.txt
+- **Cervello GPT: super cronologico** - Detto il 22/09 sera: un grande recap cronologico fatto bene di tutte le chat GPT, dal 2023 al 2026, mese per mese
+- **Grafici ottagonali: tool interattivo** - Fatto il 22/09 sera: http://192.168.1.28:4180/quadro (ottagono delle 8 aree, tessere, lista per fasce, sessioni in ordine, in tempo reale)
+- **Video a tempo di musica: BeatSync Engine** - Detto il 23/09: programma open source che monta clip (macchine, corse, YouTube o sue) a tempo con la canzone in automatico. Candidato: github.com/xpix/BeatSync-Engine. Alternativa gia' qui: skill music-to-video di HyperFrames
+- **Slot Beats and Talk: online su Vercel con monete e premi** - Detto il 23/09: la slot va online (Vercel o Netlify), tutti possono giocare; si vincono monete e premi: sample scelti da WhyEd, doc/contenuti di Edo e Simo. Premi speciali con QR code nel video: PIU' AVANTI
+- **Tre fogli 3x3 Aphi per Beats and Talk** - Generare foglio-a.png, foglio-b.png e foglio-c.png da COMPITO.md
+- **Slot: versione grande (modalita, database, classifica, RTP)** - Detto il 23/09 sera: togliere scritte giapponesi; Aphi sopra la slot con espressioni e rig vero che si muove bene; modalita studio si chiama Edo e Simo; aggiungere giocatore singolo e multiplayer; economia e RTP precisi; animazioni e grafica molto migliori; database di tutti gli utenti; controllo con Gemini di quanto vincono e RTP; pannello fatto bene; classifica a tier di chi ha piu monete; tutto quello pensato per WhyCasino ma molto piu complesso
+- **Slot: premi su misura (Sardegna o fuori), gioco da ospite, AI Groq e Gemini** - Detto il 23/09 sera: premi non solo sfide; es. vinci una registrazione in studio se sei in Sardegna, altro premio se vivi fuori; alla registrazione si sa gia se e sardo; registrazione velocissima; si puo giocare anche senza account; collegato al podcast. AI: tutte le chiavi Groq e Gemini, Gemini per ragionare, Groq per compiti veloci
+- **Slot: nomi scherzosi a tema podcast e accesso saltabile** - Detto il 23/09 sera: al posto di Ospite nomi scherzosi legati al podcast; all'apertura un minimo di autenticazione, saltabile subito
+- **Slot: chat globale, design ancora migliore, cercare su GitHub cosa la potenzia** - Detto il 23/09 sera: chat globale bella idea (ora c'e' solo in sala multiplayer, va resa globale); poi rifare ancora meglio il design; cercare su GitHub progetti molto specifici per potenziare questa slot
+- **Slot: database di tutto, occhi del rig nitidi, chat con menzioni, bot (assistenza e giocatori), una API per compito, Edo e Simo solo nella loro modalita** - Detto il 23/09 sera: tracciare tutto nel database; occhi di Aphi sgranati; chat con menzioni; bot di assistenza e bot che imitano giocatori, tutti con Gemini e Groq, una chiave per ogni compito; errore: sfide e Edo e Simo compaiono anche in singolo e multiplayer, devono stare solo nella modalita Edo e Simo; tutto fatto benissimo e strutturato
+- **Slot: bot della chat con memoria, identita, anima, routine e sogni (come OpenClaw e WhyChat)** - Detto il 23/09 notte: i bot della chat devono essere estremamente intelligenti, ognuno con memoria, identita, anima e routine come OpenClaw, e che fanno sogni la notte come WhyChat, per ognuno di loro
+- **Slot: tempo e orari di ogni utente nel database** - Detto il 23/09 notte: controllare benissimo nel database orario e tempo trascorso sul sito e sulla slot da ogni utente
+- **Slot: voci per le vincite (audio suoi), trascritte e trattate benissimo** - Detto il 23/09 notte: mandera gli audio da mettere per le vincite: trascriverli e fare un trattamento della voce pauroso, effetti fatti benissimo (lavoro da Mixy). In attesa dei file
+- **Valorant: prestazioni massime senza latenza + rendering** - Detto il 23/09: migliori prestazioni possibili per Valorant su questo PC senza perdere latenza; la renderizzazione che vede personalizzata messa al meglio
+- **GitHub: WhyEcosystem 2023-2026 + 11 repo nuove (private)** - Fatto il 23/09: repo del percorso (8 capitoli + metodo) e 11 repo Why con README, ripulite da dati personali. Tutte private: resta da decidere se renderle pubbliche
+- **Slot: player sempre a schermo, cambio traccia e mi piace** - Detto il 23/09 notte: il player non si vede; deve stare sempre a schermo, cambiare traccia, mettere mi piace alla traccia e le altre funzioni di un player
+- **Slot: giri automatici** - Detto il 23/09 notte: aggiungere i giri automatici (autospin) e tutte le cose fighe gia chieste
+- **Slot: piu' beat di WhyEd nel player** - Detto il 24/09: ne ha fatti moltissimi, ora ci sono solo Afro Gomma e Sogno Beat (Caught My Eye e' di Andrea, Courmayeur di Franco, Ryan Trap House sconosciuta: tolte). Sceglierne altri sicuramente suoi
+- **Slot: voci rifatte pulite e al volume giusto** - 24/09: partono altissime e si sentono male. FATTO: voce isolata con Roformer in voci/MATERIALE/pulita (olimpo + nuova4). MANCA: noisereduce leggero, catena meno sporca con enfasi da slot, volume voce legato al player, attacco morbido, poi nuove 5 frasi di nuova4
+- **Sistemare audio di Simone tagliati male** - Detto il 24/09: Alcuni audio di Simone sono tagliati male e le parole sono a metà, da sistemare. (guardiano, importanza 4)
+- **Slot: voci da studio (via rumore e riverbero con AI tipo RX), volume basso, accompagnate da suoni a tempo** - Detto il 24/09 mattina: si sentono con riverbero e malissimo; ripulirle con AI come RX fino a registrazione da studio; volume altissimo; accompagnarle a tempo con strumenti e suoni invece che sparate secche
+- **Slot: audio di Simone tagliati male (parole a meta)** - Detto il 24/09: alcuni audio di Simone hanno parole tagliate a meta, ritagliarli bene
+- **Slot: voci tutte usate, accompagnamenti diversi e tagliati bene** - Detto il 24/09: le voci vanno processate bene; usare TUTTE le frasi che ha registrato (danno spunti per il gioco), i suoni sotto sono tutti uguali e tagliati male
+- **Slot: musica parte a meta volume, player rifatto per telefono e tablet** - Detto il 24/09: il player e' orribile, da telefono e tablet si vede malissimo; rifarlo con taste-skill, impeccable e Designo; volume iniziale al 50%
